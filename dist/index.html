@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare civilizations, empires, and ideas across time and regions with an illustrated, interactive world history timeline.">
+  <title>World History Timeline</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./timeline.css">
+  <script type="module" src="./timeline.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#history">Skip to timeline</a>
+  <header class="app-header">
+    <div class="masthead">
+      <div class="wordmark"><span data-icon="temple" aria-hidden="true"></span><h1>World History Timeline</h1></div>
+      <p class="tagline">Compare civilizations, empires, and ideas across time and regions</p>
+      <div class="top-actions">
+        <div class="search" role="search">
+          <label for="event-search" class="sr-only">Search events, people, or places</label>
+          <span data-icon="search" aria-hidden="true"></span>
+          <input id="event-search" type="search" placeholder="Search events, people, or places…" spellcheck="false" autocomplete="off" aria-controls="search-results" aria-expanded="false" role="combobox" aria-autocomplete="list">
+          <div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+        </div>
+        <div class="zoom" role="group" aria-label="Timeline zoom">
+          <button id="zoom-out" type="button" aria-label="Zoom out" title="Zoom out"><span data-icon="minus" aria-hidden="true"></span></button>
+          <button id="zoom-reset" type="button" aria-label="Reset to 100 percent zoom" title="Reset zoom">100%</button>
+          <button id="zoom-in" type="button" aria-label="Zoom in" title="Zoom in"><span data-icon="plus" aria-hidden="true"></span></button>
+        </div>
+        <button id="share" type="button" class="pill share"><span data-icon="share" aria-hidden="true"></span>Share</button>
+      </div>
+    </div>
+    <div class="filter-bar">
+      <div class="groups" role="group" aria-labelledby="group-label">
+        <span class="filter-label" id="group-label">Group</span>
+        <div id="groups" class="group-options"></div>
+      </div>
+      <div class="range-filters">
+        <label class="filter-label" for="region">Region</label>
+        <div class="select-wrap pill">
+          <select id="region"><option value="all">All Regions</option></select>
+          <span data-icon="chevron-down" aria-hidden="true"></span>
+        </div>
+        <span class="filter-label" id="range-label">Time Range</span>
+        <button class="pill range-pill" id="range" type="button" aria-labelledby="range-label range-value" aria-haspopup="dialog">
+          <span id="range-value">800 BCE – 400 BCE</span><span data-icon="chevron-down" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace" id="history">
+    <section class="timeline" id="timeline" aria-label="Interactive world history timeline" aria-describedby="timeline-instructions" tabindex="0">
+      <div class="ruler">
+        <div class="ruler-art" aria-hidden="true"></div>
+        <div class="timeline-guide">
+          <p id="timeline-instructions"><span data-icon="hand" aria-hidden="true"></span><span>Select an event for details. Drag to move through time.</span></p>
+          <div class="pan-controls" role="group" aria-label="Move through time">
+            <button id="earlier" type="button" aria-label="Earlier dates" title="Earlier dates"><span data-icon="chevron-left" aria-hidden="true"></span></button>
+            <button id="later" type="button" aria-label="Later dates" title="Later dates"><span data-icon="chevron-right" aria-hidden="true"></span></button>
+          </div>
+        </div>
+        <div class="plot ruler-plot" id="ruler" aria-hidden="true"></div>
+      </div>
+      <div class="lanes" id="lanes"></div>
+    </section>
+    <aside class="detail" id="detail" aria-label="Event details"></aside>
+  </main>
+
+  <dialog id="range-dialog" aria-labelledby="range-title">
+    <form id="range-form">
+      <div class="dialog-header"><h2 id="range-title">Time Range</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close time range"><span data-icon="close" aria-hidden="true"></span></button></div>
+      <p>Choose any dates from 3000 BCE to the present.</p>
+      <div class="range-inputs">
+        <label>From<input id="range-from" name="from" type="text" required placeholder="800 BCE" autocomplete="off"></label>
+        <label>To<input id="range-to" name="to" type="text" required placeholder="400 BCE" autocomplete="off"></label>
+      </div>
+      <p id="range-error" class="form-error" role="alert" hidden></p>
+      <div class="dialog-actions"><button type="button" class="pill" id="range-reset">Opening view</button><button type="submit" class="primary">Apply range</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="event-dialog" aria-labelledby="event-list-title">
+    <div class="dialog-header"><h2 id="event-list-title">Events in this view</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close event list"><span data-icon="close" aria-hidden="true"></span></button></div>
+    <div class="event-list" id="event-list"></div>
+  </dialog>
+
+  <dialog id="share-dialog" aria-labelledby="share-title">
+    <div class="dialog-header"><h2 id="share-title">Share this view</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close share dialog"><span data-icon="close" aria-hidden="true"></span></button></div>
+    <p>Copy this link to reopen the same dates, filters, and selected event.</p>
+    <label class="sr-only" for="share-link">Link to this view</label><input id="share-link" type="url" readonly>
+  </dialog>
+  <div id="status" class="status" role="status" aria-live="polite"></div>
+</body>
+</html>
