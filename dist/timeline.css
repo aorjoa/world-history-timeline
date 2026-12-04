@@ -192,6 +192,22 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
   text-shadow: 0 1px 3px #063558;
 }
 .tick.at-end span { transform: translateX(-81%); }
+.selection-line {
+  position: absolute; z-index: 3; left: var(--x); top: 0; bottom: 0;
+  width: 4px; transform: translateX(-50%); background: #ffca21; pointer-events: none;
+}
+.ruler-plot .selection-line { top: var(--axis-y); z-index: 0; }
+.ruler-selection { position: absolute; z-index: 2; left: var(--x); top: var(--axis-y); }
+.ruler-selection strong {
+  position: absolute; left: var(--badge-offset, 0px); bottom: 17px; transform: translateX(-50%);
+  padding: 7px 13px; border: 2px solid #fff3a5; border-radius: 24px;
+  background: #ffe05b; color: #132044; white-space: nowrap;
+  font-size: clamp(.84rem, 1.15vw, 1.2rem); line-height: 1.1; font-weight: 800;
+}
+.ruler-selection::after {
+  content: ""; position: absolute; width: 16px; height: 16px; left: 0; top: 0;
+  border: 3px solid #fff; border-radius: 50%; background: #ffdc42; transform: translate(-50%, -50%);
+}
 .lanes { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; overflow: auto; scrollbar-width: auto; scrollbar-gutter: stable; }
 .lane {
   --row-min: 76px;
@@ -203,6 +219,7 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 .lane.roomy { --row-min: 84px; flex-grow: 1.12; max-height: 155px; }
 .lane-art {
   position: absolute; top: 0; bottom: 0; left: 0; height: 100%; aspect-ratio: var(--crop-w) / var(--crop-h);
+  max-height: 155px; margin-block: auto;
   mask-image: linear-gradient(90deg, #000 0 78%, transparent 100%);
   pointer-events: none;
 }
@@ -265,29 +282,29 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 .period-bar.secondary { background: color-mix(in srgb, var(--bar), #fff 20%); }
 .china .period-bar.secondary { background: color-mix(in srgb, var(--bar), #36d750 27%); }
 .event-point {
-  position: absolute; z-index: 3; left: var(--x); top: var(--y); bottom: 0;
+  position: absolute; z-index: 4; left: var(--x); top: var(--y); bottom: 0;
   color: var(--accent); width: 1px; background: currentColor;
 }
-.event-point.has-selection { z-index: 4; }
+.event-point.has-selection { z-index: 5; }
 .event-button {
   position: absolute; display: flex; align-items: center; gap: 9px;
   left: 0; top: 0; border: 0; border-radius: 9px; padding: 0; transform: translate(-50%, -50%);
   background: transparent; color: inherit; min-width: 24px; min-height: 27px;
 }
 .event-button::before {
-  content: ""; position: absolute; top: 50%; left: 50%; width: 12px; height: 12px;
+  content: ""; position: absolute; top: 50%; left: 50%; width: 14px; height: 14px; border: 2px solid #fff;
   transform: translate(-50%, -50%); border-radius: 50%; background: currentColor;
-  box-shadow: 0 0 0 1px #fff8;
 }
 .event-point.has-selection .event-label,
 .event-point.has-selection .event-count,
 .event-point.has-selection:not(:has(.event-label)) .event-button:not(.cluster-button)::before {
-  outline: 2px solid var(--accent);
+  outline: 2px solid #e6ae22;
   outline-offset: 2px;
 }
+.event-point.has-selection .event-button:not(.cluster-button)::before { border-color: #e6ae22; background: #fffdf3; }
 .event-label {
   position: absolute; left: var(--label-x); top: var(--label-y); display: grid;
-  width: var(--label-w); min-width: 0; gap: 1px; padding: 1px 4px;
+  width: var(--label-w); min-width: 0; gap: 2px; padding: 2px 5px;
   border: 0; border-radius: 9px; color: var(--ink); text-align: left; background: transparent;
   font-size: clamp(.77rem, 1vw, 1rem); line-height: 1.08; letter-spacing: -.032em;
   cursor: pointer;
@@ -310,7 +327,7 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 
 .detail {
   position: relative; overflow: clip; min-height: 0;
-  display: flex; flex-direction: column; padding: 10px; border: 2px solid #f3c98c; border-radius: 25px;
+  display: flex; flex-direction: column; align-self: start; padding: 10px; border: 2px solid #f3c98c; border-radius: 25px;
   background: linear-gradient(145deg, #fffcf7, #fbf6ee); box-shadow: 0 2px 0 #d6a066, 0 7px 14px #98633a2b;
 }
 .detail-empty { display: grid; align-content: center; justify-items: center; gap: 8px; height: 100%; padding: 14px; text-align: center; }
