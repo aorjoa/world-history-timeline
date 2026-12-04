@@ -306,7 +306,8 @@ function renderTimeline() {
     const [, title, area] = headingAt(lane, middleYear);
     return '<section class="lane ' + lane + (roomy ? " roomy" : "") + '" aria-labelledby="heading-' + lane + '">' +
       '<div class="ridge" aria-hidden="true"></div><div class="ridge near" aria-hidden="true"></div><div class="lane-art" aria-hidden="true"></div>' +
-      '<div class="lane-heading">' + icon(lanes[lane].icon) + '<div><h2 id="heading-' + lane + '">' + escape(title) +
+      '<div class="lane-heading">' + icon(lanes[lane].icon) + '<div><h2 id="heading-' + lane +
+      '"' + (title.length > 10 ? ' class="long-heading"' : "") + '>' + escape(title) +
       '</h2><p title="' + escape(area) + '">(' + escape(area) + ')</p></div></div><div class="plot"></div></section>';
   }).join("");
 

@@ -219,7 +219,9 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 .lane.roomy { --row-min: 84px; flex-grow: 1.12; }
 .lane-art {
   --art-height: calc(var(--lane-height, 155px) - 2px);
-  position: absolute; inset: 0 auto 0 0; width: var(--label-width); height: 100%;
+  position: absolute; inset: 0 auto 0 0;
+  width: min(var(--label-width), calc(var(--art-height) * var(--crop-w) / var(--crop-h)));
+  height: 100%;
   background-size: calc(var(--art-height) * 1670 / var(--crop-h)) calc(var(--art-height) * 941 / var(--crop-h));
   background-position: calc(var(--art-height) * var(--crop-x) / var(--crop-h) * -1) calc(var(--art-height) * var(--crop-y) / var(--crop-h) * -1);
   mask-image: linear-gradient(90deg, #000 0 78%, transparent 100%);
@@ -227,7 +229,7 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 }
 .buddhism {
   --accent: #db7f00; --tint: #fff0d7; --pale: #fff8ed; --bar: #f8d993;
-  --crop-x: 18; --crop-y: 279; --crop-w: 153; --crop-h: 134;
+  --crop-x: 18; --crop-y: 279; --crop-w: 140; --crop-h: 134;
 }
 .greece {
   --accent: #075ec7; --tint: #d9edff; --pale: #e9f4ff; --bar: #a6d2fa;
@@ -247,23 +249,24 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 }
 .connections {
   --accent: #855b21; --tint: #f5ead4; --pale: #fffaf0; --bar: #ebcf9a;
-  --crop-x: 280; --crop-y: 351; --crop-w: 223; --crop-h: 62;
+  --crop-x: 280; --crop-y: 374; --crop-w: 223; --crop-h: 38;
 }
 .lane-heading {
   display: flex; align-items: center; gap: clamp(6px, .7vw, 12px);
   position: absolute; z-index: 2; inset: 0 var(--plot-end) 0 0; width: calc(var(--label-width) - 6px);
-  padding: 5px 5px 5px clamp(84px, 9.5vw, 158px); pointer-events: none;
+  padding: 8px 8px 8px clamp(70px, 8vw, 120px); pointer-events: none;
 }
-.lane-heading > div { min-width: 0; }
+.lane-heading > div { flex: 1; min-width: 0; }
 .lane-heading .icon {
   width: clamp(25px, 2.65vw, 43px); height: clamp(25px, 2.65vw, 43px);
   color: var(--accent);
 }
 .lane.rome .lane-heading .icon { color: #ca7602; }
 .lane-heading h2 { font: 800 clamp(1.09rem, 1.72vw, 1.9rem)/1.03 var(--serif); letter-spacing: -.035em; text-wrap: balance; }
+.lane-heading h2.long-heading { font-size: clamp(1.02rem, 1.4vw, 1.45rem); line-height: 1.08; }
 .lane-heading p {
   font: 600 clamp(.72rem, .98vw, 1rem)/1.12 Arial, sans-serif;
-  margin-top: 3px; letter-spacing: -.022em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  margin-top: 4px; letter-spacing: -.022em; text-wrap: balance;
 }
 .ridge {
   position: absolute; inset: auto 0 0 clamp(84px, 10vw, 165px); height: 50%; pointer-events: none;
