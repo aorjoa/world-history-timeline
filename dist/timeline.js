@@ -20,12 +20,16 @@ const regions = [...new Set(events.map((event) => event.region))].sort();
 const openingRange = { start: toAxis(-800), end: toAxis(-400) };
 const limits = { start: toAxis(-3000), end: toAxis(present) };
 const openingEvent = "birth-of-confucius";
+const compactDetail = matchMedia("(max-width: 680px)");
+const compactToolbar = matchMedia("(max-width: 790px)");
 const escaping = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 const escape = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => escaping[character]);
 const clamp = (value, minimum, maximum) => Math.max(minimum, Math.min(value, maximum));
 
 let state = readView();
 let plotWidth = 0;
+let timelineHeight = 0;
+let detailExpanded = false;
 let frame = 0;
 let toastTimer = 0;
 let matches = [];
@@ -34,6 +38,12 @@ let drag = null;
 let clusterEvents = new Map();
 
 mountIcons();
+const fullSearchPlaceholder = search.placeholder;
+function updateSearchPlaceholder() {
+  search.placeholder = compactToolbar.matches ? "Search timeline…" : fullSearchPlaceholder;
+}
+compactToolbar.addEventListener("change", updateSearchPlaceholder);
+updateSearchPlaceholder();
 region.insertAdjacentHTML("beforeend", regions.map((name) => '<option value="' + escape(name) + '">' + escape(name) + "</option>").join(""));
 $("#groups").innerHTML = Object.entries(groups).map(([key, group]) =>
   '<button class="group-button" type="button" data-group="' + key + '" style="--group-color:' + group.color + '" aria-pressed="false">' +
@@ -138,7 +148,8 @@ function periodBar([from, to, title, , level = 0]) {
   const end = Math.min(toAxis(to), state.range.end);
   const width = axisRatio(end) - axisRatio(start);
   if (width * plotWidth < 8) return "";
-  const visibleTitle = width * plotWidth < title.length * 6.7 ? title.split(" (")[0] : title;
+  const fontSize = clamp(window.innerWidth * .0112, 12, 18.24);
+  const visibleTitle = width * plotWidth < title.length * fontSize * .54 + 14 ? title.split(" (")[0] : title;
   const style = "--x:" + percent(start) + ";--w:" + (width * 100) + "%;--level:" + level;
   return '<span class="period-bar' + (level ? " secondary" : "") + '" style="' + style + '" title="' +
     escape(title) + '" aria-label="' + escape(title) + '">' + escape(visibleTitle) + "</span>";
@@ -181,10 +192,11 @@ function labelPosition(point, placed, barsEnd, height, y, width, labelHeight, pr
   return null;
 }
 
-function layoutMarkers(lane, list, bars, selected, rowHeight) {
+function layoutMarkers(lane, list, bars, selected, rowHeight, barSize) {
   const markers = markerGroups(list, selected);
-  const barsEnd = bars.length ? (bars.some((bar) => bar[4]) ? 65 : 37) : 5;
-  const baseY = Math.max(barsEnd + 18, rowHeight * .55);
+  const lastBar = Math.max(...bars.map((bar) => bar[4] ?? 0));
+  const barsEnd = bars.length ? barSize.top + barSize.height + lastBar * barSize.step + 3 : 5;
+  const baseY = clamp(Math.max(barsEnd + 15, rowHeight * .55), 14, rowHeight - 15);
   const placed = [];
   let previous = null;
   for (const marker of markers) {
@@ -207,7 +219,10 @@ function layoutMarkers(lane, list, bars, selected, rowHeight) {
     const preferredWidth = Math.max(82, (title.length * 7) / (title.length > 22 ? 1.50 : 1) + 12);
     const width = Math.min(emphasize ? 210 : 158, Math.max(emphasize ? 105 : 76, plotWidth * .43), Math.max(emphasize && wide ? 176 : 82, preferredWidth));
     const lines = Math.min(4, Math.ceil(title.length * (wide ? 6.6 : 5.7) / (width - (emphasize ? 19 : 7))));
-    const labelHeight = (lines + 1) * (wide ? 17 : 15) + (emphasize ? 13 : 2);
+    const fullLabelHeight = (lines + 1) * (wide ? 17 : 15) + (emphasize ? 13 : 2);
+    const compactLabel = fullLabelHeight > rowHeight - barsEnd - 3;
+    if (compactLabel && event.id !== selected?.id) continue;
+    const labelHeight = compactLabel ? 25 : fullLabelHeight;
     const nearbyButtons = markers.filter((other) => other !== marker).map((other) => {
       const radius = other.events.length > 1 ? 13 : 7;
       return { x: other.x - radius, top: other.y - radius, width: radius * 2, height: radius * 2 };
@@ -223,6 +238,7 @@ function layoutMarkers(lane, list, bars, selected, rowHeight) {
     if (label) {
       placed.push(label);
       marker.label = label;
+      marker.compactLabel = compactLabel;
     }
     marker.emphasize = emphasize;
   }
@@ -241,7 +257,7 @@ function layoutMarkers(lane, list, bars, selected, rowHeight) {
     if (marker.label) {
       const box = marker.label;
       const labelStyle = "--label-x:" + (box.x - marker.x) + "px;--label-y:" + (box.top - marker.y) + "px;--label-w:" + box.width + "px";
-      label = '<span class="event-label' + (marker.emphasize ? " emphasized" : "") + '" style="' + labelStyle + '" data-event="' + event.id +
+      label = '<span class="event-label' + (marker.emphasize ? " emphasized" : "") + (marker.compactLabel ? " compact-label" : "") + '" style="' + labelStyle + '" data-event="' + event.id +
         '" aria-hidden="true"><strong>' + escape(eventDate(event)) + "</strong><span>" + escape(event.shortTitle ?? event.title) + "</span></span>";
     }
     const accessibleName = escape(eventDate(event) + ", " + event.title);
@@ -254,7 +270,9 @@ function layoutMarkers(lane, list, bars, selected, rowHeight) {
 function renderTimeline() {
   frame = 0;
   const focused = document.activeElement?.dataset.event;
+  const laneScroll = laneContainer.scrollTop;
   plotWidth = Math.max(80, ruler.getBoundingClientRect().width);
+  timelineHeight = timeline.getBoundingClientRect().height;
   const selection = currentSelection();
   const selectedAxis = selection ? toAxis(selection.year) : null;
   const indicator = selectedAxis !== null && inView(selectedAxis) ? selectionLine(selectedAxis) : "";
@@ -278,24 +296,37 @@ function renderTimeline() {
     return;
   }
 
-  laneContainer.innerHTML = rows.filter(({ lane, list, bars }) =>
+  const visibleRows = rows.filter(({ lane, list, bars }) =>
     list.length || bars.length || (lane !== "connections" && state.region === "all" && state.groups.size >= 4)
-  ).map(({ lane, list, bars }) => {
+  );
+  laneContainer.innerHTML = visibleRows.map(({ lane, bars }) => {
     const roomy = ["buddhism", "china", "persia"].includes(lane) || bars.some((bar) => bar[4]);
-    const height = roomy ? clamp(viewport * .082, 123, 138) : clamp(viewport * .0732, 110, 123);
     const [, title, area] = headingAt(lane, middleYear);
-    const markerMarkup = layoutMarkers(lane, list, bars, selection, height);
+    return '<section class="lane ' + lane + (roomy ? " roomy" : "") + '" aria-labelledby="heading-' + lane + '">' +
+      '<div class="ridge" aria-hidden="true"></div><div class="ridge near" aria-hidden="true"></div><div class="lane-art" aria-hidden="true"></div>' +
+      '<div class="lane-heading">' + icon(lanes[lane].icon) + '<div><h2 id="heading-' + lane + '">' + escape(title) +
+      '</h2><p title="' + escape(area) + '">(' + escape(area) + ')</p></div></div><div class="plot"></div></section>';
+  }).join("");
+
+  const metrics = getComputedStyle(workspace);
+  const barSize = {
+    top: parseFloat(metrics.getPropertyValue("--period-top")),
+    height: parseFloat(metrics.getPropertyValue("--period-height")),
+    step: parseFloat(metrics.getPropertyValue("--period-step")),
+  };
+  const plots = Array.from(laneContainer.querySelectorAll(".plot"), (plot) => ({ plot, height: plot.clientHeight }));
+  visibleRows.forEach(({ lane, list, bars }, index) => {
+    const { plot, height } = plots[index];
+    const markerMarkup = layoutMarkers(lane, list, bars, selection, height, barSize);
     let showList = "";
     if (list.length > 1 && (span() > 950 || (viewport < 480 && list.length > 3))) {
       const key = lane + "-all";
       clusterEvents.set(key, list);
       showList = '<button class="more-events" type="button" data-cluster="' + key + '">' + list.length + " events</button>";
     }
-    return '<section class="lane ' + lane + (roomy ? " roomy" : "") + '" aria-labelledby="heading-' + lane + '">' +
-      '<div class="ridge" aria-hidden="true"></div><div class="ridge near" aria-hidden="true"></div><div class="lane-art" aria-hidden="true"></div>' +
-      '<div class="lane-heading">' + icon(lanes[lane].icon) + '<div><h2 id="heading-' + lane + '">' + escape(title) +
-      "</h2><p>(" + escape(area) + ')</p></div></div><div class="plot">' + indicator + bars.map(periodBar).join("") + markerMarkup + showList + "</div></section>";
-  }).join("");
+    plot.innerHTML = indicator + bars.map(periodBar).join("") + markerMarkup + showList;
+  });
+  laneContainer.scrollTop = laneScroll;
   if (focused) laneContainer.querySelector('button[data-event="' + CSS.escape(focused) + '"]')?.focus({ preventScroll: true });
 }
 
@@ -304,12 +335,17 @@ function renderDetail() {
   workspace.classList.toggle("detail-closed", !chosen);
   detail.hidden = !chosen;
   if (!chosen) {
+    detailExpanded = false;
+    detail.classList.remove("detail-expanded");
     detail.innerHTML = "";
     return;
   }
   const category = groups[chosen.group];
   const context = chosen.context ?? headingAt(chosen.lane, chosen.year)[1];
   detail.innerHTML =
+    '<button class="detail-toggle" type="button" aria-controls="event-details-body" aria-expanded="' + detailExpanded + '">' +
+    '<span class="detail-toggle-title">' + escape(chosen.title) + '</span><span class="detail-toggle-date">' + escape(eventDate(chosen)) +
+    '</span>' + icon("chevron-down") + '</button><div class="detail-body" id="event-details-body">' +
     '<div class="detail-hero ' + chosen.lane + (chosen.portrait ? " portrait" : "") + '">' +
     '<div class="ridge" aria-hidden="true"></div><div class="ridge near" aria-hidden="true"></div>' +
     '<div class="detail-art" aria-hidden="true"></div>' + (chosen.portrait ? "" : '<span class="hero-symbol">' + icon(lanes[chosen.lane].icon) + "</span>") +
@@ -322,7 +358,8 @@ function renderDetail() {
     '<section class="significance" aria-label="Significance"><h3>Significance</h3><ul>' +
     chosen.significance.map((item) => "<li>" + escape(item) + "</li>").join("") +
     '</ul></section><a class="source-link" href="' + escape(chosen.source[1]) + '" target="_blank" rel="noopener noreferrer">' +
-    "Source · " + escape(chosen.source[0]) + '</a></div><div class="detail-landscape" aria-hidden="true"></div>';
+    "Source · " + escape(chosen.source[0]) + '</a></div><div class="detail-landscape" aria-hidden="true"></div></div>';
+  detail.classList.toggle("detail-expanded", detailExpanded);
 }
 
 function updateAll() {
@@ -368,13 +405,9 @@ function selectEvent(event, origin = "timeline", focus = false) {
     state.range = fitRange(axis - size / 2, axis + size / 2, limits);
   }
   state.event = event.id;
+  detailExpanded = compactDetail.matches;
   updateAll();
-  if (focus || matchMedia("(max-width: 790px)").matches) {
-    $("#event-title")?.focus({ preventScroll: true });
-    if (matchMedia("(max-width: 790px)").matches) {
-      detail.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
-    }
-  }
+  if (focus) $("#event-title")?.focus({ preventScroll: true });
 }
 
 function showEventList(list) {
@@ -508,6 +541,13 @@ timeline.addEventListener("click", (event) => {
 });
 
 detail.addEventListener("click", (event) => {
+  const toggle = event.target.closest(".detail-toggle");
+  if (toggle) {
+    detailExpanded = !detailExpanded;
+    detail.classList.toggle("detail-expanded", detailExpanded);
+    toggle.setAttribute("aria-expanded", String(detailExpanded));
+    return;
+  }
   if (!event.target.closest(".close-detail")) return;
   const id = state.event;
   state.event = null;
@@ -606,6 +646,7 @@ $("#range-form").addEventListener("submit", (event) => {
 });
 $("#range-reset").addEventListener("click", () => {
   state = { range: { ...openingRange }, region: "all", groups: new Set(defaultGroups), event: openingEvent };
+  detailExpanded = false;
   rangeDialog.close();
   updateAll();
 });
@@ -636,6 +677,8 @@ $("#share").addEventListener("click", async () => {
 });
 
 new ResizeObserver(() => {
-  if (Math.abs(ruler.getBoundingClientRect().width - plotWidth) > 1) scheduleRender();
+  const widthChanged = Math.abs(ruler.getBoundingClientRect().width - plotWidth) > 1;
+  const heightChanged = Math.abs(timeline.getBoundingClientRect().height - timelineHeight) > 1;
+  if (widthChanged || heightChanged) scheduleRender();
 }).observe(timeline);
 updateAll();
