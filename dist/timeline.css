@@ -362,6 +362,14 @@ html::-webkit-scrollbar-thumb:hover, .lanes::-webkit-scrollbar-thumb:hover, .det
 .close-detail .icon { width: 22px; height: 22px; }
 .detail-content { flex: 1; padding: 8px clamp(10px, 1vw, 16px) 10px; font-size: clamp(.93rem, 1.02vw, 1.05rem); }
 .detail h2 { font: 800 clamp(1.73rem, 2.25vw, 2.35rem)/1.05 var(--serif); letter-spacing: -.052em; }
+.event-heading { display: flex; align-items: flex-start; gap: 8px; }
+.event-heading h2 { flex: 1; min-width: 0; }
+.google-search {
+  display: inline-grid; place-items: center; flex: 0 0 30px; width: 30px; height: 30px; margin-top: 2px;
+  border: 1px solid #d4ddeb; border-radius: 50%; color: #2458b1; background: #fffdf9;
+  font: 800 17px/1 Arial, sans-serif; text-decoration: none;
+}
+.google-search:hover { border-color: #2458b1; background: #edf4ff; }
 .date-chip {
   display: inline-block; margin-top: 7px; border-radius: 24px;
   background: linear-gradient(#ffe57b, #ffdb3a); padding: 6px 20px;

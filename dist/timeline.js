@@ -349,6 +349,9 @@ function renderDetail() {
   }
   const category = groups[chosen.group];
   const context = chosen.context ?? headingAt(chosen.lane, chosen.year)[1];
+  const googleSearch = new URL("https://www.google.com/search");
+  googleSearch.searchParams.set("q", [chosen.title, eventDate(chosen), chosen.place].join(" "));
+  const searchLabel = "Search Google for " + chosen.title + " (opens in a new tab)";
   detail.innerHTML =
     '<button class="detail-toggle" type="button" aria-controls="event-details-body" aria-expanded="' + detailExpanded + '">' +
     '<span class="detail-toggle-title">' + escape(chosen.title) + '</span><span class="detail-toggle-date">' + escape(eventDate(chosen)) +
@@ -357,7 +360,9 @@ function renderDetail() {
     '<div class="ridge" aria-hidden="true"></div><div class="ridge near" aria-hidden="true"></div>' +
     '<div class="detail-art" aria-hidden="true"></div>' + (chosen.portrait ? "" : '<span class="hero-symbol">' + icon(lanes[chosen.lane].icon) + "</span>") +
     '<button class="close-detail" type="button" aria-label="Close event details">' + icon("close") + "</button></div>" +
-    '<div class="detail-content"><h2 id="event-title" tabindex="-1">' + escape(chosen.title) + '</h2><div class="date-chip">' + escape(eventDate(chosen)) +
+    '<div class="detail-content"><div class="event-heading"><h2 id="event-title" tabindex="-1">' + escape(chosen.title) +
+    '</h2><a class="google-search" href="' + escape(googleSearch.href) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
+    escape(searchLabel) + '" title="' + escape(searchLabel) + '"><span aria-hidden="true">G</span></a></div><div class="date-chip">' + escape(eventDate(chosen)) +
     '</div><div class="detail-meta"><span>' + icon("temple") + "<span>" + escape(context) + '</span></span><span class="meta-category">' +
     icon(chosen.group === "philosophies" ? "lotus" : category.icon) + "<span>" + category.singular + "</span></span><span>" + icon("pin") +
     "<span>" + escape(chosen.place) + '</span></span></div><p class="detail-summary">' + escape(chosen.summary) + "</p>" +
