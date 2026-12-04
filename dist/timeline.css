@@ -13,9 +13,13 @@
   background: radial-gradient(ellipse at 50% 4%, #fffdf9, #f9f0e7 95%);
 }
 * { box-sizing: border-box; }
+html {
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+}
 body {
   display: grid; grid-template-rows: auto minmax(0, 1fr);
-  margin: 0; min-width: 0; height: 100vh; height: 100dvh;
+  margin: 0; min-width: 0; min-height: 100vh; min-height: 100dvh;
 }
 button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
@@ -188,7 +192,7 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
   text-shadow: 0 1px 3px #063558;
 }
 .tick.at-end span { transform: translateX(-81%); }
-.lanes { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; overflow: auto; scrollbar-width: none; }
+.lanes { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; overflow: auto; scrollbar-width: auto; scrollbar-gutter: stable; }
 .lane {
   --row-min: 76px;
   --crop-w: 167; --crop-h: 109;
@@ -312,7 +316,13 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 .detail-empty { display: grid; align-content: center; justify-items: center; gap: 8px; height: 100%; padding: 14px; text-align: center; }
 .detail-empty p { color: var(--muted); font-size: .9rem; }
 .detail-toggle { display: none; }
-.detail-body { display: flex; flex: 1 1 auto; flex-direction: column; min-height: 0; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.detail-body { display: flex; flex: 1 1 auto; flex-direction: column; min-height: 0; overflow: auto; overscroll-behavior: contain; scrollbar-width: auto; scrollbar-gutter: stable; }
+html::-webkit-scrollbar, .lanes::-webkit-scrollbar, .detail-body::-webkit-scrollbar { width: 11px; }
+html::-webkit-scrollbar-track, .lanes::-webkit-scrollbar-track, .detail-body::-webkit-scrollbar-track { background: #f1e6d8; }
+html::-webkit-scrollbar-thumb, .lanes::-webkit-scrollbar-thumb, .detail-body::-webkit-scrollbar-thumb {
+  border: 2px solid #f1e6d8; border-radius: 10px; background: #9b866e;
+}
+html::-webkit-scrollbar-thumb:hover, .lanes::-webkit-scrollbar-thumb:hover, .detail-body::-webkit-scrollbar-thumb:hover { background: #78634e; }
 .detail-hero { position: relative; overflow: hidden; flex: none; border-radius: 17px; height: clamp(112px, min(11.45vw, 23dvh), 200px); background: var(--tint, #ffefcd); }
 .detail-art { position: absolute; }
 .portrait .detail-art { --crop-x: 1269; --crop-y: 164; --crop-w: 325; --crop-h: 192; inset: 0; }
