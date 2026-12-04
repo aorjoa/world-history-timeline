@@ -114,20 +114,12 @@ function updateToolbar() {
   $("#later").disabled = state.range.end === limits.end;
 }
 
-function renderRuler(selection) {
-  const selectedAxis = selection ? toAxis(selection.year) : null;
+function renderRuler() {
   const ticks = timelineTicks(state.range, plotWidth).map((year) =>
     '<div class="tick' + (toAxis(year) === state.range.end ? " at-end" : "") + '" style="--x:' +
       percent(toAxis(year)) + '"><span>' + yearLabel(year) + "</span></div>"
   ).join("");
-  const indicator = selectedAxis !== null && inView(selectedAxis)
-    ? selectionLine(selectedAxis) + '<div class="ruler-selection" style="--x:' + percent(selectedAxis) + '"><strong>' + escape(eventDate(selection)) + "</strong></div>"
-    : "";
-  ruler.innerHTML = '<div class="axis-track"></div>' + ticks + indicator;
-}
-
-function selectionLine(axis) {
-  return '<div class="selection-line" aria-hidden="true" style="--x:' + percent(axis) + '"></div>';
+  ruler.innerHTML = '<div class="axis-track"></div>' + ticks;
 }
 
 function headingAt(lane, year) {
@@ -155,15 +147,14 @@ function periodBar([from, to, title, , level = 0]) {
     escape(title) + '" aria-label="' + escape(title) + '">' + escape(visibleTitle) + "</span>";
 }
 
-function markerGroups(list, selected) {
+function markerGroups(list) {
   const crowdDistance = span() > 600 || plotWidth < 440 ? 24 : 0;
   const markers = [];
   for (const event of list) {
     const axis = toAxis(event.year);
     const previous = markers.at(-1);
-    const canGroup = previous && previous.events[0].id !== selected?.id && event.id !== selected?.id;
     const distance = previous ? (axis - previous.axis) / span() * plotWidth : Infinity;
-    if (canGroup && (distance < crowdDistance || distance === 0)) {
+    if (distance < crowdDistance || distance === 0) {
       previous.events.push(event);
     } else {
       markers.push({ axis, events: [event] });
@@ -192,8 +183,8 @@ function labelPosition(point, placed, barsEnd, height, y, width, labelHeight, pr
   return null;
 }
 
-function layoutMarkers(lane, list, bars, selected, rowHeight, barSize) {
-  const markers = markerGroups(list, selected);
+function layoutMarkers(lane, list, bars, rowHeight, barSize) {
+  const markers = markerGroups(list);
   const lastBar = Math.max(...bars.map((bar) => bar[4] ?? 0));
   const barsEnd = bars.length ? barSize.top + barSize.height + lastBar * barSize.step + 3 : 5;
   const baseY = clamp(Math.max(barsEnd + 15, rowHeight * .55), 14, rowHeight - 15);
@@ -208,39 +199,29 @@ function layoutMarkers(lane, list, bars, selected, rowHeight, barSize) {
     previous = marker;
   }
 
-  const priority = (marker) => marker.events[0].id === selected?.id ? 2 : marker.events[0].featured ? 1 : 0;
+  const priority = (marker) => Number(Boolean(marker.events[0].featured));
   for (const marker of [...markers].sort((a, b) => priority(b) - priority(a))) {
     if (marker.events.length > 1) continue;
     const event = marker.events[0];
     const wide = plotWidth >= 500;
-    const emphasize = event.id === selected?.id || (event.featured && wide);
-    if (span() > 950 && !emphasize) continue;
+    const featured = event.featured && wide;
+    if (span() > 950 && !featured) continue;
     const title = event.shortTitle ?? event.title;
     const preferredWidth = Math.max(82, (title.length * 7) / (title.length > 22 ? 1.50 : 1) + 12);
-    const width = Math.min(emphasize ? 210 : 158, Math.max(emphasize ? 105 : 76, plotWidth * .43), Math.max(emphasize && wide ? 176 : 82, preferredWidth));
-    const lines = Math.min(4, Math.ceil(title.length * (wide ? 6.6 : 5.7) / (width - (emphasize ? 19 : 7))));
-    const fullLabelHeight = (lines + 1) * (wide ? 17 : 15) + (emphasize ? 13 : 2);
-    const compactLabel = fullLabelHeight > rowHeight - barsEnd - 3;
-    if (compactLabel && event.id !== selected?.id) continue;
-    const labelHeight = compactLabel ? 25 : fullLabelHeight;
+    const width = Math.min(featured ? 210 : 158, Math.max(76, plotWidth * .43), Math.max(featured ? 176 : 82, preferredWidth));
+    const lines = Math.min(4, Math.ceil(title.length * (wide ? 6.6 : 5.7) / (width - 8)));
+    const labelHeight = (lines + 1) * (wide ? 17 : 15) + 2;
+    if (labelHeight > rowHeight - barsEnd - 3) continue;
     const nearbyButtons = markers.filter((other) => other !== marker).map((other) => {
       const radius = other.events.length > 1 ? 13 : 7;
       return { x: other.x - radius, top: other.y - radius, width: radius * 2, height: radius * 2 };
     });
     const avoid = [...placed, ...nearbyButtons];
-    const label = labelPosition(marker.x, avoid, barsEnd, rowHeight, marker.y, width, labelHeight, event.featured) ??
-      (event.id === selected?.id ? {
-        x: clamp(marker.x - width / 2, 0, Math.max(0, plotWidth - width)),
-        top: clamp(marker.y - labelHeight, barsEnd, Math.max(barsEnd, rowHeight - labelHeight - 3)),
-        width,
-        height: labelHeight,
-      } : null);
+    const label = labelPosition(marker.x, avoid, barsEnd, rowHeight, marker.y, width, labelHeight, event.featured);
     if (label) {
       placed.push(label);
       marker.label = label;
-      marker.compactLabel = compactLabel;
     }
-    marker.emphasize = emphasize;
   }
 
   return markers.map((marker, index) => {
@@ -252,19 +233,31 @@ function layoutMarkers(lane, list, bars, selected, rowHeight, barSize) {
         '" aria-label="Show ' + marker.events.length + ' nearby events"><span class="event-count">+' + marker.events.length + "</span></button></div>";
     }
     const event = marker.events[0];
-    const isSelected = selected?.id === event.id;
     let label = "";
     if (marker.label) {
       const box = marker.label;
       const labelStyle = "--label-x:" + (box.x - marker.x) + "px;--label-y:" + (box.top - marker.y) + "px;--label-w:" + box.width + "px";
-      label = '<span class="event-label' + (marker.emphasize ? " emphasized" : "") + (marker.compactLabel ? " compact-label" : "") + '" style="' + labelStyle + '" data-event="' + event.id +
+      label = '<span class="event-label" style="' + labelStyle + '" data-event="' + event.id +
         '" aria-hidden="true"><strong>' + escape(eventDate(event)) + "</strong><span>" + escape(event.shortTitle ?? event.title) + "</span></span>";
     }
     const accessibleName = escape(eventDate(event) + ", " + event.title);
-    return '<div class="event-point' + (isSelected ? " has-selection" : "") + '" style="' + style +
-      '"><button class="event-button' + (isSelected ? " selected" : "") + '" type="button" data-event="' + event.id +
-      '" aria-label="' + accessibleName + '" title="' + accessibleName + '" aria-pressed="' + isSelected + '"></button>' + label + "</div>";
+    return '<div class="event-point" style="' + style +
+      '"><button class="event-button" type="button" data-event="' + event.id +
+      '" aria-label="' + accessibleName + '" title="' + accessibleName + '" aria-pressed="false"></button>' + label + "</div>";
   }).join("");
+}
+
+function updateEventBorders() {
+  const selected = currentSelection();
+  for (const button of laneContainer.querySelectorAll(".event-button")) {
+    const eventId = button.dataset.event;
+    const inSelection = Boolean(selected && (eventId === selected.id ||
+      clusterEvents.get(button.dataset.cluster)?.some((event) => event.id === selected.id)));
+    button.parentElement.classList.toggle("has-selection", inSelection);
+    if (eventId) button.setAttribute("aria-pressed", String(inSelection));
+    else if (inSelection) button.setAttribute("aria-description", "Selected event: " + selected.title);
+    else button.removeAttribute("aria-description");
+  }
 }
 
 function renderTimeline() {
@@ -273,9 +266,6 @@ function renderTimeline() {
   const laneScroll = laneContainer.scrollTop;
   plotWidth = Math.max(80, ruler.getBoundingClientRect().width);
   timelineHeight = timeline.getBoundingClientRect().height;
-  const selection = currentSelection();
-  const selectedAxis = selection ? toAxis(selection.year) : null;
-  const indicator = selectedAxis !== null && inView(selectedAxis) ? selectionLine(selectedAxis) : "";
   const middleYear = toYear((state.range.start + state.range.end) / 2);
   const viewport = window.innerWidth;
   const visibleEvents = events.filter((event) => matchesFilters(event) && inView(toAxis(event.year)));
@@ -287,8 +277,7 @@ function renderTimeline() {
   const hasContent = rows.some((row) => row.list.length || row.bars.length);
   clusterEvents = new Map();
   updateToolbar();
-  renderRuler(selection);
-  timeline.classList.toggle("some-selection", Boolean(selection));
+  renderRuler();
 
   if (!hasContent) {
     laneContainer.innerHTML = '<div class="empty-timeline"><h2>No entries in this view</h2><p>Try a wider date range or change the filters.</p>' +
@@ -317,27 +306,26 @@ function renderTimeline() {
   const plots = Array.from(laneContainer.querySelectorAll(".plot"), (plot) => ({ plot, height: plot.clientHeight }));
   visibleRows.forEach(({ lane, list, bars }, index) => {
     const { plot, height } = plots[index];
-    const markerMarkup = layoutMarkers(lane, list, bars, selection, height, barSize);
+    const markerMarkup = layoutMarkers(lane, list, bars, height, barSize);
     let showList = "";
     if (list.length > 1 && (span() > 950 || (viewport < 480 && list.length > 3))) {
       const key = lane + "-all";
       clusterEvents.set(key, list);
       showList = '<button class="more-events" type="button" data-cluster="' + key + '">' + list.length + " events</button>";
     }
-    plot.innerHTML = indicator + bars.map(periodBar).join("") + markerMarkup + showList;
+    plot.innerHTML = bars.map(periodBar).join("") + markerMarkup + showList;
   });
   laneContainer.scrollTop = laneScroll;
+  updateEventBorders();
   if (focused) laneContainer.querySelector('button[data-event="' + CSS.escape(focused) + '"]')?.focus({ preventScroll: true });
 }
 
 function renderDetail() {
   const chosen = currentSelection();
-  workspace.classList.toggle("detail-closed", !chosen);
-  detail.hidden = !chosen;
   if (!chosen) {
     detailExpanded = false;
     detail.classList.remove("detail-expanded");
-    detail.innerHTML = "";
+    detail.innerHTML = '<div class="detail-empty"><h2>Event details</h2><p>Select an event on the timeline.</p></div>';
     return;
   }
   const category = groups[chosen.group];
@@ -396,6 +384,7 @@ function zoom(factor, targetAxis) {
 function selectEvent(event, origin = "timeline", focus = false) {
   if (!event) return;
   const axis = toAxis(event.year);
+  const needsTimelineUpdate = !inView(axis) || !matchesFilters(event);
   if (origin === "search") {
     state.groups.add(event.group);
     if (state.region !== "all" && state.region !== event.region) state.region = "all";
@@ -406,7 +395,9 @@ function selectEvent(event, origin = "timeline", focus = false) {
   }
   state.event = event.id;
   detailExpanded = compactDetail.matches;
-  updateAll();
+  renderDetail();
+  if (needsTimelineUpdate) renderTimeline();
+  else updateEventBorders();
   if (focus) $("#event-title")?.focus({ preventScroll: true });
 }
 
@@ -551,7 +542,8 @@ detail.addEventListener("click", (event) => {
   if (!event.target.closest(".close-detail")) return;
   const id = state.event;
   state.event = null;
-  updateAll();
+  renderDetail();
+  updateEventBorders();
   if (event.detail === 0) {
     (laneContainer.querySelector('button[data-event="' + CSS.escape(id) + '"]') ?? timeline).focus({ preventScroll: true });
   }
