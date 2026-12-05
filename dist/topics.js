@@ -1,5 +1,6 @@
 export const topics = {
   empires: {
+    "thai-kingdoms": ["Thai kingdoms and early polities", "อาณาจักรไทยและรัฐยุคต้น"],
     "south-asian-empires": ["South Asian empires", "จักรวรรดิเอเชียใต้"],
     "chinese-dynasties": ["Chinese states and dynasties", "รัฐและราชวงศ์จีน"],
     "persian-empires": ["Persian empires and dynasties", "จักรวรรดิและราชวงศ์เปอร์เซีย"],

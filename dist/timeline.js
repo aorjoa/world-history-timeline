@@ -1,17 +1,17 @@
-import { migrateLegacySpaceView } from "./view-migrations.js?v=europe-buddha";
-import { events, groups, lanes, present, earliestYear } from "./history.js?v=europe-buddha";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=thai-kingdoms";
+import { events, groups, lanes, present, earliestYear } from "./history.js?v=thai-kingdoms";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=europe-buddha";
+import { topics, topicFor } from "./topics.js?v=thai-kingdoms";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=europe-buddha";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=europe-buddha";
+import { icon, mountIcons } from "./icons.js?v=thai-kingdoms";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=thai-kingdoms";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=europe-buddha";
+import { milestoneMap } from "./milestone-maps.js?v=thai-kingdoms";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=europe-buddha";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=thai-kingdoms";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);

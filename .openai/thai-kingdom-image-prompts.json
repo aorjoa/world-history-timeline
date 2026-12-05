@@ -1,0 +1,197 @@
+{
+  "method": "Built-in image generation; JPEG exports and responsive WebP variants",
+  "images": [
+    {
+      "eventId": "dvaravati-nakhon-pathom",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Dvaravati urban Buddhist culture at ancient Nakhon Pathom around 700 CE: brick stupa under construction, stone wheel of the dharma carving, moat and low timber houses, diverse early Mon-speaking community. No modern giant Phra Pathom Chedi, no Bangkok-style spires. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-30243f3f-89ad-42d4-81d1-0f24b63d5ac4.png",
+      "output": "dist/assets/milestones/dvaravati-nakhon-pathom-scene.jpg"
+    },
+    {
+      "eventId": "si-thep-dvaravati-centre",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Si Thep in present-day Thailand around 800 CE: large Dvaravati brick and laterite Buddhist monument inspired by Khao Klang Nok, broad terraced square base, monks and artisans beside settlement, dry central Thai landscape. No later Ayutthaya prangs or modern restoration fences. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-e5912ec5-b098-468c-a6aa-d6c8203c3a8a.png",
+      "output": "dist/assets/milestones/si-thep-dvaravati-centre-scene.jpg"
+    },
+    {
+      "eventId": "hariphunchai-mon-centre",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Hariphunchai in present-day Lamphun around 800 CE: early Mon Buddhist town, simple brick sanctuary, artisans molding a terracotta religious relief, timber buildings and moat. Avoid the present gilded Hariphunchai stupa, avoid pretending a documented coronation of legendary Queen Chamadevi. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-84a77ddf-bb6b-41f0-9d49-c0ac381647f4.png",
+      "output": "dist/assets/milestones/hariphunchai-mon-centre-scene.jpg"
+    },
+    {
+      "eventId": "ligor-srivijaya-inscription",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Malay peninsula around 775 CE associated with the Ligor inscription: stone inscription being prepared beside a modest brick Mahayana Buddhist shrine, maritime traders with wooden ships in distant river, tropical palms. No readable lettering, no modern Thai national symbols. Representative regional scene, not asserted findspot. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-a8bcf7d1-55f4-4eaa-a9b9-71615a0c0971.png",
+      "output": "dist/assets/milestones/ligor-srivijaya-inscription-scene.jpg"
+    },
+    {
+      "eventId": "sukhothai-kingdom-emerges",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Sukhothai around 1238 CE: two Tai leaders and town elders meet near a modest timber gate, earthen rampart and moat, distant small brick Buddhist sanctuary. Founding political context, not a fantasy coronation, no later monumental lotus-bud skyline or modern flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-01e075e8-ddde-4352-bec5-5a98e05d561a.png",
+      "output": "dist/assets/milestones/sukhothai-kingdom-emerges-scene.jpg"
+    },
+    {
+      "eventId": "mangrai-founds-chiang-rai",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Mangrai establishing Chiang Rai around 1262: northern Tai ruler with community elders planning a new walled settlement by the Kok River, wooden palisade, laborers measuring ground, green northern hills. No modern clock tower, no modern Thai flags, no Bangkok palace. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-60adf104-c828-4508-a3b3-0b303173bbeb.png",
+      "output": "dist/assets/milestones/mangrai-founds-chiang-rai-scene.jpg"
+    },
+    {
+      "eventId": "ram-khamhaeng-inscription",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Sukhothai around 1292: royal court scribe and stone artisan working beside a four-sided stone stele with rounded top, seated ruler in background, simple timber pavilion, early Sukhothai setting. No readable writing, no modern national flag. Symbolic reconstruction of the inscription tradition, not a known recorded carving session. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-cb7d1d97-f8b8-4e63-be14-c593920b68ee.png",
+      "output": "dist/assets/milestones/ram-khamhaeng-inscription-scene.jpg"
+    },
+    {
+      "eventId": "mangrai-founds-chiang-mai",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Founding Chiang Mai 1296: northern Tai ruler Mangrai and two allied rulers consulting over a ground plan with surveyors, moat digging and earthen rampart, Doi Suthep mountain in background. No modern Three Kings statue, no modern city, no completed later grand temples. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-b90303ef-c720-4e73-b725-d556996098e7.png",
+      "output": "dist/assets/milestones/mangrai-founds-chiang-mai-scene.jpg"
+    },
+    {
+      "eventId": "lithai-sukhothai-accession",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Sukhothai around 1347: King Lithai in a modest royal audience pavilion discussing a palm-leaf manuscript with monks and officials, refined early Thai architecture and brick sanctuary outside. No printed books, no modern portraits or modern state flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-8cc8ebd6-6841-4687-bc20-df397338db7a.png",
+      "output": "dist/assets/milestones/lithai-sukhothai-accession-scene.jpg"
+    },
+    {
+      "eventId": "ayutthaya-founded",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Ayutthaya 1351: ruler U Thong and officials surveying the river island at the confluence, wooden riverboats, workers establishing an earthen settlement with early brick Buddhist building. No mature 18th-century skyline, no modern national flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-8bfb4d7e-942c-4e5b-9b8b-bc3acf429d95.png",
+      "output": "dist/assets/milestones/ayutthaya-founded-scene.jpg"
+    },
+    {
+      "eventId": "sukhothai-integrated-ayutthaya",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Northern central Siam around 1438: officials of Sukhothai and Ayutthaya exchange sealed palm-leaf records in a modest riverside court pavilion, officials and messengers, existing Sukhothai brick sanctuary behind. Political integration rather than a violent conquest, no abandoned empty ruined city. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-f3371d40-8d78-48d9-88b6-bf036c1244f0.png",
+      "output": "dist/assets/milestones/sukhothai-integrated-ayutthaya-scene.jpg"
+    },
+    {
+      "eventId": "trailok-ayutthaya-accession",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Ayutthaya 1448: King Borommatrailokkanat presiding over a court audience, officials arranged in orderly groups presenting palm-leaf administrative records, fifteenth-century wooden royal hall, restrained gilding. No European modern uniforms, no printed papers, no modern Thai flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2c651d7f-b208-482d-bfb5-dfbebd7798f8.png",
+      "output": "dist/assets/milestones/trailok-ayutthaya-accession-scene.jpg"
+    },
+    {
+      "eventId": "tilokarat-wat-chet-yot",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Chiang Mai 1455: construction of Wat Chet Yot under King Tilokarat, recognizable low rectangular Bodhgaya-inspired seven-spired brick shrine with stucco figures, artisans laying brick and carving stucco. No modern scaffolding or tourists, no giant Bangkok-style gilded spires. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-c52259f2-c89c-4ebc-bb5c-8d5d57cf4a97.png",
+      "output": "dist/assets/milestones/tilokarat-wat-chet-yot-scene.jpg"
+    },
+    {
+      "eventId": "siam-portugal-diplomacy",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Ayutthaya 1511: Portuguese envoy and Siamese court officials meeting peacefully at a river landing, small early sixteenth-century Portuguese sailing vessel and local boats, gifts and interpreters. No Dutch VOC symbols, no 19th-century European uniforms, no modern flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-7586a431-f488-46b4-8ce6-a2b9c3d9d5d0.png",
+      "output": "dist/assets/milestones/siam-portugal-diplomacy-scene.jpg"
+    },
+    {
+      "eventId": "lanna-burmese-rule",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Chiang Mai 1558: Burmese and northern Tai officials at a city gate after the change of rule, restrained solemn scene with guarded but nonviolent handover of records, northern Thai wooden architecture and moat. No graphic violence, no modern armies or flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-dac55ebc-9517-4636-9271-340b0627710c.png",
+      "output": "dist/assets/milestones/lanna-burmese-rule-scene.jpg"
+    },
+    {
+      "eventId": "ayutthaya-first-fall",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism. Ayutthaya in 1569 after the first fall: an intact river city with intact brick temple roofs and wooden houses, a solemn small delegation of Siamese officials receiving terms from Burmese court representatives in a modest riverside pavilion, interpreters and sealed records on a low table, boats along a quiet canal. This is a symbolic political aftermath scene, not a documented signing ceremony. Crucial: absolutely no fires, flames, smoke, burning skyline, ruined city, mass evacuation or piles of rubble. Differentiate this first fall, after which Ayutthaya remained a royal capital, from its destruction in 1767. Plausible sixteenth-century dress; no modern national flags, no readable text, captions, watermark, collage or graphic violence.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-12d6f30b-bf71-458a-8623-033110053a4d.png",
+      "output": "dist/assets/milestones/ayutthaya-first-fall-v2-scene.jpg"
+    },
+    {
+      "eventId": "naresuan-ayutthaya-accession",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Ayutthaya 1590: King Naresuan in a royal audience consulting with military and civilian officials over a simple river map, late sixteenth-century wooden hall, disciplined guards outside. No elephant-duel scene, no modern uniforms, no modern Thai flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-59727fb5-3b80-4d91-804b-6a774020f57b.png",
+      "output": "dist/assets/milestones/naresuan-ayutthaya-accession-scene.jpg"
+    },
+    {
+      "eventId": "narai-ayutthaya-accession",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Ayutthaya 1656: King Narai holds a royal audience with Siamese ministers and several foreign merchant representatives in a refined seventeenth-century wooden court hall, interpreters and gifts. No modern palace facades, no French Versailles throne room, no modern flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-748b3548-100b-4796-b0f7-2f0b981b5024.png",
+      "output": "dist/assets/milestones/narai-ayutthaya-accession-scene.jpg"
+    },
+    {
+      "eventId": "kosa-pan-versailles-embassy",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Versailles 1686: Siamese embassy led by Kosa Pan in tall white lomphok headwear and long patterned robes meeting Louis XIV and French courtiers inside a seventeenth-century gilded audience gallery. Dignified diplomatic gathering, no modern flags, no readable text, no claim exact historic faces. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-29da5a92-2ae5-441d-bb10-8999f8bbf264.png",
+      "output": "dist/assets/milestones/kosa-pan-versailles-embassy-scene.jpg"
+    },
+    {
+      "eventId": "siam-1688-political-turn",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Lopburi 1688: Siamese officials conferring in the courtyard of a seventeenth-century brick royal residence during the change of regime, closed gates, departing foreign envoys in distance, quiet tense political atmosphere. No assassination or gore, no modern uniforms or flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-de5d06b7-454a-4eca-b401-11777dc18e06.png",
+      "output": "dist/assets/milestones/siam-1688-political-turn-scene.jpg"
+    },
+    {
+      "eventId": "ayutthaya-second-fall",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Ayutthaya April 1767: smoke above a damaged royal city and ruined brick temple roofs, families and monks evacuating with bundles into small riverboats, serious respectful mood, plausible eighteenth-century Siam architecture. No graphic violence, no modern weapons or modern flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-bf1ec2f5-3a35-44d9-b2d4-2e37892872e1.png",
+      "output": "dist/assets/milestones/ayutthaya-second-fall-scene.jpg"
+    },
+    {
+      "eventId": "taksin-thonburi-capital",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Thonburi late 1767: King Taksin and officials establishing a new royal centre on west bank of Chao Phraya, modest timber audience pavilion and moored war boats, Wat Arun represented only as a small old temple. No tall nineteenth-century Wat Arun prang, no Bangkok Grand Palace on opposite bank. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-1b85bec4-17a3-4112-86b9-cbacf385bb8a.png",
+      "output": "dist/assets/milestones/taksin-thonburi-capital-scene.jpg"
+    },
+    {
+      "eventId": "rama-one-bangkok-capital",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Bangkok 1782: beginning of new Chakri capital on east bank of Chao Phraya, workers erecting timber palisades and initial royal pavilions, Rama I and officials reviewing construction, riverboats and broad river. No completed Grand Palace complex, no modern skyline or flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ebe5ab64-0b0b-44b6-94c8-0f001cb00a8e.png",
+      "output": "dist/assets/milestones/rama-one-bangkok-capital-scene.jpg"
+    },
+    {
+      "eventId": "wat-phra-kaew-consecrated",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2 warm detailed editorial painted realism. Bangkok in 1784 at completion of the INITIAL Temple of the Emerald Buddha: close three-quarter view of only the modest early ubosot ordination hall, white plaster walls, slender gilded timber columns, dark green and orange multi-tiered tiled roof with restrained gilded trim, a simple white enclosure wall, a small group of eighteenth-century Siamese royal attendants and monks approaching. Tight framing on this single hall and a simple courtyard is essential. No other monuments visible. Absolutely no golden bell-shaped chedi, no Phra Si Rattana Chedi, no raised terrace or ornate mondop library, no later Phra Prang towers, no Chakri Maha Prasat palace, no modern completed temple-complex skyline, no modern tourists or flags. Architectural context reconstruction, not a documented ceremony. One continuous scene, no collage, captions, readable text or watermark.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2e232b74-7131-4820-841a-0c1e84e033c6.png",
+      "output": "dist/assets/milestones/wat-phra-kaew-initial-temple-v2-scene.jpg"
+    },
+    {
+      "eventId": "nine-armies-campaign",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Kanchanaburi 1785 during Nine Armies War: Siamese commanders consulting scouts at an earthwork defense camp near mountain passes, wooden shelters, elephants carrying supplies, restrained historical military planning scene. No gore, no modern firearms or national flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-111b18f5-48a3-44e0-ab26-23f28fd51012.png",
+      "output": "dist/assets/milestones/nine-armies-campaign-scene.jpg"
+    },
+    {
+      "eventId": "bowring-treaty-signed",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Bangkok 1855: Siamese and British diplomatic officials seated at a table with treaty papers, quill pens and seals in a nineteenth-century royal reception hall, interpreters nearby. Accurate mid-nineteenth-century dress, no modern Thai tricolor, no modern microphones, no readable writing. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-c0f887f3-d5d3-4856-9f67-b8adaf331d1a.png",
+      "output": "dist/assets/milestones/bowring-treaty-signed-scene.jpg"
+    },
+    {
+      "eventId": "chulalongkorn-accession",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Bangkok 1868: young King Chulalongkorn at an early royal audience with senior Siamese officials, nineteenth-century Thai court pavilion and ceremonial furnishings, respectful editorial reconstruction. Avoid older mustached king portrait, avoid later Western-style throne hall, no modern tricolor. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-90de8be4-6bdf-4b85-bffb-f6bf97e7bd61.png",
+      "output": "dist/assets/milestones/chulalongkorn-accession-scene.jpg"
+    },
+    {
+      "eventId": "siam-ministerial-reform",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Bangkok 1892: Siamese ministers gathered around a table arranging administrative records and a schematic provincial map, late nineteenth-century office in a royal compound, Western-style jackets alongside Thai court dress. No computers, no modern tricolor, no readable text. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ade3095a-c231-46ed-a82c-21c1cc1f11df.png",
+      "output": "dist/assets/milestones/siam-ministerial-reform-scene.jpg"
+    },
+    {
+      "eventId": "siam-slavery-abolition",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Siam 1905: former bonded families beginning independent work in a peaceful riverside community, officials explaining a legal document under a shaded pavilion, small market and school in background. Emphasize gradual legal transition, not an invented mass emancipation ceremony; no chains, no racial caricatures, no modern flags. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-803c47c6-ff69-4433-a75e-52af70d65f60.png",
+      "output": "dist/assets/milestones/siam-slavery-abolition-scene.jpg"
+    },
+    {
+      "eventId": "siam-constitutional-change",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, warm detailed editorial painted realism matching existing World History Timeline art. Bangkok June 1932: early morning at the Royal Plaza, Ananta Samakhom Throne Hall in background, civilian officials and soldiers gathered for the change to constitutional government, plausible 1930s clothing and vehicles. No later Democracy Monument, no modern crowds or modern equipment, no readable banners. Neutral educational depiction. One continuous scene, no collage, no captions, no readable text or watermark. Plausible reconstruction; do not present invented historic details as a photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-0991c777-1191-4746-b261-609854e57b97.png",
+      "output": "dist/assets/milestones/siam-constitutional-change-scene.jpg"
+    }
+  ],
+  "discardedVariants": [
+    {
+      "eventId": "ayutthaya-first-fall",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-a3748cb3-f8f3-4409-8eb1-802bd1b5772d.png",
+      "reason": "Replaced burning-city imagery with political aftermath to distinguish 1569 from 1767."
+    },
+    {
+      "eventId": "wat-phra-kaew-consecrated",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-03f9b8d9-b53e-4d25-9204-d9043f90519e.png",
+      "reason": "Replaced later temple-complex monuments with a close view of the initial hall."
+    }
+  ]
+}
