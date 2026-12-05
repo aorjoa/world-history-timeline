@@ -11,8 +11,8 @@
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Medium.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/atlas-art.webp" as="image" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="./timeline.css?v=three-kingdoms-map">
-  <script type="module" src="./timeline.js?v=three-kingdoms-map"></script>
+  <link rel="stylesheet" href="./timeline.css?v=three-kingdoms-illustrated">
+  <script type="module" src="./timeline.js?v=three-kingdoms-illustrated"></script>
 </head>
 <body>
   <a class="skip-link" href="#history" data-i18n="skip">ข้ามไปยังเส้นเวลา</a>
@@ -138,20 +138,38 @@
       <h2 id="three-kingdoms-map-title" data-i18n="threeKingdomsMapTitle">แผนที่ยุคสามก๊ก ค.ศ. 262</h2>
       <button type="button" class="icon-button" data-close-dialog autofocus aria-label="ปิดแผนที่" data-i18n-aria-label="closeThreeKingdomsMap"><span data-icon="close" aria-hidden="true"></span></button>
     </div>
-    <ul class="kingdom-map-legend">
-      <li class="kingdom-wei"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="caoWeiCapital">วุยก๊ก · ลั่วหยาง</span></li>
-      <li class="kingdom-shu"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="shuHanCapital">จ๊กก๊ก · เฉิงตู</span></li>
-      <li class="kingdom-wu"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="easternWuCapital">ง่อก๊ก · เจี้ยนเย่</span></li>
-    </ul>
+    <div class="kingdom-map-toolbar">
+      <ul class="kingdom-map-legend">
+        <li class="kingdom-wei"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="caoWeiCapital">วุยก๊ก · ลั่วหยาง</span></li>
+        <li class="kingdom-shu"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="shuHanCapital">จ๊กก๊ก · เฉิงตู</span></li>
+        <li class="kingdom-wu"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="easternWuCapital">ง่อก๊ก · เจี้ยนเย่</span></li>
+      </ul>
+      <label class="kingdom-map-switch">
+        <input type="checkbox" id="kingdom-reference-view">
+        <span data-i18n="threeKingdomsReferenceView">แสดงแผนที่อ้างอิง</span>
+      </label>
+    </div>
     <figure class="kingdom-map-figure">
-      <div class="kingdom-map-image">
+      <div class="kingdom-map-image kingdom-map-illustrated">
+        <img src="./assets/maps/three-kingdoms-262-illustrated.webp" width="1490" height="1055" loading="lazy" alt="ภาพวาดประกอบแผนที่สามก๊ก" data-i18n-alt="threeKingdomsIllustratedAlt">
+        <span class="kingdom-map-region" style="--region-x:38%;--region-y:32%" aria-hidden="true" data-i18n="caoWeiRegion">วุยก๊ก</span>
+        <span class="kingdom-map-region" style="--region-x:30%;--region-y:70%" aria-hidden="true" data-i18n="shuHanRegion">จ๊กก๊ก</span>
+        <span class="kingdom-map-region" style="--region-x:59%;--region-y:65%" aria-hidden="true" data-i18n="easternWuRegion">ง่อก๊ก</span>
+        <span class="kingdom-capital kingdom-wei" style="--capital-x:53.8%;--capital-y:37.8%" aria-hidden="true"><span data-icon="pin"></span><strong data-i18n="luoyangCapital">ลั่วหยาง</strong></span>
+        <span class="kingdom-capital kingdom-shu" style="--capital-x:35.5%;--capital-y:57.5%" aria-hidden="true"><span data-icon="pin"></span><strong data-i18n="chengduCapital">เฉิงตู</strong></span>
+        <span class="kingdom-capital kingdom-wu" style="--capital-x:73.3%;--capital-y:47.4%" aria-hidden="true"><span data-icon="pin"></span><strong data-i18n="jianyeCapital">เจี้ยนเย่</strong></span>
+      </div>
+      <div class="kingdom-map-image kingdom-map-reference">
         <img src="./assets/maps/three-kingdoms-262.png" width="1288" height="912" loading="lazy" alt="แผนที่อาณาเขตสามก๊ก" data-i18n-alt="threeKingdomsMapAlt">
         <img class="kingdom-map-overlay" src="./assets/maps/three-kingdoms-262-overlay.webp" width="1288" height="912" loading="lazy" alt="">
         <span class="kingdom-capital kingdom-wei" style="--capital-x:55.14%;--capital-y:35.86%" aria-hidden="true"><span data-icon="pin"></span></span>
         <span class="kingdom-capital kingdom-shu" style="--capital-x:38.35%;--capital-y:55.37%" aria-hidden="true"><span data-icon="pin"></span></span>
         <span class="kingdom-capital kingdom-wu" style="--capital-x:70.57%;--capital-y:40.90%" aria-hidden="true"><span data-icon="pin"></span></span>
       </div>
-      <figcaption data-i18n="threeKingdomsMapNote">แผนที่แสดงอาณาเขตโดยประมาณใน ค.ศ. 262 หนึ่งปีก่อนวุยก๊กพิชิตจ๊กก๊ก หมุดระบุเมืองหลวงในปีนั้น</figcaption>
+      <figcaption>
+        <span data-i18n="threeKingdomsMapNote">แผนที่แสดงอาณาเขตโดยประมาณใน ค.ศ. 262 หนึ่งปีก่อนวุยก๊กพิชิตจ๊กก๊ก หมุดระบุเมืองหลวงในปีนั้น</span>
+        <span class="kingdom-illustration-note" data-i18n="threeKingdomsIllustratedNote">ภาพวาดจำลอง ดูแนวเขตและตำแหน่งเมืองจากแผนที่อ้างอิง ภูเขา อาคาร และเรือใช้ประกอบบรรยากาศ</span>
+      </figcaption>
     </figure>
     <footer class="kingdom-map-credits">
       <a href="https://commons.wikimedia.org/wiki/File:Three_Kingdoms.png" target="_blank" rel="noopener noreferrer" data-i18n="threeKingdomsMapCredit">แผนที่ต้นฉบับโดย SY (Wikimedia Commons) เพิ่มสีอาณาเขตและหมุดเมืองหลวง</a>

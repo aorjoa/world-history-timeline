@@ -3,6 +3,11 @@ import { thaiEvents } from "./events-th.js?v=milestone-groups";
 const en = {
   openThreeKingdomsMap: "Open the Three Kingdoms map", closeThreeKingdomsMap: "Close the map",
   threeKingdomsMapTitle: "Three Kingdoms in 262 CE",
+  threeKingdomsReferenceView: "Show reference map",
+  threeKingdomsIllustratedAlt: "Illustrated map of Wei in blue, Shu Han in green, and Eastern Wu in red.",
+  threeKingdomsIllustratedNote: "Illustrated reconstruction. Use the reference map to compare boundaries and locations. Mountains, buildings, and ships are decorative.",
+  caoWeiRegion: "Wei", shuHanRegion: "Shu Han", easternWuRegion: "Wu",
+  luoyangCapital: "Luoyang", chengduCapital: "Chengdu", jianyeCapital: "Jianye",
   threeKingdomsMapAlt: "Historical map showing Wei in the north, Shu Han in the southwest, and Eastern Wu in the southeast.",
   threeKingdomsMapNote: "The map shows approximate territories in 262 CE, one year before Wei conquered Shu Han. Pins mark the capitals at that date.",
   threeKingdomsMapCredit: "Base map by SY (Wikimedia Commons). Territory colors and capital pins added.",
@@ -42,6 +47,11 @@ const en = {
 const th = {
   openThreeKingdomsMap: "เปิดแผนที่ยุคสามก๊ก", closeThreeKingdomsMap: "ปิดแผนที่",
   threeKingdomsMapTitle: "แผนที่ยุคสามก๊ก ค.ศ. 262",
+  threeKingdomsReferenceView: "แสดงแผนที่อ้างอิง",
+  threeKingdomsIllustratedAlt: "ภาพวาดแผนที่สามก๊ก แสดงวุยก๊กสีน้ำเงิน จ๊กก๊กสีเขียว และง่อก๊กสีแดง",
+  threeKingdomsIllustratedNote: "ภาพวาดจำลอง ดูแนวเขตและตำแหน่งเมืองจากแผนที่อ้างอิง ภูเขา อาคาร และเรือใช้ประกอบบรรยากาศ",
+  caoWeiRegion: "วุยก๊ก", shuHanRegion: "จ๊กก๊ก", easternWuRegion: "ง่อก๊ก",
+  luoyangCapital: "ลั่วหยาง", chengduCapital: "เฉิงตู", jianyeCapital: "เจี้ยนเย่",
   threeKingdomsMapAlt: "แผนที่อาณาเขตวุยก๊กทางเหนือ จ๊กก๊กทางตะวันตกเฉียงใต้ และง่อก๊กทางตะวันออกเฉียงใต้",
   threeKingdomsMapNote: "แผนที่แสดงอาณาเขตโดยประมาณใน ค.ศ. 262 หนึ่งปีก่อนวุยก๊กพิชิตจ๊กก๊ก หมุดระบุเมืองหลวงในปีนั้น",
   threeKingdomsMapCredit: "แผนที่ต้นฉบับโดย SY (Wikimedia Commons) เพิ่มสีอาณาเขตและหมุดเมืองหลวง",
