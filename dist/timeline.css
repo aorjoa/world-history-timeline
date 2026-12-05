@@ -998,3 +998,9 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
   text-shadow: 0 1px 3px #1f1710, 0 0 9px #1f1710;
   white-space: nowrap;
 }
+.kingdom-map-image .kingdom-map-army {
+  position: absolute; left: var(--army-x); top: var(--army-y); width: 11%;
+  transform: translate(-50%, calc(-1 * var(--army-anchor, 56%)));
+  pointer-events: none;
+}
+.kingdom-map-illustrated .kingdom-capital { z-index: 1; }
