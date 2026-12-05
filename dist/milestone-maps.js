@@ -19,6 +19,22 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "euclid-elements": [31.2, 29.918, "africa", "Alexandria, Egypt", true],
+  "galileo-jupiter-moons": [45.407, 11.877, "europe", "Padua, Italy", true],
+  "harvey-blood-circulation": [50.111, 8.682, "europe", "Frankfurt am Main, Germany", true],
+  "lavoisier-chemistry-treatise": [48.853, 2.366, "europe", "Arsenal, Paris, France", true],
+  "jenner-vaccination-experiment": [51.69, -2.458, "europe", "Dr Jenner’s House, Berkeley, Gloucestershire", true],
+  "faraday-electromagnetic-induction": [51.51, -0.142, "europe", "Royal Institution, London, England", true],
+  "pasteur-swan-neck-experiments": [48.842, 2.345, "europe", "École normale supérieure, Rue d’Ulm, Paris", true],
+  "mendel-inheritance-paper": [49.191, 16.593, "europe", "Mendel Museum, Augustinian Abbey, Brno", true],
+  "mendeleev-periodic-system": [59.941, 30.299, "europe", "Saint Petersburg State University, Russia", true],
+  "wegener-continental-drift-book": [50.809, 8.774, "europe", "Philipps University Marburg, Germany", true],
+  "hubble-distance-velocity": [34.225, -118.058, "north-america", "Mount Wilson Observatory, California", true],
+  "mckenzie-parker-plate-tectonics": [32.867, -117.253, "north-america", "Scripps Institution of Oceanography, La Jolla, California", true],
+  "human-genome-project-completion": [39.0, -77.101, "north-america", "National Institutes of Health, Bethesda, Maryland", true],
+  "ligo-first-gravitational-waves": [46.455, -119.408, "north-america", "LIGO Hanford Observatory, Washington", true],
+  "eht-first-black-hole-image": [42.381, -71.128, "north-america", "Center for Astrophysics Harvard and Smithsonian, Cambridge, Massachusetts", true],
+
   "ada-lovelace-notes": [51.507, -0.128, "europe", "London, England", true],
   "eniac-public-unveiling": [39.952, -75.191, "north-america", "Moore School of Electrical Engineering, Philadelphia", true],
   "manchester-baby-program": [53.467, -2.234, "europe", "University of Manchester, England", true],

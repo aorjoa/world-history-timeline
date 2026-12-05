@@ -1,0 +1,95 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "euclid-elements",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. Euclid around 300 BCE teaching geometry in Hellenistic Alexandria, drawing a clear triangle and circle with straightedge and compass on a wax tablet beside papyrus scrolls, simple stone colonnade. No modern equations, no medieval book, no telescope. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-8b4c4822-1645-4d79-9295-830f6a170fe7.png",
+      "output": "dist/assets/milestones/euclid-elements-scene.jpg"
+    },
+    {
+      "id": "galileo-jupiter-moons",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. Galileo in Padua January 1610 observing Jupiter with a narrow early refracting telescope on a simple wooden support at an open night window; desk notebook shows a sequence of four tiny points around a larger point. Accurate seventeenth-century clothes, no modern telescope, no giant Jupiter in earthly sky. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-4fd6a099-70a8-4d2b-a7e0-da749523656c.png",
+      "output": "dist/assets/milestones/galileo-jupiter-moons-scene.jpg"
+    },
+    {
+      "id": "harvey-blood-circulation",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. William Harvey in early seventeenth-century London study explaining blood circulation with anatomical heart drawings and a simple band loosely tied around a consenting adult man's forearm, pointing to visible veins. Historical educational illustration, no blood, no incision, no gore, no modern surgical equipment. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-578c6531-0462-44ea-b8c4-ad86b26b48c2.png",
+      "output": "dist/assets/milestones/harvey-blood-circulation-scene.jpg"
+    },
+    {
+      "id": "lavoisier-chemistry-treatise",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. Antoine Lavoisier and Marie Anne Paulze in Paris 1789 chemistry study, careful balance weighing a glass vessel, glass gas apparatus and copper instruments, Marie Anne making detailed scientific drawings for a book. No modern periodic table, no glowing chemistry liquids, no explosive flames. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-0ba99b6e-7028-4958-9cfa-fe8eadb8e088.png",
+      "output": "dist/assets/milestones/lavoisier-chemistry-treatise-scene.jpg"
+    },
+    {
+      "id": "jenner-vaccination-experiment",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. Edward Jenner in Berkeley Gloucestershire 1796, writing a research observation at a simple wooden desk in a country medical study, cow visible in garden outside, tiny period lancet lying unused on a tray beside handwritten notebook. No procedure, no patient, no needle injection, no modern vaccine vials. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-5cf57772-157a-435a-a556-27ccb40ab4d7.png",
+      "output": "dist/assets/milestones/jenner-vaccination-experiment-scene.jpg"
+    },
+    {
+      "id": "faraday-electromagnetic-induction",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. Michael Faraday at Royal Institution London 1831, demonstrating iron ring wound with two separate copper wire coils, wires to a period galvanometer and voltaic battery on wooden workbench. Accurate early electrical experiment, no modern power plug, no sparks, no glowing wireless energy. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-621b1cb7-f439-4310-adb8-ae1803cd3b5c.png",
+      "output": "dist/assets/milestones/faraday-electromagnetic-induction-scene.jpg"
+    },
+    {
+      "id": "pasteur-swan-neck-experiments",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. Louis Pasteur in Paris early 1860s laboratory examining clear glass swan-neck flasks containing pale broth, long curved necks intact, companion straight-neck flask slightly cloudy, period microscope and notebook. Focus on flask experiment, no modern Petri dishes, no vaccine injection, no neon fluid. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-1f3df510-8473-4ce4-9933-893d235a4d4d.png",
+      "output": "dist/assets/milestones/pasteur-swan-neck-experiments-scene.jpg"
+    },
+    {
+      "id": "mendel-inheritance-paper",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. Gregor Mendel in Brno monastery garden around 1866, Augustinian friar carefully examining pea plants with green and yellow peas in small trays, notebook with simple count tallies, cloister and modest greenhouse. No DNA helix, no modern genetics equipment, no magical rainbow peas. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-8c58cde4-eb88-4de6-84e6-55bd8234ff60.png",
+      "output": "dist/assets/milestones/mendel-inheritance-paper-scene.jpg"
+    },
+    {
+      "id": "mendeleev-periodic-system",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. Dmitri Mendeleev in St Petersburg 1869 study arranging small handwritten element cards in rows with visible empty gaps on desk beside early chemistry books, no modern 118-element periodic table, nineteenth-century clothing and light. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-66c2f401-bbf8-4957-9632-691c8dd322d4.png",
+      "output": "dist/assets/milestones/mendeleev-periodic-system-scene.jpg"
+    },
+    {
+      "id": "wegener-continental-drift-book",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. Alfred Wegener in 1915 scholarly room comparing paper outlines of South America and Africa with matching fossil sketches and a reconstructed joined-continent map, period wall atlas and notes. No modern satellite globe, no plates glowing beneath Earth, no war imagery. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-60a807eb-bbf7-499f-8dfa-7243c018170d.png",
+      "output": "dist/assets/milestones/wegener-continental-drift-book-scene.jpg"
+    },
+    {
+      "id": "hubble-distance-velocity",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. Edwin Hubble at Mount Wilson Observatory around 1929, astronomer examining glass photographic plates at desk with modest graph of galaxy distance versus velocity, large historic reflector telescope in background. No modern CCD, no Hubble Space Telescope, no colorful space nebula overlay. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-9bf22072-2649-4360-9377-5f4b956b65d7.png",
+      "output": "dist/assets/milestones/hubble-distance-velocity-scene.jpg"
+    },
+    {
+      "id": "mckenzie-parker-plate-tectonics",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. 1967 geophysicists at research desk studying paper map of North Pacific tectonic boundaries, arrows showing relative plate motion on a simple physical globe, midcentury lab books and pencils. No erupting volcano, no fantasy cutaway molten Earth, focus on quantitative plate model. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-bb01ffd8-4c56-4571-a2d3-194c995ea172.png",
+      "output": "dist/assets/milestones/mckenzie-parker-plate-tectonics-scene.jpg"
+    },
+    {
+      "id": "ligo-first-gravitational-waves",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. September 2015 LIGO Hanford observatory Washington, two long vacuum beam-tube enclosures extending perpendicularly across dry flat landscape with control building near corner, foreground scientists viewing two matching chirp traces on computer monitors in control room. No visible light waves in air, no laser shooting into sky. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-382f001b-cd2d-4485-b798-36fd0a91ea2d.png",
+      "output": "dist/assets/milestones/ligo-first-gravitational-waves-scene.jpg"
+    },
+    {
+      "id": "human-genome-project-completion",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. 2003 international human genome research laboratory, scientists reviewing colored DNA sequencing chromatogram traces on early 2000s desktop monitors with capillary sequencing instruments and sample trays. Diverse collaboration, no giant physical DNA spiral, no modern handheld nanopore sequencer. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-76405468-9bc5-4ede-81f3-2b13e526c3fe.png",
+      "output": "dist/assets/milestones/human-genome-project-completion-scene.jpg"
+    },
+    {
+      "id": "eht-first-black-hole-image",
+      "prompt": "Use case: historical-scene. Asset type: specific event illustration for an educational world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism matching museum illustrations, central subject clear at thumbnail size. 2019 Event Horizon Telescope research team reviewing on screen the scientifically recognizable M87 black hole image: a softly blurred asymmetric orange ring surrounding a dark center, brighter lower crescent, no starfield inside ring, no sharp Hollywood accretion disk. Subtle row of distant radio telescope silhouettes as context for global network. No visible black hole in Earth's sky, no single telescope claiming sole credit. One continuous scene, no inset panels, no collage, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-7298c386-7ac0-4ea5-8d64-6b03f761bbda.png",
+      "output": "dist/assets/milestones/eht-first-black-hole-image-scene.jpg"
+    }
+  ]
+}

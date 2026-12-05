@@ -1,17 +1,17 @@
-import { migrateLegacySpaceView } from "./view-migrations.js?v=digital-history";
-import { events, groups, lanes, present } from "./history.js?v=digital-history";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=science-discoveries";
+import { events, groups, lanes, present } from "./history.js?v=science-discoveries";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=digital-history";
+import { topics, topicFor } from "./topics.js?v=science-discoveries";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=digital-history";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=digital-history";
+import { icon, mountIcons } from "./icons.js?v=science-discoveries";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=science-discoveries";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=digital-history";
+import { milestoneMap } from "./milestone-maps.js?v=science-discoveries";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=digital-history";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=science-discoveries";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);

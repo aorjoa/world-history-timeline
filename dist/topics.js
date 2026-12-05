@@ -33,6 +33,7 @@ export const topics = {
     andes: ["Andean civilizations", "อารยธรรมแอนดีส"],
   },
   science: {
+    "earth-sciences": ["Earth sciences", "ธรณีวิทยาและโลกศาสตร์"],
     mathematics: ["Mathematics", "คณิตศาสตร์"], astronomy: ["Astronomy", "ดาราศาสตร์"], medicine: ["Medicine", "การแพทย์"],
     physics: ["Physics", "ฟิสิกส์"], chemistry: ["Chemistry", "เคมี"], "life-sciences": ["Life sciences", "วิทยาศาสตร์ชีวภาพ"],
   },
@@ -90,6 +91,7 @@ export const continents = {
 };
 
 export const topicBanners = {
+  "earth-sciences": "wegener-continental-drift-book",
   computing: "eniac-public-unveiling", internet: "arpanet-first-message", ai: "alphago-lee-sedol-match",
   mathematics: "plimpton-322-mathematics", astronomy: "copernicus-heliocentric-book", medicine: "fleming-penicillin-observation", "transport-navigation": "wright-first-powered-flight",
   "south-asian-empires": "ashoka-lumbini-pillar",
