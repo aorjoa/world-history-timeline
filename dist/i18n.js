@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=milestone-groups";
+import { thaiEvents } from "./events-th.js?v=unique-illustrations";
 
 const en = {
   openMilestoneGroup: "View milestones in {title}",

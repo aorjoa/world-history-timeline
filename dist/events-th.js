@@ -20,7 +20,7 @@ import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-s
 import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=early-egypt";
 import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=early-egypt";
 import { otherReligionThaiEvents } from "./history-other-religions.js?v=early-egypt";
-import { buddhistThaiEvents } from "./history-buddhism.js?v=early-egypt";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=unique-illustrations";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 

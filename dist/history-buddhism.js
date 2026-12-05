@@ -1,6 +1,6 @@
 import { buddhaLifeEvents, buddhaLifeThaiEvents } from "./history-buddha-life.js?v=early-egypt";
 
-// Additional milestones with Thai translations and reusable Buddhist illustration.
+// Additional Buddhist milestones with Thai translations and event-specific illustrations.
 export const buddhistEvents = [
   ...buddhaLifeEvents,
   {
@@ -43,8 +43,8 @@ export const buddhistEvents = [
       "Buddhist Publication Society · Beginnings",
       "https://www.bps.lk/olib/wh/wh313_Bodhesako_Beginnings--Pali-Suttas.pdf"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "first-buddhist-council-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 483 BCE",
     "note": "The approximate year follows the chronology used elsewhere in this timeline. Early Buddhist dates vary between traditions and scholarly reconstructions."
   },
@@ -66,8 +66,8 @@ export const buddhistEvents = [
       "UNESCO World Heritage Centre",
       "https://whc.unesco.org/en/list/524/"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "sanchi-buddhist-sanctuary-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "3rd century BCE",
     "note": "Placed at the midpoint of the third century BCE to represent a period of development."
   },
@@ -89,8 +89,8 @@ export const buddhistEvents = [
       "Sri Lanka Tourism",
       "https://www.srilanka.travel/buddhist-places/resources/royalholiday1.pdf"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "mahinda-sri-lanka-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 247 BCE",
     "note": "The year and narrative follow Sri Lankan tradition."
   },
@@ -112,8 +112,8 @@ export const buddhistEvents = [
       "Buddhist Publication Society · Sacred Island",
       "https://www.bps.lk/olib/bp/bp617s_Dhammika_Sacred-Island.pdf"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "pali-canon-written-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "1st century BCE",
     "note": "An approximate position within the first century BCE represents the traditional account."
   },
@@ -135,8 +135,8 @@ export const buddhistEvents = [
       "UNESCO World Heritage Centre",
       "https://whc.unesco.org/en/list/440/"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism"
+    "image": "mogao-caves-founded-scene",
+    "imageCaption": "Illustrated reconstruction"
   },
   {
     "id": "nalanda-monastic-learning",
@@ -156,8 +156,8 @@ export const buddhistEvents = [
       "UNESCO World Heritage Centre",
       "https://whc.unesco.org/en/list/1502/"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "nalanda-monastic-learning-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "5th century CE",
     "note": "The plotted year represents a century of development. The exact foundation date is uncertain."
   },
@@ -179,8 +179,8 @@ export const buddhistEvents = [
       "The Metropolitan Museum of Art",
       "https://www.metmuseum.org/ko/toah/ht/06/eaj"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "buddhism-japan-introduction-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 538 CE",
     "note": "Traditional sources give either 538 or 552. Buddhist contacts preceded this formal introduction."
   },
@@ -202,8 +202,8 @@ export const buddhistEvents = [
       "British Library · International Dunhuang Programme",
       "https://idp.bl.uk/blog/the-diamond-sutra/"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "diamond-sutra-printed-scene",
+    "imageCaption": "Illustrated reconstruction",
     "note": "The pin marks the discovery site. The original printing location is uncertain."
   },
   {
@@ -224,8 +224,8 @@ export const buddhistEvents = [
       "UNESCO World Heritage Centre",
       "https://whc.unesco.org/en/list/737/"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "tripitaka-koreana-carved-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "1237–1248 CE",
     "note": "The pin marks the present repository at Haeinsa. Carving took place at multiple locations."
   },
@@ -247,8 +247,8 @@ export const buddhistEvents = [
       "Access to Insight · Theravada Buddhism: A Chronology",
       "https://accesstoinsight.org/history.html"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism"
+    "image": "siam-nikaya-sri-lanka-scene",
+    "imageCaption": "Illustrated reconstruction"
   },
   {
     "id": "kuthodaw-canon-inscribed",
@@ -268,8 +268,8 @@ export const buddhistEvents = [
       "UNESCO Memory of the World",
       "https://media.unesco.org/sites/default/files/webform/mow001/myanmar_kuthodaw.pdf"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism"
+    "image": "kuthodaw-canon-inscribed-scene",
+    "imageCaption": "Illustrated reconstruction"
   },
   {
     "id": "sixth-buddhist-council",
@@ -289,8 +289,8 @@ export const buddhistEvents = [
       "Vipassana Research Institute",
       "https://www.vridhamma.org/the-six-councils"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "sixth-buddhist-council-scene",
+    "imageCaption": "Illustrated reconstruction",
     "note": "Council numbering follows the Burmese and Sri Lankan tradition."
   },
   {
@@ -311,8 +311,8 @@ export const buddhistEvents = [
       "Dr. Ambedkar International Centre · Government of India",
       "https://daic.gov.in/panchteerth.html"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism"
+    "image": "ambedkar-embraces-buddhism-scene",
+    "imageCaption": "Illustrated reconstruction"
   }
 ];
 
@@ -335,7 +335,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "การสวดทบทวนร่วมกันเป็นรากฐานของการสืบทอดพระธรรมวินัย"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีโดยประมาณใช้ลำดับเวลาเดียวกับพุทธประวัติในเส้นเวลานี้ ประเพณีแต่ละสายและการศึกษาทางประวัติศาสตร์อาจกำหนดปีต่างกัน"
   },
   "sanchi-buddhist-sanctuary": {
@@ -345,7 +345,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "เป็นหลักฐานสำคัญของการบูชาพระธาตุและสถาปัตยกรรมพุทธยุคต้น"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ใช้ตำแหน่งกลางคริสต์ศตวรรษที่ 3 ก่อน ค.ศ. เพื่อแทนช่วงพัฒนาการ",
     "date": "คริสต์ศตวรรษที่ 3 ก่อน ค.ศ."
   },
@@ -356,7 +356,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "ศรีลังกาพัฒนาเป็นศูนย์กลางสำคัญของพุทธศาสนาเถรวาท"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีและเรื่องราวอิงประเพณีศรีลังกา"
   },
   "pali-canon-written": {
@@ -366,7 +366,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "การจารึกช่วยรักษาพระคัมภีร์ควบคู่กับการสวดท่องจำ"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ตำแหน่งปีเป็นค่าประมาณภายในคริสต์ศตวรรษที่ 1 ก่อน ค.ศ. ตามประเพณีศรีลังกา",
     "date": "คริสต์ศตวรรษที่ 1 ก่อน ค.ศ."
   },
@@ -377,7 +377,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "จิตรกรรม ประติมากรรม และเอกสารสะท้อนศรัทธาและการแลกเปลี่ยนของชุมชนพุทธ"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา"
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์"
   },
   "nalanda-monastic-learning": {
     "title": "นาลันทารุ่งเรืองเป็นศูนย์การศึกษาของสงฆ์",
@@ -386,7 +386,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "รูปแบบการศึกษาและการจัดสถาบันส่งอิทธิพลต่อศูนย์การศึกษาพุทธในเอเชีย"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ตำแหน่งปีใช้แทนช่วงพัฒนาการในศตวรรษนี้ วันสถาปนาที่แน่นอนยังไม่ปรากฏในข้อมูลชุดนี้",
     "date": "คริสต์ศตวรรษที่ 5"
   },
@@ -397,7 +397,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "เป็นหมุดหมายสำคัญของพัฒนาการพุทธศาสนาญี่ปุ่น"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "เอกสารตามประเพณีให้ปีต่างกันเป็น ค.ศ. 538 หรือ 552 และมีการติดต่อกับพุทธศาสนาก่อนหน้านั้น"
   },
   "diamond-sutra-printed": {
@@ -407,7 +407,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "แสดงบทบาทของการพิมพ์ต่อการเผยแพร่พระสูตรมหายาน"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "หมุดแสดงสถานที่ค้นพบ ตำแหน่งที่พิมพ์คัมภีร์เดิมยังไม่แน่ชัด"
   },
   "tripitaka-koreana-carved": {
@@ -417,7 +417,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "เป็นหลักฐานสำคัญของการรักษาและจัดพิมพ์พระคัมภีร์พุทธในเอเชียตะวันออก"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "หมุดแสดงสถานที่เก็บรักษาปัจจุบันที่วัดแฮอินซา การแกะสลักเกิดขึ้นในหลายสถานที่"
   },
   "siam-nikaya-sri-lanka": {
@@ -427,7 +427,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "เป็นหมุดหมายสำคัญของความสัมพันธ์ทางพระพุทธศาสนาระหว่างสยามกับศรีลังกา"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา"
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์"
   },
   "kuthodaw-canon-inscribed": {
     "title": "จารึกพระไตรปิฎกบนแผ่นศิลาที่กุโสดอ",
@@ -436,7 +436,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "รักษาพระคัมภีร์เถรวาทในรูปแบบจารึกศิลาที่คงทน"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา"
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์"
   },
   "sixth-buddhist-council": {
     "title": "เปิดสังคายนาพระไตรปิฎกครั้งที่ 6",
@@ -445,7 +445,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "เป็นการประชุมด้านพระคัมภีร์ครั้งสำคัญของเถรวาทในยุคใหม่"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ลำดับครั้งที่ 6 ใช้การนับตามประเพณีพม่าและศรีลังกา"
   },
   "ambedkar-embraces-buddhism": {
@@ -455,6 +455,6 @@ export const buddhistThaiEvents = {
     "significance": [
       "เป็นหมุดหมายสำคัญของขบวนการพุทธศาสนาสมัยใหม่ในอินเดีย"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา"
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์"
   }
 };

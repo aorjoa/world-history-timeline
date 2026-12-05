@@ -1,5 +1,5 @@
-import { events, periods } from "./history.js?v=milestone-groups";
-import { phrase } from "./i18n.js?v=three-kingdoms-period";
+import { events, periods } from "./history.js?v=unique-illustrations";
+import { phrase } from "./i18n.js?v=unique-illustrations";
 import { yearLabel } from "./dates.js?v=stable-grid";
 import { topics, topicFor } from "./topics.js?v=maritime-empires";
 import { buddhaLifeEvents } from "./history-buddha-life.js?v=early-egypt";

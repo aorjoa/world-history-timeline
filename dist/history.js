@@ -20,7 +20,7 @@ import { scienceTechnologySpaceEvents } from "./history-science-technology-space
 import { societiesIdeasEvents } from "./history-societies-ideas.js?v=early-egypt";
 import { additionalFaithEvents } from "./history-additional-faiths.js?v=early-egypt";
 import { otherReligionEvents } from "./history-other-religions.js?v=early-egypt";
-import { buddhistEvents } from "./history-buddhism.js?v=early-egypt";
+import { buddhistEvents } from "./history-buddhism.js?v=unique-illustrations";
 import { ancientEvents } from "./history-ancient.js?v=early-egypt";
 import { laterEvents } from "./history-later.js?v=early-egypt";
 
