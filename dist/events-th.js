@@ -1,3 +1,4 @@
+import { rattanakosinThaiEvents } from "./history-rattanakosin.js?v=rattanakosin";
 import { thaiKingdomDetailThaiEvents } from "./history-thai-kingdoms-expanded.js?v=thai-kingdoms-expanded";
 import { thaiKingdomThaiEvents } from "./history-thai-kingdoms.js?v=thai-kingdoms";
 import { europeBuddhaThaiEvents } from "./history-europe-buddha-era.js?v=europe-buddha";
@@ -20,6 +21,7 @@ import { buddhistThaiEvents } from "./history-buddhism.js?v=early-egypt";
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 
 export const thaiEvents = {
+  ...rattanakosinThaiEvents,
   ...earlyEgyptThaiEvents,
   ...europeBuddhaThaiEvents,
   ...thaiKingdomThaiEvents,

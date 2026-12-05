@@ -19,6 +19,27 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "rama-one-buddhist-council": [13.756,100.4902,"asia","Wat Mahathat Yuwaratrangsarit, Bangkok, Thailand",true],
+  "three-seals-law-code": [13.75,100.492,"asia","Grand Palace, Bangkok, Thailand",true],
+  "burney-treaty-siam": [13.75,100.49,"asia","Bangkok, Thailand",true],
+  "wat-pho-epigraphic-archives": [13.7465,100.493,"asia","Wat Pho, Bangkok, Thailand",false],
+  "bangkok-recorder-first-issue": [13.736,100.489,"asia","Bangkok, Thailand",true],
+  "charoen-krung-road-completed": [13.724,100.516,"asia","Charoen Krung Road, Bang Rak, Bangkok, Thailand",true],
+  "mongkut-wakor-eclipse": [11.728,99.758,"asia","Waghor, Prachuap Khiri Khan, Thailand",true],
+  "siam-council-of-state-1874": [13.75,100.492,"asia","Grand Palace, Bangkok, Thailand",true],
+  "siriraj-hospital-opens": [13.759,100.485,"asia","Siriraj Hospital, Bangkok, Thailand",false],
+  "paknam-crisis-1893": [13.539,100.584,"asia","Phra Chulachomklao Fort, Samut Prakan, Thailand",true],
+  "royal-railway-bangkok-ayutthaya": [13.739,100.517,"asia","Bangkok Railway Station, Rong Mueang, Bangkok, Thailand",true],
+  "chulalongkorn-first-europe-tour": [55.6849,12.593,"europe","Amalienborg Palace, Copenhagen, Denmark",true],
+  "sangha-administration-act-1902": [13.757,100.499,"asia","Bangkok, Thailand",true],
+  "chulalongkorn-university-founded": [13.7383,100.529,"asia","Chulalongkorn University, Bangkok, Thailand",false],
+  "compulsory-primary-education-1921": [13.763,100.505,"asia","Ministry of Education, Bangkok, Thailand",true],
+  "siam-un-membership-1946": [40.7459,-73.8448,"north-america","Queens Museum, Flushing Meadows Corona Park, New York, USA",true],
+  "first-national-development-plan": [13.758,100.514,"asia","Office of the National Economic and Social Development Council, Bangkok, Thailand",true],
+  "rattanakosin-bicentennial-1982": [13.751,100.492,"asia","Temple of the Emerald Buddha, Bangkok, Thailand",true],
+  "thai-constitution-1997": [13.774,100.512,"asia","U Thong Nai Road, Bangkok, Thailand",true],
+  "rama-ten-coronation-2019": [13.75,100.492,"asia","Grand Palace, Bangkok, Thailand",false],
+
   "sukhothai-traiphum-composed": [17.427,99.789,"asia","Si Satchanalai Historical Park, Thailand",true],
   "wat-si-chum-inscription": [17.033,99.693,"asia","Wat Si Chum, Sukhothai, Thailand",true],
   "lithai-nakhon-chum-relic": [16.476,99.513,"asia","Wat Phra Borommathat, Nakhon Chum, Kamphaeng Phet, Thailand",true],
