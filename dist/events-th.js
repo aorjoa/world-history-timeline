@@ -1,9 +1,11 @@
-import { buddhistThaiEvents } from "./history-buddhism.js?v=pre-awakening";
+import { otherReligionThaiEvents } from "./history-other-religions.js?v=other-religions";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=other-religions";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 
 export const thaiEvents = {
   ...buddhistThaiEvents,
+  ...otherReligionThaiEvents,
   "proto-elamite-tablets": {
     title: "การเขียนยุคแรกที่ซูซา", place: "ซูซา ทางตะวันตกเฉียงใต้ของอิหร่าน",
     summary: "ชาวซูซาบันทึกข้อมูลด้วยแผ่นดินเหนียว ตัวนับ และตราประทับ แผ่นจารึกที่ใช้อักษรโปรโตเอลาไมต์ซึ่งมีลักษณะเฉพาะยังหลงเหลืออยู่ตามแหล่งโบราณคดีทั่วอิหร่าน",

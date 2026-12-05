@@ -18,6 +18,16 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "nativity-of-jesus": [31.704, 35.207, "asia", "Church of the Nativity, Bethlehem", true],
+  "jesus-crucifixion-resurrection": [31.778, 35.23, "asia", "Church of the Holy Sepulchre, Jerusalem", true],
+  "pentecost-jerusalem": [31.772, 35.229, "asia", "Cenacle, Jerusalem", true],
+  "first-council-nicaea": [40.429, 29.721, "asia", "Iznik, T\u00fcrkiye", true],
+  "luther-ninety-five-theses": [51.866, 12.636, "europe", "All Saints Church, Wittenberg, Germany", true],
+  "islam-first-revelation": [21.458, 39.859, "asia", "Hira Cave, Mecca, Saudi Arabia", true],
+  "hijra-to-medina": [24.468, 39.611, "asia", "Medina, Saudi Arabia", true],
+  "return-to-mecca-630": [21.423, 39.826, "asia", "Kaaba, Mecca, Saudi Arabia", true],
+  "farewell-pilgrimage-arafat": [21.355, 39.984, "asia", "Mount Arafat, Saudi Arabia", true],
+  "uthmanic-quran-standardization": [24.468, 39.611, "asia", "Medina, Saudi Arabia", true],
   "siddhartha-austerities": [24.696, 84.992, "asia", "Uruvela, Bodh Gaya, Bihar, India", true],
   "siddhartha-abandons-austerities": [24.696, 84.992, "asia", "Uruvela, Bodh Gaya, Bihar, India", true],
   "sujata-milk-rice-offering": [24.695, 85.004, "asia", "Sujata Garh, Bakraur, Bihar, India", true],

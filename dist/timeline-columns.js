@@ -1,5 +1,5 @@
-import { groups } from "./history.js";
-import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=column-banners";
+import { groups } from "./history.js?v=other-religions";
+import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=other-religions";
 
 const overviewModes = ["auto", "continents", "regions", "categories", "topics"];
 const religionStyles = {

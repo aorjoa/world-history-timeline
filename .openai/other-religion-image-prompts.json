@@ -1,0 +1,55 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "nativity-of-jesus",
+      "prompt": "Horizontal 3:2 illustration for a history timeline, warm detailed hand-painted storybook style, ochre, green and soft gold, natural light, historically evocative setting. No lettering, no readable writing, no numbers, no border. First-century Bethlehem Nativity according to Christian tradition: Mary in simple blue and cream cloth seated beside a swaddled newborn in a humble manger, Joseph nearby, a small stone-and-timber stable lit softly by an oil lamp, sheep visible at doorway. Tender and dignified, no modern objects, no extravagant royal clothing.",
+      "output": "dist/assets/milestones/nativity-of-jesus-scene.jpg"
+    },
+    {
+      "id": "jesus-crucifixion-resurrection",
+      "prompt": "Horizontal 3:2 illustration for a history timeline, warm detailed hand-painted storybook style, ochre, green and soft gold, natural light, historically evocative setting. No lettering, no readable writing, no numbers, no border. Symbolic illustration of the Christian account of Jesus's crucifixion and resurrection, focus on an EMPTY rock-cut tomb in first-century Jerusalem at dawn, rolled circular stone beside entrance and folded pale linen visible inside. Three distant empty wooden crosses on a hill in far background. Olive trees, spring flowers, hopeful sunrise. No body, no injury, no gore, no modern church.",
+      "output": "dist/assets/milestones/jesus-crucifixion-resurrection-scene.jpg"
+    },
+    {
+      "id": "pentecost-jerusalem",
+      "prompt": "Horizontal 3:2 illustration for a history timeline, warm detailed hand-painted storybook style, ochre, green and soft gold, natural light, historically evocative setting. No lettering, no readable writing, no numbers, no border. Christian tradition of Pentecost in Jerusalem: a circle of early Christian women and men praying in a plain first-century upper room with plastered stone walls and small windows, subtle little golden flame-like lights above their heads symbolize the Holy Spirit, natural warm morning light. No modern church, no modern costumes, no written scriptures.",
+      "output": "dist/assets/milestones/pentecost-jerusalem-scene.jpg"
+    },
+    {
+      "id": "first-council-nicaea",
+      "prompt": "Horizontal 3:2 illustration for a history timeline, warm detailed hand-painted storybook style, ochre, green and soft gold, natural light, historically evocative setting. No lettering, no readable writing, no numbers, no border. First Council of Nicaea in AD325: wide view of a Roman-era hall near a lake, many bishops in simple late antique robes seated in a semicircle discussing with restrained gestures, a small central table with closed scrolls. Constantine in modest purple late-Roman imperial dress seated off to the side, not dominating. Classical stone columns, no modern mitres, no medieval cathedral, no readable writing.",
+      "output": "dist/assets/milestones/first-council-nicaea-scene.jpg"
+    },
+    {
+      "id": "luther-ninety-five-theses",
+      "prompt": "Horizontal 3:2 illustration for a history timeline, warm detailed hand-painted storybook style, ochre, green and soft gold, natural light, historically evocative setting. No lettering, no readable writing, no numbers, no border. Martin Luther in 1517 Wittenberg, a young Augustinian monk in a dark habit seated at a simple wooden writing desk in a Renaissance German study, preparing a letter and manuscript, quill and ink bottle, books and daylight through a small window. Papers seen at a shallow angle with no readable text. Do not show nailing papers on a door, since that action is disputed.",
+      "output": "dist/assets/milestones/luther-ninety-five-theses-scene.jpg"
+    },
+    {
+      "id": "islam-first-revelation",
+      "prompt": "Horizontal 3:2 illustration for a history timeline, warm detailed hand-painted storybook style, ochre, green and soft gold, natural light, historically evocative setting. No lettering, no readable writing, no numbers, no border. Landscape evoking the first revelation in Islamic tradition: the rocky entrance of the small cave of Hira on Jabal al-Nur near Mecca, rugged Arabian mountains at predawn, a distant modest seventh-century settlement in a valley, softly glowing sky. Entirely UNINHABITED scene. Do NOT depict Muhammad, any prophet, any angel, any person or human silhouette, any supernatural figure, any deity, any calligraphy, or modern buildings.",
+      "output": "dist/assets/milestones/islam-first-revelation-scene.jpg"
+    },
+    {
+      "id": "hijra-to-medina",
+      "prompt": "Horizontal 3:2 illustration for a history timeline, warm detailed hand-painted storybook style, ochre, green and soft gold, natural light, historically evocative setting. No lettering, no readable writing, no numbers, no border. Symbolic landscape of the Hijra in 622: an uninhabited desert trail leads from rugged rocky Arabian hills toward a seventh-century oasis town with date palms and simple flat-roofed mudbrick houses in the far distance, warm sunset, a water skin and travel bundle beside the trail. Do NOT depict Muhammad, any prophet, any person or human silhouette, angels, any deity, calligraphy, or modern buildings. Convey journey and welcoming oasis through scenery alone.",
+      "output": "dist/assets/milestones/hijra-to-medina-scene.jpg"
+    },
+    {
+      "id": "return-to-mecca-630",
+      "prompt": "Horizontal 3:2 illustration for a history timeline, warm detailed hand-painted storybook style, ochre, green and soft gold, natural light, historically evocative setting. No lettering, no readable writing, no numbers, no border. Historically evocative symbolic illustration of the return to Mecca in630: the simple cuboid Kaaba with a plain dark cloth and no inscriptions in an open sandy courtyard, modest seventh-century mudbrick buildings beyond, rugged Arabian mountains, morning light. No modern enormous mosque, no tall minarets, no modern clock tower. Entirely empty of people. Do NOT depict Muhammad, prophets, angels or deities. No calligraphy, no textual decoration.",
+      "output": "dist/assets/milestones/return-to-mecca-630-scene.jpg"
+    },
+    {
+      "id": "farewell-pilgrimage-arafat",
+      "prompt": "Horizontal 3:2 illustration for a history timeline, warm detailed hand-painted storybook style, ochre, green and soft gold, natural light, historically evocative setting. No lettering, no readable writing, no numbers, no border. Symbolic uninhabited landscape of the Farewell Pilgrimage at Arafat in632: a low rocky hill above a broad Arabian desert plain, simple canvas tents in a small distant camp, warm golden morning light, panoramic respectful serene landscape. No modern white pillar, no modern roads, no huge modern tents. Do NOT depict Muhammad, any prophet, any person or human silhouette, any angel or deity. No calligraphy.",
+      "output": "dist/assets/milestones/farewell-pilgrimage-arafat-scene.jpg"
+    },
+    {
+      "id": "uthmanic-quran-standardization",
+      "prompt": "Horizontal 3:2 illustration for a history timeline, warm detailed hand-painted storybook style, ochre, green and soft gold, natural light, historically evocative setting. No lettering, no readable writing, no numbers, no border. Symbolic still life of preservation of the Qur'an in mid-seventh-century Medina: several CLOSED simple parchment codices wrapped in plain brown leather and pale cloth, reed pens, small ink pot, neat blank parchment viewed edge-on on a low wooden desk in a plain mudbrick room with palm-beam ceiling and soft window light. No readable writing, no pseudo-Arabic, no calligraphy. No modern gilt book covers or printing press. Do NOT depict Muhammad, any prophet, any person, any angel or deity.",
+      "output": "dist/assets/milestones/uthmanic-quran-standardization-scene.jpg"
+    }
+  ]
+}

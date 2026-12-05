@@ -62,7 +62,7 @@ const entryTopics = {
 };
 
 export function topicFor(entry) {
-  return entryTopics[entry.id] ?? laneTopics[entry.group][entry.lane];
+  return entry.topic ?? entryTopics[entry.id] ?? laneTopics[entry.group][entry.lane];
 }
 
 export const continents = {
