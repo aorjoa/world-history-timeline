@@ -556,7 +556,7 @@ function updateSelection() {
   if (label.textContent !== caption) label.textContent = caption;
 }
 
-function revealMilestone(animate = true) {
+function revealMilestone() {
   const selected = currentSelection();
   if (!selected || !inView(toAxis(selected.year)) || chronology.hidden) return;
   const lane = laneContainer.querySelector('[data-lane="' + columnFor(selected) + '"]');
@@ -576,7 +576,7 @@ function revealMilestone(animate = true) {
   if (dx || dy) timelineScroll.scrollTo({
     left: timelineScroll.scrollLeft + dx,
     top: timelineScroll.scrollTop + dy,
-    behavior: animate && !reducedMotion.matches ? "smooth" : "instant",
+    behavior: "instant",
   });
 }
 
@@ -911,11 +911,10 @@ function selectEvent(event, origin = "timeline", focus = false) {
   else updateSelection();
   const center = searchRange ? axisScale.toUnits(searchRange.start) + viewUnits / 2 : axisScale.toUnits(axis);
   const start = clamp(center - viewUnits / 2, 0, Math.max(0, axisScale.total - viewUnits));
-  if (!keepComparison && Math.abs(start - axisScale.toUnits(state.range.start)) > 1e-7) {
-    rangeMotion.animate({ start, end: start + viewUnits });
-  } else {
-    rangeMotion.cancel();
-    if (!keepComparison) revealMilestone();
+  rangeMotion.cancel();
+  if (!keepComparison) {
+    if (Math.abs(start - axisScale.toUnits(state.range.start)) > 1e-7) scrollToUnits(start);
+    revealMilestone();
   }
   rememberView();
   if (focus) $("#event-title")?.focus({ preventScroll: true });
@@ -1538,7 +1537,7 @@ if (!rememberedView && (!initialParams.has("from") || !initialParams.has("to")))
 }
 renderDetail();
 renderTimeline();
-if (!rememberedView && initialParams.has("event")) revealMilestone(false);
+if (!rememberedView && initialParams.has("event")) revealMilestone();
 if (document.fonts) document.fonts.ready.then(scheduleRender);
 
 document.addEventListener("visibilitychange", () => {
