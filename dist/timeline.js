@@ -5,7 +5,7 @@ import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=maritime-empires";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=maritime-empires";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=milestone-groups";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=three-kingdoms-map";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=shared-time-axis";
@@ -59,6 +59,7 @@ const perspectiveOptions = $("#perspective-options");
 const optimizeSpace = $("#optimize-space");
 const rangeDialog = $("#range-dialog");
 const eventDialog = $("#event-dialog");
+const threeKingdomsMapDialog = $("#three-kingdoms-map");
 const shareDialog = $("#share-dialog");
 const languageControl = $("#language");
 const languageTrigger = $("#language-trigger");
@@ -126,7 +127,7 @@ function applyLanguage() {
   document.title = t("appTitle");
   document.querySelector('meta[name="description"]').content = t("description");
   for (const node of document.querySelectorAll("[data-i18n]")) node.textContent = t(node.dataset.i18n);
-  for (const attribute of ["aria-label", "title", "placeholder"]) {
+  for (const attribute of ["aria-label", "title", "placeholder", "alt"]) {
     for (const node of document.querySelectorAll("[data-i18n-" + attribute + "]")) {
       node.setAttribute(attribute, t(node.getAttribute("data-i18n-" + attribute)));
     }
@@ -512,8 +513,13 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
         section.dataset.group = group.id;
         const labelId = "milestone-group-" + id + "-" + group.id;
         section.setAttribute("aria-labelledby", labelId);
-        section.innerHTML = '<h3 id="' + labelId + '"><span>' + escape(group.title[language]) +
-          '</span><small>' + escape(group.dates[language]) + '</small></h3>';
+        const hasMap = group.id === "three-kingdoms";
+        const mapName = t("openThreeKingdomsMap");
+        section.innerHTML = '<h3 id="' + labelId + '"><span class="milestone-group-name">' +
+          (hasMap ? icon("pin") : "") + escape(group.title[language]) +
+          '</span><small>' + escape(group.dates[language]) + '</small>' +
+          (hasMap ? '<button type="button" data-three-kingdoms-map aria-haspopup="dialog" aria-controls="three-kingdoms-map" title="' +
+            escape(mapName) + '" aria-label="' + escape(mapName) + '"></button>' : "") + '</h3>';
         groupLayer.append(section);
         panel = { section, heading: section.firstElementChild, labelId, first: point };
         groups.set(group.id, panel);
@@ -1330,6 +1336,10 @@ optimizeSpace.addEventListener("click", () => {
 });
 
 timeline.addEventListener("click", (event) => {
+  if (event.target.closest("[data-three-kingdoms-map]")) {
+    threeKingdomsMapDialog.showModal();
+    return;
+  }
   const target = event.target.closest("[data-event], [data-era], [data-cluster], [data-show-all]");
   if (!target) return;
   if (target.hasAttribute("data-show-all")) {

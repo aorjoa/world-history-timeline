@@ -1,6 +1,13 @@
 import { thaiEvents } from "./events-th.js?v=milestone-groups";
 
 const en = {
+  openThreeKingdomsMap: "Open the Three Kingdoms map", closeThreeKingdomsMap: "Close the map",
+  threeKingdomsMapTitle: "Three Kingdoms in 262 CE",
+  threeKingdomsMapAlt: "Historical map showing Wei in the north, Shu Han in the southwest, and Eastern Wu in the southeast.",
+  threeKingdomsMapNote: "The map shows approximate territories in 262 CE, one year before Wei conquered Shu Han. Pins mark the capitals at that date.",
+  threeKingdomsMapCredit: "Base map by SY (Wikimedia Commons). Territory colors and capital pins added.",
+  threeKingdomsHistory: "Historical reference · Rafe de Crespigny",
+  caoWeiCapital: "Wei · Luoyang", shuHanCapital: "Shu Han · Chengdu", easternWuCapital: "Wu · Jianye",
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
   description: "Compare civilizations, empires, and ideas across time and regions with an illustrated, interactive world history timeline.",
   skip: "Skip to timeline", language: "Language", search: "Search events, people, or places", searchPlaceholder: "Search events, people, or places…", searchCompact: "Search timeline…", searchResults: "Search results",
@@ -33,6 +40,13 @@ const en = {
   google: "Search Google for {title} (opens in a new tab)", noResults: "No events found. Try a name, place, or date.", rangeError: "Enter a start date before the end date, from 4000 BCE to {year} CE.", copied: "Link to this view copied", cultureExample: " (e.g., Cultures)", illustration: "Illustration of {title}",
 };
 const th = {
+  openThreeKingdomsMap: "เปิดแผนที่ยุคสามก๊ก", closeThreeKingdomsMap: "ปิดแผนที่",
+  threeKingdomsMapTitle: "แผนที่ยุคสามก๊ก ค.ศ. 262",
+  threeKingdomsMapAlt: "แผนที่อาณาเขตวุยก๊กทางเหนือ จ๊กก๊กทางตะวันตกเฉียงใต้ และง่อก๊กทางตะวันออกเฉียงใต้",
+  threeKingdomsMapNote: "แผนที่แสดงอาณาเขตโดยประมาณใน ค.ศ. 262 หนึ่งปีก่อนวุยก๊กพิชิตจ๊กก๊ก หมุดระบุเมืองหลวงในปีนั้น",
+  threeKingdomsMapCredit: "แผนที่ต้นฉบับโดย SY (Wikimedia Commons) เพิ่มสีอาณาเขตและหมุดเมืองหลวง",
+  threeKingdomsHistory: "อ้างอิงประวัติศาสตร์ · Rafe de Crespigny",
+  caoWeiCapital: "วุยก๊ก · ลั่วหยาง", shuHanCapital: "จ๊กก๊ก · เฉิงตู", easternWuCapital: "ง่อก๊ก · เจี้ยนเย่",
   appTitle: "เส้นเวลาประวัติศาสตร์โลก", tagline: "เปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดข้ามยุคสมัยและภูมิภาค",
   description: "สำรวจและเปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดจากโลกโบราณถึงปัจจุบัน ผ่านเส้นเวลาประวัติศาสตร์โลกพร้อมภาพประกอบ",
   skip: "ข้ามไปยังเส้นเวลา", language: "ภาษา", search: "ค้นหาเหตุการณ์ บุคคล หรือสถานที่", searchPlaceholder: "ค้นหาเหตุการณ์ บุคคล หรือสถานที่…", searchCompact: "ค้นหาในเส้นเวลา…", searchResults: "ผลการค้นหา",
