@@ -970,37 +970,16 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
   border: 1px solid #c7a77f; border-radius: 8px; background: #fff8ec; cursor: pointer;
 }
 .kingdom-map-switch input { accent-color: #264e76; }
-.kingdom-map-reference,
+.kingdom-map-reference, .kingdom-reference-note,
 #three-kingdoms-map:has(#kingdom-reference-view:checked) :is(.kingdom-map-illustrated, .kingdom-illustration-note) {
   display: none;
 }
-#three-kingdoms-map:has(#kingdom-reference-view:checked) .kingdom-map-reference { display: block; }
+#three-kingdoms-map:has(#kingdom-reference-view:checked) :is(.kingdom-map-reference, .kingdom-reference-note) { display: block; }
 #three-kingdoms-map:not(:has(#kingdom-reference-view:checked)) .kingdom-wei { --kingdom-land: #839ec6; --kingdom-ink: #203f68; }
 #three-kingdoms-map:not(:has(#kingdom-reference-view:checked)) .kingdom-shu { --kingdom-land: #9eb68a; --kingdom-ink: #294b31; }
 #three-kingdoms-map:not(:has(#kingdom-reference-view:checked)) .kingdom-wu { --kingdom-land: #c88673; --kingdom-ink: #772d24; }
 .kingdom-map-illustrated { background: #ebd0a5; }
-.kingdom-map-illustrated .kingdom-capital strong {
-  position: absolute; top: calc(100% + 1px); left: 50%; transform: translateX(-50%);
-  padding: 1px 6px; border: 1px solid currentColor; border-radius: 6px;
-  background: #fff5df; white-space: nowrap; font-size: var(--text-sm); line-height: 1.35;
-}
-.kingdom-illustration-note { display: block; }
 @media (min-width: 700px) and (min-height: 540px) {
   .kingdom-map-image { width: min(100%, calc((90dvh - 194px) * 1.4123)); margin-inline: auto; }
+  .kingdom-map-illustrated { width: min(100%, calc((90dvh - 194px) * 4 / 3)); }
 }
-@media (max-width: 470px) {
-  .kingdom-map-illustrated .kingdom-capital strong { font-size: .65rem; padding-inline: 3px; }
-}
-.kingdom-map-region {
-  position: absolute; left: var(--region-x); top: var(--region-y);
-  transform: translate(-50%, -50%);
-  color: #fff5df; font: 700 clamp(.82rem, 2.4vw, 1.45rem)/1.2 var(--heading-font);
-  text-shadow: 0 1px 3px #1f1710, 0 0 9px #1f1710;
-  white-space: nowrap;
-}
-.kingdom-map-image .kingdom-map-army {
-  position: absolute; left: var(--army-x); top: var(--army-y); width: 11%;
-  transform: translate(-50%, calc(-1 * var(--army-anchor, 56%)));
-  pointer-events: none;
-}
-.kingdom-map-illustrated .kingdom-capital { z-index: 1; }
