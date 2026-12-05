@@ -1,0 +1,27 @@
+{
+  "scope": "Image delivery optimization",
+  "before": {
+    "transferBytes": 1791124,
+    "performance": 0.84,
+    "accessibility": 1,
+    "cls": 0.008820196325982726
+  },
+  "after": {
+    "transferBytes": 1409893,
+    "performance": 0.89,
+    "accessibility": 1,
+    "cls": 0.008820196325982726
+  },
+  "assetSizes": {
+    "milestoneWebpBytesBefore": 58950488,
+    "milestoneWebpBytesAfter": 63076090,
+    "bannerBytesOriginal": 5193274,
+    "bannerBytesOptimized": 1688628,
+    "atlasBytes": 163770
+  },
+  "notes": [
+    "Local simulated mobile Lighthouse measurement; results vary.",
+    "Original artwork retained. Additional responsive variants increase stored files while reducing per-visit downloads.",
+    "All event/era variants exist and all WebP files passed decoding checks."
+  ]
+}
