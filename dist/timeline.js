@@ -1,17 +1,25 @@
-import { migrateLegacySpaceView } from "./view-migrations.js?v=thonburi";
-import { events, groups, lanes, present, earliestYear } from "./history.js?v=thonburi";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=empires-expanded";
+import { events, groups, lanes, present, earliestYear } from "./history.js?v=empires-expanded";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=thonburi";
+import { topics, topicFor } from "./topics.js?v=empires-expanded";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=thonburi";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=thonburi";
+import { icon, mountIcons } from "./icons.js?v=empires-expanded";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=empires-expanded";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=shared-time-axis";
-import { milestoneMap } from "./milestone-maps.js?v=thonburi";
+import { milestoneMap } from "./milestone-maps.js?v=empires-expanded";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=thonburi";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=empires-expanded";
+
+const fontStorageKey = "world-history-timeline-font-size";
+let fontSize = 100;
+try {
+  const saved = Number(localStorage.getItem(fontStorageKey));
+  if (Number.isFinite(saved) && saved >= 80 && saved <= 200) fontSize = Math.round(saved / 10) * 10;
+} catch { /* Use the default when storage is unavailable. */ }
+document.documentElement.style.fontSize = fontSize + "%";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);
@@ -67,7 +75,7 @@ const compactToolbar = matchMedia("(max-width: 790px)");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const wheelZoomSensitivity = .0015;
 let axisInset = 20;
-const headerHeight = 60;
+let headerHeight = 60;
 const cardGap = 6;
 const escaping = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 const escape = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => escaping[character]);
@@ -388,13 +396,12 @@ function updateToolbar() {
   updateRegionControl();
   updatePerspectiveControl();
   optimizeSpace.setAttribute("aria-checked", String(state.optimizeSpace));
-  const [minUnits, maxUnits] = viewUnitLimits();
   $("#range-value").textContent = rangeLabel(chronology.hidden ? state.range : visibleDateRange());
-  const zoomLabel = Math.round(400 / Math.max(1, span()) * 100) + "%";
-  $("#zoom-reset").textContent = zoomLabel;
-  $("#zoom-reset").setAttribute("aria-label", zoomLabel + ", " + t("zoomReset"));
-  $("#zoom-in").disabled = span() <= 1 + 1e-7 || viewUnits <= minUnits + 1e-7;
-  $("#zoom-out").disabled = viewUnits >= maxUnits - 1e-7;
+  const fontLabel = fontSize + "%";
+  $("#font-reset").textContent = fontLabel;
+  $("#font-reset").setAttribute("aria-label", t("fontSize") + ": " + fontLabel + ", " + t("fontReset"));
+  $("#font-larger").disabled = fontSize >= 200;
+  $("#font-smaller").disabled = fontSize <= 80;
   $("#earlier").disabled = axisScale.toUnits(state.range.start) * pixelsPerUnit <= .5;
   $("#later").disabled = (axisScale.total - axisScale.toUnits(state.range.end)) * pixelsPerUnit <= .5;
 }
@@ -627,6 +634,8 @@ timelineScroll.addEventListener("scroll", () => {
 function renderTimeline(fittedRange = state.range) {
   if (frame) cancelAnimationFrame(frame);
   frame = 0;
+  // Resolve rem-based heading height to pixels for the shared timeline axis.
+  headerHeight = parseFloat(getComputedStyle(document.documentElement).fontSize) * 3.75;
   updateGroupControls();
   state.perspective = validPerspective(state.perspective, state.groups);
   const scrollLeft = timelineScroll.scrollLeft;
@@ -895,25 +904,6 @@ function zoomRange(range, factor, ratio) {
   if (next.end - next.start >= 1) return next;
   const first = axisScale.toAxis(anchor) - ratio;
   return fitRange(first, first + 1, limits);
-}
-
-function zoom(factor, reset = false) {
-  syncViewportToScroll();
-  rangeMotion.cancel();
-  cancelWheelGesture();
-  const selection = currentSelection();
-  const axis = selection ? toAxis(selection.year) : NaN;
-  const start = axisScale.toUnits(state.range.start);
-  const anchor = inView(axis) ? axisScale.toUnits(axis) : start + viewUnits / 2;
-  const ratio = clamp((anchor - start) / viewUnits, 0, 1);
-  if (reset) {
-    const first = axisScale.toAxis(anchor) - 400 * ratio;
-    state.range = fitRange(first, first + 400, limits);
-  } else {
-    state.range = zoomRange(state.range, factor, ratio);
-  }
-  renderTimeline();
-  rememberView();
 }
 
 function selectEvent(event, origin = "timeline", focus = false) {
@@ -1280,9 +1270,18 @@ document.addEventListener("focusin", (event) => {
 
 $("#earlier").addEventListener("click", () => move(-1));
 $("#later").addEventListener("click", () => move(1));
-$("#zoom-in").addEventListener("click", () => zoom(.66));
-$("#zoom-out").addEventListener("click", () => zoom(1.52));
-$("#zoom-reset").addEventListener("click", () => zoom(1, true));
+function setFontSize(value) {
+  syncViewportToScroll();
+  rangeMotion.cancel();
+  cancelWheelGesture();
+  fontSize = clamp(value, 80, 200);
+  document.documentElement.style.fontSize = fontSize + "%";
+  try { localStorage.setItem(fontStorageKey, String(fontSize)); } catch { /* Keep the setting for this session. */ }
+  renderTimeline();
+}
+$("#font-larger").addEventListener("click", () => setFontSize(fontSize + 10));
+$("#font-smaller").addEventListener("click", () => setFontSize(fontSize - 10));
+$("#font-reset").addEventListener("click", () => setFontSize(100));
 optimizeSpace.addEventListener("click", () => {
   syncViewportToScroll();
   rangeMotion.cancel();
@@ -1329,15 +1328,16 @@ eventDialog.addEventListener("click", (event) => {
 });
 
 timeline.addEventListener("keydown", (event) => {
+  if (event.ctrlKey || event.metaKey || event.altKey) return;
   if (event.target !== timeline && event.target !== timelineScroll) return;
   const actions = {
     PageUp: () => move(-1),
     PageDown: () => move(1),
     ArrowUp: () => move(-1),
     ArrowDown: () => move(1),
-    "+": () => zoom(.66),
-    "=": () => zoom(.66),
-    "-": () => zoom(1.52),
+    "+": () => setFontSize(fontSize + 10),
+    "=": () => setFontSize(fontSize + 10),
+    "-": () => setFontSize(fontSize - 10),
     Home: () => panToUnits(0),
     End: () => panToUnits(axisScale.total - viewUnits),
   };

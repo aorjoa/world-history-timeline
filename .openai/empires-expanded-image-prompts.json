@@ -1,0 +1,355 @@
+{
+  "method": "Built-in image generation; JPEG exports and responsive WebP variants",
+  "images": [
+    {
+      "eventId": "maurya-seleucid-settlement",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Mauryan and Hellenistic envoys exchanging gifts in a timber-pillared hall at Pataliputra around 303 BCE, no invented marriage scene.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/maurya-seleucid-settlement-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-1c289126-b276-4909-9a65-dab612c06a8b.png"
+    },
+    {
+      "eventId": "gupta-imperial-era",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Early fourth-century Gupta court at Pataliputra, king receiving officials, restrained jeweled dress, carved wooden pillars.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/gupta-imperial-era-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-0bbc2035-6c28-42c7-94e7-bd5d9656d8c9.png"
+    },
+    {
+      "eventId": "chandragupta-ii-reign",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Gupta ruler Chandragupta II examining gold coins with court officers, late fourth-century north Indian palace.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/chandragupta-ii-reign-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-efa7cf4c-80eb-40ac-ab8f-29c6e6a5dc2f.png"
+    },
+    {
+      "eventId": "gupta-udayagiri-inscription",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Stoneworkers and a Gupta official beside the rock-cut shrines of Udayagiri around 401 CE, unfinished carving, no modern visitor railings.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/gupta-udayagiri-inscription-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-9264d0f1-8821-4662-9ed1-9b9c8e08bf6f.png"
+    },
+    {
+      "eventId": "babur-first-panipat",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Babur supervising early sixteenth-century field cannon behind linked carts on the plains of Panipat, distant troops, no gore.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/babur-first-panipat-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-5f9f9846-8a05-4e68-97f5-a8d475fab7e6.png"
+    },
+    {
+      "eventId": "akbar-accession",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Teenage Akbar seated on a modest raised brick platform at Kalanaur in 1556, Bairam Khan and court nobles attending, no Taj Mahal.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/akbar-accession-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-49f9949f-6b0a-4833-896c-57cb9c3352df.png"
+    },
+    {
+      "eventId": "fatehpur-sikri-imperial-seat",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Red sandstone courtyards of Fatehpur Sikri under construction around 1571, Akbar consulting builders, carved columns.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/fatehpur-sikri-imperial-seat-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-32af632f-4ad5-4175-9cf9-263560b808d6.png"
+    },
+    {
+      "eventId": "shah-jahan-accession",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Shah Jahan receiving nobles in an Agra palace courtyard in 1628, early seventeenth-century Mughal robes, no completed Taj Mahal.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/shah-jahan-accession-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-b06add5d-b523-4675-b103-227fcded6794.png"
+    },
+    {
+      "eventId": "western-han-establishment",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Early Han officials delivering bamboo-slip records to Liu Bang in a timber palace, early second-century BCE Chang’an.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/western-han-establishment-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-1408db75-d500-4b7f-97c5-07c2cf6b84a4.png"
+    },
+    {
+      "eventId": "eastern-han-restoration",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Emperor Guangwu receiving civil officers in early Eastern Han Luoyang, 25 CE, timber halls and bamboo records.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/eastern-han-restoration-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-13c67011-37c7-4406-bb98-0b0561657624.png"
+    },
+    {
+      "eventId": "sui-reunifies-china",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Sui soldiers and civil envoys entering Jiankang in 589, orderly city gate scene, southern Chinese tiled roofs, no modern Nanjing walls.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/sui-reunifies-china-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-633ab37d-e826-4b85-8eb9-0f00fbead38a.png"
+    },
+    {
+      "eventId": "tang-taizong-accession",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Tang Taizong seated with ministers in a seventh-century Chang’an audience hall in 626, round-collared robes, no Qing clothing.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/tang-taizong-accession-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-09058a1b-475f-4c39-8c8b-04613db123fd.png"
+    },
+    {
+      "eventId": "wu-zetian-zhou-proclamation",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Mature Empress Wu Zetian as sovereign receiving officials in Luoyang in 690, Tang-period silk court robes, dignified audience, no Qing headdress.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/wu-zetian-zhou-proclamation-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-91b63f48-adb9-49fc-b757-72094e5229b1.png"
+    },
+    {
+      "eventId": "an-lushan-rebellion-begins",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Rebel cavalry preparing to leave a northern Tang frontier camp in 755, worried civilians with carts at a distance, no flames or heroic triumph.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/an-lushan-rebellion-begins-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-462c37c2-482d-4f2e-87cc-e14c55c1adb2.png"
+    },
+    {
+      "eventId": "southern-song-reestablished",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Song court officials arriving by canal boats in the Hangzhou region, early Southern Song transition, 1127, subdued relocation scene.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/southern-song-reestablished-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-d962cda0-84fe-42ab-8a05-9906f63a48a0.png"
+    },
+    {
+      "eventId": "forbidden-city-completed",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Newly completed Ming Forbidden City courtyards in 1420, carpenters finishing gates and officials inspecting, early Ming dress, no modern tourists.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/forbidden-city-completed-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ddc0ef02-639e-452d-be88-8bff651b5cf9.png"
+    },
+    {
+      "eventId": "cyrus-captures-babylon",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Cyrus and Persian officials arriving near Babylon’s blue-glazed ceremonial gate in 539 BCE, peaceful city-entry reconstruction.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/cyrus-captures-babylon-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-8c6427bc-83bd-402b-bd61-77e251b08b16.png"
+    },
+    {
+      "eventId": "darius-accession",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Achaemenid scribes and stone carvers preparing Darius’s royal relief at the Bisotun cliff, late sixth century BCE.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/darius-accession-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-3b0133ba-170d-4cd3-983f-37979564b2b1.png"
+    },
+    {
+      "eventId": "persepolis-construction-begins",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Workers hauling stone column drums up the terrace of Persepolis around 518 BCE, scaffolding, architects, Achaemenid robes.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/persepolis-construction-begins-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-7ed31f16-70e9-4e98-8892-d6c96a92c5f9.png"
+    },
+    {
+      "eventId": "achaemenid-royal-road-network",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: A Persian mounted courier changing horses at a modest royal-road station near Susa around 500 BCE, pack animals and sealed messages.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/achaemenid-royal-road-network-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-de605417-8de1-4422-93d2-4c4509717429.png"
+    },
+    {
+      "eventId": "shapur-captures-valerian",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Sasanian officers receiving the captured Roman emperor Valerian near Edessa in 260, restrained diplomatic custody scene, no humiliation or gore.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/shapur-captures-valerian-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-889a2f8d-5be0-40dd-8a22-e344bdf1b9b5.png"
+    },
+    {
+      "eventId": "khosrow-i-accession",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Khosrow I consulting tax administrators with scrolls in a sixth-century Ctesiphon court, Sasanian silk robes, no Islamic minarets.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/khosrow-i-accession-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-02efd28b-f8f5-48ee-b19c-d43d439353b4.png"
+    },
+    {
+      "eventId": "shah-abbas-i-accession",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Young Shah Abbas I with Qizilbash nobles in a Qazvin palace courtyard around 1587, Safavid turbaned robes.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/shah-abbas-i-accession-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-746bd08c-fe9a-4e77-8d16-dbcadccd44a5.png"
+    },
+    {
+      "eventId": "isfahan-safavid-capital",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Shah Abbas examining plans with architects in the developing royal square of Isfahan around 1598, partly built arcades, no finished Shah Mosque.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/isfahan-safavid-capital-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ec174c36-ca01-4908-9b63-47cebb2da1cb.png"
+    },
+    {
+      "eventId": "actium-octavian-victory",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Roman oared warships maneuvering near the coast of Actium in 31 BCE, broad sea view, no sailing galleons.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/actium-octavian-victory-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-f3b4a15c-b076-4256-a637-f6628351bfe6.png"
+    },
+    {
+      "eventId": "claudian-invasion-britain",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Roman soldiers unloading wooden transports near Richborough in 43 CE, early Claudian armor, low shoreline earthworks.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/claudian-invasion-britain-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-9703b7a7-b627-4436-a397-e73f4e9bec37.png"
+    },
+    {
+      "eventId": "colosseum-inaugurated",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Newly opened Colosseum exterior in 80 CE, Roman spectators in tunics and togas entering intact marble arcades, no combat or modern ruins.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/colosseum-inaugurated-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-bd9bd8d0-df32-4882-b6c5-a2a2c86346cf.png"
+    },
+    {
+      "eventId": "trajan-accession",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Roman officials greeting Trajan in a restrained imperial audience, 98 CE, marble hall and wax tablets, no later Trajan column.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/trajan-accession-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-a4c32e7a-8c67-48d5-8cec-e2527fea9a12.png"
+    },
+    {
+      "eventId": "hadrian-wall-begins",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Roman masons laying the stone frontier wall on rolling northern British hills in 122 CE, soldiers and surveyors, no medieval battlements.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/hadrian-wall-begins-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-a9e774ae-39ee-4cfe-8a55-ed3d099edf96.png"
+    },
+    {
+      "eventId": "caracalla-citizenship-edict",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: A Roman official reading an imperial decree to a diverse group of free townspeople in a third-century civic basilica, no legible text.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/caracalla-citizenship-edict-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-6dcc268a-b85d-4333-bd90-2381106eecab.png"
+    },
+    {
+      "eventId": "diocletian-tetrarchy",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Four late Roman co-rulers represented together in a formal administrative audience, 293 CE, purple cloaks and late Roman military dress.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/diocletian-tetrarchy-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-46583ca9-0ef0-49d8-acc1-43837c8523c0.png"
+    },
+    {
+      "eventId": "constantine-reunifies-empire",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Constantine receiving news from officers after the campaign near Chrysopolis in 324, late Roman camp across the Bosporus, no medieval domes.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/constantine-reunifies-empire-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-7a0cb393-7d33-4f7b-8644-00c6a6994839.png"
+    },
+    {
+      "eventId": "theodosian-land-walls",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Builders completing the early fifth-century land walls of Constantinople in 413, substantial stone towers and masonry, no Ottoman cannon.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/theodosian-land-walls-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-95877912-7bec-459a-8d51-e88a5036d611.png"
+    },
+    {
+      "eventId": "nika-revolt",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Tense sixth-century crowds gathered in Constantinople’s Hippodrome in 532, smoke far away, anxious officials, no gore or Ottoman minarets.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/nika-revolt-v2-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-4c1b23bb-ab82-4f67-ad78-a1d026aaecae.png",
+      "correctionPrompt": "Use case: background-replacement\nEdit target: the attached historical illustration.\nPrimary request: The date is January 532, BEFORE Justinian’s great domed Hagia Sophia was built. Remove the large domed Hagia Sophia in the distant background and replace it with a modest early sixth-century rectangular basilica with a pitched timber roof and plain late Roman brick buildings. Retain the Hippodrome, crowd, smoke and foreground rulers. No huge domed church, Ottoman mosque or minaret.\nKeep the original naturalistic educational painting style, light, colors, foreground people, perspective, landscape 3:2 framing. Change only the specified background. No captions or watermark."
+    },
+    {
+      "eventId": "justinian-code-revised",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Sixth-century legal scholars comparing parchment codices in an imperial scriptorium at Constantinople, 534 CE, no printed books.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/justinian-code-revised-v2-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-bf9f3917-fb4b-40e6-b844-f89c716fedd8.png",
+      "correctionPrompt": "Use case: background-replacement\nEdit target: the attached historical illustration.\nPrimary request: The date is 534, three years BEFORE completion of Justinian’s Hagia Sophia. Through the window REMOVE the completed monumental domed Hagia Sophia and replace it with simple distant rectangular late Roman city buildings and a patch of pale sky. Keep the legal scholars, manuscripts and indoor mosaic exactly as they are. No monumental domed church visible outside.\nKeep the original naturalistic educational painting style, light, colors, foreground people, perspective, landscape 3:2 framing. Change only the specified background. No captions or watermark."
+    },
+    {
+      "eventId": "byzantine-north-africa-reconquest",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Belisarius’s ships and troops arriving beside the ancient harbor of Carthage, 533–534 CE, late Roman equipment, no medieval crusader crosses.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/byzantine-north-africa-reconquest-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-14e6cdbe-685b-4d5a-8a02-478becaed405.png"
+    },
+    {
+      "eventId": "heraclius-accession",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Heraclius arriving by ship at Constantinople in 610, officials awaiting a change of ruler, early Byzantine clothing, no Ottoman skyline.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/heraclius-accession-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-d7fed1f2-c0cb-41c4-883e-c49efc30765a.png"
+    },
+    {
+      "eventId": "byzantine-icons-restored",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Byzantine clergy carrying painted wooden icons in a ninth-century Constantinople church procession in 843, lamplight, reverent congregation.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/byzantine-icons-restored-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-3b3aa911-9317-4629-8af9-124f5613e90a.png"
+    },
+    {
+      "eventId": "byzantine-defeat-manzikert",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Distant Seljuq horse archers and retreating Byzantine troops on eastern Anatolian plains in 1071, somber battlefield panorama, no gore.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/byzantine-defeat-manzikert-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-69c0f5dd-104c-42f2-842c-83bd4a2ed530.png"
+    },
+    {
+      "eventId": "byzantine-constantinople-restored",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Byzantine troops returning through a Constantinople gate in 1261, citizens watching, weathered medieval walls, no Ottoman standards.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/byzantine-constantinople-restored-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-d2485519-153b-4c8e-92fa-a0abc6ed92b7.png"
+    },
+    {
+      "eventId": "ottoman-bursa-captured",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Early Ottoman riders and townspeople at Bursa’s gate in 1326, modest fourteenth-century town, no later monumental mosque complex.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/ottoman-bursa-captured-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-e0f0904c-1b23-4f72-9bf0-c0315ebb6f8e.png"
+    },
+    {
+      "eventId": "ottoman-gallipoli-base",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Ottoman soldiers repairing damaged Gallipoli fortifications beside the Dardanelles in 1354, small boats and stone rubble, no World War I equipment.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/ottoman-gallipoli-base-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ace31599-1d39-4fd0-b75a-bc719153993a.png"
+    },
+    {
+      "eventId": "ottoman-ankara-defeat",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Timurid cavalry facing disordered Ottoman ranks on the dry Ankara plain in 1402, distant standards, no cage legend or gore.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/ottoman-ankara-defeat-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-a7cf807d-d7d6-405b-81cb-cf28f9585895.png"
+    },
+    {
+      "eventId": "mehmed-i-reunification",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Mehmed I receiving provincial officers in a modest Edirne palace in 1413, early Ottoman turbans, no sixteenth-century Selimiye mosque.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/mehmed-i-reunification-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-cb7c6970-9569-45c6-85f6-30becc2eab39.png"
+    },
+    {
+      "eventId": "ottoman-chaldiran-victory",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Ottoman field cannon and Janissary formations on the Chaldiran plain in 1514, Safavid horsemen distant, accurate early firearms, no gore.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/ottoman-chaldiran-victory-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-4a5f0ed2-cbe0-4ff0-a7c6-59edcded2784.png"
+    },
+    {
+      "eventId": "ottoman-cairo-conquest",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Ottoman officials and soldiers arriving in Mamluk Cairo in 1517, stone streets and period domes, no modern skyline.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/ottoman-cairo-conquest-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-f34112cd-501a-48af-a17b-e622e540114e.png"
+    },
+    {
+      "eventId": "ottoman-tanzimat-edict",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Ottoman official reading the Gülhane edict outdoors to dignitaries in 1839, fezzes and nineteenth-century frock coats, no legible writing.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/ottoman-tanzimat-edict-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-77629bb7-57c8-4c6e-a8ec-6a445488bc52.png"
+    },
+    {
+      "eventId": "ottoman-sultanate-abolished",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Turkish National Assembly delegates debating in the first parliament chamber in Ankara in 1922, wooden desks, early twentieth-century suits and fezzes.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/ottoman-sultanate-abolished-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-961ec3fb-5cdb-450f-b9d4-031512173768.png"
+    },
+    {
+      "eventId": "mongol-zhongdu-captured",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Mongol cavalry outside damaged Jin Zhongdu gates in 1215, somber displaced townspeople, no Forbidden City or Qing buildings.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/mongol-zhongdu-captured-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-dbbe49fd-36aa-489b-9f4f-1eeb36080d3f.png"
+    },
+    {
+      "eventId": "mongol-samarkand-conquest",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Mongol troops at the earthen walls of medieval Samarkand in 1220, abandoned carts and civilians departing, no later Timurid Registan monuments.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/mongol-samarkand-conquest-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-34e7e31f-8fb1-40ca-82fa-d5abc02b0ba8.png"
+    },
+    {
+      "eventId": "ogedei-great-khan",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Mongol kurultai assembly with Ögedei seated before a large felt tent in the Kherlen valley in 1229, nobles gathered in a semicircle.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/ogedei-great-khan-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ae33bde4-af0f-4438-88c5-8278f3bc2435.png"
+    },
+    {
+      "eventId": "karakorum-palace-construction",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Artisans from several regions constructing Karakorum’s palace and earthen walls around 1235, steppe tents beside workshops, no later Erdene Zuu monastery.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/karakorum-palace-construction-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-6d513820-de75-4cda-9bd4-b9f90d6643c7.png"
+    },
+    {
+      "eventId": "mongol-mohi-victory",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Mongol cavalry crossing a wooden bridge over the Sajó River near Mohi in 1241, Hungarian camp distant, morning mist, no gore.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/mongol-mohi-victory-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-9bf3cfe2-1786-41af-9c40-4c0d33bd5067.png"
+    },
+    {
+      "eventId": "mongol-ayn-jalut-defeat",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Mamluk cavalry facing Mongol riders in the green Jezreel Valley in 1260, low hills and distant dust, no modern flags or gore.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/mongol-ayn-jalut-defeat-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-47b1aad0-ee15-4d08-b71f-4404edcc393d.png"
+    },
+    {
+      "eventId": "yuan-completes-song-conquest",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Southern Chinese wooden warships in the estuary near Yamen in 1279, Yuan fleet in the distance, restrained naval panorama, no European galleons.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/yuan-completes-song-conquest-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-dc0743fa-18c8-4118-bae8-d728d9c20783.png"
+    },
+    {
+      "eventId": "ghazan-converts-islam",
+      "prompt": "Use case: historical-scene\nAsset type: one individual illustration for a Thai world-history timeline, landscape 3:2.\nPrimary request: Ghazan with scholars in a late thirteenth-century Ilkhanid court in Iran, Mongol and Persian robes, open manuscript, no depiction of a prophet.\nStyle: detailed naturalistic museum educational painting, warm earth tones, restrained gold, soft natural light, anatomically coherent people and convincing period materials. One clear focal action readable as a small thumbnail. Full-bleed single scene.\nConstraints: historically informed contextual reconstruction, not an eyewitness image. Respect the event date and location; avoid later buildings and costume, modern flags, maps, invented quotations, legible text, captions, watermarks, collages, gore or glorification of civilian suffering.",
+      "output": "dist/assets/milestones/ghazan-converts-islam-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-cc212ad5-991f-4472-a111-6dc7d5fd2e2e.png"
+    }
+  ],
+  "discardedVariants": [
+    {
+      "eventId": "nika-revolt",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-bf8301fd-fb00-4bf2-a183-fece179fd652.png",
+      "reason": "Background included the later domed Hagia Sophia before its completion."
+    },
+    {
+      "eventId": "justinian-code-revised",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-0c0b46cd-9a52-42b2-bfaa-6d744b3ba2bc.png",
+      "reason": "Background included the later domed Hagia Sophia before its completion."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
-import { groups } from "./history.js?v=thonburi";
-import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=thonburi";
+import { groups } from "./history.js?v=empires-expanded";
+import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=empires-expanded";
 
 const overviewModes = ["auto", "continents", "regions", "categories", "topics"];
 const religionStyles = {

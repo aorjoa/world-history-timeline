@@ -11,8 +11,8 @@
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Medium.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/atlas-art.webp" as="image" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="./timeline.css?v=shared-time-axis">
-  <script type="module" src="./timeline.js?v=thonburi"></script>
+  <link rel="stylesheet" href="./timeline.css?v=font-size">
+  <script type="module" src="./timeline.js?v=empires-expanded"></script>
 </head>
 <body>
   <a class="skip-link" href="#history" data-i18n="skip">ข้ามไปยังเส้นเวลา</a>
@@ -27,10 +27,10 @@
           <input id="event-search" type="search" placeholder="ค้นหาเหตุการณ์ บุคคล หรือสถานที่…" data-i18n-placeholder="searchPlaceholder" spellcheck="false" autocomplete="off" aria-controls="search-results" aria-expanded="false" role="combobox" aria-autocomplete="list">
           <div class="search-results" id="search-results" role="listbox" aria-label="Search results" data-i18n-aria-label="searchResults" hidden></div>
         </div>
-        <div class="zoom" role="group" aria-label="Timeline zoom" data-i18n-aria-label="zoom">
-          <button id="zoom-out" type="button" aria-label="Zoom out" data-i18n-aria-label="zoomOut" title="Zoom out" data-i18n-title="zoomOut"><span data-icon="minus" aria-hidden="true"></span></button>
-          <button id="zoom-reset" type="button" aria-label="Reset to 100 percent zoom" data-i18n-aria-label="zoomReset" title="Reset zoom" data-i18n-title="resetZoom">100%</button>
-          <button id="zoom-in" type="button" aria-label="Zoom in" data-i18n-aria-label="zoomIn" title="Zoom in" data-i18n-title="zoomIn"><span data-icon="plus" aria-hidden="true"></span></button>
+        <div class="zoom" role="group" aria-label="Font size" data-i18n-aria-label="fontSize" title="Font size" data-i18n-title="fontSize">
+          <button id="font-smaller" type="button" aria-label="Decrease font size" data-i18n-aria-label="fontSmaller" title="Decrease font size" data-i18n-title="fontSmaller"><span data-icon="minus" aria-hidden="true"></span></button>
+          <button id="font-reset" type="button" aria-live="polite" aria-atomic="true" aria-label="Reset font size to 100 percent" data-i18n-aria-label="fontReset" title="Reset font size to 100 percent" data-i18n-title="fontReset">100%</button>
+          <button id="font-larger" type="button" aria-label="Increase font size" data-i18n-aria-label="fontLarger" title="Increase font size" data-i18n-title="fontLarger"><span data-icon="plus" aria-hidden="true"></span></button>
         </div>
         <button id="share" type="button" class="pill share"><span data-icon="share" aria-hidden="true"></span><span data-i18n="share">แชร์</span></button>
       </div>

@@ -1,9 +1,10 @@
-import { thaiEvents } from "./events-th.js?v=thonburi";
+import { thaiEvents } from "./events-th.js?v=empires-expanded";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
   description: "Compare civilizations, empires, and ideas across time and regions with an illustrated, interactive world history timeline.",
   skip: "Skip to timeline", language: "Language", search: "Search events, people, or places", searchPlaceholder: "Search events, people, or places…", searchCompact: "Search timeline…", searchResults: "Search results",
+  fontSize: "Font size", fontSmaller: "Decrease font size", fontLarger: "Increase font size", fontReset: "Reset font size to 100 percent",
   zoom: "Timeline zoom", zoomOut: "Zoom out", zoomIn: "Zoom in", zoomReset: "Reset to 100 percent zoom", resetZoom: "Reset zoom", share: "Share",
   group: "Group", region: "Region", allRegions: "All Regions", timeRange: "Time Range", timeline: "Interactive world history timeline",
   regionTitle: "Choose a timeline region", regionIntro: "Explore the world or focus on one region.", regionClose: "Close region chooser", regionWorld: "Continents and broad regions", regionAsia: "Regions of Asia", regionEverywhere: "Explore without a geographic filter", regionItems: "{count} entries", regionCountHelp: "Counts follow your selected categories, across all dates.",
@@ -35,6 +36,7 @@ const th = {
   appTitle: "เส้นเวลาประวัติศาสตร์โลก", tagline: "เปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดข้ามยุคสมัยและภูมิภาค",
   description: "สำรวจและเปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดจากโลกโบราณถึงปัจจุบัน ผ่านเส้นเวลาประวัติศาสตร์โลกพร้อมภาพประกอบ",
   skip: "ข้ามไปยังเส้นเวลา", language: "ภาษา", search: "ค้นหาเหตุการณ์ บุคคล หรือสถานที่", searchPlaceholder: "ค้นหาเหตุการณ์ บุคคล หรือสถานที่…", searchCompact: "ค้นหาในเส้นเวลา…", searchResults: "ผลการค้นหา",
+  fontSize: "ขนาดตัวอักษร", fontSmaller: "ลดขนาดตัวอักษร", fontLarger: "เพิ่มขนาดตัวอักษร", fontReset: "คืนขนาดตัวอักษรเป็น 100 เปอร์เซ็นต์",
   zoom: "การซูมเส้นเวลา", zoomOut: "ซูมออก", zoomIn: "ซูมเข้า", zoomReset: "กลับสู่การซูม 100 เปอร์เซ็นต์", resetZoom: "รีเซ็ตการซูม", share: "แชร์",
   group: "หมวด", region: "ภูมิภาค", allRegions: "ทุกภูมิภาค", timeRange: "ช่วงเวลา", timeline: "เส้นเวลาประวัติศาสตร์โลกแบบโต้ตอบ",
   regionTitle: "เลือกพื้นที่บนเส้นเวลา", regionIntro: "ดูทั่วโลก หรือเจาะจงภูมิภาคที่สนใจ", regionClose: "ปิดตัวเลือกภูมิภาค", regionWorld: "ทวีปและภูมิภาคกว้าง", regionAsia: "ภูมิภาคในเอเชีย", regionEverywhere: "ดูข้อมูลโดยไม่จำกัดพื้นที่", regionItems: "{count} รายการ", regionCountHelp: "จำนวนรายการตามหมวดที่เลือก ไม่จำกัดช่วงเวลา",
@@ -63,6 +65,18 @@ const th = {
   google: "ค้นหา {title} ด้วย Google (เปิดในแท็บใหม่)", noResults: "ไม่พบเหตุการณ์ ลองค้นหาชื่อ สถานที่ หรือปี", rangeError: "กรอกปีเริ่มต้นก่อนปีสิ้นสุด โดยอยู่ระหว่าง 4000 ปีก่อน ค.ศ. ถึง ค.ศ. {year}", copied: "คัดลอกลิงก์มุมมองนี้แล้ว", cultureExample: " (เช่น วัฒนธรรม)", illustration: "ภาพประกอบเหตุการณ์ {title}",
 };
 export const phrases = {
+  "Gupta Empire": "จักรวรรดิคุปตะ",
+  "Mughal Empire": "จักรวรรดิโมกุล",
+  "Han dynasty": "ราชวงศ์ฮั่น",
+  "Sui dynasty": "ราชวงศ์สุย",
+  "Tang dynasty": "ราชวงศ์ถัง",
+  "Wu Zhou": "ราชวงศ์โจวของบูเช็กเทียน",
+  "Southern Song": "ซ่งใต้",
+  "Ming dynasty": "ราชวงศ์หมิง",
+  "Safavid dynasty": "ราชวงศ์ซาฟาวิด",
+  "Ilkhanate": "รัฐอิลข่าน",
+  "Yuan dynasty": "ราชวงศ์หยวน",
+
   "Dvaravati": "ทวารวดี", "Hariphunchai": "หริภุญไชย", "Srivijaya networks": "เครือข่ายศรีวิชัย", "Sukhothai": "สุโขทัย", "Lanna": "ล้านนา", "Ayutthaya": "อยุธยา", "Sukhothai and Ayutthaya": "สุโขทัยและอยุธยา", "Rise of Taksin": "พระเจ้าตากสินก่อนครองราชย์", "Thonburi": "ธนบุรี", "Rattanakosin": "รัตนโกสินทร์",
   "Egypt": "อียิปต์", "Archaic Greece": "กรีกยุคอาร์เคอิก", "Early Celtic Europe": "ยุโรปเคลต์ยุคต้น", "Etruscan Italy": "อิตาลีอีทรัสกัน", "Early Rome": "โรมยุคต้น",
   "Earth sciences": "ธรณีวิทยาและโลกศาสตร์",
