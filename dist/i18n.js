@@ -1,6 +1,7 @@
 import { thaiEvents } from "./events-th.js?v=milestone-groups";
 
 const en = {
+  openMilestoneGroup: "View milestones in {title}",
   openThreeKingdomsMap: "Open the Three Kingdoms map", closeThreeKingdomsMap: "Close the map",
   threeKingdomsMapTitle: "Three Kingdoms Map",
   threeKingdomsReferenceView: "Show 262 CE reference map",
@@ -43,6 +44,7 @@ const en = {
   google: "Search Google for {title} (opens in a new tab)", noResults: "No events found. Try a name, place, or date.", rangeError: "Enter a start date before the end date, from 4000 BCE to {year} CE.", copied: "Link to this view copied", cultureExample: " (e.g., Cultures)", illustration: "Illustration of {title}",
 };
 const th = {
+  openMilestoneGroup: "ดูเหตุการณ์ในกลุ่ม {title}",
   openThreeKingdomsMap: "เปิดแผนที่ยุคสามก๊ก", closeThreeKingdomsMap: "ปิดแผนที่",
   threeKingdomsMapTitle: "แผนที่ยุคสามก๊ก",
   threeKingdomsReferenceView: "แสดงแผนที่อ้างอิง ค.ศ. 262",

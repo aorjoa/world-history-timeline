@@ -912,13 +912,13 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
 
 .milestone-group-name { display: inline-flex; align-items: center; gap: 4px; }
 .milestone-group-name .icon { width: 1em; height: 1em; }
-.milestone-group h3:has([data-three-kingdoms-map]):is(:hover, :focus-within) { background: #d2e8fb; }
-[data-three-kingdoms-map] {
+.milestone-group h3:has(.milestone-group-trigger):is(:hover, :focus-within) { background: #d2e8fb; }
+.milestone-group-trigger {
   position: absolute; inset: 0; width: 100%; padding: 0;
   border: 0; border-radius: inherit; background: transparent;
   cursor: pointer; pointer-events: auto;
 }
-[data-three-kingdoms-map]:focus-visible { outline: 2px solid #1266c3; outline-offset: -2px; }
+.milestone-group-trigger:focus-visible { outline: 2px solid #1266c3; outline-offset: -2px; }
 
 #three-kingdoms-map {
   width: min(94vw, 800px); max-height: 90dvh;
@@ -983,3 +983,14 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
   .kingdom-map-image { width: min(100%, calc((90dvh - 194px) * 1.4123)); margin-inline: auto; }
   .kingdom-map-illustrated { width: min(100%, calc((90dvh - 194px) * 4 / 3)); }
 }
+
+
+.detail-milestone-group {
+  display: inline-flex; align-items: center; gap: 6px;
+  max-width: 100%; padding: 4px 8px; margin: 0 0 0 6px; border-radius: 8px;
+  border: 1px solid #a6bdd4; background: #e9f3fb; color: #173d63;
+  font: 600 var(--text-sm)/1.4 var(--heading-font); text-align: start; cursor: pointer;
+}
+.detail-milestone-group:hover { background: #d2e8fb; }
+.detail-milestone-group:focus-visible { outline: 2px solid #1266c3; outline-offset: 2px; }
+.detail-milestone-group .icon { width: 1em; height: 1em; flex: 0 0 auto; }

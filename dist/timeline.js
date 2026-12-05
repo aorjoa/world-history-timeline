@@ -1,14 +1,14 @@
-import { milestoneGroup } from "./milestone-groups.js";
+import { milestoneGroup, milestoneGroupById, milestoneGroupDates, milestoneGroupPanels } from "./milestone-groups.js?v=expanded-groups";
 import { migrateLegacySpaceView } from "./view-migrations.js?v=maritime-empires";
 import { events, groups, lanes, present, earliestYear } from "./history.js?v=milestone-groups";
 import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=maritime-empires";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=maritime-empires";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=three-kingdoms-period";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=expanded-groups";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
-import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=shared-time-axis";
+import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=expanded-groups";
 import { milestoneMap } from "./milestone-maps.js?v=milestone-groups";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
@@ -472,9 +472,10 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
   const existing = new Map(Array.from(layer.children, (node) => [node.dataset.key, node]));
   const points = [];
   const groupLayer = lane.querySelector(".milestone-groups");
-  const groups = new Map();
   groupLayer.replaceChildren();
-  for (const marker of markerGroups(list, clusterNearby)) {
+  const markers = markerGroups(list, clusterNearby);
+  const panels = milestoneGroupPanels(markers);
+  for (const [index, marker] of markers.entries()) {
     const event = marker.events[0];
     const clustered = marker.events.length > 1;
     const key = clustered ? id + "-group-" + event.id : event.id;
@@ -503,26 +504,25 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
       point.appendChild(dateMark);
     }
     const button = point.firstElementChild;
-    const group = milestoneGroup(event);
-    let panel;
-    if (group) {
-      panel = groups.get(group.id);
-      if (!panel) {
+    const panel = panels.get(index);
+    if (panel) {
+      const { group, first, last } = panel;
+      if (index === first) {
         const section = document.createElement("section");
         section.className = "milestone-group";
         section.dataset.group = group.id;
-        const labelId = "milestone-group-" + id + "-" + group.id;
+        const labelId = "milestone-group-" + id + "-" + group.id + "-" + first;
         section.setAttribute("aria-labelledby", labelId);
         const hasMap = group.id === "three-kingdoms";
-        const mapName = t("openThreeKingdomsMap");
+        const action = hasMap ? t("openThreeKingdomsMap") : t("openMilestoneGroup", { title: group.title[language] });
+        const dates = milestoneGroupDates(group, event.year, markers[last].events.at(-1).year, language);
         section.innerHTML = '<h3 id="' + labelId + '"><span class="milestone-group-name">' +
-          (hasMap ? icon("pin") : "") + escape(group.title[language]) +
-          '</span><small>' + escape(group.dates[language]) + '</small>' +
-          (hasMap ? '<button type="button" data-three-kingdoms-map aria-haspopup="dialog" aria-controls="three-kingdoms-map" title="' +
-            escape(mapName) + '" aria-label="' + escape(mapName) + '"></button>' : "") + '</h3>';
+          icon(hasMap ? "pin" : "layers") + escape(group.title[language]) +
+          '</span><small>' + escape(dates) + '</small><button class="milestone-group-trigger" type="button" ' +
+          (hasMap ? 'data-three-kingdoms-map aria-controls="three-kingdoms-map"' : 'data-milestone-group="' + group.id + '" aria-controls="event-dialog"') +
+          ' aria-haspopup="dialog" title="' + escape(action) + '" aria-label="' + escape(action) + '"></button></h3>';
         groupLayer.append(section);
-        panel = { section, heading: section.firstElementChild, labelId, first: point };
-        groups.set(group.id, panel);
+        Object.assign(panel, { section, heading: section.firstElementChild, labelId, firstPoint: point });
       }
       button.setAttribute("aria-describedby", panel.labelId);
     } else {
@@ -553,8 +553,8 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
 function positionMilestones(points) {
   let bottom = 0;
   let lastCenter = axisInset;
-  for (const { point, y, height, panel } of points) {
-    const headingRoom = panel?.first === point ? panel.heading.offsetHeight + cardGap * 2 : 0;
+  for (const { point, y, height, panel, before } of points) {
+    const headingRoom = before;
     const top = Math.max(6, bottom + cardGap + headingRoom, y - height / 2);
     if (headingRoom) {
       panel.top = top - headingRoom;
@@ -735,11 +735,14 @@ function renderTimeline(fittedRange = state.range) {
 
   // Read all card heights before positioning them to keep wrapped headlines clear.
   for (const points of layouts) {
-    for (const item of points) item.height = item.button.offsetHeight;
+    for (const item of points) {
+      item.height = item.button.offsetHeight;
+      item.before = item.panel?.firstPoint === item.point ? item.panel.heading.offsetHeight + cardGap * 2 : 0;
+    }
   }
   // Wrapped cards and multiple milestones in one year determine space on the
   // common ruler. Every column and era must use the resulting coordinates.
-  axisInset = Math.max(20, ...layouts.flatMap((points) => points.map(({ height }) => height / 2 + 6)));
+  axisInset = Math.max(20, ...layouts.flatMap((points) => points.map(({ height, before, axis }) => height / 2 + 6 + (axis === axisScale.start ? before : 0))));
   chronology.style.setProperty("--axis-inset", axisInset + "px");
   if (state.optimizeSpace) {
     axisScale = createTimelineScale(limits, matchingEvents, matchingEras, layouts, cardGap);
@@ -871,6 +874,7 @@ function renderDetail() {
     ? chosen.imageCaption
     : t(chosen.kind === "era" ? "eraIllustration" : "illustration", { title: chosen.title });
   const context = chosen.context ? phrase(chosen.context, language) : headingAt(chosen.lane, chosen.year)[1];
+  const milestonePanel = milestoneGroup(chosen);
   const googleSearch = new URL("https://www.google.com/search");
   googleSearch.searchParams.set("q", [chosen.title, eventDate(chosen), chosen.place].join(" "));
   googleSearch.searchParams.set("hl", language);
@@ -887,7 +891,12 @@ function renderDetail() {
     '<div class="detail-content">' + (chosen.imageCaption ? '<p class="detail-image-caption">' + escape(chosen.imageCaption) + '</p>' : '') +
     '<div class="event-heading"><h2 id="event-title" tabindex="-1">' + escape(chosen.title) +
     '</h2></div><div class="date-chip">' + escape(eventDate(chosen)) +
-    '</div><div class="detail-meta"><span>' + icon("temple") + "<span>" + escape(context) + '</span></span><span class="meta-category">' +
+    '</div>' + (milestonePanel
+      ? '<button type="button" class="detail-milestone-group" data-milestone-group="' + milestonePanel.id +
+        '" aria-controls="event-dialog" aria-haspopup="dialog" title="' +
+        escape(t("openMilestoneGroup", { title: milestonePanel.title[language] })) + '">' +
+        icon("layers") + escape(milestonePanel.title[language]) + '</button>'
+      : "") + '<div class="detail-meta"><span>' + icon("temple") + "<span>" + escape(context) + '</span></span><span class="meta-category">' +
     icon(chosen.group === "philosophies" ? "lotus" : category.icon) + "<span>" + escape(phrase(category.singular, language)) + "</span></span><span>" + icon("pin") +
     "<span>" + escape(chosen.place) + '</span></span></div><p class="detail-summary">' + escape(chosen.summary) + "</p>" +
     (chosen.note ? '<p class="detail-note">' + escape(chosen.note) + "</p>" : "") +
@@ -992,8 +1001,11 @@ function selectEra(era, focus = false) {
   if (focus) $("#event-title")?.focus({ preventScroll: true });
 }
 
-function showEventList(list, open = true) {
+let listedMilestoneGroup;
+function showEventList(list, open = true, milestonePanel) {
   listedEvents = list;
+  listedMilestoneGroup = milestonePanel;
+  $("#event-list-title").textContent = milestonePanel?.title[language] ?? t("eventsInView");
   $("#event-list").innerHTML = list.map((event) => localizeEvent(byId.get(event.id), language)).map((event) =>
     '<button type="button" data-list-event="' + event.id + '"><span>' + escape(event.title) + "</span><small>" + escape(eventDate(event)) + "</small></button>"
   ).join("");
@@ -1335,7 +1347,16 @@ optimizeSpace.addEventListener("click", () => {
   rememberView();
 });
 
+function openMilestoneGroupFrom(target) {
+  const trigger = target.closest("[data-milestone-group]");
+  if (!trigger) return false;
+  const group = milestoneGroupById(trigger.dataset.milestoneGroup);
+  showEventList(group.members.map((id) => byId.get(id)).sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0)), true, group);
+  return true;
+}
+
 timeline.addEventListener("click", (event) => {
+  if (openMilestoneGroupFrom(event.target)) return;
   if (event.target.closest("[data-three-kingdoms-map]")) {
     threeKingdomsMapDialog.showModal();
     return;
@@ -1358,6 +1379,7 @@ timeline.addEventListener("click", (event) => {
 });
 
 detail.addEventListener("click", (event) => {
+  if (openMilestoneGroupFrom(event.target)) return;
   const toggle = event.target.closest(".detail-toggle");
   if (toggle) {
     detailExpanded = !detailExpanded;
@@ -1371,7 +1393,8 @@ eventDialog.addEventListener("click", (event) => {
   const row = event.target.closest("[data-list-event]");
   if (!row) return;
   eventDialog.close();
-  selectEvent(byId.get(row.dataset.listEvent), "list", event.detail === 0);
+  const milestone = byId.get(row.dataset.listEvent);
+  selectEvent(milestone, matchesFilters(milestone) ? "list" : "search", event.detail === 0);
 });
 
 timeline.addEventListener("keydown", (event) => {
@@ -1541,7 +1564,7 @@ function setLanguage(nextLanguage) {
   updateAll();
   if (searchWasSelection) search.value = currentSelection()?.title ?? "";
   if (!searchResults.hidden) renderMatches();
-  if (eventDialog.open) showEventList(listedEvents, false);
+  if (eventDialog.open) showEventList(listedEvents, false, listedMilestoneGroup);
   if (rangeDialog.open) {
     $("#range-from").value = yearLabel(toYear(state.range.start));
     $("#range-to").value = yearLabel(toYear(state.range.end));

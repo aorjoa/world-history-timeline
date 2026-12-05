@@ -25,7 +25,7 @@ export function createTimelineScale({ start, end }, events = [], eras = [], colu
       if (!byDate.has(point.axis)) byDate.set(point.axis, new Map());
       const groups = byDate.get(point.axis);
       if (!groups.has(column)) groups.set(column, []);
-      groups.get(column).push(point.height);
+      groups.get(column).push({ height: point.height, before: point.before ?? 0 });
     }
   });
   let previousBottom;
@@ -34,16 +34,15 @@ export function createTimelineScale({ start, end }, events = [], eras = [], colu
     const groups = byDate.get(date) ?? new Map();
     let position = positions.length ? positions.at(-1) + milestoneSpacing : 0;
     if (previousBottom !== undefined) {
-      const firstHalfHeight = Math.max(0, ...[...groups.values()].map((heights) => heights[0] / 2));
-      position = Math.max(position, previousBottom + (cardGap + firstHalfHeight) / minCompactPixelsPerUnit);
+      const firstClearance = Math.max(0, ...[...groups.values()].map(([first]) => first.height / 2 + first.before));
+      position = Math.max(position, previousBottom + (cardGap + firstClearance) / minCompactPixelsPerUnit);
     }
     positions.push(position);
     previousBottom = position;
-    for (const heights of groups.values()) {
-      const blockHeight = heights.reduce((sum, height) => sum + height, 0) +
-        cardGap * (heights.length - 1);
-      previousBottom = Math.max(previousBottom,
-        position + (blockHeight - heights[0] / 2) / minCompactPixelsPerUnit);
+    for (const cards of groups.values()) {
+      const [first, ...stack] = cards;
+      const blockBelowAnchor = stack.reduce((sum, card) => sum + cardGap + card.before + card.height, first.height / 2);
+      previousBottom = Math.max(previousBottom, position + blockBelowAnchor / minCompactPixelsPerUnit);
     }
   }
 

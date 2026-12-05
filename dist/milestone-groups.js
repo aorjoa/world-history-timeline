@@ -1,8 +1,12 @@
+import { events, periods } from "./history.js?v=milestone-groups";
+import { phrase } from "./i18n.js?v=three-kingdoms-period";
+import { yearLabel } from "./dates.js?v=stable-grid";
+import { topics, topicFor } from "./topics.js?v=maritime-empires";
 import { buddhaLifeEvents } from "./history-buddha-life.js?v=early-egypt";
 
-const groups = [
+const featuredGroups = [
   {
-    id: "buddha-lifetime",
+    id: "buddha-lifetime", featured: true,
     title: { en: "Life of the Buddha", th: "ช่วงชีวิตพระพุทธเจ้า" },
     dates: { en: "c. 563–483 BCE", th: "ราว 563–483 ปีก่อน ค.ศ." },
     members: [
@@ -15,7 +19,7 @@ const groups = [
     ],
   },
   {
-    id: "three-kingdoms",
+    id: "three-kingdoms", featured: true,
     title: { en: "Three Kingdoms", th: "ยุคสามก๊ก" },
     dates: { en: "220–280 CE", th: "ค.ศ. 220–280" },
     members: [
@@ -28,8 +32,193 @@ const groups = [
   },
 ];
 
-const membership = new Map(groups.flatMap((group) => group.members.map((id) => [id, group])));
+// Use across-category stories when the event IDs establish a direct connection.
+const stories = [
+  ["persian-wars", "Greco-Persian Wars", "สงครามกรีก–เปอร์เซีย", ["battle-of-marathon", "battle-of-salamis"]],
+  ["modern-olympics", "Modern Olympic Games in Athens", "โอลิมปิกสมัยใหม่ที่เอเธนส์", ["first-modern-olympics", "athens-olympics-return"]],
+  ["shang-zhou-qin", "From Shang and Zhou to Qin unification", "จากซางและโจวสู่การรวมจีนของฉิน", [
+    "shang-dynasty-emerges", "shang-oracle-bones-anyang", "western-zhou-begins", "zhou-court-moves-luoyang",
+    "warring-states-period", "qin-unifies-china",
+  ]],
+  ["ming-court-and-voyages", "Ming China and Zheng He’s voyages", "จีนสมัยหมิงและการเดินเรือของเจิ้งเหอ", [
+    "ming-dynasty-founded", "zheng-he-first-voyage", "forbidden-city-completed",
+  ]],
+  ["rise-and-end-of-qing", "Rise and fall of the Qing dynasty", "การสถาปนาและการสิ้นสุดราชวงศ์ชิง", ["qing-enters-beijing", "xinhai-revolution"]],
+  ["ptolemaic-egypt", "Mathematics and the royal court in Ptolemaic Egypt", "คณิตศาสตร์และราชสำนักอียิปต์สมัยทอเลมี", [
+    "euclid-elements", "eratosthenes-earth-measurement", "rosetta-decree-issued",
+  ]],
+  ["early-roman-republic", "Early Roman Republic", "สาธารณรัฐโรมันยุคต้น", ["founding-of-the-roman-republic", "capitoline-jupiter-dedication", "roman-twelve-tables"]],
+];
+
+const phases = {
+  egypt: [
+    [-3500, -3000, "Origins of the Egyptian state", "การก่อตัวของรัฐอียิปต์"],
+    [-2700, -2500, "Egypt’s pyramid builders", "ยุคสร้างพีระมิดอียิปต์"],
+    [-664, -526, "Saite Egypt", "อียิปต์สมัยราชวงศ์ซาอิส"],
+    [-525, -404, "Egypt under Persian rule", "อียิปต์ใต้การปกครองของเปอร์เซีย"],
+  ],
+  "chinese-dynasties": [
+    [-206, 219, "Han dynasty", "ราชวงศ์ฮั่น"],
+    [581, 907, "Sui and Tang China", "จีนสมัยสุยและถัง"],
+  ],
+  buddhism: [
+    [-483, -50, "Early Buddhist communities and texts", "ชุมชนและคัมภีร์พุทธยุคต้น"],
+    [1, 900, "Buddhism spreads across Asia", "พุทธศาสนาเผยแผ่ทั่วเอเชีย"],
+    [901, Infinity, "Buddhist traditions and renewal", "จารีตและการฟื้นฟูพุทธศาสนา"],
+  ],
+  mathematics: [
+    [-4000, -301, "Early mathematics and geometry", "คณิตศาสตร์และเรขาคณิตยุคต้น"],
+    [-300, 500, "Mathematics in the ancient world", "คณิตศาสตร์ในโลกโบราณ"],
+    [501, 1500, "Arithmetic and algebra in Asia", "เลขคณิตและพีชคณิตในเอเชีย"],
+    [1501, 1799, "Analytic geometry and calculus", "เรขาคณิตวิเคราะห์และแคลคูลัส"],
+    [1800, 1899, "Nineteenth-century mathematics", "คณิตศาสตร์คริสต์ศตวรรษที่ 19"],
+    [1900, Infinity, "Modern mathematics", "คณิตศาสตร์สมัยใหม่"],
+  ],
+};
+
+function groupTitle(en, th = phrase(en, "th")) {
+  return { en, th };
+}
+
+function slug(title) {
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
+const definitions = new Map();
+const membership = new Map();
+
+function register(group) {
+  definitions.set(group.id, group);
+  for (const id of group.members) membership.set(id, group);
+}
+
+featuredGroups.forEach(register);
+for (const [id, en, th, members] of stories) register({ id, title: groupTitle(en, th), members });
+
+function candidates(event) {
+  const topic = topicFor(event);
+  const topicLabels = topics[event.group]?.[topic];
+  if (!topicLabels) return [];
+  const broad = { id: event.group + "-" + topic, title: groupTitle(...topicLabels) };
+  const phase = phases[topic]?.find(([from, to]) => event.year >= from && event.year <= to);
+  if (phase) {
+    return [{ id: broad.id + "-" + slug(phase[2]), title: groupTitle(phase[2], phase[3]) }, broad];
+  }
+  if (event.id === "constantinople-dedicated") return [broad];
+  if (event.context === "Rattanakosin") {
+    const [id, en, th] = event.year < 1855
+      ? ["rattanakosin-early", "Early Rattanakosin", "รัตนโกสินทร์ตอนต้น"]
+      : event.year < 1932
+        ? ["siam-reforms", "Reform and modernization in Siam", "การปฏิรูปและการปรับสยามสู่สมัยใหม่"]
+        : ["constitutional-thailand", "Thailand in the constitutional era", "ไทยสมัยรัฐธรรมนูญ"];
+    return [{ id, title: groupTitle(en, th) }, broad];
+  }
+  if (event.context && ["thai-kingdoms", "south-asian-empires"].includes(topic)) {
+    const context = event.id === "taksin-birth-ayutthaya" ? "Rise of Taksin" : event.context;
+    return [{ id: broad.id + "-" + slug(context), title: groupTitle(context) }, broad];
+  }
+  const era = periods[event.lane]?.findLast(([from, to, name, category]) =>
+    event.group === category && event.year >= from && event.year <= to &&
+    topicFor({ lane: event.lane, group: category }) === topic);
+  if (era) {
+    const title = era[2].split(" (")[0];
+    return [{ id: broad.id + "-" + slug(title), title: groupTitle(title) }, broad];
+  }
+  return [broad];
+}
+
+const unassigned = events.filter(({ id }) => !membership.has(id)).map((event) => ({ event, choices: candidates(event) }));
+for (const useBroaderGroup of [false, true]) {
+  const buckets = new Map();
+  for (const { event, choices } of unassigned) {
+    if (membership.has(event.id)) continue;
+    const choice = useBroaderGroup ? choices.at(-1) : choices[0];
+    if (!choice) continue;
+    if (!buckets.has(choice.id)) buckets.set(choice.id, { ...choice, members: [] });
+    buckets.get(choice.id).members.push(event.id);
+  }
+  for (const group of buckets.values()) {
+    const existing = definitions.get(group.id);
+    if (existing) {
+      existing.members.push(...group.members);
+      for (const id of group.members) membership.set(id, existing);
+    } else if (group.members.length > 1) {
+      register(group);
+    }
+  }
+}
 
 export function milestoneGroup(event) {
   return membership.get(event.id);
+}
+
+export function milestoneGroupById(id) {
+  return definitions.get(id);
+}
+
+export function milestoneGroupDates(group, first, last, language) {
+  if (group.dates) return group.dates[language];
+  if (first === last) return language === "th"
+    ? (first < 0 ? Math.abs(first) + " ปีก่อน ค.ศ." : "ค.ศ. " + first)
+    : yearLabel(first);
+  if (first < 0 && last < 0) {
+    return Math.abs(first) + "–" + Math.abs(last) + (language === "th" ? " ปีก่อน ค.ศ." : " BCE");
+  }
+  if (first > 0 && last > 0) {
+    return language === "th" ? "ค.ศ. " + first + "–" + last : first + "–" + last + " CE";
+  }
+  return language === "th" ? Math.abs(first) + " ปีก่อน ค.ศ. – ค.ศ. " + last : yearLabel(first) + " – " + yearLabel(last);
+}
+
+// Preserve the shared year order. Short interruptions can sit inside a panel;
+// a long interruption makes a new panel. Panels in one column never overlap.
+export function milestoneGroupPanels(markers) {
+  const positions = new Map();
+  markers.forEach(({ events: [event] }, index) => {
+    const group = milestoneGroup(event);
+    if (!group) return;
+    if (!positions.has(group)) positions.set(group, []);
+    positions.get(group).push(index);
+  });
+
+  const proposals = [];
+  for (const [group, indices] of positions) {
+    let members = [];
+    for (const index of indices) {
+      if (members.length && !group.featured && index - members.at(-1) > 3) {
+        proposals.push({ group, members });
+        members = [];
+      }
+      members.push(index);
+    }
+    proposals.push({ group, members });
+  }
+
+  const occupied = new Set();
+  const panels = new Map();
+  proposals.sort((a, b) => Number(Boolean(b.group.featured)) - Number(Boolean(a.group.featured)) ||
+    b.members.length - a.members.length || a.members[0] - b.members[0]);
+  for (const { group, members } of proposals) {
+    let section = [];
+    const addSection = () => {
+      if (section.length < 2 && !group.featured) return;
+      const first = section[0];
+      const last = section.at(-1);
+      const panel = { group, first, last };
+      for (let index = first; index <= last; index++) occupied.add(index);
+      for (const index of section) panels.set(index, panel);
+    };
+    for (const index of members) {
+      const previous = section.at(-1);
+      const blocked = occupied.has(index) || (previous !== undefined &&
+        [...occupied].some((between) => between > previous && between < index));
+      if (blocked) {
+        addSection();
+        section = [];
+      }
+      if (!occupied.has(index)) section.push(index);
+    }
+    addSection();
+  }
+  return panels;
 }

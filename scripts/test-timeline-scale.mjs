@@ -2,6 +2,8 @@ import assert from "node:assert/strict";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "../dist/timeline-scale.js";
 import { events } from "../dist/history.js";
 import { eras } from "../dist/eras.js";
+import { milestoneGroup, milestoneGroupById, milestoneGroupPanels } from "../dist/milestone-groups.js";
+import { topicFor } from "../dist/topics.js";
 import { toAxis } from "../dist/dates.js";
 
 const limits = { start: toAxis(-4000), end: 2026 };
@@ -12,19 +14,19 @@ function verify(list, columns, periods = []) {
   const scale = createTimelineScale(limits, list, periods, columns, gap);
   for (const axis of scale.landmarks) near(scale.toAxis(scale.toUnits(axis)), axis);
   for (const pixels of [minCompactPixelsPerUnit, maxCompactPixelsPerUnit]) {
-    const inset = Math.max(20, ...columns.flat().map(({ height }) => height / 2 + 6));
+    const inset = Math.max(20, ...columns.flat().map(({ height, axis, before = 0 }) => height / 2 + 6 + (axis === scale.start ? before : 0)));
     const blocks = new Map();
     for (const points of columns) {
       let bottom = 0;
       let previousAxis;
-      for (const { axis, height } of points) {
+      for (const { axis, height, before = 0 } of points) {
         const anchor = inset + scale.toUnits(axis) * pixels;
-        const top = Math.max(6, bottom + gap, anchor - height / 2);
+        const top = Math.max(6, bottom + gap + before, anchor - height / 2);
         // Only events in the SAME year may stack away from the ruler anchor.
         if (axis !== previousAxis) near(top + height / 2, anchor);
-        assert(top >= bottom + gap - 1e-7);
+        assert(top - before >= bottom + gap - 1e-7);
         const bounds = blocks.get(axis) ?? { top: Infinity, bottom: -Infinity };
-        bounds.top = Math.min(bounds.top, top);
+        bounds.top = Math.min(bounds.top, top - before);
         bounds.bottom = Math.max(bounds.bottom, top + height);
         blocks.set(axis, bounds);
         bottom = top + height;
@@ -55,14 +57,33 @@ for (const height of [44, 80, 140]) {
   for (const key of ["group", "topic", "region"]) {
     const columns = new Map();
     for (const event of events) {
-      const id = key === "topic" ? event.group + ":" + event.topic : event[key];
+      const id = key === "topic" ? event.group + ":" + topicFor(event) : event[key];
       if (!columns.has(id)) columns.set(id, []);
-      columns.get(id).push({ axis: toAxis(event.year), height });
+      columns.get(id).push({ events: [event], axis: toAxis(event.year), height });
+    }
+    for (const points of columns.values()) {
+      const panels = milestoneGroupPanels(points);
+      const ranges = [...new Set(panels.values())].sort((a, b) => a.first - b.first);
+      ranges.forEach(({ first, last, group }, index) => {
+        assert(first <= last && (index === 0 || ranges[index - 1].last < first));
+        assert.equal(milestoneGroup(points[first].events[0]), group);
+        points[first].before = height > 80 ? 66 : 40;
+      });
     }
     verify(events, [...columns.values()], eras);
   }
 }
+for (const event of events) {
+  const group = milestoneGroup(event);
+  if (!group) continue;
+  assert.equal(milestoneGroupById(group.id), group);
+  assert(group.members.includes(event.id));
+  assert(group.members.length >= 2);
+  assert.equal(new Set(group.members).size, group.members.length);
+}
+assert.equal(milestoneGroupById("three-kingdoms").members.length, 5);
+assert.equal(milestoneGroupById("buddha-lifetime").members.length, 23);
 const linear = createTimelineScale(limits);
 near(linear.toUnits(700) - linear.toUnits(600), 100);
 near(linear.toAxis(linear.toUnits(-527)), -527);
-console.log("PASS: shared year anchors, dense same-year blocks, all data column views, wrapped cards, zoom bounds and linear scale.");
+console.log("PASS: shared year anchors, dense same-year blocks, all data column views, wrapped cards, group heading clearance, group membership, zoom bounds and linear scale.");
