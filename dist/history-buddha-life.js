@@ -1,0 +1,512 @@
+// Milestones in the Buddha’s lifetime. Plotting dates are qualified in each note.
+export const buddhaLifeEvents = [
+  {
+    "id": "tapussa-bhallika-refuge",
+    "lane": "buddhism",
+    "year": -528,
+    "sequence": 20,
+    "title": "Tapussa and Bhallika become lay followers",
+    "shortTitle": "First lay followers",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Near Bodh Gaya, India",
+    "names": "ตปุสสะและภัลลิกะเป็นอุบาสกคู่แรก อุบาสกคู่แรก",
+    "summary": "The Vinaya describes two merchants offering food after the awakening and taking refuge in the Buddha and Dhamma.",
+    "significance": [
+      "Their story records an early relationship between lay supporters and the Buddha."
+    ],
+    "source": [
+      "Vinaya Mahavagga · Ancient Buddhist Texts",
+      "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/04-Tapussa-Bhallika.htm"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 528 BCE",
+    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
+  },
+  {
+    "id": "anattalakkhana-sermon",
+    "lane": "buddhism",
+    "year": -528,
+    "sequence": 40,
+    "title": "The Buddha teaches the discourse on not-self",
+    "shortTitle": "Teaching on not-self",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Sarnath, India",
+    "names": "ทรงแสดงอนัตตลักขณสูตรแก่ปัญจวัคคีย์ แสดงอนัตตลักขณสูตร",
+    "summary": "SN 22.59 presents the Buddha teaching the five monks about the five aggregates and not-self. The account ends with their liberation.",
+    "significance": [
+      "The discourse is central to Buddhist teaching on the five aggregates and liberation."
+    ],
+    "source": [
+      "Samyutta Nikaya 22.59 · Access to Insight",
+      "https://accesstoinsight.org/tipitaka/sn/sn22/sn22.059.than.html"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 528 BCE",
+    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
+  },
+  {
+    "id": "yasa-joins-sangha",
+    "lane": "buddhism",
+    "year": -528,
+    "sequence": 50,
+    "title": "Yasa enters the Buddhist community",
+    "shortTitle": "Yasa joins the Sangha",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Sarnath and Varanasi, India",
+    "names": "ยสกุลบุตรออกบวชและชุมชนพระสาวกขยายตัว ยสกุลบุตรออกบวช",
+    "summary": "The Vinaya recounts Yasa leaving his wealthy household and receiving the Buddha’s gradual instruction at Isipatana. He subsequently entered the monastic community.",
+    "significance": [
+      "The account illustrates the early growth of the Sangha beyond the first five disciples."
+    ],
+    "source": [
+      "Vinaya Mahavagga · Ancient Buddhist Texts",
+      "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/12-Yasas-Going-Forth.htm"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 528 BCE",
+    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
+  },
+  {
+    "id": "first-sixty-missionaries",
+    "lane": "buddhism",
+    "year": -528,
+    "sequence": 60,
+    "title": "The Buddha sends out the first sixty disciples",
+    "shortTitle": "Sixty disciples begin teaching",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Sarnath, India",
+    "names": "ส่งพระสาวก 60 รูปออกประกาศพระศาสนา ส่งพระสาวก 60 รูป",
+    "summary": "After the early community grew, the Buddha instructed the liberated monks to travel separately and teach for the welfare of many.",
+    "significance": [
+      "The mission marks the beginning of organised dissemination of the teaching."
+    ],
+    "source": [
+      "Vinaya Mahavagga · Ancient Buddhist Texts",
+      "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/17-Mara.htm"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 528 BCE",
+    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
+  },
+  {
+    "id": "fire-sermon-gaya",
+    "lane": "buddhism",
+    "year": -528,
+    "sequence": 70,
+    "title": "The Buddha delivers the Fire Sermon",
+    "shortTitle": "The Fire Sermon",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Gaya, India",
+    "names": "ทรงแสดงอาทิตตปริยายสูตร แสดงอาทิตตปริยายสูตร",
+    "summary": "The Vinaya places the Fire Sermon at Gayasisa, after the Kassapa ascetics joined the community. It describes experience as burning with greed, hatred and delusion.",
+    "significance": [
+      "The discourse connects renunciation with freedom from the fires of mental defilement."
+    ],
+    "source": [
+      "Vinaya Mahavagga · Ancient Buddhist Texts",
+      "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/38-Burning.htm"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 528 BCE",
+    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
+  },
+  {
+    "id": "veluvana-donated",
+    "lane": "buddhism",
+    "year": -527,
+    "sequence": 10,
+    "title": "King Bimbisara offers the Bamboo Grove",
+    "shortTitle": "Donation of Veluvana",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Rajgir, India",
+    "names": "พระเจ้าพิมพิสารถวายวัดเวฬุวัน ถวายวัดเวฬุวัน",
+    "summary": "King Bimbisara offered his Bamboo Grove at Rajagaha to the Buddha and the monastic community, as recorded in the Vinaya.",
+    "significance": [
+      "The offering provided a lasting residence and an important teaching centre."
+    ],
+    "source": [
+      "Vinaya Mahavagga · Ancient Buddhist Texts",
+      "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/40-Bamboo-Wood.htm"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 527 BCE",
+    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
+  },
+  {
+    "id": "sariputta-moggallana-ordination",
+    "lane": "buddhism",
+    "year": -527,
+    "sequence": 20,
+    "title": "Sariputta and Moggallana join the Buddha",
+    "shortTitle": "Ordination of the chief disciples",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Rajgir, India",
+    "names": "พระสารีบุตรและพระโมคคัลลานะออกบวช พระอัครสาวกออกบวช",
+    "summary": "After Sariputta heard a teaching from Assaji, he shared it with Moggallana. The two seekers then approached the Buddha and entered the Sangha.",
+    "significance": [
+      "They became two of the Buddha’s leading disciples and teachers."
+    ],
+    "source": [
+      "Vinaya Mahavagga · Ancient Buddhist Texts",
+      "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/41-Sariputta-Moggallana.htm"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 527 BCE",
+    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
+  },
+  {
+    "id": "ovada-patimokkha-assembly",
+    "lane": "buddhism",
+    "year": -527,
+    "sequence": 30,
+    "title": "The assembly associated with Magha Puja",
+    "shortTitle": "Ovada Patimokkha assembly",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Veluvana, Rajgir, India",
+    "names": "ทรงแสดงโอวาทปาติโมกข์ในวันจาตุรงคสันนิบาต จาตุรงคสันนิบาต",
+    "summary": "Theravada tradition commemorates an unarranged assembly of 1,250 arahants at Veluvana, where the Buddha gave the Ovada Patimokkha.",
+    "significance": [
+      "The event underlies Magha Puja and its emphasis on ethical conduct and mental cultivation."
+    ],
+    "source": [
+      "National Office of Buddhism, Thailand",
+      "https://lei.onab.go.th/th/content/category/detail/id/73/iid/463"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 527 BCE",
+    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year. The account follows the tradition commemorated in Magha Puja."
+  },
+  {
+    "id": "rahula-novice-ordination",
+    "lane": "buddhism",
+    "year": -527,
+    "sequence": 40,
+    "title": "Rahula becomes a novice",
+    "shortTitle": "Rahula becomes a novice",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Kapilavatthu, Himalayan foothills",
+    "names": "ราหุลกุมารบรรพชาเป็นสามเณร ราหุลบรรพชาเป็นสามเณร",
+    "summary": "The Vinaya recounts the Buddha asking Sariputta to admit Rahula as a novice during a visit to Kapilavatthu.",
+    "significance": [
+      "The account is important to the history of novice training and parental consent in monastic admission."
+    ],
+    "source": [
+      "Vinaya Mahavagga I · Dhammatalks.org",
+      "https://www.dhammatalks.org/vinaya/Mv/MvI.html"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 527 BCE",
+    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year. The pin uses Tilaurakot as a representative site; the identification of ancient Kapilavatthu is debated."
+  },
+  {
+    "id": "jetavana-donated",
+    "lane": "buddhism",
+    "year": -527,
+    "sequence": 50,
+    "title": "Anathapindika establishes Jetavana monastery",
+    "shortTitle": "Donation of Jetavana",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Sravasti, India",
+    "names": "อนาถบิณฑิกเศรษฐีถวายพระเชตวัน ถวายพระเชตวัน",
+    "summary": "The lay supporter Anathapindika acquired Prince Jeta’s grove and developed it as a monastery for the Buddha and Sangha.",
+    "significance": [
+      "Jetavana became a major residence and the setting for many Buddhist discourses."
+    ],
+    "source": [
+      "Buddhist Publication Society · Anathapindika",
+      "https://accesstoinsight.org/lib/authors/hecker/wheel334.html"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 527 BCE",
+    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
+  },
+  {
+    "id": "bhikkhuni-sangha-founded",
+    "lane": "buddhism",
+    "year": -506,
+    "sequence": 10,
+    "title": "Mahapajapati Gotami and the bhikkhuni community",
+    "shortTitle": "The bhikkhuni community",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Vesali, India",
+    "names": "พระมหาปชาบดีโคตมีและการเกิดภิกษุณีสงฆ์ กำเนิดภิกษุณีสงฆ์",
+    "summary": "AN 8.51 recounts Mahapajapati Gotami seeking admission for women and Ananda’s intercession. The narrative describes the opening of the monastic life to women.",
+    "significance": [
+      "The founding narrative is central to the history of the bhikkhuni Sangha."
+    ],
+    "source": [
+      "Anguttara Nikaya 8.51 · Ancient Buddhist Texts",
+      "https://ancient-buddhist-texts.net/English-Texts/Gotami/01-Gotami.htm"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "During the Buddha’s teaching ministry",
+    "note": "The source places this event during the Buddha’s teaching ministry. The marker uses the midpoint of the timeline’s approximate 528–483 BCE ministry for display. Its year and order relative to other undated events are uncertain."
+  },
+  {
+    "id": "angulimala-ordination",
+    "lane": "buddhism",
+    "year": -506,
+    "sequence": 20,
+    "title": "Angulimala abandons violence and becomes a monk",
+    "shortTitle": "Angulimala enters the Sangha",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Near Sravasti, India",
+    "names": "พระพุทธเจ้าทรงโปรดองคุลิมาล ทรงโปรดองคุลิมาล",
+    "summary": "MN 86 recounts the Buddha meeting Angulimala, who abandoned killing and entered the monastic community.",
+    "significance": [
+      "The account emphasises the possibility of ethical transformation through practice."
+    ],
+    "source": [
+      "Majjhima Nikaya 86 · Access to Insight",
+      "https://accesstoinsight.org/tipitaka/mn/mn.086.than.html"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "During the Buddha’s teaching ministry",
+    "note": "The source places this event during the Buddha’s teaching ministry. The marker uses the midpoint of the timeline’s approximate 528–483 BCE ministry for display. Its year and order relative to other undated events are uncertain. The pin marks the Sravasti setting associated with the discourse."
+  },
+  {
+    "id": "buddha-relinquishes-life",
+    "lane": "buddhism",
+    "year": -483,
+    "sequence": 10,
+    "title": "The Buddha relinquishes the will to continue living",
+    "shortTitle": "Relinquishing the life principle",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Vesali, India",
+    "names": "ทรงปลงอายุสังขารที่เวสาลี ทรงปลงอายุสังขาร",
+    "summary": "DN 16 recounts the Buddha relinquishing the life principle at the Capala shrine and announcing that his final passing would occur in three months.",
+    "significance": [
+      "The episode marks a decisive stage in the account of the final journey."
+    ],
+    "source": [
+      "Digha Nikaya 16 · Buddhist Publication Society",
+      "https://accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 483 BCE",
+    "note": "This event belongs to the final journey in DN 16. The approximate plotting year follows the same chronology as the existing parinirvana milestone."
+  },
+  {
+    "id": "buddha-final-meal",
+    "lane": "buddhism",
+    "year": -483,
+    "sequence": 20,
+    "title": "Cunda offers the Buddha’s final meal",
+    "shortTitle": "The final meal at Pava",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Pava, traditionally identified near Fazilnagar, India",
+    "names": "นายจุนทะถวายภัตตาหารมื้อสุดท้าย ภัตตาหารมื้อสุดท้ายที่ปาวา",
+    "summary": "During the final journey, the Buddha accepted a meal from Cunda at Pava. DN 16 records his instruction that Cunda should be reassured about the offering.",
+    "significance": [
+      "The episode joins the final journey with the Buddhist practice of giving."
+    ],
+    "source": [
+      "Digha Nikaya 16 · Buddhist Publication Society",
+      "https://accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html"
+    ],
+    "image": "buddhas-enlightenment",
+    "imageCaption": "Illustration of Buddhism",
+    "date": "c. 483 BCE",
+    "note": "This event belongs to the final journey in DN 16. The approximate plotting year follows the same chronology as the existing parinirvana milestone."
+  }
+];
+
+export const buddhaLifeThaiEvents = {
+  "tapussa-bhallika-refuge": {
+    "title": "ตปุสสะและภัลลิกะเป็นอุบาสกคู่แรก",
+    "shortTitle": "อุบาสกคู่แรก",
+    "place": "บริเวณโพธิคยา อินเดีย",
+    "summary": "พระวินัยเล่าว่าพ่อค้าตปุสสะและภัลลิกะถวายอาหารหลังตรัสรู้ แล้วขอถึงพระพุทธเจ้าและพระธรรมเป็นที่พึ่ง ขณะนั้นยังไม่มีพระสงฆ์",
+    "significance": [
+      "เป็นเรื่องราวยุคต้นของความสัมพันธ์ระหว่างพระพุทธเจ้ากับอุบาสกผู้สนับสนุน"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
+  },
+  "anattalakkhana-sermon": {
+    "title": "ทรงแสดงอนัตตลักขณสูตรแก่ปัญจวัคคีย์",
+    "shortTitle": "แสดงอนัตตลักขณสูตร",
+    "place": "สารนาถ อินเดีย",
+    "summary": "อนัตตลักขณสูตรกล่าวถึงการแสดงธรรมเรื่องขันธ์ห้าและความเป็นอนัตตาแก่ปัญจวัคคีย์ เมื่อจบพระสูตร พระภิกษุทั้งห้าหลุดพ้นจากอาสวะ",
+    "significance": [
+      "เป็นพระสูตรสำคัญว่าด้วยขันธ์ห้า อนัตตา และความหลุดพ้น"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
+  },
+  "yasa-joins-sangha": {
+    "title": "ยสกุลบุตรออกบวชและชุมชนพระสาวกขยายตัว",
+    "shortTitle": "ยสกุลบุตรออกบวช",
+    "place": "สารนาถและพาราณสี อินเดีย",
+    "summary": "พระวินัยเล่าว่ายสกุลบุตรออกจากเรือนของครอบครัวเศรษฐีและฟังอนุปุพพิกถาจากพระพุทธเจ้าที่อิสิปตนะ ก่อนเข้าสู่ชุมชนสงฆ์",
+    "significance": [
+      "สะท้อนการขยายชุมชนพระสาวกจากปัญจวัคคีย์ไปสู่ผู้แสวงหาธรรมกลุ่มใหม่"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
+  },
+  "first-sixty-missionaries": {
+    "title": "ส่งพระสาวก 60 รูปออกประกาศพระศาสนา",
+    "shortTitle": "ส่งพระสาวก 60 รูป",
+    "place": "สารนาถ อินเดีย",
+    "summary": "หลังชุมชนพระสาวกขยายตัว พระพุทธเจ้าทรงส่งพระอรหันตสาวก 60 รูปแยกย้ายไปแสดงธรรม เพื่อประโยชน์และความสุขแก่ชนจำนวนมาก",
+    "significance": [
+      "เป็นหมุดหมายสำคัญของการเผยแผ่พระธรรมอย่างเป็นระบบ"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
+  },
+  "fire-sermon-gaya": {
+    "title": "ทรงแสดงอาทิตตปริยายสูตร",
+    "shortTitle": "แสดงอาทิตตปริยายสูตร",
+    "place": "คยา อินเดีย",
+    "summary": "พระวินัยระบุว่าพระพุทธเจ้าทรงแสดงอาทิตตปริยายสูตรที่คยาสีสะ หลังกลุ่มชฎิลกัสสปะเข้าสู่พระสงฆ์ โดยทรงอธิบายประสบการณ์ทางอายตนะที่ร้อนด้วยราคะ โทสะ และโมหะ",
+    "significance": [
+      "เชื่อมการละกิเลสเข้ากับการเห็นสภาวะของประสบการณ์และความหลุดพ้น"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
+  },
+  "veluvana-donated": {
+    "title": "พระเจ้าพิมพิสารถวายวัดเวฬุวัน",
+    "shortTitle": "ถวายวัดเวฬุวัน",
+    "place": "ราชคฤห์ ปัจจุบันคือราชคีร์ อินเดีย",
+    "summary": "พระวินัยกล่าวถึงพระเจ้าพิมพิสารถวายสวนเวฬุวันในราชคฤห์แก่พระพุทธเจ้าและพระสงฆ์ เพื่อใช้เป็นที่พำนัก",
+    "significance": [
+      "การถวายที่พำนักถาวรช่วยสนับสนุนการศึกษา การปฏิบัติ และการแสดงธรรม"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
+  },
+  "sariputta-moggallana-ordination": {
+    "title": "พระสารีบุตรและพระโมคคัลลานะออกบวช",
+    "shortTitle": "พระอัครสาวกออกบวช",
+    "place": "ราชคฤห์ ปัจจุบันคือราชคีร์ อินเดีย",
+    "summary": "เมื่อสารีบุตรฟังธรรมจากพระอัสสชิแล้วจึงนำไปบอกโมคคัลลานะ ทั้งสองเข้าเฝ้าพระพุทธเจ้าและขอออกบวชในพระสงฆ์",
+    "significance": [
+      "ทั้งสองเป็นพระสาวกผู้นำที่มีบทบาทสำคัญในการสอนและดูแลชุมชนสงฆ์"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
+  },
+  "ovada-patimokkha-assembly": {
+    "title": "ทรงแสดงโอวาทปาติโมกข์ในวันจาตุรงคสันนิบาต",
+    "shortTitle": "จาตุรงคสันนิบาต",
+    "place": "วัดเวฬุวัน ราชคีร์ อินเดีย",
+    "summary": "ประเพณีเถรวาทระลึกถึงการประชุมพระอรหันต์ 1,250 รูปโดยมิได้นัดหมาย ณ เวฬุวัน ซึ่งพระพุทธเจ้าทรงแสดงโอวาทปาติโมกข์",
+    "significance": [
+      "เป็นที่มาของวันมาฆบูชาและการเน้นความประพฤติที่ดีควบคู่กับการฝึกจิต"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน เรื่องราวอิงประเพณีที่ระลึกถึงในวันมาฆบูชา"
+  },
+  "rahula-novice-ordination": {
+    "title": "ราหุลกุมารบรรพชาเป็นสามเณร",
+    "shortTitle": "ราหุลบรรพชาเป็นสามเณร",
+    "place": "กบิลพัสดุ์ บริเวณเชิงหิมาลัย",
+    "summary": "พระวินัยเล่าว่าเมื่อเสด็จกบิลพัสดุ์ พระพุทธเจ้าทรงให้พระสารีบุตรบรรพชาราหุลเป็นสามเณร",
+    "significance": [
+      "เป็นเรื่องสำคัญของการฝึกสามเณรและหลักเรื่องความยินยอมของบิดามารดาก่อนให้บุตรออกบวช"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน หมุดใช้ติเลาราโกตเป็นจุดอ้างอิง การระบุตำแหน่งกบิลพัสดุ์โบราณยังมีข้อถกเถียง"
+  },
+  "jetavana-donated": {
+    "title": "อนาถบิณฑิกเศรษฐีถวายพระเชตวัน",
+    "shortTitle": "ถวายพระเชตวัน",
+    "place": "สาวัตถี อินเดีย",
+    "summary": "อนาถบิณฑิกเศรษฐีจัดซื้อสวนของเจ้าชายเชตะและสร้างพระเชตวัน เพื่อเป็นที่พำนักของพระพุทธเจ้าและพระสงฆ์",
+    "significance": [
+      "พระเชตวันเป็นศูนย์กลางการแสดงธรรมและเป็นสถานที่กล่าวถึงในพระสูตรจำนวนมาก"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
+  },
+  "bhikkhuni-sangha-founded": {
+    "title": "พระมหาปชาบดีโคตมีและการเกิดภิกษุณีสงฆ์",
+    "shortTitle": "กำเนิดภิกษุณีสงฆ์",
+    "place": "เวสาลี ปัจจุบันคือไวศาลี อินเดีย",
+    "summary": "โคตมีสูตรเล่าการขอบวชของพระมหาปชาบดีโคตมีและการทูลถามของพระอานนท์ เรื่องราวนำไปสู่การเปิดโอกาสให้สตรีเข้าสู่ชีวิตบรรพชิต",
+    "significance": [
+      "เป็นเรื่องราวหลักของการก่อตั้งและสืบทอดภิกษุณีสงฆ์"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "แหล่งอ้างอิงกล่าวถึงเหตุการณ์ในช่วงที่พระพุทธเจ้าทรงประกาศพระศาสนา หมุดใช้ตำแหน่งกลางช่วงราว 528–483 ปีก่อน ค.ศ. สำหรับการแสดงผล ปีและลำดับเมื่อเทียบกับเหตุการณ์ที่ไม่มีปีแน่นอนยังไม่ชัดเจน",
+    "date": "ระหว่างการประกาศพระศาสนา"
+  },
+  "angulimala-ordination": {
+    "title": "พระพุทธเจ้าทรงโปรดองคุลิมาล",
+    "shortTitle": "ทรงโปรดองคุลิมาล",
+    "place": "บริเวณสาวัตถี อินเดีย",
+    "summary": "องคุลิมาลสูตรเล่าว่าพระพุทธเจ้าเสด็จไปพบองคุลิมาล ผู้ละการฆ่าและเข้าสู่ชีวิตบรรพชิต",
+    "significance": [
+      "เรื่องราวเน้นความเป็นไปได้ของการเปลี่ยนแปลงความประพฤติด้วยการปฏิบัติธรรม"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "แหล่งอ้างอิงกล่าวถึงเหตุการณ์ในช่วงที่พระพุทธเจ้าทรงประกาศพระศาสนา หมุดใช้ตำแหน่งกลางช่วงราว 528–483 ปีก่อน ค.ศ. สำหรับการแสดงผล ปีและลำดับเมื่อเทียบกับเหตุการณ์ที่ไม่มีปีแน่นอนยังไม่ชัดเจน หมุดแสดงบริเวณสาวัตถีที่สัมพันธ์กับพระสูตร",
+    "date": "ระหว่างการประกาศพระศาสนา"
+  },
+  "buddha-relinquishes-life": {
+    "title": "ทรงปลงอายุสังขารที่เวสาลี",
+    "shortTitle": "ทรงปลงอายุสังขาร",
+    "place": "เวสาลี ปัจจุบันคือไวศาลี อินเดีย",
+    "summary": "มหาปรินิพพานสูตรกล่าวถึงการปลงอายุสังขารที่จาปาลเจดีย์ และการทรงประกาศว่าจะปรินิพพานในอีกสามเดือน",
+    "significance": [
+      "เป็นเหตุการณ์สำคัญในลำดับการเสด็จครั้งสุดท้าย"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "เหตุการณ์อยู่ในเส้นทางช่วงสุดท้ายตามมหาปรินิพพานสูตร ปีที่วางหมุดใช้ลำดับเวลาโดยประมาณเดียวกับเหตุการณ์ปรินิพพานที่มีอยู่ในเว็บไซต์"
+  },
+  "buddha-final-meal": {
+    "title": "นายจุนทะถวายภัตตาหารมื้อสุดท้าย",
+    "shortTitle": "ภัตตาหารมื้อสุดท้ายที่ปาวา",
+    "place": "ปาวา มักระบุใกล้ฟาซิลนคร อินเดีย",
+    "summary": "ระหว่างการเสด็จครั้งสุดท้าย พระพุทธเจ้าทรงรับภัตตาหารจากนายจุนทะที่ปาวา มหาปรินิพพานสูตรบันทึกพระดำรัสให้ช่วยคลายความกังวลของผู้ถวาย",
+    "significance": [
+      "เชื่อมโยงการเสด็จครั้งสุดท้ายกับความสำคัญของการให้ทาน"
+    ],
+    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "note": "เหตุการณ์อยู่ในเส้นทางช่วงสุดท้ายตามมหาปรินิพพานสูตร ปีที่วางหมุดใช้ลำดับเวลาโดยประมาณเดียวกับเหตุการณ์ปรินิพพานที่มีอยู่ในเว็บไซต์"
+  }
+};

@@ -18,6 +18,20 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "tapussa-bhallika-refuge": [24.696, 84.992, "asia", "Mahabodhi Temple, Bodh Gaya, India", true],
+  "anattalakkhana-sermon": [25.381, 83.025, "asia", "Dhamek Stupa, Sarnath, India"],
+  "yasa-joins-sangha": [25.381, 83.025, "asia", "Sarnath, India"],
+  "first-sixty-missionaries": [25.381, 83.025, "asia", "Sarnath, India"],
+  "fire-sermon-gaya": [24.78, 84.994, "asia", "Brahmayoni Hill, Gaya, India", true],
+  "veluvana-donated": [25.028, 85.42, "asia", "Venu Van, Rajgir, India"],
+  "sariputta-moggallana-ordination": [25.028, 85.42, "asia", "Venu Van, Rajgir, India", true],
+  "ovada-patimokkha-assembly": [25.028, 85.42, "asia", "Venu Van, Rajgir, India"],
+  "rahula-novice-ordination": [27.577, 83.055, "asia", "Tilaurakot, Nepal", true],
+  "jetavana-donated": [27.509, 82.04, "asia", "Jetavana Monastery, Shravasti, India"],
+  "bhikkhuni-sangha-founded": [25.996, 85.11, "asia", "Kutagarasala Vihara, Vaishali, India", true],
+  "angulimala-ordination": [27.509, 82.04, "asia", "Jetavana Monastery, Shravasti, India", true],
+  "buddha-relinquishes-life": [25.988, 85.129, "asia", "Vaishali, Bihar, India", true],
+  "buddha-final-meal": [26.668, 84.062, "asia", "Fazilnagar, Uttar Pradesh, India", true],
   "buddha-first-sermon": [25.381, 83.025, "asia", "Dhamek Stupa, Sarnath, India"],
   "first-buddhist-council": [25.017, 85.414, "asia", "Saptaparni Cave, Rajgir, India", true],
   "sanchi-buddhist-sanctuary": [23.479, 77.74, "asia", "Sanchi Stupa, India"],

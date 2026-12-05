@@ -1,4 +1,4 @@
-import { buddhistThaiEvents } from "./history-buddhism.js";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=buddha-lifetime";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 

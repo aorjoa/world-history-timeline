@@ -1,4 +1,4 @@
-import { buddhistEvents } from "./history-buddhism.js";
+import { buddhistEvents } from "./history-buddhism.js?v=buddha-lifetime";
 import { ancientEvents } from "./history-ancient.js";
 import { laterEvents } from "./history-later.js";
 
@@ -24,7 +24,7 @@ const referenceEvents = [
     source: buddhaSource,
   },
   {
-    id: "buddhas-enlightenment", lane: "buddhism", year: -528, date: "c. 528 BCE",
+    id: "buddhas-enlightenment", sequence: 10, lane: "buddhism", year: -528, date: "c. 528 BCE",
     title: "Enlightenment of the Buddha", shortTitle: "Enlightenment", group: "religions", region: "South Asia",
     place: "Bodh Gayā, India", names: "Buddha Siddhartha Gautama Bodhi tree awakening",
     summary: "According to tradition, Siddhartha attained enlightenment while meditating beneath the Bodhi tree. He then began teaching others about suffering and the path to liberation.",
@@ -33,7 +33,7 @@ const referenceEvents = [
     source: buddhaSource,
   },
   {
-    id: "buddhas-parinirvana", lane: "buddhism", year: -483, date: "c. 483 BCE",
+    id: "buddhas-parinirvana", sequence: 30, lane: "buddhism", year: -483, date: "c. 483 BCE",
     title: "Parinirvana of the Buddha", shortTitle: "Parinirvana (death)", group: "religions", region: "South Asia",
     place: "Kuśinagara, India", names: "Buddha Siddhartha Gautama Kushinagar death",
     summary: "The Buddha’s final passing is called parinirvana in Buddhist tradition. Stories and images of the event often show him lying on his right side among his followers.",
@@ -95,7 +95,7 @@ const referenceEvents = [
 ];
 
 export const present = new Date().getFullYear();
-export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents].sort((a, b) => a.year - b.year);
+export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {
   empires: { label: "Empires", singular: "Empire", icon: "crown", color: "#e69b00" },

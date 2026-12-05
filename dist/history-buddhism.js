@@ -1,7 +1,11 @@
+import { buddhaLifeEvents, buddhaLifeThaiEvents } from "./history-buddha-life.js";
+
 // Additional milestones with Thai translations and reusable Buddhist illustration.
 export const buddhistEvents = [
+  ...buddhaLifeEvents,
   {
     "id": "buddha-first-sermon",
+    "sequence": 30,
     "lane": "buddhism",
     "year": -528,
     "title": "The Buddha delivers his first sermon",
@@ -25,6 +29,7 @@ export const buddhistEvents = [
   },
   {
     "id": "first-buddhist-council",
+    "sequence": 40,
     "lane": "buddhism",
     "year": -483,
     "title": "The First Buddhist Council",
@@ -315,6 +320,7 @@ export const buddhistEvents = [
 ];
 
 export const buddhistThaiEvents = {
+  ...buddhaLifeThaiEvents,
   "buddha-first-sermon": {
     "title": "พระพุทธเจ้าทรงแสดงปฐมเทศนา",
     "place": "สารนาถ อินเดีย",
