@@ -348,7 +348,11 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
   position: absolute; top: var(--axis-inset); height: var(--axis-depth);
   width: 1px; background: #ffffff70;
 }
-.axis-track { right: 10px; }
+.axis-track {
+  right: 10px;
+  /* Follow the full plot when card spacing extends it beyond the time scale. */
+  top: 0; bottom: 0; height: auto;
+}
 .ruler-ticks { position: absolute; inset: 0; }
 .tick {
   position: absolute; right: 10px; top: 0; transform: translate3d(0, var(--tick-y, 0px), 0);
