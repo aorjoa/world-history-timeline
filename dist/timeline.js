@@ -1,13 +1,13 @@
-import { events, groups, lanes, present } from "./history.js?v=buddha-art";
+import { events, groups, lanes, present } from "./history.js?v=buddha-checklist";
 import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=column-banners";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=filter-columns";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=buddha-art";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=buddha-checklist";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=buddha-art";
+import { milestoneMap } from "./milestone-maps.js?v=buddha-checklist";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
 import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js";

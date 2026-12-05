@@ -1,4 +1,4 @@
-// Milestones in the Buddha’s lifetime. Plotting dates are qualified in each note.
+// Milestones in the Buddha’s lifetime and the immediate funeral rites. Plotting dates are qualified in each note.
 export const buddhaLifeEvents = [
   {
     "id": "tapussa-bhallika-refuge",
@@ -187,7 +187,7 @@ export const buddhaLifeEvents = [
     "context": "Buddhism",
     "place": "Veluvana, Rajgir, India",
     "names": "ทรงแสดงโอวาทปาติโมกข์ในวันจาตุรงคสันนิบาต จาตุรงคสันนิบาต",
-    "summary": "Theravada tradition commemorates an unarranged assembly of 1,250 arahants at Veluvana, where the Buddha gave the Ovada Patimokkha.",
+    "summary": "Theravada tradition describes 1,250 arahants assembling at Veluvana without prior arrangement on the full moon of the third lunar month. All had been ordained by the Buddha, who delivered the Ovada Patimokkha.",
     "significance": [
       "The event underlies Magha Puja and its emphasis on ethical conduct and mental cultivation."
     ],
@@ -198,7 +198,7 @@ export const buddhaLifeEvents = [
     "image": "ovada-patimokkha-assembly-scene",
     "imageCaption": "Illustrated reconstruction",
     "date": "c. 527 BCE",
-    "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year. The account follows the tradition commemorated in Magha Puja."
+    "note": "Lunar dates and ages follow Thai Theravada tradition, not a conversion from a securely dated contemporary record. The approximate plotting years follow this timeline’s chronology; other chronologies differ."
   },
   {
     "id": "rahula-novice-ordination",
@@ -310,9 +310,9 @@ export const buddhaLifeEvents = [
     "group": "religions",
     "region": "South Asia",
     "context": "Buddhism",
-    "place": "Vesali, India",
+    "place": "Capala shrine, Vesali, India",
     "names": "ทรงปลงอายุสังขารที่เวสาลี ทรงปลงอายุสังขาร",
-    "summary": "DN 16 recounts the Buddha relinquishing the life principle at the Capala shrine and announcing that his final passing would occur in three months.",
+    "summary": "DN 16 describes the Buddha relinquishing the life principle at the Capala shrine near Vesali and telling Ananda that his parinirvana would occur in three months. Thai tradition associates this with the full moon of the third lunar month.",
     "significance": [
       "The episode marks a decisive stage in the account of the final journey."
     ],
@@ -323,7 +323,7 @@ export const buddhaLifeEvents = [
     "image": "buddha-relinquishes-life-scene",
     "imageCaption": "Illustrated reconstruction",
     "date": "c. 483 BCE",
-    "note": "This event belongs to the final journey in DN 16. The approximate plotting year follows the same chronology as the existing parinirvana milestone."
+    "note": "Lunar dates and ages follow Thai Theravada tradition, not a conversion from a securely dated contemporary record. The approximate plotting years follow this timeline’s chronology; other chronologies differ."
   },
   {
     "id": "buddha-final-meal",
@@ -349,6 +349,56 @@ export const buddhaLifeEvents = [
     "imageCaption": "Illustrated reconstruction",
     "date": "c. 483 BCE",
     "note": "This event belongs to the final journey in DN 16. The approximate plotting year follows the same chronology as the existing parinirvana milestone."
+  },
+  {
+    "id": "buddha-descent-sankassa",
+    "lane": "buddhism",
+    "year": -522,
+    "sequence": 10,
+    "title": "The Buddha teaches his mother and descends at Sankassa",
+    "shortTitle": "Descent at Sankassa",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Sankassa, present-day Sankisa, India",
+    "names": "เสด็จโปรดพุทธมารดาและเปิดโลก เทโวโรหณะและเปิดโลก",
+    "summary": "Theravada tradition recounts the Buddha teaching Abhidhamma during a rains retreat in Tavatimsa to the deva who had formerly been his mother. His descent at Sankassa is remembered as Devorohana and the opening of the worlds, associated in Thai tradition with the full moon of the eleventh lunar month.",
+    "significance": [
+      "Remembered in Buddhist devotional tradition."
+    ],
+    "source": [
+      "National Office of Buddhism · Devorohana",
+      "https://pre.onab.go.th/th/content/category/detail/id/73/iid/9936"
+    ],
+    "image": "buddha-descent-sankassa-scene",
+    "imageCaption": "Illustrated reconstruction",
+    "date": "c. 522 BCE",
+    "note": "This is a traditional religious narrative. The marker uses approximately the seventh teaching-year rains retreat, counting the awakening year as the first, within this timeline’s chronology; it is not an independently verified historical date."
+  },
+  {
+    "id": "buddha-cremation",
+    "lane": "buddhism",
+    "year": -483,
+    "sequence": 35,
+    "title": "Cremation of the Buddha at Kushinagar",
+    "shortTitle": "Cremation of the Buddha",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "place": "Makutabandhana, Kushinagar, India",
+    "names": "ถวายพระเพลิงพระพุทธสรีระ ถวายพระเพลิงพระพุทธสรีระ",
+    "summary": "Buddhist tradition recounts the Mallas and the monastic community, including Mahakassapa, paying their final respects at Makutabandhana in Kushinagar. Thai tradition commemorates the cremation on the eighth waning day of the sixth lunar month, eight days after parinirvana, as Atthami Puja.",
+    "significance": [
+      "Remembered in Buddhist devotional tradition."
+    ],
+    "source": [
+      "Princess Maha Chakri Sirindhorn Anthropology Centre · Atthami Puja",
+      "https://rituals-ncs.sac.or.th/detail.php?lang=th&r_id=90"
+    ],
+    "image": "buddha-cremation-scene",
+    "imageCaption": "Illustrated reconstruction",
+    "date": "c. 483 BCE",
+    "note": "Lunar dates and ages follow Thai Theravada tradition, not a conversion from a securely dated contemporary record. The approximate plotting years follow this timeline’s chronology; other chronologies differ."
   }
 ];
 
@@ -434,12 +484,12 @@ export const buddhaLifeThaiEvents = {
     "title": "ทรงแสดงโอวาทปาติโมกข์ในวันจาตุรงคสันนิบาต",
     "shortTitle": "จาตุรงคสันนิบาต",
     "place": "วัดเวฬุวัน ราชคีร์ อินเดีย",
-    "summary": "ประเพณีเถรวาทระลึกถึงการประชุมพระอรหันต์ 1,250 รูปโดยมิได้นัดหมาย ณ เวฬุวัน ซึ่งพระพุทธเจ้าทรงแสดงโอวาทปาติโมกข์",
+    "summary": "ตามประเพณีเถรวาท พระอรหันตสาวก 1,250 รูป ซึ่งพระพุทธเจ้าทรงอุปสมบทให้ มาประชุม ณ วัดเวฬุวันโดยมิได้นัดหมาย ในวันขึ้น 15 ค่ำ เดือน 3 พระองค์ทรงแสดงโอวาทปาติโมกข์ เหตุการณ์ประกอบด้วยองค์สี่จึงเรียกว่าจาตุรงคสันนิบาต",
     "significance": [
       "เป็นที่มาของวันมาฆบูชาและการเน้นความประพฤติที่ดีควบคู่กับการฝึกจิต"
     ],
     "imageCaption": "ภาพวาดจำลองเหตุการณ์",
-    "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน เรื่องราวอิงประเพณีที่ระลึกถึงในวันมาฆบูชา"
+    "note": "วันจันทรคติและพระชนมายุเป็นไปตามพุทธประวัติและประเพณีเถรวาทที่ใช้ในประเทศไทย มิใช่การแปลงวันจากหลักฐานร่วมสมัย ปีบนเส้นเวลาเป็นปีโดยประมาณตามลำดับเวลาของเว็บไซต์ ซึ่งแตกต่างได้ในลำดับเวลาแบบอื่น"
   },
   "rahula-novice-ordination": {
     "title": "ราหุลกุมารบรรพชาเป็นสามเณร",
@@ -490,13 +540,13 @@ export const buddhaLifeThaiEvents = {
   "buddha-relinquishes-life": {
     "title": "ทรงปลงอายุสังขารที่เวสาลี",
     "shortTitle": "ทรงปลงอายุสังขาร",
-    "place": "เวสาลี ปัจจุบันคือไวศาลี อินเดีย",
-    "summary": "มหาปรินิพพานสูตรกล่าวถึงการปลงอายุสังขารที่จาปาลเจดีย์ และการทรงประกาศว่าจะปรินิพพานในอีกสามเดือน",
+    "place": "ปาวาลเจดีย์ เมืองเวสาลี อินเดีย",
+    "summary": "มหาปรินิพพานสูตรกล่าวถึงการทรงปลงอายุสังขาร ณ ปาวาลเจดีย์ เมืองเวสาลี และตรัสแก่พระอานนท์ว่าจะเสด็จดับขันธปรินิพพานในอีก 3 เดือน ตามพุทธประวัติไทยตรงกับวันขึ้น 15 ค่ำ เดือน 3",
     "significance": [
       "เป็นเหตุการณ์สำคัญในลำดับการเสด็จครั้งสุดท้าย"
     ],
     "imageCaption": "ภาพวาดจำลองเหตุการณ์",
-    "note": "เหตุการณ์อยู่ในเส้นทางช่วงสุดท้ายตามมหาปรินิพพานสูตร ปีที่วางหมุดใช้ลำดับเวลาโดยประมาณเดียวกับเหตุการณ์ปรินิพพานที่มีอยู่ในเว็บไซต์"
+    "note": "วันจันทรคติและพระชนมายุเป็นไปตามพุทธประวัติและประเพณีเถรวาทที่ใช้ในประเทศไทย มิใช่การแปลงวันจากหลักฐานร่วมสมัย ปีบนเส้นเวลาเป็นปีโดยประมาณตามลำดับเวลาของเว็บไซต์ ซึ่งแตกต่างได้ในลำดับเวลาแบบอื่น"
   },
   "buddha-final-meal": {
     "title": "นายจุนทะถวายภัตตาหารมื้อสุดท้าย",
@@ -508,5 +558,27 @@ export const buddhaLifeThaiEvents = {
     ],
     "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "เหตุการณ์อยู่ในเส้นทางช่วงสุดท้ายตามมหาปรินิพพานสูตร ปีที่วางหมุดใช้ลำดับเวลาโดยประมาณเดียวกับเหตุการณ์ปรินิพพานที่มีอยู่ในเว็บไซต์"
+  },
+  "buddha-descent-sankassa": {
+    "title": "เสด็จโปรดพุทธมารดาและเปิดโลก",
+    "shortTitle": "เทโวโรหณะและเปิดโลก",
+    "place": "เมืองสังกัสสะ ปัจจุบันคือสังกิสสะ อินเดีย",
+    "summary": "ตามพุทธประวัติเถรวาท พระพุทธเจ้าเสด็จจำพรรษาที่สวรรค์ชั้นดาวดึงส์เพื่อแสดงพระอภิธรรมโปรดเทพผู้เคยเป็นพระพุทธมารดา ครบสามเดือนแล้วเสด็จลง ณ เมืองสังกัสสะ ในวันออกพรรษา ขึ้น 15 ค่ำ เดือน 11 เรียกว่าเทโวโรหณะ และเล่าเป็นเหตุการณ์พระพุทธเจ้าเปิดโลก ส่วนการตักบาตรเทโวนิยมจัดในวันรุ่งขึ้น แรม 1 ค่ำ เดือน 11",
+    "significance": [
+      "เป็นเหตุการณ์สำคัญในพุทธประวัติและการระลึกถึงตามพุทธประเพณี"
+    ],
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
+    "note": "เป็นเรื่องเล่าทางศาสนาตามพุทธประเพณี ปีที่วางหมุดประมาณจากพรรษาที่ 7 หลังตรัสรู้ โดยนับปีตรัสรู้เป็นพรรษาแรกตามลำดับเวลาของเว็บไซต์ มิใช่ปีที่ยืนยันด้วยหลักฐานร่วมสมัย หมุดแผนที่ระบุตำแหน่งเมืองสังกัสสะบนโลก ไม่ใช่สวรรค์ชั้นดาวดึงส์"
+  },
+  "buddha-cremation": {
+    "title": "ถวายพระเพลิงพระพุทธสรีระ",
+    "shortTitle": "ถวายพระเพลิงพระพุทธสรีระ",
+    "place": "มกุฏพันธนเจดีย์ เมืองกุสินารา อินเดีย",
+    "summary": "ตามพุทธประวัติ มัลลกษัตริย์และชาวเมืองกุสินารา พร้อมพระสงฆ์ซึ่งมีพระมหากัสสปะเป็นประธาน ประกอบพิธีถวายพระเพลิงพระพุทธสรีระ ณ มกุฏพันธนเจดีย์ หลังปรินิพพาน 8 วัน ตามประเพณีไทยตรงกับวันแรม 8 ค่ำ เดือน 6 เป็นเหตุการณ์ที่ระลึกถึงในวันอัฏฐมีบูชา",
+    "significance": [
+      "เป็นเหตุการณ์สำคัญในพุทธประวัติและการระลึกถึงตามพุทธประเพณี"
+    ],
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
+    "note": "วันจันทรคติและพระชนมายุเป็นไปตามพุทธประวัติและประเพณีเถรวาทที่ใช้ในประเทศไทย มิใช่การแปลงวันจากหลักฐานร่วมสมัย ปีบนเส้นเวลาเป็นปีโดยประมาณตามลำดับเวลาของเว็บไซต์ ซึ่งแตกต่างได้ในลำดับเวลาแบบอื่น"
   }
 };

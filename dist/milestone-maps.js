@@ -18,6 +18,8 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "buddha-descent-sankassa": [27.335, 79.27, "asia", "Sankisa, Uttar Pradesh, India", true],
+  "buddha-cremation": [26.733, 83.901, "asia", "Ramabhar Stupa, Kushinagar, India", true],
   "tapussa-bhallika-refuge": [24.696, 84.992, "asia", "Mahabodhi Temple, Bodh Gaya, India", true],
   "anattalakkhana-sermon": [25.381, 83.025, "asia", "Dhamek Stupa, Sarnath, India"],
   "yasa-joins-sangha": [25.381, 83.025, "asia", "Sarnath, India"],

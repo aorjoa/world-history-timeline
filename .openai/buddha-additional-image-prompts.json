@@ -1,0 +1,15 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "buddha-descent-sankassa",
+      "prompt": "Create a horizontal 3:2 warm painterly historical Buddhist illustration matching fine hand-painted storybook murals, earthy ochre and green, detailed faces and natural light. Depict the traditional Theravada story of the Buddha's descent from Tavatimsa heaven to Sankassa after teaching his mother. Central Buddha mature Indian man age about 42 with short dark curls, saffron robe, calm expression, subtle halo, descending a luminous staircase from gently parted clouds toward an ancient northern Indian town and grove, where monks and laypeople respectfully await below. Upper background a small ethereal scene with the Buddha teaching devas including the deva who was formerly his mother, clearly symbolic celestial setting. Spiritual and dignified, not science fiction. Ancient Indian timber/thatch buildings, no modern temples, no text, no lettering, no numbers, no border. Clear scene distinguishes this event from ordinary sermons.",
+      "output": "dist/assets/milestones/buddha-descent-sankassa-scene.jpg"
+    },
+    {
+      "id": "buddha-cremation",
+      "prompt": "Create a horizontal 3:2 warm painterly historical Buddhist illustration, fine hand-painted storybook mural, earthy ochre green soft gold, detailed natural scenery. Depict the traditional solemn cremation ceremony of the Buddha at Makutabandhana, Kushinagar in ancient northern India. A dignified completely covered funerary bier atop a sandalwood pyre in a grove, modest golden flames and light smoke; the body is fully concealed under cloth, absolutely no exposed body or gore. Senior monk Mahakassapa and saffron-robed monks pay respects with joined palms in foreground, Malla nobles and townspeople respectfully behind. Solemn serene memorial, simple ancient Indian dress, no modern pagodas or buildings, no text, no lettering, no numbers, no border. Clearly a funerary ceremony not a living Buddha sermon.",
+      "output": "dist/assets/milestones/buddha-cremation-scene.jpg"
+    }
+  ]
+}

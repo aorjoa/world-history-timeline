@@ -1,4 +1,4 @@
-import { buddhistEvents } from "./history-buddhism.js?v=buddha-art";
+import { buddhistEvents } from "./history-buddhism.js?v=buddha-checklist";
 import { ancientEvents } from "./history-ancient.js";
 import { laterEvents } from "./history-later.js";
 
@@ -9,8 +9,8 @@ const referenceEvents = [
     id: "birth-of-siddhartha-gautama", image: "birth-of-siddhartha-gautama-scene", imageCaption: "Illustrated reconstruction", lane: "buddhism", year: -563, date: "c. 563 BCE",
     title: "Birth of Siddhartha Gautama", group: "religions", region: "South Asia",
     place: "Lumbinī, present-day Nepal", names: "Buddha Shakyamuni Sakyamuni", featured: true,
-    summary: "Buddhist tradition places the birth of Siddhartha Gautama near the foothills of the Himalayas. His life and teachings became the foundation of Buddhism.",
-    note: buddhaNote,
+    summary: "In Buddhist tradition, Siddhartha was born beneath a sal tree in Lumbini Grove, in present-day Nepal. Thai Theravada tradition commemorates his birth on the full moon of the sixth lunar month.",
+    note: "Lunar dates and ages follow Thai Theravada tradition, not a conversion from a securely dated contemporary record. The approximate plotting years follow this timeline’s chronology; other chronologies differ.",
     significance: ["Buddhists remember his birth as one of the major events of his life.", "Lumbinī became an important pilgrimage site."],
     source: buddhaSource,
   },
@@ -18,8 +18,8 @@ const referenceEvents = [
     id: "buddhas-renunciation", image: "buddhas-renunciation-scene", imageCaption: "Illustrated reconstruction", lane: "buddhism", year: -534, date: "c. 534 BCE",
     title: "The Great Renunciation", shortTitle: "Renunciation", group: "religions", region: "South Asia",
     place: "Himalayan foothills", names: "Buddha Siddhartha Gautama palace",
-    summary: "In Buddhist accounts, Siddhartha left his household and began a life of religious study and practice. The search that followed led him to reject extreme asceticism.",
-    note: buddhaNote,
+    summary: "According to Buddhist tradition, Siddhartha undertook the Great Renunciation at age 29, leaving palace life and his royal inheritance to seek liberation from suffering.",
+    note: "Lunar dates and ages follow Thai Theravada tradition, not a conversion from a securely dated contemporary record. The approximate plotting years follow this timeline’s chronology; other chronologies differ.",
     significance: ["The story marks Siddhartha’s decision to seek a way beyond suffering.", "It introduces the Middle Way, a core idea in Buddhist teaching."],
     source: buddhaSource,
   },
@@ -27,8 +27,8 @@ const referenceEvents = [
     id: "buddhas-enlightenment", image: "buddhas-enlightenment-scene", imageCaption: "Illustrated reconstruction", sequence: 10, lane: "buddhism", year: -528, date: "c. 528 BCE",
     title: "Enlightenment of the Buddha", shortTitle: "Enlightenment", group: "religions", region: "South Asia",
     place: "Bodh Gayā, India", names: "Buddha Siddhartha Gautama Bodhi tree awakening",
-    summary: "According to tradition, Siddhartha attained enlightenment while meditating beneath the Bodhi tree. He then began teaching others about suffering and the path to liberation.",
-    note: buddhaNote,
+    summary: "According to Buddhist tradition, Siddhartha attained supreme awakening at age 35 beneath the Bodhi tree at Uruvela near the Neranjara River, in the Bodh Gaya area. Thai Theravada tradition commemorates this on the full moon of the sixth lunar month.",
+    note: "Lunar dates and ages follow Thai Theravada tradition, not a conversion from a securely dated contemporary record. The approximate plotting years follow this timeline’s chronology; other chronologies differ.",
     significance: ["Bodh Gayā became one of Buddhism’s most important pilgrimage sites.", "The awakening is central to the account of how Siddhartha became the Buddha."],
     source: buddhaSource,
   },
@@ -36,8 +36,8 @@ const referenceEvents = [
     id: "buddhas-parinirvana", image: "buddhas-parinirvana-scene", imageCaption: "Illustrated reconstruction", sequence: 30, lane: "buddhism", year: -483, date: "c. 483 BCE",
     title: "Parinirvana of the Buddha", shortTitle: "Parinirvana (death)", group: "religions", region: "South Asia",
     place: "Kuśinagara, India", names: "Buddha Siddhartha Gautama Kushinagar death",
-    summary: "The Buddha’s final passing is called parinirvana in Buddhist tradition. Stories and images of the event often show him lying on his right side among his followers.",
-    note: buddhaNote,
+    summary: "According to Buddhist tradition, the Buddha entered parinirvana at age 80, lying on his right side between twin sal trees in the Mallas’ sal grove at Kushinagar. Thai Theravada tradition commemorates this on the full moon of the sixth lunar month.",
+    note: "Lunar dates and ages follow Thai Theravada tradition, not a conversion from a securely dated contemporary record. The approximate plotting years follow this timeline’s chronology; other chronologies differ.",
     significance: ["Kuśinagara became a major pilgrimage destination.", "The reclining Buddha became a familiar image across Buddhist artistic traditions."],
     source: buddhaSource,
   },

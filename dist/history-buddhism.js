@@ -1,4 +1,4 @@
-import { buddhaLifeEvents, buddhaLifeThaiEvents } from "./history-buddha-life.js?v=buddha-art";
+import { buddhaLifeEvents, buddhaLifeThaiEvents } from "./history-buddha-life.js?v=buddha-checklist";
 
 // Additional milestones with Thai translations and reusable Buddhist illustration.
 export const buddhistEvents = [
@@ -14,18 +14,15 @@ export const buddhistEvents = [
     "place": "Sarnath, India",
     "context": "Buddhism",
     "names": "พระพุทธเจ้าทรงแสดงปฐมเทศนา",
-    "summary": "Buddhist tradition places the first teaching after enlightenment at the Deer Park in Sarnath. Five former companions became his first monastic disciples.",
+    "summary": "According to Buddhist tradition, the Buddha taught the Dhammacakkappavattana Sutta to the five ascetics at Isipatana Deer Park, Sarnath. Kondanna gained the Dhamma eye and was ordained as the first monk. Thai Theravada tradition commemorates this on the full moon of the eighth lunar month.",
     "significance": [
       "The first sermon marks the beginning of the Buddha’s teaching community."
     ],
-    "source": [
-      "The Metropolitan Museum of Art",
-      "https://www.metmuseum.org/art/collection/search/38123"
-    ],
+    "source": ["National Office of Buddhism · Asalha Puja", "https://cnt.onab.go.th/th/content/category/detail/id/73/iid/462"],
     "image": "buddha-first-sermon-scene",
     "imageCaption": "Illustrated reconstruction",
     "date": "c. 528 BCE",
-    "note": "The approximate year follows the chronology used elsewhere in this timeline. Early Buddhist dates vary between traditions and scholarly reconstructions."
+    "note": "Lunar dates and ages follow Thai Theravada tradition, not a conversion from a securely dated contemporary record. The approximate plotting years follow this timeline’s chronology; other chronologies differ."
   },
   {
     "id": "first-buddhist-council",
@@ -324,12 +321,12 @@ export const buddhistThaiEvents = {
   "buddha-first-sermon": {
     "title": "พระพุทธเจ้าทรงแสดงปฐมเทศนา",
     "place": "สารนาถ อินเดีย",
-    "summary": "ตามพุทธประวัติ พระพุทธเจ้าทรงแสดงธรรมครั้งแรกหลังตรัสรู้ ณ ป่าอิสิปตนมฤคทายวัน เมืองสารนาถ แก่ปัญจวัคคีย์ทั้งห้า ซึ่งกลายเป็นพระสาวกรุ่นแรก",
+    "summary": "ตามพุทธประวัติ ทรงแสดงธัมมจักกัปปวัตนสูตรเป็นปฐมเทศนาแก่ปัญจวัคคีย์ ณ ป่าอิสิปตนมฤคทายวัน เมืองพาราณสี ในวันขึ้น 15 ค่ำ เดือน 8 พระอัญญาโกณฑัญญะได้ดวงตาเห็นธรรมและได้รับการอุปสมบทเป็นพระสงฆ์รูปแรก ทำให้พระรัตนตรัยครบสามองค์",
     "significance": [
       "เป็นจุดเริ่มต้นของการประกาศพระธรรมและชุมชนสงฆ์"
     ],
     "imageCaption": "ภาพวาดจำลองเหตุการณ์",
-    "note": "ปีโดยประมาณใช้ลำดับเวลาเดียวกับพุทธประวัติในเส้นเวลานี้ ประเพณีแต่ละสายและการศึกษาทางประวัติศาสตร์อาจกำหนดปีต่างกัน"
+    "note": "วันจันทรคติและพระชนมายุเป็นไปตามพุทธประวัติและประเพณีเถรวาทที่ใช้ในประเทศไทย มิใช่การแปลงวันจากหลักฐานร่วมสมัย ปีบนเส้นเวลาเป็นปีโดยประมาณตามลำดับเวลาของเว็บไซต์ ซึ่งแตกต่างได้ในลำดับเวลาแบบอื่น"
   },
   "first-buddhist-council": {
     "title": "สังคายนาพระธรรมวินัยครั้งแรก",
