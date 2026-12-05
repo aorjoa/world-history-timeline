@@ -1,3 +1,4 @@
+import { thonburiEvents } from "./history-thonburi.js?v=thonburi";
 import { rattanakosinEvents } from "./history-rattanakosin.js?v=rattanakosin";
 import { thaiKingdomDetailEvents } from "./history-thai-kingdoms-expanded.js?v=thai-kingdoms-expanded";
 import { thaiKingdomEvents } from "./history-thai-kingdoms.js?v=thai-kingdoms";
@@ -114,7 +115,7 @@ const referenceEvents = [
 
 export const earliestYear = -4000;
 export const present = new Date().getFullYear();
-export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents, ...asianMathematicsEvents, ...lateEgyptEvents, ...earlyEgyptEvents, ...europeBuddhaEvents, ...thaiKingdomEvents, ...thaiKingdomDetailEvents, ...rattanakosinEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
+export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents, ...asianMathematicsEvents, ...lateEgyptEvents, ...earlyEgyptEvents, ...europeBuddhaEvents, ...thaiKingdomEvents, ...thaiKingdomDetailEvents, ...rattanakosinEvents, ...thonburiEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {
   empires: { label: "Empires", singular: "Empire", icon: "crown", color: "#e69b00" },

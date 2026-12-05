@@ -19,6 +19,27 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "taksin-birth-ayutthaya": [14.356,100.568,"asia","Ayutthaya, Thailand",true],
+  "taksin-ayutthaya-breakout": [14.354,100.583,"asia","Wat Phichai Songkhram, Ayutthaya, Thailand",true],
+  "taksin-rayong-rally": [12.675,101.281,"asia","Wat Lum, Rayong, Thailand",true],
+  "taksin-chanthaburi-base": [12.613,102.104,"asia","Chanthaburi old town, Thailand",true],
+  "taksin-chanthaburi-fleet": [12.53,102.11,"asia","Samed Ngam, Chanthaburi, Thailand",true],
+  "taksin-pho-sam-ton-victory": [14.423,100.558,"asia","Pho Sam Ton, Bang Pahan, Ayutthaya, Thailand",true],
+  "taksin-coronation-thonburi": [13.744,100.488,"asia","Wang Derm Palace, Thonburi, Bangkok, Thailand",true],
+  "thonburi-postwar-food-relief": [13.744,100.489,"asia","Thonburi, Bangkok, Thailand",true],
+  "taksin-phimai-campaign": [15.221,102.494,"asia","Phimai, Nakhon Ratchasima, Thailand",true],
+  "taksin-nakhon-si-campaign": [8.416,99.966,"asia","Nakhon Si Thammarat old town, Thailand",true],
+  "santa-cruz-thonburi-community": [13.738,100.494,"asia","Santa Cruz Church, Kudi Chin, Bangkok, Thailand",false],
+  "taksin-chao-phra-fang-campaign": [17.62,100.1,"asia","Uttaradit, Thailand",true],
+  "thonburi-chiang-mai-campaign": [18.788,98.987,"asia","Chiang Mai old city, Thailand",true],
+  "thonburi-bang-kaeo-defence": [13.529,99.813,"asia","Ratchaburi, Thailand",true],
+  "thonburi-phitsanulok-war": [16.824,100.263,"asia","Phitsanulok old city, Thailand",true],
+  "thonburi-traiphum-manuscript": [13.752,100.485,"asia","Wat Rakhang Khositaram, Bangkok, Thailand",true],
+  "thonburi-vientiane-campaign": [17.966,102.608,"asia","Vientiane, Laos",true],
+  "emerald-buddha-wat-chaeng": [13.744,100.489,"asia","Wat Arun, Bangkok, Thailand",true],
+  "thonburi-qing-tribute-mission": [23.129,113.264,"asia","Guangzhou, Guangdong, China",true],
+  "thonburi-political-transition-1782": [13.744,100.488,"asia","Wang Derm Palace, Thonburi, Bangkok, Thailand",true],
+
   "rama-one-buddhist-council": [13.756,100.4902,"asia","Wat Mahathat Yuwaratrangsarit, Bangkok, Thailand",true],
   "three-seals-law-code": [13.75,100.492,"asia","Grand Palace, Bangkok, Thailand",true],
   "burney-treaty-siam": [13.75,100.49,"asia","Bangkok, Thailand",true],

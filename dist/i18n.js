@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=rattanakosin";
+import { thaiEvents } from "./events-th.js?v=thonburi";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
@@ -63,7 +63,7 @@ const th = {
   google: "ค้นหา {title} ด้วย Google (เปิดในแท็บใหม่)", noResults: "ไม่พบเหตุการณ์ ลองค้นหาชื่อ สถานที่ หรือปี", rangeError: "กรอกปีเริ่มต้นก่อนปีสิ้นสุด โดยอยู่ระหว่าง 4000 ปีก่อน ค.ศ. ถึง ค.ศ. {year}", copied: "คัดลอกลิงก์มุมมองนี้แล้ว", cultureExample: " (เช่น วัฒนธรรม)", illustration: "ภาพประกอบเหตุการณ์ {title}",
 };
 export const phrases = {
-  "Dvaravati": "ทวารวดี", "Hariphunchai": "หริภุญไชย", "Srivijaya networks": "เครือข่ายศรีวิชัย", "Sukhothai": "สุโขทัย", "Lanna": "ล้านนา", "Ayutthaya": "อยุธยา", "Sukhothai and Ayutthaya": "สุโขทัยและอยุธยา", "Thonburi": "ธนบุรี", "Rattanakosin": "รัตนโกสินทร์",
+  "Dvaravati": "ทวารวดี", "Hariphunchai": "หริภุญไชย", "Srivijaya networks": "เครือข่ายศรีวิชัย", "Sukhothai": "สุโขทัย", "Lanna": "ล้านนา", "Ayutthaya": "อยุธยา", "Sukhothai and Ayutthaya": "สุโขทัยและอยุธยา", "Rise of Taksin": "พระเจ้าตากสินก่อนครองราชย์", "Thonburi": "ธนบุรี", "Rattanakosin": "รัตนโกสินทร์",
   "Egypt": "อียิปต์", "Archaic Greece": "กรีกยุคอาร์เคอิก", "Early Celtic Europe": "ยุโรปเคลต์ยุคต้น", "Etruscan Italy": "อิตาลีอีทรัสกัน", "Early Rome": "โรมยุคต้น",
   "Earth sciences": "ธรณีวิทยาและโลกศาสตร์",
   "Computing": "คอมพิวเตอร์", "Internet": "อินเทอร์เน็ต", "Artificial intelligence": "ปัญญาประดิษฐ์ (AI)",

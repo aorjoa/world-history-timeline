@@ -1,17 +1,17 @@
-import { migrateLegacySpaceView } from "./view-migrations.js?v=rattanakosin";
-import { events, groups, lanes, present, earliestYear } from "./history.js?v=rattanakosin";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=thonburi";
+import { events, groups, lanes, present, earliestYear } from "./history.js?v=thonburi";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=rattanakosin";
+import { topics, topicFor } from "./topics.js?v=thonburi";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=rattanakosin";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=rattanakosin";
+import { icon, mountIcons } from "./icons.js?v=thonburi";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=thonburi";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=shared-time-axis";
-import { milestoneMap } from "./milestone-maps.js?v=rattanakosin";
+import { milestoneMap } from "./milestone-maps.js?v=thonburi";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=rattanakosin";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=thonburi";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);
