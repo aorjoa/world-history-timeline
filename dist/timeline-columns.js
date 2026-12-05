@@ -1,11 +1,14 @@
-import { groups } from "./history.js?v=other-religions";
-import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=other-religions";
+import { groups } from "./history.js?v=three-faiths";
+import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=three-faiths";
 
 const overviewModes = ["auto", "continents", "regions", "categories", "topics"];
 const religionStyles = {
   buddhism: { theme: "buddhism", glyph: "lotus" },
   christianity: { theme: "rome", glyph: "cross" },
   islam: { theme: "connections", glyph: "crescent" },
+  hinduism: { theme: "buddhism", glyph: "temple" },
+  judaism: { theme: "persia", glyph: "menorah" },
+  sikhism: { theme: "china", glyph: "khanda" },
 };
 
 export function validPerspective(value, activeGroups) {

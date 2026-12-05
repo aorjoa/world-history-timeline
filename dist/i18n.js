@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=other-religions";
+import { thaiEvents } from "./events-th.js?v=three-faiths";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
@@ -62,6 +62,7 @@ const th = {
 };
 export const phrases = {
   "Empires": "จักรวรรดิ", "Empire": "จักรวรรดิ", "Religions": "ศาสนา", "Religion": "ศาสนา", "Philosophies": "ปรัชญา", "Philosophy": "ปรัชญา", "Civilizations": "อารยธรรม", "Civilization": "อารยธรรม", "Others": "อื่น ๆ", "Culture": "วัฒนธรรม",
+  "Hinduism": "ศาสนาฮินดู", "Judaism": "ศาสนายิว", "Sikhism": "ศาสนาซิกข์",
   "Christianity": "คริสต์ศาสนา", "Islam": "ศาสนาอิสลาม",
   "Asia": "เอเชีย", "South Asia": "เอเชียใต้", "Europe": "ยุโรป", "East Asia": "เอเชียตะวันออก", "West Asia": "เอเชียตะวันตก", "Southeast Asia": "เอเชียตะวันออกเฉียงใต้", "Central Asia": "เอเชียกลาง", "Africa": "แอฟริกา", "Americas": "ทวีปอเมริกา", "North America": "อเมริกาเหนือ", "South America": "อเมริกาใต้", "Oceania": "โอเชียเนีย",
   "India": "อินเดีย", "Moon": "ดวงจันทร์",

@@ -1,5 +1,6 @@
-import { otherReligionEvents } from "./history-other-religions.js?v=other-religions";
-import { buddhistEvents } from "./history-buddhism.js?v=other-religions";
+import { additionalFaithEvents } from "./history-additional-faiths.js?v=three-faiths";
+import { otherReligionEvents } from "./history-other-religions.js?v=three-faiths";
+import { buddhistEvents } from "./history-buddhism.js?v=three-faiths";
 import { ancientEvents } from "./history-ancient.js";
 import { laterEvents } from "./history-later.js";
 
@@ -96,7 +97,7 @@ const referenceEvents = [
 ];
 
 export const present = new Date().getFullYear();
-export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
+export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {
   empires: { label: "Empires", singular: "Empire", icon: "crown", color: "#e69b00" },

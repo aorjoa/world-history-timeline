@@ -18,6 +18,21 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "rigveda-oral-tradition": [31.15, 75.34, "asia", "Punjab, India", true],
+  "early-upanishads": [25.318, 83.01, "asia", "Varanasi, India", true],
+  "bhagavad-gita-composition": [29.969, 76.879, "asia", "Kurukshetra, Haryana, India", true],
+  "brihadisvara-temple-consecrated": [10.783, 79.131, "asia", "Brihadeeswara Temple, Thanjavur, India", true],
+  "angkor-wat-hindu-temple": [13.412, 103.867, "asia", "Angkor Wat, Cambodia", true],
+  "first-temple-destruction": [31.778, 35.235, "asia", "Temple Mount, Jerusalem", true],
+  "second-temple-completed": [31.778, 35.235, "asia", "Temple Mount, Jerusalem", true],
+  "hanukkah-temple-rededication": [31.778, 35.235, "asia", "Temple Mount, Jerusalem", true],
+  "second-temple-destruction": [31.778, 35.235, "asia", "Temple Mount, Jerusalem", true],
+  "mishnah-redaction": [32.753, 35.279, "asia", "Tzipori National Park, Galilee", true],
+  "birth-of-guru-nanak": [31.449, 73.698, "asia", "Gurdwara Janam Asthan, Nankana Sahib, Pakistan", true],
+  "kartarpur-community": [32.087, 75.018, "asia", "Gurdwara Darbar Sahib Kartarpur, Pakistan", true],
+  "adi-granth-installed": [31.62, 74.877, "asia", "Harmandir Sahib, Amritsar, India", true],
+  "khalsa-founded": [31.235, 76.502, "asia", "Takht Sri Kesgarh Sahib, Anandpur Sahib, India", true],
+  "guru-granth-eternal-guru": [19.153, 77.324, "asia", "Takht Sachkhand Sri Hazur Sahib, Nanded, India", true],
   "nativity-of-jesus": [31.704, 35.207, "asia", "Church of the Nativity, Bethlehem", true],
   "jesus-crucifixion-resurrection": [31.778, 35.23, "asia", "Church of the Holy Sepulchre, Jerusalem", true],
   "pentecost-jerusalem": [31.772, 35.229, "asia", "Cenacle, Jerusalem", true],

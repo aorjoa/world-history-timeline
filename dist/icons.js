@@ -10,6 +10,8 @@ const glyphs = {
   "chevron-left": '<path d="m15 5-7 7 7 7"/>',
   "chevron-right": '<path d="m9 5 7 7-7 7"/>',
   cross: '<path d="M12 3v18M5 9h14"/>',
+  menorah: '<path d="M12 3v17M4 5v4a8 8 0 0 0 16 0V5M7 5v4a5 5 0 0 0 10 0V5M9.5 5v4a2.5 2.5 0 0 0 5 0V5M8 21h8"/>',
+  khanda: '<circle cx="12" cy="11" r="5"/><path d="m12 2-2 5 1 8h2l1-8-2-5ZM12 15v7M4 5C0 12 4 18 10 20M20 5c4 7 0 13-6 15M3 4l1 4M21 4l-1 4"/>',
   crescent: '<path d="M19.5 16.5A8.5 8.5 0 0 1 9 4.5 8.5 8.5 0 1 0 19.5 16.5Z"/>',
   more: '<circle cx="4" cy="12" r="1.55" fill="currentColor"/><circle cx="12" cy="12" r="1.55" fill="currentColor"/><circle cx="20" cy="12" r="1.55" fill="currentColor"/>',
   pin: '<path d="M20 9.5c0 5.2-8 12-8 12s-8-6.8-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="9" r="2.1"/>',

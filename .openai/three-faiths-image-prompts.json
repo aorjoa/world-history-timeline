@@ -1,0 +1,80 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "rigveda-oral-tradition",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Ancient Vedic oral transmission in northwestern South Asia: small group of adult reciters in plain unstitched cloth around a modest square fire altar in a riverside clearing, speaking and listening, second-millennium BCE rural huts and cattle in background, no books, no manuscripts, no stone temples. Convey memorized hymns, not a named founder.",
+      "output": "dist/assets/milestones/rigveda-oral-tradition-scene.jpg"
+    },
+    {
+      "id": "early-upanishads",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Early Upanishadic philosophical dialogue in northern India in first millennium BCE: an elder sage seated beneath a broad forest tree, quietly discussing with two adult seekers, gestures suggesting inquiry, peaceful Gangetic plain and simple forest hermitage beyond. No fire sacrifice, no books, no temples. Distinct from Vedic chanting.",
+      "output": "dist/assets/milestones/early-upanishads-scene.jpg"
+    },
+    {
+      "id": "bhagavad-gita-composition",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Symbolic traditional literary scene from the Bhagavad Gita: Krishna in a dignified blue-toned human form, gold crown with a single peacock feather, as a charioteer calmly advising Arjuna, who sits with lowered bow in a stationary ancient two-wheeled chariot. White horses and far-distant armies as soft silhouettes on a plain at dawn. No combat, no gore, no text. Clearly devotional literary illustration, not an asserted historical battle photograph.",
+      "output": "dist/assets/milestones/bhagavad-gita-composition-scene.jpg"
+    },
+    {
+      "id": "brihadisvara-temple-consecrated",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Brihadisvara Shiva temple at Thanjavur completed in1010: accurate imposing steeply stepped pyramidal granite vimana with rounded crowning stone, lower pillared mandapa, broad stone courtyard, a few Chola-period worshippers and lamp offerings, warm Tamil sunlight. No north Indian curving shikhara, no modern tourists or modern colorful painted gopuram.",
+      "output": "dist/assets/milestones/brihadisvara-temple-consecrated-scene.jpg"
+    },
+    {
+      "id": "angkor-wat-hindu-temple",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Angkor Wat as a twelfth-century Vishnu temple under Suryavarman II: five characteristic lotus-bud sandstone towers rising over galleries, long causeway and broad reflecting moat, Cambodian forest and palms, a few ancient Khmer attendants in period dress, serene sunrise, no monks in Buddhist orange robes, no modern tourists, no giant faces from Bayon.",
+      "output": "dist/assets/milestones/angkor-wat-hindu-temple-scene.jpg"
+    },
+    {
+      "id": "first-temple-destruction",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Respectful distant scene of Jerusalem after the Babylonian destruction of the First Temple in586BCE: damaged limestone walls and a ruined ancient sanctuary on a hill, a small line of displaced families carrying bundles out of the city, smoke in distance but no active fighting, no gore, no bodies. Ancient Judean dress. No Roman soldiers, no second-temple Herodian facade, no modern buildings, no Dome of the Rock.",
+      "output": "dist/assets/milestones/first-temple-destruction-scene.jpg"
+    },
+    {
+      "id": "second-temple-completed",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Completion of the modest early Second Temple in Jerusalem around516BCE: people in ancient Judean and Persian-period clothing gather reverently in a small restored stone courtyard, priests near a simple altar, modest rectangular sanctuary with restrained ancient Levantine architecture, rebuilding tools set aside. No huge Herodian colonnades, no Roman armor, no modern dome, no Star of David flags.",
+      "output": "dist/assets/milestones/second-temple-completed-scene.jpg"
+    },
+    {
+      "id": "hanukkah-temple-rededication",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Rededication of the Jerusalem Temple in164BCE, origin of Hanukkah: a Judean priest in plain pale linen lights a golden SEVEN-branched Temple menorah in a restored ancient sanctuary, seven lamps total including central stem, other attendants reverently watch; small oil vessel, warm lamplight, no fighting. Not a nine-branched modern Hanukkah lamp, no modern objects, no Hebrew text.",
+      "output": "dist/assets/milestones/hanukkah-temple-rededication-scene.jpg"
+    },
+    {
+      "id": "second-temple-destruction",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Symbolic aftermath of destruction of the Second Temple in70CE: fallen large limestone blocks and broken classical columns in foreground, smoke rising from a distant hilltop Herodian-era sanctuary, an oil lamp and closed scroll bundle preserved beside a family's travel bag, subdued sunset, reverent mood. No dead or injured people, no battle, no modern city or Dome of the Rock.",
+      "output": "dist/assets/milestones/second-temple-destruction-scene.jpg"
+    },
+    {
+      "id": "mishnah-redaction",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Rabbinic study and compilation of the Mishnah in Galilee around200CE: Judah the Patriarch imagined as an elder teacher in modest Roman-period Jewish dress discussing with other adult scholars around a low wooden table, rolled parchment and an inkwell with no readable text, simple stone study room, Galilean landscape beyond. No medieval black hats, no printed books, no modern synagogue.",
+      "output": "dist/assets/milestones/mishnah-redaction-scene.jpg"
+    },
+    {
+      "id": "birth-of-guru-nanak",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Birth of Guru Nanak in1469 in a modest Punjabi household at Talwandi: mother Mata Tripta in simple colorful cloth tenderly holding a swaddled newborn, father Mehta Kalu nearby and a female attendant, warm clay-plastered room, rural courtyard and green fields beyond. Historical devotional scene, no text, no exaggerated halos, no modern buildings, no later Sikh Khalsa uniforms.",
+      "output": "dist/assets/milestones/birth-of-guru-nanak-scene.jpg"
+    },
+    {
+      "id": "kartarpur-community",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Early Sikh community at Kartarpur in Guru Nanak's later life: Guru Nanak as a mature bearded Punjabi man in simple ochre robe and a cloth turban, seated with ordinary women and men sharing food in equal rows on the ground, helpers serving from simple metal pots, fields and Ravi river in background. Emphasize honest work, shared meal and equality. Early sixteenth-century rural settlement, no present-day marble gurdwara.",
+      "output": "dist/assets/milestones/kartarpur-community-scene.jpg"
+    },
+    {
+      "id": "adi-granth-installed",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Installation of the Adi Granth at Harmandir Sahib in1604: Guru Arjan and elderly Baba Buddha with beards, turbans and respectful period Punjabi dress in a simple early seventeenth-century shrine, a large sacred manuscript covered in fine plain cloth placed reverently on an elevated platform beneath a canopy, congregation seated on floor with heads covered and shoes removed. No readable writing, no modern microphones, no nineteenth-century golden cladding or modern marble complex.",
+      "output": "dist/assets/milestones/adi-granth-installed-scene.jpg"
+    },
+    {
+      "id": "khalsa-founded",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Formation of the Khalsa at Anandpur Sahib on Vaisakhi1699: Guru Gobind Singh in period blue and saffron dress and turban with a modest plume, seated near a large iron bowl while five adult bearded turbaned initiates kneel in a semicircle, early ceremony of preparing amrit, dignified community gathering under a simple canopy, low Himalayan foothills beyond. No violence, no severed heads, no battle, no readable scripture, no modern temple.\nEdit refinement: Edit only the ritual stirring implement in this historical Khalsa initiation painting. Replace the multi-wire kitchen whisk held by Guru Gobind Singh with ONE straight flat steel DOUBLE-EDGED SWORD (khanda), a broad single flat blade with two straight edges and a simple hilt held in his right hand, its blade descending into the iron bowl to stir the amrit. This sword is a ceremonial implement used in the amrit preparation. Absolutely no wire loops, no whisk, no fork, no multiple rods. Keep his hand naturally gripping the sword hilt. Preserve every person, the five initiates, clothing, iron bowl, architecture, composition, warm painterly style and all other elements. No blood, no fighting, no text.",
+      "output": "dist/assets/milestones/khalsa-founded-scene.jpg"
+    },
+    {
+      "id": "guru-granth-eternal-guru",
+      "prompt": "Horizontal 3:2 original illustration for a world history timeline, warm detailed hand-painted storybook style, earthy ochre, green, soft gold, natural light, respectful depiction, no lettering, no readable script, no numbers, no border, no modern objects. Sikh tradition of Guru Granth Sahib receiving eternal Guruship at Nanded in1708: Guru Gobind Singh in dignified period Punjabi robe and turban bows reverently toward a cloth-covered sacred manuscript on a raised throne under a canopy, congregation with covered heads and bare feet seated around it, simple Deccan-period hall with Godavari landscape beyond. Focus on reverence for scripture, not a coronation of a human successor. No readable writing, no modern shrine, no injury.",
+      "output": "dist/assets/milestones/guru-granth-eternal-guru-scene.jpg"
+    }
+  ]
+}
