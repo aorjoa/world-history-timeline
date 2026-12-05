@@ -321,15 +321,14 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 .timeline.is-dragging { cursor: grabbing; user-select: none; }
 .chronology {
   --column-heading: 60px;
-  --column-min: 190px;
+  --milestone-min: 200px;
   --date-width: 104px;
   --axis-inset: 20px;
-  display: grid; grid-template-columns: var(--date-width) repeat(var(--columns, 1), minmax(var(--column-min), 1fr));
+  display: grid; grid-template-columns: var(--date-width) repeat(var(--columns, 1), minmax(auto, 1fr));
   width: 100%;
-  min-width: calc(var(--date-width) + var(--columns, 1) * var(--column-min));
+  min-width: 0;
   height: var(--lane-height, auto);
 }
-.chronology[data-column-mode="religions"][data-column-count="2"] { --column-min: 0px; }
 .lanes { display: contents; }
 .ruler-column {
   position: sticky; left: 0; z-index: 8; min-height: 0;
@@ -377,10 +376,11 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
   font-size: .74rem; line-height: 1.2; font-weight: 700; text-align: center; max-width: 100%;
 }
 .lane {
-  --pin-x: calc(12px + var(--period-tracks, 0) * 26px);
+  --pin-x: calc(12px + var(--period-tracks, 0) * 16px);
   --pin-gap: 13px;
   --card-start: calc(var(--pin-x) + var(--pin-gap));
-  min-width: 0; min-height: 0; background: linear-gradient(150deg, var(--pale), var(--tint));
+  min-width: calc(var(--card-start) + var(--milestone-min) + 9px);
+  min-height: 0; background: linear-gradient(150deg, var(--pale), var(--tint));
   border-right: 1px solid rgb(11 19 55 / 10%);
 }
 .lane-art {
@@ -431,8 +431,8 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 }
 .periods, .milestones { position: absolute; inset: 0; pointer-events: none; }
 .period-band {
-  position: absolute; top: var(--period-y); left: calc(3px + var(--level) * 26px);
-  width: 24px; height: max(2px, var(--period-length)); z-index: 3;
+  position: absolute; top: var(--period-y); left: calc(3px + var(--level) * 16px);
+  width: 12px; height: max(2px, var(--period-length)); z-index: 3;
   display: grid; place-items: center; overflow: hidden;
   padding: 0; border: 0; border-radius: 7px; background: var(--bar); pointer-events: auto;
   cursor: pointer;
@@ -512,6 +512,7 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
   position: absolute; inset: var(--card-top, 0px) auto auto var(--card-start);
   display: inline-grid; grid-template-columns: 39px minmax(0, 1fr);
   width: calc(100% - var(--card-start) - 9px); max-width: 100%;
+  min-width: var(--milestone-min);
   min-height: 44px; padding: 0; border: 1px solid rgb(20 28 54 / 18%);
   border-radius: 9px; overflow: hidden; background: var(--pale); color: var(--ink);
   text-align: left; font-size: var(--text-sm); font-weight: 600; line-height: 1.4; pointer-events: auto;
