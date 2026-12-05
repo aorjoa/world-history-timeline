@@ -378,7 +378,7 @@ function updateGroupControls() {
       caption.textContent = name;
     }
     trigger.title = all.indeterminate ? checked.join(", ") : groupName;
-    trigger.setAttribute("aria-label", t("topicFilter", { name: groupName }) + " (" + checked.length + "/" + options.length + ")");
+    trigger.setAttribute("aria-label", name + ": " + t("topicFilter", { name: groupName }) + " (" + checked.length + "/" + options.length + ")");
     control.classList.toggle("topic-selected", all.indeterminate);
     control.querySelector("[data-group]").setAttribute("aria-pressed", all.indeterminate ? "mixed" : String(active));
   }
@@ -390,7 +390,9 @@ function updateToolbar() {
   optimizeSpace.setAttribute("aria-checked", String(state.optimizeSpace));
   const [minUnits, maxUnits] = viewUnitLimits();
   $("#range-value").textContent = rangeLabel(chronology.hidden ? state.range : visibleDateRange());
-  $("#zoom-reset").textContent = Math.round(400 / Math.max(1, span()) * 100) + "%";
+  const zoomLabel = Math.round(400 / Math.max(1, span()) * 100) + "%";
+  $("#zoom-reset").textContent = zoomLabel;
+  $("#zoom-reset").setAttribute("aria-label", zoomLabel + ", " + t("zoomReset"));
   $("#zoom-in").disabled = span() <= 1 + 1e-7 || viewUnits <= minUnits + 1e-7;
   $("#zoom-out").disabled = viewUnits >= maxUnits - 1e-7;
   $("#earlier").disabled = axisScale.toUnits(state.range.start) * pixelsPerUnit <= .5;
@@ -476,7 +478,7 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
       } else {
         button.dataset.event = event.id;
         button.innerHTML = '<span class="milestone-media"><img src="./assets/milestones/' + (event.image ?? event.id) +
-          '.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></span>' +
+          '-thumb.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></span>' +
           '<span class="milestone-copy"></span>';
       }
       point.appendChild(button);
@@ -487,7 +489,7 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
       point.appendChild(dateMark);
     }
     const button = point.firstElementChild;
-    const caption = clustered ? t("nearbyEvents", { count: marker.events.length }) : eventDate(event) + ", " + event.title;
+    const caption = clustered ? "+" + marker.events.length + ", " + t("nearbyEvents", { count: marker.events.length }) : (event.shortTitle ?? event.title) + ", " + eventDate(event) + (event.shortTitle && event.shortTitle !== event.title ? ", " + event.title : "");
     if (button.title !== caption) {
       button.title = caption;
       button.setAttribute("aria-label", caption);
@@ -646,7 +648,7 @@ function renderTimeline(fittedRange = state.range) {
     const theme = definition.theme ?? (list[0] ?? bars[0]).lane;
     const image = banner
       ? "./assets/banners/" + banner + ".webp"
-      : "./assets/milestones/" + (list[0]?.image ?? list[0]?.id ?? bars[0].image) + ".jpg";
+      : "./assets/milestones/" + (list[0]?.image ?? list[0]?.id ?? bars[0].image) + "-480.webp";
     columns.push({ id, title, image, list, bars, theme, glyph });
   }
   clusterEvents = new Map();
@@ -801,7 +803,7 @@ function renderDetail() {
     '<span class="detail-toggle-title">' + escape(chosen.title) + '</span><span class="detail-toggle-date">' + escape(eventDate(chosen)) +
     '</span>' + icon("chevron-down") + '</button><div class="detail-body" id="event-details-body">' +
     '<div class="detail-hero ' + chosen.lane + '">' +
-    '<img class="milestone-image" src="./assets/milestones/' + (chosen.image ?? chosen.id) + '.jpg" alt="' +
+    '<img class="milestone-image" src="./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp" srcset="./assets/milestones/' + (chosen.image ?? chosen.id) + '-480.webp 480w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), 380px" alt="' +
     escape(illustrationLabel) + '" width="1200" height="800" decoding="async">' +
     '<a class="google-search hero-google" href="' + escape(googleSearch.href) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
     escape(searchLabel) + '" title="' + escape(searchLabel) + '"><span aria-hidden="true">G</span></a></div>' +
