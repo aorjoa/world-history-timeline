@@ -37,6 +37,7 @@ export const topics = {
     physics: ["Physics", "ฟิสิกส์"], chemistry: ["Chemistry", "เคมี"], "life-sciences": ["Life sciences", "วิทยาศาสตร์ชีวภาพ"],
   },
   technology: {
+    computing: ["Computing", "คอมพิวเตอร์"], internet: ["Internet", "อินเทอร์เน็ต"], ai: ["Artificial intelligence", "ปัญญาประดิษฐ์ (AI)"],
     "transport-navigation": ["Transport and navigation", "การขนส่งและการนำทาง"],
     printing: ["Printing", "การพิมพ์"], "industrial-engineering": ["Industrial engineering", "วิศวกรรมอุตสาหกรรม"], "electronics-computing": ["Electronics and computing", "อิเล็กทรอนิกส์และคอมพิวเตอร์"],
   },
@@ -89,6 +90,7 @@ export const continents = {
 };
 
 export const topicBanners = {
+  computing: "eniac-public-unveiling", internet: "arpanet-first-message", ai: "alphago-lee-sedol-match",
   mathematics: "plimpton-322-mathematics", astronomy: "copernicus-heliocentric-book", medicine: "fleming-penicillin-observation", "transport-navigation": "wright-first-powered-flight",
   "south-asian-empires": "ashoka-lumbini-pillar",
   "chinese-dynasties": "tang-dynasty-founded",

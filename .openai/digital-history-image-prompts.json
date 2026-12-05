@@ -1,0 +1,114 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "ada-lovelace-notes",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. Ada Lovelace in 1843 London, Victorian mathematician writing a tabular algorithm with pen on manuscript at desk, small brass gears and punched cards nearby. No complete working Analytical Engine, no electronic screen, no giant machine. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "editPrompt": "Edit this illustration for a single 1843 historical event. Remove the entire bottom strip of small panels and its decorative timeline, extend the desk naturally to fill the full landscape canvas. Replace the view through the window with unidentifiable modest early Victorian London rooftops; remove Big Ben and the completed Palace of Westminster because these are anachronistic for 1843. Preserve Ada Lovelace, her manuscript, clothing, pose, desk objects and the warm painted style. One continuous scene only, no panels, no borders, no captions.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-6e953e24-23b1-4df9-a858-d0574dc675bc.png",
+      "output": "dist/assets/milestones/ada-lovelace-notes-scene.jpg"
+    },
+    {
+      "id": "eniac-public-unveiling",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. ENIAC University of Pennsylvania 1946, enormous walls of dark electronic racks with vacuum tube modules and patch cables. Two women programmers in accurate 1940s clothing configuring cable panels. No modern monitors, no keyboards, no humanoid robot. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-395816e5-0750-44b8-93dd-ff69b002b6fd.png",
+      "output": "dist/assets/milestones/eniac-public-unveiling-scene.jpg"
+    },
+    {
+      "id": "manchester-baby-program",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. Manchester Baby experimental computer June 1948, room sized exposed metal racks with valves, thick wires and small circular cathode ray tube displays, two postwar British engineers testing stored program. No modern desktop computer. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-e49aa9b1-f9c0-4e95-9d21-7365a2f94257.png",
+      "output": "dist/assets/milestones/manchester-baby-program-scene.jpg"
+    },
+    {
+      "id": "ibm-pc-launch",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. IBM PC model 5150 in 1981, beige rectangular desktop system unit, matching small CRT green monochrome display and separate wide keyboard, twin 5.25 inch floppy drives, on office desk. No mouse, no laptop, no modern flat screen. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-9b0b9412-a7e8-472d-bc4b-7a5052732a97.png",
+      "output": "dist/assets/milestones/ibm-pc-launch-scene.jpg"
+    },
+    {
+      "id": "macintosh-launch",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. Original 1984 Apple Macintosh, compact beige all-in-one computer with small black and white screen, built-in floppy slot, separate keyboard and single-button wired mouse, a person using graphical windows at modest desk. No color display, no modern thin computer. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-f7b47274-233c-478b-9df4-695e0e17dc69.png",
+      "output": "dist/assets/milestones/macintosh-launch-scene.jpg"
+    },
+    {
+      "id": "linux-first-announcement",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. 1991 Helsinki student programmer at small desk using a period beige 386 PC with bulky CRT showing abstract green terminal lines, keyboard, printed programming manuals and floppy disks. Finnish apartment in late summer, no modern laptop, no penguin mascot which appeared later. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-5ebfc1d6-6033-497a-b123-85c4b51ea8e4.png",
+      "output": "dist/assets/milestones/linux-first-announcement-scene.jpg"
+    },
+    {
+      "id": "arpanet-first-message",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. UCLA Boelter Hall computer laboratory October 1969, young engineer at large teleprinter terminal beside tall Sigma 7 and refrigerator-sized Interface Message Processor cabinets, paper logbook and telephone. No modern internet globe, no modern displays. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-83a73d18-9556-4b35-9cd4-8542fa0b5870.png",
+      "output": "dist/assets/milestones/arpanet-first-message-scene.jpg"
+    },
+    {
+      "id": "tomlinson-network-email",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. Ray Tomlinson working in 1971 BBN Cambridge Massachusetts lab, two adjacent bulky early minicomputers and teletype terminals, paper printout with a single clear @ symbol. Period engineering scene, no envelope icons, no web browser, no modern laptop. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-095ad3ac-11dd-4a73-aa95-6967ef553761.png",
+      "output": "dist/assets/milestones/tomlinson-network-email-scene.jpg"
+    },
+    {
+      "id": "arpanet-tcp-ip-transition",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. January 1983 network operations room at USC Information Sciences Institute Marina del Rey, engineers checking beige terminals and rack equipment, simple unlabeled network connection sketch on paper, early 1980s clothing. No modern server rack LEDs, no world web browser. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-76da10bd-4bf5-4757-b815-76b58f2e1105.png",
+      "output": "dist/assets/milestones/arpanet-tcp-ip-transition-scene.jpg"
+    },
+    {
+      "id": "dns-original-specification",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. Paul Mockapetris at 1983 USC Information Sciences Institute office with CRT terminal and handwritten branching hierarchical naming tree on paper, stacks of technical manuscripts. Focus hierarchical names replacing numeric addressing, no giant globe, no modern screen. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-34930a5e-7262-4b2a-88be-1309b4e929da.png",
+      "output": "dist/assets/milestones/dns-original-specification-scene.jpg"
+    },
+    {
+      "id": "thailand-internet-link",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. 1992 Chulalongkorn University Bangkok network laboratory, Thai engineers connecting a leased-line modem and networking equipment beside beige CRT workstations, period campus architecture visible outside. No wifi, no smartphones, no modern skyline, no flags required. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-5003e913-8c00-49ba-a134-dd39d538728e.png",
+      "output": "dist/assets/milestones/thailand-internet-link-scene.jpg"
+    },
+    {
+      "id": "cern-web-public-domain",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. April 1993 CERN computer office, engineers sharing printed public-domain release documents beside a black NeXT workstation with cube computer and grayscale browser screen. Modest early 1990s CERN buildings through window, no CERN Globe building, no modern flat screen. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-c417a078-d626-4bf9-9240-dda91eddb202.png",
+      "output": "dist/assets/milestones/cern-web-public-domain-scene.jpg"
+    },
+    {
+      "id": "dartmouth-ai-workshop",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. Summer 1956 Dartmouth College Hanover New Hampshire, small informal group of mid-century mathematicians discussing symbolic logic around chalkboard in campus seminar room, notebooks and coffee, accurate 1950s clothing. No robot, no neural network screens, no invented exact group portrait. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ec39e1c6-62c6-4d32-9953-f1619091118e.png",
+      "output": "dist/assets/milestones/dartmouth-ai-workshop-scene.jpg"
+    },
+    {
+      "id": "deep-blue-kasparov-match",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. May 1997 New York professional chess match: Garry Kasparov seated studying a chessboard, human operator opposite for IBM Deep Blue, restrained competition room with dark blue backdrop and spectator equipment. No robot at chessboard, no computer server sitting opposite. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-90271006-c999-476a-8b62-7801310894f1.png",
+      "output": "dist/assets/milestones/deep-blue-kasparov-match-scene.jpg"
+    },
+    {
+      "id": "alexnet-imagenet-result",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. 2012 University of Toronto machine learning research lab, researchers comparing tiny natural image thumbnails and class probability bars on modest flat-panel monitors, workstation tower open with two large GPU graphics cards visible. No humanoid robot, no modern GPU cluster, not a real conference photograph. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2f0381f8-9787-43d1-ad4a-39b47894a093.png",
+      "output": "dist/assets/milestones/alexnet-imagenet-result-scene.jpg"
+    },
+    {
+      "id": "alphago-lee-sedol-match",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. March 2016 Seoul professional Go match, Lee Sedol in dark suit studying 19x19 wooden Go board with black and white stones, a human operator seated opposite to place AlphaGo moves. Quiet tournament room and cameras, no robot hands, no chess pieces. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-3fd98a9e-0952-41b5-8077-757ec89d7eb5.png",
+      "output": "dist/assets/milestones/alphago-lee-sedol-match-scene.jpg"
+    },
+    {
+      "id": "transformer-paper-published",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. 2017 machine learning researchers in Mountain View study room reviewing printed encoder-decoder attention architecture, paper with unlabeled rectangular blocks linked by arrows and several parallel attention lines, laptops and whiteboard. No transformer electrical machinery, no robot, no modern chat interface. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-691f4e05-e41c-4b6e-b1c9-c31babbf435f.png",
+      "output": "dist/assets/milestones/transformer-paper-published-scene.jpg"
+    },
+    {
+      "id": "chatgpt-research-preview",
+      "prompt": "Use case: historical-scene. Asset type: event-specific history timeline illustration. Landscape 3:2, warm detailed editorial painted realism consistent with museum educational art. November 2022 San Francisco, person using a contemporary laptop at desk with a plain conversational AI web interface: simple alternating user and assistant text blocks abstractly rendered, coworkers discussing responses, warm editorial educational scene. No robot, no claims of sentience, no readable text or fake logos. Historically accurate objects, readable central subject at thumbnail scale. No captions, no watermark, no readable text unless specifically requested.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2b110273-f624-4c4d-8125-49e997780cfa.png",
+      "output": "dist/assets/milestones/chatgpt-research-preview-scene.jpg"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=science-expanded";
+import { thaiEvents } from "./events-th.js?v=digital-history";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
@@ -63,6 +63,7 @@ const th = {
   google: "ค้นหา {title} ด้วย Google (เปิดในแท็บใหม่)", noResults: "ไม่พบเหตุการณ์ ลองค้นหาชื่อ สถานที่ หรือปี", rangeError: "กรอกปีเริ่มต้นก่อนปีสิ้นสุด โดยอยู่ระหว่าง 3000 ปีก่อน ค.ศ. ถึง ค.ศ. {year}", copied: "คัดลอกลิงก์มุมมองนี้แล้ว", cultureExample: " (เช่น วัฒนธรรม)", illustration: "ภาพประกอบเหตุการณ์ {title}",
 };
 export const phrases = {
+  "Computing": "คอมพิวเตอร์", "Internet": "อินเทอร์เน็ต", "Artificial intelligence": "ปัญญาประดิษฐ์ (AI)",
   "Mathematics": "คณิตศาสตร์", "Astronomy": "ดาราศาสตร์", "Medicine": "การแพทย์", "Transport and navigation": "การขนส่งและการนำทาง",
   "Physics": "ฟิสิกส์", "Chemistry": "เคมี", "Life sciences": "วิทยาศาสตร์ชีวภาพ", "Printing": "การพิมพ์", "Industrial engineering": "วิศวกรรมอุตสาหกรรม", "Electronics and computing": "อิเล็กทรอนิกส์และคอมพิวเตอร์", "Robotic missions": "ภารกิจไร้คนขับ", "Human spaceflight": "การบินอวกาศของมนุษย์", "Space observatories": "หอดูดาวอวกาศ",
   "Science": "วิทยาศาสตร์", "Technology": "เทคโนโลยี", "Space Exploration": "การสำรวจอวกาศ", "Space mission": "ภารกิจอวกาศ",

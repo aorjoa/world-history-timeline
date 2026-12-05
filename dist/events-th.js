@@ -1,13 +1,15 @@
-import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=science-expanded";
-import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=science-expanded";
-import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=science-expanded";
-import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=science-expanded";
-import { otherReligionThaiEvents } from "./history-other-religions.js?v=science-expanded";
-import { buddhistThaiEvents } from "./history-buddhism.js?v=science-expanded";
+import { digitalThaiEvents } from "./history-digital.js?v=digital-history";
+import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=digital-history";
+import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=digital-history";
+import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=digital-history";
+import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=digital-history";
+import { otherReligionThaiEvents } from "./history-other-religions.js?v=digital-history";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=digital-history";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 
 export const thaiEvents = {
+  ...digitalThaiEvents,
   ...expandedScienceThaiEvents,
   ...buddhistThaiEvents,
   ...otherReligionThaiEvents,

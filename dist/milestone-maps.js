@@ -19,6 +19,25 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "ada-lovelace-notes": [51.507, -0.128, "europe", "London, England", true],
+  "eniac-public-unveiling": [39.952, -75.191, "north-america", "Moore School of Electrical Engineering, Philadelphia", true],
+  "manchester-baby-program": [53.467, -2.234, "europe", "University of Manchester, England", true],
+  "ibm-pc-launch": [26.396, -80.102, "north-america", "Boca Raton Innovation Campus, Florida", true],
+  "macintosh-launch": [37.32, -122.045, "north-america", "Flint Center, Cupertino, California", true],
+  "linux-first-announcement": [60.17, 24.952, "europe", "University of Helsinki, Finland", true],
+  "arpanet-first-message": [34.069, -118.443, "north-america", "Boelter Hall, UCLA, Los Angeles", true],
+  "tomlinson-network-email": [42.388, -71.148, "north-america", "BBN Technologies, Cambridge, Massachusetts", true],
+  "arpanet-tcp-ip-transition": [33.98, -118.44, "north-america", "USC Information Sciences Institute, Marina del Rey", true],
+  "dns-original-specification": [33.98, -118.44, "north-america", "USC Information Sciences Institute, Marina del Rey", true],
+  "thailand-internet-link": [13.738, 100.533, "asia", "Chulalongkorn University, Bangkok, Thailand", true],
+  "cern-web-public-domain": [46.233, 6.055, "europe", "CERN, Geneva, Switzerland", true],
+  "dartmouth-ai-workshop": [43.704, -72.289, "north-america", "Dartmouth College, Hanover, New Hampshire", true],
+  "deep-blue-kasparov-match": [40.762, -73.982, "north-america", "Equitable Center, 787 Seventh Avenue, New York", true],
+  "alexnet-imagenet-result": [43.661, -79.396, "north-america", "University of Toronto, St George Campus, Canada", true],
+  "alphago-lee-sedol-match": [37.571, 126.975, "asia", "Four Seasons Hotel Seoul, South Korea", true],
+  "transformer-paper-published": [37.423, -122.084, "north-america", "Googleplex, Mountain View, California", true],
+  "chatgpt-research-preview": [37.775, -122.419, "north-america", "San Francisco, California", true],
+
   "artemis-two-crewed-flyby": [28.627, -80.621, "north-america", "Kennedy Space Center Launch Complex 39B, Florida", true],
   "plimpton-322-mathematics": [31.286, 45.854, "asia", "Larsa archaeological site, Iraq", true],
   "eratosthenes-earth-measurement": [31.2, 29.918, "africa", "Alexandria, Egypt", true],
