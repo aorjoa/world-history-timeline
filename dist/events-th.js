@@ -1,4 +1,4 @@
-import { buddhistThaiEvents } from "./history-buddhism.js?v=buddha-checklist";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=pre-awakening";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 

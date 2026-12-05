@@ -18,6 +18,9 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "siddhartha-austerities": [24.696, 84.992, "asia", "Uruvela, Bodh Gaya, Bihar, India", true],
+  "siddhartha-abandons-austerities": [24.696, 84.992, "asia", "Uruvela, Bodh Gaya, Bihar, India", true],
+  "sujata-milk-rice-offering": [24.695, 85.004, "asia", "Sujata Garh, Bakraur, Bihar, India", true],
   "buddha-descent-sankassa": [27.335, 79.27, "asia", "Sankisa, Uttar Pradesh, India", true],
   "buddha-cremation": [26.733, 83.901, "asia", "Ramabhar Stupa, Kushinagar, India", true],
   "tapussa-bhallika-refuge": [24.696, 84.992, "asia", "Mahabodhi Temple, Bodh Gaya, India", true],

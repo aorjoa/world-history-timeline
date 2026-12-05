@@ -1,0 +1,20 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "siddhartha-austerities",
+      "prompt": "Horizontal 3:2 warm hand-painted historical Buddhist storybook illustration matching an ochre, soft gold and green palette, natural light, ancient northern India, detailed respectful faces, no text, no lettering, no border, no modern buildings or statues. This is Siddhartha BEFORE enlightenment, an Indian seeker about age 35 with dark hair, simple faded ochre cloth, no halo, not crowned. Depict Siddhartha practicing severe austerities at Uruvela, seated meditating beneath sparse forest trees beside rocky ground. He is visibly very thin with narrow limbs and subtle ribs, but dignified, fully covered at waist, no gruesome anatomy, no injury. Five ascetic companions in simple cloth sit at a respectful distance in the background, the dry forest contrasting with a glimpse of the Neranjara river. Focus on solitary determined practice, not a teaching sermon.",
+      "output": "dist/assets/milestones/siddhartha-austerities-scene.jpg"
+    },
+    {
+      "id": "siddhartha-abandons-austerities",
+      "prompt": "Horizontal 3:2 warm hand-painted historical Buddhist storybook illustration matching an ochre, soft gold and green palette, natural light, ancient northern India, detailed respectful faces, no text, no lettering, no border, no modern buildings or statues. This is Siddhartha BEFORE enlightenment, an Indian seeker about age 35 with dark hair, simple faded ochre cloth, no halo, not crowned. Depict the moment Siddhartha abandons extreme self-mortification and resumes nourishing food. Still thin but calm, seated on a riverbank near Uruvela, holding a plain earthen bowl of rice and porridge and raising a small spoon. The five ascetic companions, recognizable as a group of five men, are walking away in the distant background, backs turned, showing their departure, not listening to a sermon. No female donor in this scene. Fresh leaves and soft morning light evoke renewed strength.",
+      "output": "dist/assets/milestones/siddhartha-abandons-austerities-scene.jpg"
+    },
+    {
+      "id": "sujata-milk-rice-offering",
+      "prompt": "Horizontal 3:2 warm hand-painted historical Buddhist storybook illustration matching an ochre, soft gold and green palette, natural light, ancient northern India, detailed respectful faces, no text, no lettering, no border, no modern buildings or statues. This is Siddhartha BEFORE enlightenment, an Indian seeker about age 35 with dark hair, simple faded ochre cloth, no halo, not crowned. Depict Sujata offering milk rice to Siddhartha before his awakening: a young Indian woman in a modest cream and muted red sari kneels and offers a golden shallow bowl of white milk rice with both hands to the seated thin but recovering Siddhartha beneath a spreading BANYAN tree with hanging aerial roots, not a Bodhi tree. A female attendant waits behind holding an empty vessel; a glimpse of the Neranjara river and simple village in the background. Siddhartha reaches calmly to receive the bowl. No monks, no sermon, no enlightenment halo. Main focus is the act of giving the golden bowl of milk rice.",
+      "output": "dist/assets/milestones/sujata-milk-rice-offering-scene.jpg"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=buddha-checklist";
+import { thaiEvents } from "./events-th.js?v=pre-awakening";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",

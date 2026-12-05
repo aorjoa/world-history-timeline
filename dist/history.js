@@ -1,4 +1,4 @@
-import { buddhistEvents } from "./history-buddhism.js?v=buddha-checklist";
+import { buddhistEvents } from "./history-buddhism.js?v=pre-awakening";
 import { ancientEvents } from "./history-ancient.js";
 import { laterEvents } from "./history-later.js";
 

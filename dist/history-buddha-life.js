@@ -399,6 +399,81 @@ export const buddhaLifeEvents = [
     "imageCaption": "Illustrated reconstruction",
     "date": "c. 483 BCE",
     "note": "Lunar dates and ages follow Thai Theravada tradition, not a conversion from a securely dated contemporary record. The approximate plotting years follow this timeline’s chronology; other chronologies differ."
+  },
+  {
+    "id": "siddhartha-austerities",
+    "year": -531,
+    "sequence": 10,
+    "title": "Siddhartha practices severe austerities",
+    "shortTitle": "Severe austerities at Uruvela",
+    "place": "Uruvela, near present-day Bodh Gaya, India",
+    "summary": "MN 36 recounts the Bodhisatta trying painful exertion, breath suppression and drastic food restriction in his search for awakening. These practices weakened his body without bringing the liberation he sought.",
+    "note": "MN 36 describes the practices without an independently confirmed calendar year. The marker uses approximately the midpoint between this timeline’s renunciation (534 BCE) and awakening (528 BCE), rather than dating the start or end of the austerities. The map represents the Uruvela area, not a verified exact practice site.",
+    "source": [
+      "Majjhima Nikaya 36 · Access to Insight",
+      "https://www.accesstoinsight.org/tipitaka/mn/mn.036.than.html"
+    ],
+    "lane": "buddhism",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "names": "ทรงบำเพ็ญทุกรกิริยา บำเพ็ญทุกรกิริยา ก่อนตรัสรู้",
+    "significance": [
+      "The account shows the limits of extreme self-mortification in the search for awakening."
+    ],
+    "image": "siddhartha-austerities-scene",
+    "imageCaption": "Illustrated reconstruction",
+    "date": "c. 531 BCE"
+  },
+  {
+    "id": "siddhartha-abandons-austerities",
+    "year": -528,
+    "sequence": -20,
+    "title": "Siddhartha abandons self-mortification",
+    "shortTitle": "Abandoning self-mortification",
+    "place": "Uruvela, near the Neranjara River, India",
+    "summary": "In MN 36, the Bodhisatta recognises that extreme austerities have not led to awakening. Recalling the meditative absorption of his youth, he resumes solid nourishment to regain strength. His five companions leave, believing that he has given up the effort.",
+    "note": "Placed before awakening in this timeline’s approximate 528 BCE chronology. MN 36 gives a narrative sequence rather than a calendar date; this entry describes the change of practice, separately from the later traditional Sujata offering narrative. The map is representative.",
+    "source": [
+      "Majjhima Nikaya 36 · Access to Insight",
+      "https://www.accesstoinsight.org/tipitaka/mn/mn.036.than.html"
+    ],
+    "lane": "buddhism",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "names": "ทรงละทิ้งทุกรกิริยาและกลับมาเสวยอาหาร ทรงละทิ้งทุกรกิริยา ก่อนตรัสรู้",
+    "significance": [
+      "Restoring bodily strength supports the meditative path that leads to awakening."
+    ],
+    "image": "siddhartha-abandons-austerities-scene",
+    "imageCaption": "Illustrated reconstruction",
+    "date": "c. 528 BCE"
+  },
+  {
+    "id": "sujata-milk-rice-offering",
+    "year": -528,
+    "sequence": -10,
+    "title": "Sujata offers milk rice to Siddhartha",
+    "shortTitle": "Sujata offers milk rice",
+    "place": "Senani village, near Uruvela and the Neranjara River, India",
+    "summary": "Traditional Buddhist biographies recount Sujata offering milk rice in a golden vessel to the Bodhisatta beneath a banyan tree near Uruvela. Thai tradition places this offering on the morning of the full moon of the sixth lunar month, before the awakening that night.",
+    "note": "This named offering follows the traditional biographical narrative, distinct from MN 36’s account of resuming nourishment. The lunar day follows Thai Buddhist tradition; 528 BCE is the approximate awakening year used by this timeline. The map uses Sujata Garh as a representative memorial site, not a verified exact location beneath the banyan tree.",
+    "source": [
+      "Dhamma Study biography · National Office of Buddhism",
+      "https://lei.onab.go.th/th/file/get/file/20211220e7fd93b893da8f15c4f9c63c47b267e6155531.pdf#page=155"
+    ],
+    "lane": "buddhism",
+    "group": "religions",
+    "region": "South Asia",
+    "context": "Buddhism",
+    "names": "นางสุชาดาถวายข้าวมธุปายาส สุชาดาถวายข้าวมธุปายาส ก่อนตรัสรู้",
+    "significance": [
+      "The offering is remembered as lay support before the Buddha’s awakening."
+    ],
+    "image": "sujata-milk-rice-offering-scene",
+    "imageCaption": "Illustrated reconstruction",
+    "date": "c. 528 BCE"
   }
 ];
 
@@ -580,5 +655,38 @@ export const buddhaLifeThaiEvents = {
     ],
     "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "วันจันทรคติและพระชนมายุเป็นไปตามพุทธประวัติและประเพณีเถรวาทที่ใช้ในประเทศไทย มิใช่การแปลงวันจากหลักฐานร่วมสมัย ปีบนเส้นเวลาเป็นปีโดยประมาณตามลำดับเวลาของเว็บไซต์ ซึ่งแตกต่างได้ในลำดับเวลาแบบอื่น"
+  },
+  "siddhartha-austerities": {
+    "title": "ทรงบำเพ็ญทุกรกิริยา",
+    "shortTitle": "บำเพ็ญทุกรกิริยา",
+    "place": "อุรุเวลา ใกล้พุทธคยา อินเดีย",
+    "summary": "มหาสัจจกสูตรเล่าถึงพระโพธิสัตว์ทรงทดลองบำเพ็ญเพียรอย่างยิ่งยวด ทั้งการกดพระทนต์ การกลั้นลมหายใจ และการลดอาหารจนพระวรกายซูบผอม แต่ยังไม่ทรงบรรลุธรรมที่แสวงหา พุทธประวัติตามประเพณีเชื่อมโยงช่วงนี้กับการบำเพ็ญเพียรที่อุรุเวลา",
+    "note": "พระสูตรไม่ได้ระบุปีปฏิทินที่ยืนยันได้ หมุดใช้ราวกึ่งกลางระหว่างปีออกผนวช (534 ปีก่อน ค.ศ.) กับปีตรัสรู้ (528 ปีก่อน ค.ศ.) ของเว็บไซต์ มิใช่ปีเริ่มหรือสิ้นสุดทุกรกิริยาที่แน่นอน แผนที่แสดงบริเวณอุรุเวลาโดยประมาณ",
+    "significance": [
+      "แสดงข้อจำกัดของการทรมานตนในการแสวงหาความหลุดพ้น"
+    ],
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์"
+  },
+  "siddhartha-abandons-austerities": {
+    "title": "ทรงละทิ้งทุกรกิริยาและกลับมาเสวยอาหาร",
+    "shortTitle": "ทรงละทิ้งทุกรกิริยา",
+    "place": "อุรุเวลา ใกล้แม่น้ำเนรัญชรา อินเดีย",
+    "summary": "มหาสัจจกสูตรเล่าว่า เมื่อทรงเห็นว่าทุกรกิริยาไม่ทำให้ตรัสรู้ พระโพธิสัตว์ทรงระลึกถึงสมาธิในวัยเยาว์ และกลับมาเสวยอาหารเพื่อให้พระวรกายมีกำลัง ปัญจวัคคีย์เข้าใจว่าทรงคลายความเพียรจึงจากไป เหตุการณ์นี้นำไปสู่การแสวงหาหนทางที่ไม่ทรมานตน",
+    "note": "วางก่อนการตรัสรู้ในปีโดยประมาณ 528 ปีก่อน ค.ศ. ตามลำดับเวลาของเว็บไซต์ พระสูตรระบุลำดับเรื่อง มิได้ให้วันปฏิทิน หมุดนี้เน้นการเปลี่ยนวิธีปฏิบัติ แยกจากเรื่องนางสุชาดาถวายข้าวมธุปายาสในพุทธประวัติตามประเพณี ตำแหน่งแผนที่เป็นบริเวณโดยประมาณ",
+    "significance": [
+      "เป็นจุดเปลี่ยนจากการทรมานตนไปสู่การบำเพ็ญสมาธิที่นำไปสู่การตรัสรู้"
+    ],
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์"
+  },
+  "sujata-milk-rice-offering": {
+    "title": "นางสุชาดาถวายข้าวมธุปายาส",
+    "shortTitle": "สุชาดาถวายข้าวมธุปายาส",
+    "place": "บ้านเสนานิคม ใกล้อุรุเวลาและแม่น้ำเนรัญชรา อินเดีย",
+    "summary": "ตามพุทธประวัติ นางสุชาดาแห่งบ้านเสนานิคมถวายข้าวมธุปายาสพร้อมถาดทองแก่พระโพธิสัตว์ใต้ต้นไทร ใกล้อุรุเวลา เดิมนางตั้งใจนำอาหารมาบวงสรวงรุกขเทวดา ตามประเพณีไทย เหตุการณ์นี้อยู่ในเช้าวันขึ้น 15 ค่ำ เดือน 6 ก่อนการตรัสรู้ในคืนนั้น",
+    "note": "เรื่องผู้ถวายชื่อสุชาดาเป็นพุทธประวัติตามประเพณี แยกจากข้อความในมหาสัจจกสูตรที่กล่าวถึงการกลับมาเสวยอาหาร วันจันทรคติเป็นไปตามประเพณีไทย ส่วนปี 528 ปีก่อน ค.ศ. เป็นปีตรัสรู้โดยประมาณที่เว็บไซต์ใช้ แผนที่ใช้สุชาดาครห์เป็นสถานที่ระลึกแทนบริเวณเหตุการณ์ มิได้ยืนยันตำแหน่งต้นไทรเดิม",
+    "significance": [
+      "เป็นเรื่องสำคัญของการถวายทานและการเกื้อหนุนพระโพธิสัตว์ก่อนตรัสรู้"
+    ],
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์"
   }
 };
