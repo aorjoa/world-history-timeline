@@ -923,13 +923,10 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
 #three-kingdoms-map {
   width: min(94vw, 800px); max-height: 90dvh;
   padding: clamp(12px, 2.7vw, 22px);
-  border-color: #bc9360;
-  background: linear-gradient(145deg, #fff8ea, #f5e6cd);
 }
-#three-kingdoms-map .dialog-header h2 { color: #443020; }
-.kingdom-wei { --kingdom-land: #a5b1bb; --kingdom-ink: #2e4e62; }
-.kingdom-shu { --kingdom-land: #d6a083; --kingdom-ink: #823e2a; }
-.kingdom-wu { --kingdom-land: #a3b58f; --kingdom-ink: #3a5639; }
+.kingdom-wei { --kingdom-land: #a1b4c3; --kingdom-ink: #144675; }
+.kingdom-shu { --kingdom-land: #e0a08a; --kingdom-ink: #802e24; }
+.kingdom-wu { --kingdom-land: #a2be9f; --kingdom-ink: #1c563c; }
 .kingdom-map-legend {
   display: flex; flex-wrap: wrap; gap: 6px; list-style: none;
   margin: 0 0 10px; padding: 0;
@@ -944,33 +941,23 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
 .kingdom-map-figure { margin: 0; }
 .kingdom-map-image {
   position: relative; isolation: isolate; overflow: hidden;
-  border: 1px solid #ac8151; border-radius: 10px; background: #e6d6ae;
+  border-radius: 10px; background: #bdd8d4;
 }
 .kingdom-map-image img { display: block; width: 100%; height: auto; }
-.kingdom-map-base { filter: sepia(.30) saturate(.87); }
-.kingdom-map-overlay {
-  position: absolute; inset: 0; pointer-events: none;
-  filter: sepia(.08) saturate(.96);
-}
-.kingdom-map-image::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: url("./assets/maps/three-kingdoms-atlas-paper.webp") center / cover;
-  mix-blend-mode: multiply; opacity: .40;
-  box-shadow: inset 0 0 24px #7851283b, inset 0 0 0 2px #fff4d773;
-}
+.kingdom-map-overlay { position: absolute; inset: 0; pointer-events: none; }
 .kingdom-capital {
-  position: absolute; z-index: 1; left: var(--capital-x); top: var(--capital-y);
+  position: absolute; left: var(--capital-x); top: var(--capital-y);
   display: grid; transform: translate(-50%, -100%);
   color: var(--kingdom-ink); filter: drop-shadow(0 1px 1px #1118);
 }
 .kingdom-capital .icon {
   width: clamp(18px, 4vw, 28px); height: clamp(18px, 4vw, 28px);
-  fill: currentColor; stroke: #fff4de;
+  fill: currentColor; stroke: white;
 }
-.kingdom-capital .icon circle { fill: #fff4de; }
+.kingdom-capital .icon circle { fill: white; }
 .kingdom-map-figure figcaption { margin-top: 8px; font-size: var(--text-sm); line-height: 1.5; }
 .kingdom-map-credits { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 9px; font-size: var(--text-sm); }
-.kingdom-map-credits a { color: #644525; text-underline-offset: .18em; }
+.kingdom-map-credits a { color: #173d63; text-underline-offset: .18em; }
 @media (min-width: 700px) and (min-height: 540px) {
   .kingdom-map-image { width: min(100%, calc((90dvh - 180px) * 1.4123)); margin-inline: auto; }
 }
