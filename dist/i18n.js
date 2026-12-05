@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=empires-expanded";
+import { thaiEvents } from "./events-th.js?v=maritime-empires";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
@@ -65,6 +65,14 @@ const th = {
   google: "ค้นหา {title} ด้วย Google (เปิดในแท็บใหม่)", noResults: "ไม่พบเหตุการณ์ ลองค้นหาชื่อ สถานที่ หรือปี", rangeError: "กรอกปีเริ่มต้นก่อนปีสิ้นสุด โดยอยู่ระหว่าง 4000 ปีก่อน ค.ศ. ถึง ค.ศ. {year}", copied: "คัดลอกลิงก์มุมมองนี้แล้ว", cultureExample: " (เช่น วัฒนธรรม)", illustration: "ภาพประกอบเหตุการณ์ {title}",
 };
 export const phrases = {
+  "English overseas expansion": "การขยายอำนาจอังกฤษก่อนบริเตนใหญ่",
+  "British Empire": "จักรวรรดิอังกฤษ",
+  "French Empire": "จักรวรรดิฝรั่งเศส",
+  "French colonial empire": "จักรวรรดิอาณานิคมฝรั่งเศส",
+  "First French Empire": "จักรวรรดิฝรั่งเศสที่หนึ่ง",
+  "Spanish Empire": "จักรวรรดิสเปน",
+  "Portuguese Empire": "จักรวรรดิโปรตุเกส",
+
   "Gupta Empire": "จักรวรรดิคุปตะ",
   "Mughal Empire": "จักรวรรดิโมกุล",
   "Han dynasty": "ราชวงศ์ฮั่น",

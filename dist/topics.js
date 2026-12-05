@@ -8,6 +8,10 @@ export const topics = {
     "byzantine-empire": ["Byzantine Empire", "จักรวรรดิไบแซนไทน์"],
     "ottoman-empire": ["Ottoman Empire", "จักรวรรดิออตโตมัน"],
     "mongol-empire": ["Mongol Empire", "จักรวรรดิมองโกล"],
+    "british-empire": ["British Empire", "จักรวรรดิอังกฤษ"],
+    "french-empire": ["French Empire", "จักรวรรดิฝรั่งเศส"],
+    "spanish-empire": ["Spanish Empire", "จักรวรรดิสเปน"],
+    "portuguese-empire": ["Portuguese Empire", "จักรวรรดิโปรตุเกส"],
   },
   religions: {
     buddhism: ["Buddhism", "พุทธศาสนา"],

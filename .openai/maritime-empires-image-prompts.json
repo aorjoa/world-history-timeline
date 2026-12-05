@@ -1,0 +1,197 @@
+{
+  "method": "Built-in image generation; responsive WebP exports",
+  "images": [
+    {
+      "eventId": "english-east-india-charter",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: English merchants reading a sealed charter around a table in a modest London timber room in 1600, Elizabethan doublets, ledgers and spice samples. No queen at an invented signing ceremony, no eighteenth-century East India House or domed St Paul’s.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/english-east-india-charter-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-66237e37-23fd-4e01-80f1-28075d13aff3.png"
+    },
+    {
+      "eventId": "jamestown-colony-founded",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: English settlers constructing a rough timber palisade beside the James River in 1607, simple huts and supplies, Powhatan observers respectfully depicted at a distance. No modern brick church tower, no triumphant empty-land imagery.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/jamestown-colony-founded-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-b6107af8-4aeb-4884-a830-8358c4725555.png"
+    },
+    {
+      "eventId": "british-company-plassey",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Company sepoys and British officers sheltering near a mango grove on the Bengal plain in 1757, wet monsoon ground, distant artillery, Indian soldiers central in the composition. No gore, no modern Union Jack.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/british-company-plassey-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-c5277536-7485-4300-a05c-42a5df4dcbdd.png"
+    },
+    {
+      "eventId": "british-paris-settlement-1763",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: European diplomatic delegates examining treaty papers in a Paris townhouse in 1763, powdered wigs, inkstands and closed chart rolls, no modern flags or globe with modern borders.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/british-paris-settlement-1763-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-3405a239-1274-41b3-846b-c10c640bdc43.png"
+    },
+    {
+      "eventId": "british-slavery-abolition-act",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Abolition campaigners, including Black British participants, discussing printed parliamentary papers in a modest London room in 1833. Respectful civic scene, no enslaved bodies displayed. No Big Ben, no post-1834 Westminster palace.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/british-slavery-abolition-act-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-6915b4b4-b2b7-4a13-9820-57af37babc34.png"
+    },
+    {
+      "eventId": "british-crown-india-act",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: British parliamentary clerks and officials reviewing a Government of India bill and Company records in an 1858 London office, Victorian clothing, ink pens, no invented royal handover or Queen Victoria in India.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/british-crown-india-act-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-8f55f5a6-a7f1-45bd-a588-832ad94d6d72.png"
+    },
+    {
+      "eventId": "british-india-independence-partition",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Ordinary South Asian families and public officials outside a modest Delhi civic building in August 1947, a mixture of restrained celebration and uncertainty, 1940s clothing, no modern parliament building, no triumphalist imperial figure.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/british-india-independence-partition-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-796dbd1a-8eba-4420-b75b-9e6d31195987.png"
+    },
+    {
+      "eventId": "hong-kong-handover-1997",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: A restrained indoor diplomatic handover ceremony at the Hong Kong Convention and Exhibition Centre at midnight in 1997, officials in 1990s suits, paired flagstaffs and a dark blue stage, no readable text and no post-1997 skyline.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/hong-kong-handover-1997-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-5b5b2976-58c3-4e33-9ddc-e657ace68f32.png"
+    },
+    {
+      "eventId": "french-quebec-settlement",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Champlain’s men building a small timber Habitation below the Quebec cliff beside the St Lawrence in 1608, Indigenous traders nearby, no Chateau Frontenac, no later stone city walls.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/french-quebec-settlement-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-4834dd69-2180-48da-a41d-c285dbf444b9.png"
+    },
+    {
+      "eventId": "french-east-india-company-1664",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: French merchants and a royal administrator comparing cargo ledgers at the harbor of Le Havre in 1664, seventeenth-century coats and sailing ships, no modern concrete port or industrial cranes.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/french-east-india-company-1664-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-fa6609b9-c138-4835-99f3-4a1b731258c1.png"
+    },
+    {
+      "eventId": "haitian-independence-1804",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Haitian revolutionary leaders and Black townspeople gathered as an independence declaration is read in a modest Gonaïves square on 1 January 1804, early nineteenth-century uniforms and civilian wraps, dignified civilian emphasis, no imperial crown or modern monuments.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/haitian-independence-1804-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2bedd9a0-ab7c-49f8-9fa2-f75b983a8934.png"
+    },
+    {
+      "eventId": "napoleon-imperial-coronation",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Napoleon in laurel wreath and an ermine-lined ceremonial robe at an 1804 imperial ceremony inside Notre-Dame, Josephine and attending officials, red drapery and candles, original contextual composition rather than a copy of David’s painting; no later cathedral spire.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/napoleon-imperial-coronation-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2bfea132-bcd9-4e9f-b69d-487ad9a48b10.png"
+    },
+    {
+      "eventId": "french-capture-algiers-1830",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: French soldiers in 1830 uniforms entering the harbor-side streets of Ottoman Algiers, residents watching anxiously, whitewashed low houses and simple local minarets. No Grand Post Office, no Notre-Dame d’Afrique basilica, no modern skyline or flags.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/french-capture-algiers-1830-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ac4b98f8-4529-4790-aed3-bac8b21db158.png"
+    },
+    {
+      "eventId": "french-indochinese-union",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Vietnamese clerks, an interpreter and French officials sorting administrative records in a modest Saigon office in 1887, tropical shutters and late nineteenth-century clothing. No Hanoi Presidential Palace, no Hanoi Opera House, no Long Bien Bridge.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/french-indochinese-union-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2cd65d5c-a329-4126-b6b6-5f7928c4b822.png"
+    },
+    {
+      "eventId": "dien-bien-phu-1954",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Viet Minh soldiers in practical 1954 uniforms beside a damaged French earth-and-timber command bunker in the Dien Bien Phu valley after fighting, somber aftermath, no gore, no American troops, Huey helicopters or M16 rifles.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/dien-bien-phu-1954-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2a25b1a2-0f2d-4752-adf3-6702f87aabe7.png"
+    },
+    {
+      "eventId": "algerian-independence-1962",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Algerian families celebrating independence in a whitewashed Algiers street in July 1962, period dresses, shirts and small green-white flags, dignified crowd, no modern skyscrapers or weapons.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/algerian-independence-1962-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-a199e858-fc5f-4390-aa3f-526bf17ffac8.png"
+    },
+    {
+      "eventId": "columbus-bahamas-arrival",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: A small late-fifteenth-century European rowing boat approaching a Bahamian beach in 1492, ocean-going caravels offshore and Taíno families in modest woven wraps near fishing canoes. Show a populated homeland and cautious encounter, no kneeling Indigenous subjects, no modern flags.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/columbus-bahamas-arrival-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-987598e2-4113-4e6e-8b27-a5bb7d9ecb0d.png"
+    },
+    {
+      "eventId": "tordesillas-treaty-1494",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Portuguese and Castilian diplomatic envoys examining treaty parchments in a simple Castilian hall in 1494, candlelight, quills and rolled charts. No complete modern world map, no Australia outline, no modern national flags.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/tordesillas-treaty-1494-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-e2713c71-011c-406d-9e00-3107dc0ea27d.png"
+    },
+    {
+      "eventId": "tenochtitlan-falls-1521",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Somber panorama of Tenochtitlan’s lake causeways and damaged Mexica temples in 1521, surviving residents in canoes and distant Spanish and Indigenous allied troops. No modern Mexico City cathedral, no gore, no lone European conqueror as triumphant hero.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/tenochtitlan-falls-1521-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-a0e9faf1-8b1e-4cd7-917a-d84297fa5639.png"
+    },
+    {
+      "eventId": "atahualpa-captured-cajamarca",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Inca ruler Atahualpa under Spanish guard near a stone-and-adobe Inca courtyard at Cajamarca in 1532, anxious attendants and subdued armed soldiers, dignified custody scene. No later colonial cathedral, no gold-room legend staged as a fact, no gore.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/atahualpa-captured-cajamarca-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2beec49b-4571-4b85-923a-d97de82c49d6.png"
+    },
+    {
+      "eventId": "spanish-manila-established",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Early Spanish soldiers and local Tagalog traders at a timber-and-earth palisade near the Pasig River in 1571, nipa-roofed buildings and trading boats. No monumental later Intramuros stone walls, no later cathedral facade, no modern city.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/spanish-manila-established-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ad07f024-258b-4ed7-a827-44cef720936b.png"
+    },
+    {
+      "eventId": "utrecht-asiento-settlement",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Sober diplomatic discussion of commercial treaty papers in Utrecht in 1713, envoys in early eighteenth-century coats, candlelight and closed ledgers. No celebration, no people displayed as commodities, no modern flags or readable text.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/utrecht-asiento-settlement-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-756095a3-4a8a-4714-b6b4-fbe61487399d.png"
+    },
+    {
+      "eventId": "cadiz-constitution-1812",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Deputies of the Cádiz Cortes debating papers in the converted church of San Felipe Neri in 1812, early nineteenth-century civilian coats, wooden benches and candles, no modern parliamentary electronic equipment.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/cadiz-constitution-1812-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-9212b46d-414f-4fad-a74e-daf6828774f9.png"
+    },
+    {
+      "eventId": "spanish-paris-treaty-1898",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Spanish and United States peace commissioners reviewing documents at a Paris conference table in December 1898, late Victorian suits and mustaches, no United Nations hall or modern microphones.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/spanish-paris-treaty-1898-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-987fc1ce-8db3-413a-9d8b-68d188b99053.png"
+    },
+    {
+      "eventId": "portuguese-ceuta-conquest",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Portuguese late-medieval ships and armored troops approaching the existing fortified North African port of Ceuta in 1415, stone walls and harbor life, no modern Spanish buildings or flags, no gore.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/portuguese-ceuta-conquest-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-3842abbd-8be1-4118-9e7c-49d9fb290d0c.png"
+    },
+    {
+      "eventId": "vasco-da-gama-calicut-arrival",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Portuguese sailors stepping from a boat into the busy Malabar trading port at Calicut in 1498, local merchants and Indian Ocean boats prominent, timber market sheds, no later colonial fort or modern waterfront.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/vasco-da-gama-calicut-arrival-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-7ff2143a-6d26-4f95-81f2-daf76ba0334d.png"
+    },
+    {
+      "eventId": "cabral-brazil-coast-arrival",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Portuguese carracks offshore near Bahia’s wooded coastline in April 1500, a small landing boat and Indigenous people with fishing canoes on the shore. No colonial churches, no empty-land symbolism, no later national flags.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/cabral-brazil-coast-arrival-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-160f3024-08d6-4cd7-b8f1-dc6c66adf049.png"
+    },
+    {
+      "eventId": "portuguese-goa-conquest",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Portuguese troops and ships at the riverfront of Goa in 1510, a precolonial Deccan port with modest local houses and warehouses, anxious townspeople. No Basilica of Bom Jesus, no later Se Cathedral, no European monumental church facade.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/portuguese-goa-conquest-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-eca44b5e-7deb-4d07-9968-be3b4f465892.png"
+    },
+    {
+      "eventId": "portuguese-malacca-conquest",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: A busy Malay timber waterfront and river bridge at Melaka during the Portuguese conquest in 1511, local traders safeguarding cargo as distant Portuguese ships approach. No Dutch red Stadthuys, no later St Paul’s church or modern tourist streets, no gore.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/portuguese-malacca-conquest-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-37cd8709-9167-443b-b258-ecf01193e87c.png"
+    },
+    {
+      "eventId": "brazil-independence-1822",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Prince Pedro and a small group receiving letters from a courier beside a rural stream near Ipiranga in September 1822, practical traveling clothes and horses, original understated composition. No later Ipiranga museum, no monumental cavalry tableau copied from the 1888 painting.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/brazil-independence-1822-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-6919d05f-c2a8-4161-917e-b6042bc78591.png"
+    },
+    {
+      "eventId": "angola-independence-1975",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Angolan civilians and officials gathered around a modest independence platform in Luanda in November 1975, period 1970s clothing, low-rise colonial-era buildings and restrained ceremony lighting, no modern Luanda skyscrapers, no combat or gore.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/angola-independence-1975-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-b060e0a4-8a50-49ff-bfc6-349595367f47.png"
+    },
+    {
+      "eventId": "macao-handover-1999",
+      "prompt": "Use case: historical-scene\nAsset type: one individual landscape 3:2 event illustration for a Thai world-history timeline.\nPrimary request: Formal Portuguese-Chinese handover ceremony in a temporary pavilion beside the Macao Cultural Centre at midnight in December 1999, officials in 1990s suits and paired flagstaffs, simple stage and television cameras. No readable text, no Grand Lisboa, no Macao Tower, no 2004 Handover Gifts Museum building.\nStyle: detailed naturalistic museum educational painting, restrained warm earth tones and soft natural light, convincing period materials, coherent anatomy, distinct focal action readable as a thumbnail. Full-bleed single scene.\nConstraints: this is a contextual reconstruction, not a documentary photograph. Respect the specified date and avoid later architecture, costumes and technology. Treat all populations with dignity; do not glorify enslavement or colonial violence. No captions, legible writing, watermark, collage, gore or modern-border maps.",
+      "output": "dist/assets/milestones/macao-handover-1999-scene.jpg",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-434ad9b8-da93-4b25-a646-faa4512ceaac.png"
+    }
+  ]
+}
