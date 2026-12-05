@@ -1,13 +1,13 @@
-import { events, groups, lanes, present } from "./history.js?v=buddha-lifetime";
+import { events, groups, lanes, present } from "./history.js?v=buddha-art";
 import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=column-banners";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=filter-columns";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=buddha-lifetime";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=buddha-art";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=buddha-lifetime";
+import { milestoneMap } from "./milestone-maps.js?v=buddha-art";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
 import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js";
@@ -785,6 +785,9 @@ function renderDetail() {
     return;
   }
   const category = groups[chosen.group];
+  const illustrationLabel = chosen.imageCaption && !chosen.image?.endsWith("-scene")
+    ? chosen.imageCaption
+    : t(chosen.kind === "era" ? "eraIllustration" : "illustration", { title: chosen.title });
   const context = chosen.context ? phrase(chosen.context, language) : headingAt(chosen.lane, chosen.year)[1];
   const googleSearch = new URL("https://www.google.com/search");
   googleSearch.searchParams.set("q", [chosen.title, eventDate(chosen), chosen.place].join(" "));
@@ -796,7 +799,7 @@ function renderDetail() {
     '</span>' + icon("chevron-down") + '</button><div class="detail-body" id="event-details-body">' +
     '<div class="detail-hero ' + chosen.lane + '">' +
     '<img class="milestone-image" src="./assets/milestones/' + (chosen.image ?? chosen.id) + '.jpg" alt="' +
-    escape(chosen.imageCaption ?? t(chosen.kind === "era" ? "eraIllustration" : "illustration", { title: chosen.title })) + '" width="1200" height="800" decoding="async">' +
+    escape(illustrationLabel) + '" width="1200" height="800" decoding="async">' +
     '<a class="google-search hero-google" href="' + escape(googleSearch.href) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
     escape(searchLabel) + '" title="' + escape(searchLabel) + '"><span aria-hidden="true">G</span></a></div>' +
     '<div class="detail-content">' + (chosen.imageCaption ? '<p class="detail-image-caption">' + escape(chosen.imageCaption) + '</p>' : '') +

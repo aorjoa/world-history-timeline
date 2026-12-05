@@ -20,8 +20,8 @@ export const buddhaLifeEvents = [
       "Vinaya Mahavagga · Ancient Buddhist Texts",
       "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/04-Tapussa-Bhallika.htm"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "tapussa-bhallika-refuge-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 528 BCE",
     "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
   },
@@ -45,8 +45,8 @@ export const buddhaLifeEvents = [
       "Samyutta Nikaya 22.59 · Access to Insight",
       "https://accesstoinsight.org/tipitaka/sn/sn22/sn22.059.than.html"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "anattalakkhana-sermon-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 528 BCE",
     "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
   },
@@ -70,8 +70,8 @@ export const buddhaLifeEvents = [
       "Vinaya Mahavagga · Ancient Buddhist Texts",
       "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/12-Yasas-Going-Forth.htm"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "yasa-joins-sangha-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 528 BCE",
     "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
   },
@@ -95,8 +95,8 @@ export const buddhaLifeEvents = [
       "Vinaya Mahavagga · Ancient Buddhist Texts",
       "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/17-Mara.htm"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "first-sixty-missionaries-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 528 BCE",
     "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
   },
@@ -120,8 +120,8 @@ export const buddhaLifeEvents = [
       "Vinaya Mahavagga · Ancient Buddhist Texts",
       "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/38-Burning.htm"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "fire-sermon-gaya-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 528 BCE",
     "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
   },
@@ -145,8 +145,8 @@ export const buddhaLifeEvents = [
       "Vinaya Mahavagga · Ancient Buddhist Texts",
       "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/40-Bamboo-Wood.htm"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "veluvana-donated-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 527 BCE",
     "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
   },
@@ -170,8 +170,8 @@ export const buddhaLifeEvents = [
       "Vinaya Mahavagga · Ancient Buddhist Texts",
       "https://ancient-buddhist-texts.net/English-Texts/Great-Chapter/41-Sariputta-Moggallana.htm"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "sariputta-moggallana-ordination-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 527 BCE",
     "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
   },
@@ -195,8 +195,8 @@ export const buddhaLifeEvents = [
       "National Office of Buddhism, Thailand",
       "https://lei.onab.go.th/th/content/category/detail/id/73/iid/463"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "ovada-patimokkha-assembly-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 527 BCE",
     "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year. The account follows the tradition commemorated in Magha Puja."
   },
@@ -220,8 +220,8 @@ export const buddhaLifeEvents = [
       "Vinaya Mahavagga I · Dhammatalks.org",
       "https://www.dhammatalks.org/vinaya/Mv/MvI.html"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "rahula-novice-ordination-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 527 BCE",
     "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year. The pin uses Tilaurakot as a representative site; the identification of ancient Kapilavatthu is debated."
   },
@@ -245,8 +245,8 @@ export const buddhaLifeEvents = [
       "Buddhist Publication Society · Anathapindika",
       "https://accesstoinsight.org/lib/authors/hecker/wheel334.html"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "jetavana-donated-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 527 BCE",
     "note": "The approximate plotting year follows this timeline’s chronology, with awakening around 528 BCE. The source gives a narrative sequence without an independently confirmed calendar year."
   },
@@ -270,8 +270,8 @@ export const buddhaLifeEvents = [
       "Anguttara Nikaya 8.51 · Ancient Buddhist Texts",
       "https://ancient-buddhist-texts.net/English-Texts/Gotami/01-Gotami.htm"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "bhikkhuni-sangha-founded-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "During the Buddha’s teaching ministry",
     "note": "The source places this event during the Buddha’s teaching ministry. The marker uses the midpoint of the timeline’s approximate 528–483 BCE ministry for display. Its year and order relative to other undated events are uncertain."
   },
@@ -295,8 +295,8 @@ export const buddhaLifeEvents = [
       "Majjhima Nikaya 86 · Access to Insight",
       "https://accesstoinsight.org/tipitaka/mn/mn.086.than.html"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "angulimala-ordination-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "During the Buddha’s teaching ministry",
     "note": "The source places this event during the Buddha’s teaching ministry. The marker uses the midpoint of the timeline’s approximate 528–483 BCE ministry for display. Its year and order relative to other undated events are uncertain. The pin marks the Sravasti setting associated with the discourse."
   },
@@ -320,8 +320,8 @@ export const buddhaLifeEvents = [
       "Digha Nikaya 16 · Buddhist Publication Society",
       "https://accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "buddha-relinquishes-life-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 483 BCE",
     "note": "This event belongs to the final journey in DN 16. The approximate plotting year follows the same chronology as the existing parinirvana milestone."
   },
@@ -345,8 +345,8 @@ export const buddhaLifeEvents = [
       "Digha Nikaya 16 · Buddhist Publication Society",
       "https://accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "buddha-final-meal-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 483 BCE",
     "note": "This event belongs to the final journey in DN 16. The approximate plotting year follows the same chronology as the existing parinirvana milestone."
   }
@@ -361,7 +361,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "เป็นเรื่องราวยุคต้นของความสัมพันธ์ระหว่างพระพุทธเจ้ากับอุบาสกผู้สนับสนุน"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
   },
   "anattalakkhana-sermon": {
@@ -372,7 +372,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "เป็นพระสูตรสำคัญว่าด้วยขันธ์ห้า อนัตตา และความหลุดพ้น"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
   },
   "yasa-joins-sangha": {
@@ -383,7 +383,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "สะท้อนการขยายชุมชนพระสาวกจากปัญจวัคคีย์ไปสู่ผู้แสวงหาธรรมกลุ่มใหม่"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
   },
   "first-sixty-missionaries": {
@@ -394,7 +394,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "เป็นหมุดหมายสำคัญของการเผยแผ่พระธรรมอย่างเป็นระบบ"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
   },
   "fire-sermon-gaya": {
@@ -405,7 +405,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "เชื่อมการละกิเลสเข้ากับการเห็นสภาวะของประสบการณ์และความหลุดพ้น"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
   },
   "veluvana-donated": {
@@ -416,7 +416,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "การถวายที่พำนักถาวรช่วยสนับสนุนการศึกษา การปฏิบัติ และการแสดงธรรม"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
   },
   "sariputta-moggallana-ordination": {
@@ -427,7 +427,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "ทั้งสองเป็นพระสาวกผู้นำที่มีบทบาทสำคัญในการสอนและดูแลชุมชนสงฆ์"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
   },
   "ovada-patimokkha-assembly": {
@@ -438,7 +438,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "เป็นที่มาของวันมาฆบูชาและการเน้นความประพฤติที่ดีควบคู่กับการฝึกจิต"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน เรื่องราวอิงประเพณีที่ระลึกถึงในวันมาฆบูชา"
   },
   "rahula-novice-ordination": {
@@ -449,7 +449,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "เป็นเรื่องสำคัญของการฝึกสามเณรและหลักเรื่องความยินยอมของบิดามารดาก่อนให้บุตรออกบวช"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน หมุดใช้ติเลาราโกตเป็นจุดอ้างอิง การระบุตำแหน่งกบิลพัสดุ์โบราณยังมีข้อถกเถียง"
   },
   "jetavana-donated": {
@@ -460,7 +460,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "พระเชตวันเป็นศูนย์กลางการแสดงธรรมและเป็นสถานที่กล่าวถึงในพระสูตรจำนวนมาก"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีที่ใช้วางหมุดเป็นค่าประมาณตามลำดับเวลาของเว็บไซต์ซึ่งวางการตรัสรู้ไว้ราว 528 ปีก่อน ค.ศ. แหล่งอ้างอิงระบุลำดับเรื่องราว โดยยังไม่มีปีปฏิทินที่ยืนยันได้แน่นอน"
   },
   "bhikkhuni-sangha-founded": {
@@ -471,7 +471,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "เป็นเรื่องราวหลักของการก่อตั้งและสืบทอดภิกษุณีสงฆ์"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "แหล่งอ้างอิงกล่าวถึงเหตุการณ์ในช่วงที่พระพุทธเจ้าทรงประกาศพระศาสนา หมุดใช้ตำแหน่งกลางช่วงราว 528–483 ปีก่อน ค.ศ. สำหรับการแสดงผล ปีและลำดับเมื่อเทียบกับเหตุการณ์ที่ไม่มีปีแน่นอนยังไม่ชัดเจน",
     "date": "ระหว่างการประกาศพระศาสนา"
   },
@@ -483,7 +483,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "เรื่องราวเน้นความเป็นไปได้ของการเปลี่ยนแปลงความประพฤติด้วยการปฏิบัติธรรม"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "แหล่งอ้างอิงกล่าวถึงเหตุการณ์ในช่วงที่พระพุทธเจ้าทรงประกาศพระศาสนา หมุดใช้ตำแหน่งกลางช่วงราว 528–483 ปีก่อน ค.ศ. สำหรับการแสดงผล ปีและลำดับเมื่อเทียบกับเหตุการณ์ที่ไม่มีปีแน่นอนยังไม่ชัดเจน หมุดแสดงบริเวณสาวัตถีที่สัมพันธ์กับพระสูตร",
     "date": "ระหว่างการประกาศพระศาสนา"
   },
@@ -495,7 +495,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "เป็นเหตุการณ์สำคัญในลำดับการเสด็จครั้งสุดท้าย"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "เหตุการณ์อยู่ในเส้นทางช่วงสุดท้ายตามมหาปรินิพพานสูตร ปีที่วางหมุดใช้ลำดับเวลาโดยประมาณเดียวกับเหตุการณ์ปรินิพพานที่มีอยู่ในเว็บไซต์"
   },
   "buddha-final-meal": {
@@ -506,7 +506,7 @@ export const buddhaLifeThaiEvents = {
     "significance": [
       "เชื่อมโยงการเสด็จครั้งสุดท้ายกับความสำคัญของการให้ทาน"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "เหตุการณ์อยู่ในเส้นทางช่วงสุดท้ายตามมหาปรินิพพานสูตร ปีที่วางหมุดใช้ลำดับเวลาโดยประมาณเดียวกับเหตุการณ์ปรินิพพานที่มีอยู่ในเว็บไซต์"
   }
 };

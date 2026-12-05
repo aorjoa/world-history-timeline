@@ -1,4 +1,4 @@
-import { buddhistEvents } from "./history-buddhism.js?v=buddha-lifetime";
+import { buddhistEvents } from "./history-buddhism.js?v=buddha-art";
 import { ancientEvents } from "./history-ancient.js";
 import { laterEvents } from "./history-later.js";
 
@@ -6,7 +6,7 @@ const buddhaSource = ["The Metropolitan Museum of Art", "https://www.metmuseum.o
 const buddhaNote = "These approximate dates follow the traditional chronology used for this view. Other chronologies place the Buddha’s life later.";
 const referenceEvents = [
   {
-    id: "birth-of-siddhartha-gautama", lane: "buddhism", year: -563, date: "c. 563 BCE",
+    id: "birth-of-siddhartha-gautama", image: "birth-of-siddhartha-gautama-scene", imageCaption: "Illustrated reconstruction", lane: "buddhism", year: -563, date: "c. 563 BCE",
     title: "Birth of Siddhartha Gautama", group: "religions", region: "South Asia",
     place: "Lumbinī, present-day Nepal", names: "Buddha Shakyamuni Sakyamuni", featured: true,
     summary: "Buddhist tradition places the birth of Siddhartha Gautama near the foothills of the Himalayas. His life and teachings became the foundation of Buddhism.",
@@ -15,7 +15,7 @@ const referenceEvents = [
     source: buddhaSource,
   },
   {
-    id: "buddhas-renunciation", lane: "buddhism", year: -534, date: "c. 534 BCE",
+    id: "buddhas-renunciation", image: "buddhas-renunciation-scene", imageCaption: "Illustrated reconstruction", lane: "buddhism", year: -534, date: "c. 534 BCE",
     title: "The Great Renunciation", shortTitle: "Renunciation", group: "religions", region: "South Asia",
     place: "Himalayan foothills", names: "Buddha Siddhartha Gautama palace",
     summary: "In Buddhist accounts, Siddhartha left his household and began a life of religious study and practice. The search that followed led him to reject extreme asceticism.",
@@ -24,7 +24,7 @@ const referenceEvents = [
     source: buddhaSource,
   },
   {
-    id: "buddhas-enlightenment", sequence: 10, lane: "buddhism", year: -528, date: "c. 528 BCE",
+    id: "buddhas-enlightenment", image: "buddhas-enlightenment-scene", imageCaption: "Illustrated reconstruction", sequence: 10, lane: "buddhism", year: -528, date: "c. 528 BCE",
     title: "Enlightenment of the Buddha", shortTitle: "Enlightenment", group: "religions", region: "South Asia",
     place: "Bodh Gayā, India", names: "Buddha Siddhartha Gautama Bodhi tree awakening",
     summary: "According to tradition, Siddhartha attained enlightenment while meditating beneath the Bodhi tree. He then began teaching others about suffering and the path to liberation.",
@@ -33,7 +33,7 @@ const referenceEvents = [
     source: buddhaSource,
   },
   {
-    id: "buddhas-parinirvana", sequence: 30, lane: "buddhism", year: -483, date: "c. 483 BCE",
+    id: "buddhas-parinirvana", image: "buddhas-parinirvana-scene", imageCaption: "Illustrated reconstruction", sequence: 30, lane: "buddhism", year: -483, date: "c. 483 BCE",
     title: "Parinirvana of the Buddha", shortTitle: "Parinirvana (death)", group: "religions", region: "South Asia",
     place: "Kuśinagara, India", names: "Buddha Siddhartha Gautama Kushinagar death",
     summary: "The Buddha’s final passing is called parinirvana in Buddhist tradition. Stories and images of the event often show him lying on his right side among his followers.",

@@ -1,4 +1,4 @@
-import { buddhaLifeEvents, buddhaLifeThaiEvents } from "./history-buddha-life.js";
+import { buddhaLifeEvents, buddhaLifeThaiEvents } from "./history-buddha-life.js?v=buddha-art";
 
 // Additional milestones with Thai translations and reusable Buddhist illustration.
 export const buddhistEvents = [
@@ -22,8 +22,8 @@ export const buddhistEvents = [
       "The Metropolitan Museum of Art",
       "https://www.metmuseum.org/art/collection/search/38123"
     ],
-    "image": "buddhas-enlightenment",
-    "imageCaption": "Illustration of Buddhism",
+    "image": "buddha-first-sermon-scene",
+    "imageCaption": "Illustrated reconstruction",
     "date": "c. 528 BCE",
     "note": "The approximate year follows the chronology used elsewhere in this timeline. Early Buddhist dates vary between traditions and scholarly reconstructions."
   },
@@ -328,7 +328,7 @@ export const buddhistThaiEvents = {
     "significance": [
       "เป็นจุดเริ่มต้นของการประกาศพระธรรมและชุมชนสงฆ์"
     ],
-    "imageCaption": "ภาพประกอบพุทธศาสนา",
+    "imageCaption": "ภาพวาดจำลองเหตุการณ์",
     "note": "ปีโดยประมาณใช้ลำดับเวลาเดียวกับพุทธประวัติในเส้นเวลานี้ ประเพณีแต่ละสายและการศึกษาทางประวัติศาสตร์อาจกำหนดปีต่างกัน"
   },
   "first-buddhist-council": {

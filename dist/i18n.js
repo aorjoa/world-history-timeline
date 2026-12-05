@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=buddha-lifetime";
+import { thaiEvents } from "./events-th.js?v=buddha-art";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
