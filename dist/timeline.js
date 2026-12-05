@@ -1,14 +1,15 @@
+import { milestoneGroup } from "./milestone-groups.js";
 import { migrateLegacySpaceView } from "./view-migrations.js?v=maritime-empires";
-import { events, groups, lanes, present, earliestYear } from "./history.js?v=maritime-empires";
+import { events, groups, lanes, present, earliestYear } from "./history.js?v=milestone-groups";
 import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=maritime-empires";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=maritime-empires";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=maritime-empires";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=milestone-groups";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=shared-time-axis";
-import { milestoneMap } from "./milestone-maps.js?v=maritime-empires";
+import { milestoneMap } from "./milestone-maps.js?v=milestone-groups";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
 import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=maritime-empires";
@@ -426,9 +427,11 @@ function markerGroups(list, clusterNearby) {
   const markers = [];
   for (const event of list) {
     const axis = toAxis(event.year);
+    const group = milestoneGroup(event);
     const previous = markers.at(-1);
     const distance = previous ? axisY(axis) - axisY(previous.axis) : Infinity;
-    if (distance === 0 || (clusterNearby && distance < 16)) previous.events.push(event);
+    if (previous && milestoneGroup(previous.events[0]) === group &&
+        (distance === 0 || (clusterNearby && distance < 16))) previous.events.push(event);
     else markers.push({ axis, events: [event] });
   }
   return markers;
@@ -442,7 +445,7 @@ function makeLane({ id, theme, glyph, image }) {
   lane.innerHTML = '<div class="lane-heading"><img class="lane-art" src="' + image +
     '" alt="" width="640" height="427" loading="lazy" decoding="async">' + icon(glyph) +
     '<div><h2 id="heading-' + id + '"></h2></div></div>' +
-    '<div class="lane-plot"><div class="lane-rail" aria-hidden="true"></div><div class="periods"></div>' +
+    '<div class="lane-plot"><div class="lane-rail" aria-hidden="true"></div><div class="periods"></div><div class="milestone-groups"></div>' +
     '<div class="selection-line" hidden></div><div class="milestones"></div></div>';
   return lane;
 }
@@ -467,6 +470,9 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
   const layer = lane.querySelector(".milestones");
   const existing = new Map(Array.from(layer.children, (node) => [node.dataset.key, node]));
   const points = [];
+  const groupLayer = lane.querySelector(".milestone-groups");
+  const groups = new Map();
+  groupLayer.replaceChildren();
   for (const marker of markerGroups(list, clusterNearby)) {
     const event = marker.events[0];
     const clustered = marker.events.length > 1;
@@ -496,6 +502,26 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
       point.appendChild(dateMark);
     }
     const button = point.firstElementChild;
+    const group = milestoneGroup(event);
+    let panel;
+    if (group) {
+      panel = groups.get(group.id);
+      if (!panel) {
+        const section = document.createElement("section");
+        section.className = "milestone-group";
+        section.dataset.group = group.id;
+        const labelId = "milestone-group-" + id + "-" + group.id;
+        section.setAttribute("aria-labelledby", labelId);
+        section.innerHTML = '<h3 id="' + labelId + '"><span>' + escape(group.title[language]) +
+          '</span><small>' + escape(group.dates[language]) + '</small></h3>';
+        groupLayer.append(section);
+        panel = { section, heading: section.firstElementChild, labelId, first: point };
+        groups.set(group.id, panel);
+      }
+      button.setAttribute("aria-describedby", panel.labelId);
+    } else {
+      button.removeAttribute("aria-describedby");
+    }
     const caption = clustered ? "+" + marker.events.length + ", " + t("nearbyEvents", { count: marker.events.length }) : (event.shortTitle ?? event.title) + ", " + eventDate(event) + (event.shortTitle && event.shortTitle !== event.title ? ", " + event.title : "");
     if (button.title !== caption) {
       button.title = caption;
@@ -512,7 +538,7 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
     }
     if (layer.children[points.length] !== point) layer.insertBefore(point, layer.children[points.length] ?? null);
     existing.delete(key);
-    points.push({ point, button, axis: marker.axis, y: axisY(marker.axis) });
+    points.push({ point, button, panel, axis: marker.axis, y: axisY(marker.axis) });
   }
   for (const point of existing.values()) point.remove();
   return points;
@@ -521,8 +547,16 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
 function positionMilestones(points) {
   let bottom = 0;
   let lastCenter = axisInset;
-  for (const { point, y, height } of points) {
-    const top = Math.max(6, bottom + cardGap, y - height / 2);
+  for (const { point, y, height, panel } of points) {
+    const headingRoom = panel?.first === point ? panel.heading.offsetHeight + cardGap * 2 : 0;
+    const top = Math.max(6, bottom + cardGap + headingRoom, y - height / 2);
+    if (headingRoom) {
+      panel.top = top - headingRoom;
+      panel.section.style.setProperty("--group-top", panel.top + "px");
+    }
+    if (panel) {
+      panel.section.style.setProperty("--group-height", top + height + cardGap - panel.top + "px");
+    }
     const center = top + height / 2;
     point.style.setProperty("--event-y", y + "px");
     point.style.setProperty("--card-top", top + "px");
@@ -580,7 +614,9 @@ function revealMilestone() {
   const bounds = target.getBoundingClientRect();
   const availableLeft = frame.left + ruler.clientWidth + 4;
   const availableRight = frame.left + timelineScroll.clientWidth - 6;
-  const availableTop = frame.top + lane.firstElementChild.offsetHeight + 4;
+  const groupLabel = document.getElementById(target.getAttribute("aria-describedby"));
+  const groupHeight = groupLabel?.offsetHeight ?? 0;
+  const availableTop = frame.top + lane.firstElementChild.offsetHeight + groupHeight + 4;
   const availableBottom = frame.top + timelineScroll.clientHeight - 8;
   const dx = bounds.left < availableLeft ? bounds.left - availableLeft : Math.max(0, bounds.right - availableRight);
   const dy = bounds.top < availableTop ? bounds.top - availableTop : Math.max(0, bounds.bottom - availableBottom);
@@ -964,8 +1000,9 @@ function normalize(text) {
 
 const searchable = events.map((event) => {
   const thai = localizeEvent(event, "th");
+  const group = milestoneGroup(event);
   return { event, title: normalize(event.title + " " + thai.title),
-    keywords: normalize([event.title, thai.title, event.names, event.place, thai.place, event.region, phrase(event.region, "th"), englishEventDate(event), localizeDate(englishEventDate(event), "th"), headingAt(event.lane, event.year, "en")[1], headingAt(event.lane, event.year, "th")[1]].join(" ")) };
+    keywords: normalize([event.title, thai.title, group?.title.en, group?.title.th, event.names, event.place, thai.place, event.region, phrase(event.region, "th"), englishEventDate(event), localizeDate(englishEventDate(event), "th"), headingAt(event.lane, event.year, "en")[1], headingAt(event.lane, event.year, "th")[1]].join(" ")) };
 });
 
 function renderMatches() {

@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=maritime-empires";
+import { thaiEvents } from "./events-th.js?v=milestone-groups";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",

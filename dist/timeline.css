@@ -884,3 +884,28 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
   .region-grid { grid-template-columns: 1fr; }
   .region-card { min-height: 68px; }
 }
+
+.milestone-groups { position: absolute; inset: 0; pointer-events: none; }
+.milestone-group {
+  position: absolute; top: var(--group-top); height: var(--group-height);
+  left: calc(var(--card-start) - 5px); right: 4px;
+  --group-bg: #e4f1fc; --group-border: #91b9dd; --group-ink: #173d63;
+}
+.milestone-group[data-group="buddha-lifetime"] {
+  --group-bg: #fcf0d7; --group-border: #dbb774; --group-ink: #5d3b0d;
+}
+.milestone-group::before {
+  content: ""; position: absolute; inset: 0; z-index: 2;
+  border: 1px solid var(--group-border); border-radius: 12px;
+  background: var(--group-bg);
+}
+.milestone-group h3 {
+  position: sticky; top: var(--column-heading); z-index: 6;
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  column-gap: 8px; padding: 5px 9px; margin: 0;
+  border: 1px solid var(--group-border); border-radius: 9px;
+  background: var(--group-bg); color: var(--group-ink);
+  font-size: var(--text-sm); line-height: 1.4;
+}
+.milestone-group h3 small { font-size: .82em; font-weight: 600; }
+.event-button[aria-describedby] { background: #fffdf9; }
