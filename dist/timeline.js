@@ -1,17 +1,17 @@
-import { migrateLegacySpaceView } from "./view-migrations.js?v=asian-math";
-import { events, groups, lanes, present } from "./history.js?v=asian-math";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=late-egypt";
+import { events, groups, lanes, present } from "./history.js?v=late-egypt";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=asian-math";
+import { topics, topicFor } from "./topics.js?v=late-egypt";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=asian-math";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=asian-math";
+import { icon, mountIcons } from "./icons.js?v=late-egypt";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=late-egypt";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=asian-math";
+import { milestoneMap } from "./milestone-maps.js?v=late-egypt";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=asian-math";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=late-egypt";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);

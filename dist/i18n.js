@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=asian-math";
+import { thaiEvents } from "./events-th.js?v=late-egypt";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
@@ -63,6 +63,7 @@ const th = {
   google: "ค้นหา {title} ด้วย Google (เปิดในแท็บใหม่)", noResults: "ไม่พบเหตุการณ์ ลองค้นหาชื่อ สถานที่ หรือปี", rangeError: "กรอกปีเริ่มต้นก่อนปีสิ้นสุด โดยอยู่ระหว่าง 3000 ปีก่อน ค.ศ. ถึง ค.ศ. {year}", copied: "คัดลอกลิงก์มุมมองนี้แล้ว", cultureExample: " (เช่น วัฒนธรรม)", illustration: "ภาพประกอบเหตุการณ์ {title}",
 };
 export const phrases = {
+  "Egypt": "อียิปต์",
   "Earth sciences": "ธรณีวิทยาและโลกศาสตร์",
   "Computing": "คอมพิวเตอร์", "Internet": "อินเทอร์เน็ต", "Artificial intelligence": "ปัญญาประดิษฐ์ (AI)",
   "Mathematics": "คณิตศาสตร์", "Astronomy": "ดาราศาสตร์", "Medicine": "การแพทย์", "Transport and navigation": "การขนส่งและการนำทาง",

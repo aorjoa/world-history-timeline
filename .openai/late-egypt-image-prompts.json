@@ -1,0 +1,53 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "apries-accession-egypt",
+      "prompt": "Use case: historical-scene. Asset type: specific historical milestone illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central activity. Egyptian pharaoh Apries around 589 BCE in a late Saite-period palace courtyard at Memphis, king in traditional Egyptian royal clothing with advisers and papyrus scrolls, restrained administrative scene. Late Period Egypt, no Ptolemaic Greek ruler, no Cleopatra, no Roman columns, no pyramid construction, no invented exact coronation. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Explicitly a plausible historical reconstruction, not a documented photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-118b8685-e950-450f-9120-bf59e7af3c3d.png",
+      "output": "dist/assets/milestones/apries-accession-egypt-scene.jpg"
+    },
+    {
+      "id": "amasis-saite-egypt",
+      "prompt": "Use case: historical-scene. Asset type: specific historical milestone illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central activity. Pharaoh Amasis in Saite Egypt around 570 BCE, reviewing offerings and administrative records with Egyptian scribes in a temple courtyard at Sais, Egyptian royal regalia and late period stone reliefs, green Nile Delta vegetation. No Cleopatra, no Roman architecture, no pyramid building. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Explicitly a plausible historical reconstruction, not a documented photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-faab4396-bbc9-45e4-b224-cb482742ddaf.png",
+      "output": "dist/assets/milestones/amasis-saite-egypt-scene.jpg"
+    },
+    {
+      "id": "naukratis-trade-amasis",
+      "prompt": "Use case: historical-scene. Asset type: specific historical milestone illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central activity. Naukratis Nile river-port around 550 BCE, Egyptian and archaic Greek merchants unloading amphorae and grain sacks from modest wooden river boats at a Nile quay, small mixed-style sanctuary buildings in distance. No Alexandria lighthouse, no Roman galley, no later Hellenistic marble metropolis, no modern dock cranes. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Explicitly a plausible historical reconstruction, not a documented photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-626797fc-4106-479f-8cf9-6835ac9dc640.png",
+      "output": "dist/assets/milestones/naukratis-trade-amasis-scene.jpg"
+    },
+    {
+      "id": "psamtik-three-accession",
+      "prompt": "Use case: historical-scene. Asset type: specific historical milestone illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central activity. Psamtik III young Egyptian pharaoh around 526 BCE in a Memphis administrative palace, Egyptian scribes presenting papyrus documents, restrained tense transition atmosphere. Egyptian late Saite period royal dress, no Persian ruler seated as king yet, no battle or violence, no exact documentary coronation claim. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Explicitly a plausible historical reconstruction, not a documented photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-1c7e5612-fa22-4b36-b64e-c7d543a9d653.png",
+      "output": "dist/assets/milestones/psamtik-three-accession-scene.jpg"
+    },
+    {
+      "id": "cambyses-conquest-egypt",
+      "prompt": "Use case: historical-scene. Asset type: specific historical milestone illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central activity. 525 BCE Persian conquest of Egypt illustrated as Achaemenid officials and soldiers arriving near Memphis beside the Nile while Egyptian officials meet them, Persian pleated robes and soft headgear alongside Egyptian linen clothing, nonviolent historical scene. No Greek hoplite main army, no Roman helmets, no cats used as weapons, no blood or burning pyramids. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Explicitly a plausible historical reconstruction, not a documented photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-9ca5c5da-f4d8-4e40-bb42-ba5d53f497f6.png",
+      "output": "dist/assets/milestones/cambyses-conquest-egypt-scene.jpg"
+    },
+    {
+      "id": "darius-egypt-canal",
+      "prompt": "Use case: historical-scene. Asset type: specific historical milestone illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central activity. Egypt under Darius I around 500 BCE, cargo vessels using an ancient canal through Wadi Tumilat connecting Nile routes toward Red Sea, Egyptian workers and Persian officials beside a modest commemorative stone stela, desert and irrigated banks. Ancient wooden boats, no modern Suez Canal cross section, no steamships, no locks invented as fact, no readable inscription. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Explicitly a plausible historical reconstruction, not a documented photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-be4e612e-2f5c-4a51-96d1-0b4060c198cd.png",
+      "output": "dist/assets/milestones/darius-egypt-canal-scene.jpg"
+    },
+    {
+      "id": "hibis-darius-temple",
+      "prompt": "Use case: historical-scene. Asset type: specific historical milestone illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central activity. Hibis temple Kharga Oasis Egypt during Darius I late sixth to early fifth century BCE, Egyptian artisans carving and painting pharaonic ritual reliefs on sandstone walls, oasis palm trees beyond modest sanctuary. King Darius represented in Egyptian pharaonic style on relief, no later Ptolemaic gateways dominating scene, no modern ruins, no pyramid construction. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Explicitly a plausible historical reconstruction, not a documented photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-5f3559d9-95b5-455a-a480-677ef115bbf7.png",
+      "output": "dist/assets/milestones/hibis-darius-temple-scene.jpg"
+    },
+    {
+      "id": "xerxes-egypt-rule",
+      "prompt": "Use case: historical-scene. Asset type: specific historical milestone illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central activity. Early reign of Xerxes I around 486 BCE in Achaemenid-ruled Egypt, Persian provincial administrator and Egyptian scribes examining sealed records at a Nile-side Memphis administrative courtyard, papyrus and small clay sealings, respectful realistic cultural encounter. No Greek war scene, no Roman architecture, no Xerxes as Hollywood fantasy villain, no exact portrait claim. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Explicitly a plausible historical reconstruction, not a documented photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2865da10-92c8-470d-a5ff-755f601628a0.png",
+      "output": "dist/assets/milestones/xerxes-egypt-rule-scene.jpg"
+    }
+  ]
+}

@@ -19,6 +19,15 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "apries-accession-egypt": [29.849, 31.254, "africa", "Memphis archaeological site, Mit Rahina, Egypt", true],
+  "amasis-saite-egypt": [30.965, 30.768, "africa", "Sais archaeological site, Sa el-Hagar, Egypt", true],
+  "naukratis-trade-amasis": [30.904, 30.59, "africa", "Naukratis archaeological site, Egypt", true],
+  "psamtik-three-accession": [29.849, 31.254, "africa", "Memphis archaeological site, Mit Rahina, Egypt", true],
+  "cambyses-conquest-egypt": [29.849, 31.254, "africa", "Memphis archaeological site, Mit Rahina, Egypt", true],
+  "darius-egypt-canal": [30.55, 32.1, "africa", "Wadi Tumilat, Egypt", true],
+  "hibis-darius-temple": [25.486, 30.556, "africa", "Temple of Hibis, Kharga Oasis, Egypt", false],
+  "xerxes-egypt-rule": [29.849, 31.254, "africa", "Memphis archaeological site, Mit Rahina, Egypt", true],
+
   "baudhayana-sulbasutra": [20.594, 78.963, "asia", "India", true],
   "apastamba-sulbasutra": [20.594, 78.963, "asia", "India", true],
   "pingala-prosody-combinations": [20.594, 78.963, "asia", "India", true],

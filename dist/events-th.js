@@ -1,20 +1,22 @@
-import { asianMathematicsThaiEvents } from "./history-indian-chinese-mathematics.js?v=asian-math";
-import { buddhaEraMathematicsThaiEvents } from "./history-buddha-era-mathematics.js?v=asian-math";
-import { modernMathematicsThaiEvents } from "./history-modern-mathematics.js?v=asian-math";
-import { mathematicsMastersThaiEvents } from "./history-mathematics-masters.js?v=asian-math";
-import { mathematicsScienceThaiEvents } from "./history-mathematics-science.js?v=asian-math";
-import { scienceDiscoveryThaiEvents } from "./history-science-discoveries.js?v=asian-math";
-import { digitalThaiEvents } from "./history-digital.js?v=asian-math";
-import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=asian-math";
-import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=asian-math";
-import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=asian-math";
-import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=asian-math";
-import { otherReligionThaiEvents } from "./history-other-religions.js?v=asian-math";
-import { buddhistThaiEvents } from "./history-buddhism.js?v=asian-math";
+import { lateEgyptThaiEvents } from "./history-egypt-buddha-era.js?v=late-egypt";
+import { asianMathematicsThaiEvents } from "./history-indian-chinese-mathematics.js?v=late-egypt";
+import { buddhaEraMathematicsThaiEvents } from "./history-buddha-era-mathematics.js?v=late-egypt";
+import { modernMathematicsThaiEvents } from "./history-modern-mathematics.js?v=late-egypt";
+import { mathematicsMastersThaiEvents } from "./history-mathematics-masters.js?v=late-egypt";
+import { mathematicsScienceThaiEvents } from "./history-mathematics-science.js?v=late-egypt";
+import { scienceDiscoveryThaiEvents } from "./history-science-discoveries.js?v=late-egypt";
+import { digitalThaiEvents } from "./history-digital.js?v=late-egypt";
+import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=late-egypt";
+import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=late-egypt";
+import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=late-egypt";
+import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=late-egypt";
+import { otherReligionThaiEvents } from "./history-other-religions.js?v=late-egypt";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=late-egypt";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 
 export const thaiEvents = {
+  ...lateEgyptThaiEvents,
   ...asianMathematicsThaiEvents,
   ...buddhaEraMathematicsThaiEvents,
   ...modernMathematicsThaiEvents,
