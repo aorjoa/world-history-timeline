@@ -3,7 +3,7 @@ import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=three-faiths";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=three-faiths";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=three-faiths";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=rich-region";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
@@ -41,6 +41,8 @@ const search = $("#event-search");
 const searchResults = $("#search-results");
 const groupControls = $("#groups");
 const region = $("#region");
+const regionChooser = $("#region-chooser");
+const regionOptions = $("#region-options");
 const perspective = $("#column-perspective");
 const perspectiveChooser = $("#perspective-chooser");
 const perspectiveOptions = $("#perspective-options");
@@ -126,8 +128,7 @@ function applyLanguage() {
     flag.hidden = flag.dataset.currentLanguage !== language;
   }
   for (const option of languageOptions) option.setAttribute("aria-checked", String(option.dataset.language === language));
-  region.innerHTML = '<option value="all">' + t("allRegions") + '</option>' + regions.map((name) =>
-    '<option value="' + escape(name) + '">' + escape(phrase(name, language)) + '</option>').join("");
+  renderRegionOptions();
   renderPerspectiveOptions();
   groupControls.innerHTML = Object.entries(groups).map(([key, group]) => {
     const name = phrase(group.label, language);
@@ -382,7 +383,7 @@ function updateGroupControls() {
 }
 
 function updateToolbar() {
-  region.value = state.region;
+  updateRegionControl();
   updatePerspectiveControl();
   optimizeSpace.setAttribute("aria-checked", String(state.optimizeSpace));
   const [minUnits, maxUnits] = viewUnitLimits();
@@ -1125,12 +1126,95 @@ perspectiveOptions.addEventListener("keydown", (event) => {
   }
 });
 
-region.addEventListener("change", () => {
+function renderRegionOptions() {
+  const descriptions = {
+    "Africa": ["Nile, Sahara and African kingdoms", "ลุ่มไนล์ ซาฮารา และอาณาจักรแอฟริกา"],
+    "Americas": ["North and South America", "อเมริกาเหนือและอเมริกาใต้"],
+    "Europe": ["Mediterranean and European societies", "เมดิเตอร์เรเนียนและสังคมยุโรป"],
+    "Central Asia": ["Silk Roads and the Central Asian interior", "เส้นทางสายไหมและดินแดนเอเชียกลาง"],
+    "East Asia": ["China, Japan and Korea", "จีน ญี่ปุ่น และเกาหลี"],
+    "South Asia": ["India, Nepal and the surrounding region", "อินเดีย เนปาล และพื้นที่ใกล้เคียง"],
+    "Southeast Asia": ["Mainland and maritime Southeast Asia", "เอเชียตะวันออกเฉียงใต้ภาคพื้นทวีปและหมู่เกาะ"],
+    "West Asia": ["Mesopotamia, Persia and Arabia", "เมโสโปเตเมีย เปอร์เซีย และอาระเบีย"],
+  };
+  const entries = [...byId.values()].filter((entry) => {
+    const selected = state.topics.get(entry.group);
+    return state.groups.has(entry.group) && (!selected || selected.has(topicFor(entry)));
+  });
+  const card = (value) => {
+    const all = value === "all";
+    const count = all ? entries.length : entries.filter((entry) => entry.region === value).length;
+    const description = all ? t("regionEverywhere") : descriptions[value]?.[language === "th" ? 1 : 0] ?? "";
+    return '<label class="region-card' + (all ? ' region-card-all' : '') + '">' +
+      '<input type="radio" name="timeline-region" value="' + escape(value) + '"' + (state.region === value ? ' checked' : '') + '>' +
+      '<span class="region-card-icon" aria-hidden="true">' + icon(all ? "globe" : "pin") + '</span>' +
+      '<span class="region-card-copy"><strong>' + escape(all ? t("allRegions") : phrase(value, language)) +
+      '</strong><small>' + escape(description) + '</small><span class="region-card-count">' +
+      escape(t("regionItems", { count })) + '</span></span><span class="region-card-check" aria-hidden="true">' + icon("check") + '</span></label>';
+  };
+  const section = (title, values) => values.length ? '<div class="region-section"><h3>' + escape(t(title)) +
+    '</h3><div class="region-grid">' + values.map(card).join("") + '</div></div>' : "";
+  regionOptions.innerHTML = card("all") + section("regionWorld", regions.filter((name) => !name.endsWith("Asia"))) +
+    section("regionAsia", regions.filter((name) => name.endsWith("Asia")));
+  updateRegionControl();
+}
+
+function updateRegionControl() {
+  $("#region-value").textContent = state.region === "all" ? t("allRegions") : phrase(state.region, language);
+  region.querySelector(".region-trigger-icon").innerHTML = icon(state.region === "all" ? "globe" : "pin");
+  for (const input of regionOptions.querySelectorAll("input")) input.checked = input.value === state.region;
+}
+
+function positionRegionChooser() {
+  if (regionChooser.matches(":popover-open")) positionFilterPopover(regionChooser, region);
+}
+function closeRegionChooser() {
+  regionChooser.hidePopover();
+  region.focus({ preventScroll: true });
+}
+regionChooser.addEventListener("toggle", () => {
+  const open = regionChooser.matches(":popover-open");
+  region.setAttribute("aria-expanded", String(open));
+  if (open) {
+    renderRegionOptions();
+    positionRegionChooser();
+    regionOptions.querySelector(":checked")?.focus({ preventScroll: true });
+  }
+});
+window.addEventListener("resize", positionRegionChooser);
+window.addEventListener("scroll", positionRegionChooser, { passive: true });
+regionOptions.addEventListener("change", (event) => {
+  const input = event.target.closest('input[name="timeline-region"]');
+  if (!input?.checked) return;
   syncViewportToScroll();
-  state.region = region.value;
+  state.region = input.value;
   if (!currentSelection()) state.event = null;
   fitReligionComparison();
   updateAll();
+});
+regionOptions.addEventListener("click", (event) => {
+  if (event.detail && event.target.closest(".region-card")) {
+    requestAnimationFrame(() => { if (regionChooser.matches(":popover-open")) closeRegionChooser(); });
+  }
+});
+regionChooser.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    event.preventDefault();
+    closeRegionChooser();
+  }
+});
+regionOptions.addEventListener("keydown", (event) => {
+  if (["Home", "End"].includes(event.key) && event.target.matches("input")) {
+    event.preventDefault();
+    const inputs = [...regionOptions.querySelectorAll("input")];
+    const input = event.key === "Home" ? inputs[0] : inputs.at(-1);
+    input.focus({ preventScroll: true });
+    input.click();
+  }
+  if (event.key === "Enter" && event.target.matches("input")) {
+    event.preventDefault();
+    closeRegionChooser();
+  }
 });
 
 search.addEventListener("input", renderMatches);

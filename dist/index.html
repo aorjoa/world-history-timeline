@@ -8,8 +8,8 @@
   <link rel="icon" href="data:,">
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Bold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="./timeline.css?v=full-year-axis">
-  <script type="module" src="./timeline.js?v=three-faiths"></script>
+  <link rel="stylesheet" href="./timeline.css?v=rich-region">
+  <script type="module" src="./timeline.js?v=rich-region"></script>
 </head>
 <body>
   <a class="skip-link" href="#history" data-i18n="skip">ข้ามไปยังเส้นเวลา</a>
@@ -60,11 +60,14 @@
             <fieldset class="perspective-options" id="perspective-options" aria-labelledby="perspective-title"></fieldset>
           </div>
         </div>
-        <div class="filter-field">
-          <label class="filter-label" for="region" data-i18n="region">ภูมิภาค</label>
-          <div class="select-wrap pill">
-            <select id="region"><option value="all" data-i18n="allRegions">ทุกภูมิภาค</option></select>
-            <span data-icon="chevron-down" aria-hidden="true"></span>
+        <div class="filter-field region-field">
+          <button type="button" class="pill region-trigger" id="region" popovertarget="region-chooser" aria-controls="region-chooser" aria-expanded="false" aria-labelledby="region-label region-value">
+            <span class="region-trigger-icon" data-icon="globe" aria-hidden="true"></span><span class="region-trigger-copy"><span id="region-label" data-i18n="region">ภูมิภาค</span><strong id="region-value">ทุกภูมิภาค</strong></span><span data-icon="chevron-down" aria-hidden="true"></span>
+          </button>
+          <div class="region-chooser perspective-chooser" id="region-chooser" popover role="group" aria-labelledby="region-title">
+            <div class="perspective-header"><div><h2 id="region-title" data-i18n="regionTitle">เลือกพื้นที่บนเส้นเวลา</h2><p data-i18n="regionIntro">ดูทั่วโลก หรือเจาะจงภูมิภาคที่สนใจ</p></div><button type="button" class="perspective-close" popovertarget="region-chooser" popovertargetaction="hide" aria-label="ปิดตัวเลือกภูมิภาค" data-i18n-aria-label="regionClose"><span data-icon="close" aria-hidden="true"></span></button></div>
+            <fieldset class="region-options" id="region-options" aria-labelledby="region-title" aria-describedby="region-count-help"></fieldset>
+            <p class="region-count-help" id="region-count-help" data-i18n="regionCountHelp">จำนวนรายการตามหมวดที่เลือก ไม่จำกัดช่วงเวลา</p>
           </div>
         </div>
         <div class="filter-field">
