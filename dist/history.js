@@ -1,10 +1,11 @@
-import { scienceTechnologySpaceEvents } from "./history-science-technology-space.js?v=science-tech-space";
-import { societiesIdeasEvents } from "./history-societies-ideas.js?v=science-tech-space";
-import { additionalFaithEvents } from "./history-additional-faiths.js?v=science-tech-space";
-import { otherReligionEvents } from "./history-other-religions.js?v=science-tech-space";
-import { buddhistEvents } from "./history-buddhism.js?v=science-tech-space";
+import { expandedScienceEvents } from "./history-science-expanded.js?v=science-expanded";
+import { scienceTechnologySpaceEvents } from "./history-science-technology-space.js?v=science-expanded";
+import { societiesIdeasEvents } from "./history-societies-ideas.js?v=science-expanded";
+import { additionalFaithEvents } from "./history-additional-faiths.js?v=science-expanded";
+import { otherReligionEvents } from "./history-other-religions.js?v=science-expanded";
+import { buddhistEvents } from "./history-buddhism.js?v=science-expanded";
 import { ancientEvents } from "./history-ancient.js";
-import { laterEvents } from "./history-later.js?v=science-tech-space";
+import { laterEvents } from "./history-later.js?v=science-expanded";
 
 const buddhaSource = ["The Metropolitan Museum of Art", "https://www.metmuseum.org/essays/life-of-the-buddha"];
 const buddhaNote = "These approximate dates follow the traditional chronology used for this view. Other chronologies place the Buddha’s life later.";
@@ -99,7 +100,7 @@ const referenceEvents = [
 ];
 
 export const present = new Date().getFullYear();
-export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
+export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {
   empires: { label: "Empires", singular: "Empire", icon: "crown", color: "#e69b00" },

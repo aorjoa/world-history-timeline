@@ -1,0 +1,137 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "plimpton-322-mathematics",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Old Babylonian scribe around 1800 BCE in a mudbrick scholarly room at Larsa, Iraq, impressing carefully aligned sexagesimal cuneiform columns into a small clay mathematical tablet with a reed stylus. Clay practice tablets nearby, natural side light, no Greek symbols or modern equations. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-4a9574f1-8587-4ff0-a7b1-5d7dbbd554c3.png",
+      "output": "dist/assets/milestones/plimpton-322-mathematics-scene.jpg"
+    },
+    {
+      "id": "eratosthenes-earth-measurement",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Eratosthenes in Hellenistic Alexandria around 240 BCE measuring the shadow of a vertical gnomon at noon on a stone courtyard, papyrus geometry notes nearby, Mediterranean classical architecture, no telescope, no modern globe. The upright rod and its visible short shadow are the focus. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-74b0d7ac-72ac-42f8-a4b6-c29eb6d1a6d6.png",
+      "output": "dist/assets/milestones/eratosthenes-earth-measurement-scene.jpg"
+    },
+    {
+      "id": "ibn-al-haytham-optics",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Ibn al-Haytham in early eleventh-century Cairo investigating light in a darkened room. A tiny aperture in wooden shutters projects an inverted sunlit courtyard onto a pale screen, scholar examining with parchment notes, no glass lens or modern projector, historically plausible Fatimid setting. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-169a1045-89d1-453c-8aa4-50b6451aa4c0.png",
+      "output": "dist/assets/milestones/ibn-al-haytham-optics-scene.jpg"
+    },
+    {
+      "id": "copernicus-heliocentric-book",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: An early Renaissance printer's workshop in Nuremberg in 1543 preparing Copernicus's heliocentric astronomy book, open folio with simple circular orbital diagram centered on the Sun, hand press and movable type behind, no modern planets in space, historically plausible clothing. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-c6428218-ef04-4aef-adbc-ff3785118c45.png",
+      "output": "dist/assets/milestones/copernicus-heliocentric-book-scene.jpg"
+    },
+    {
+      "id": "fleming-penicillin-observation",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Alexander Fleming in his 1928 St Mary's Hospital London laboratory, wearing a white coat, examining a glass Petri dish with a small blue green mould colony surrounded by a clear bacteria-free ring against cream bacterial growth. Period brass microscope and modest glassware, no syringes or modern lab equipment. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-f7f97607-9f5e-49bb-bb1c-4d4a539689e0.png",
+      "output": "dist/assets/milestones/fleming-penicillin-observation-scene.jpg"
+    },
+    {
+      "id": "higgs-boson-discovery",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: CERN July 2012: diverse international physicists in a modern particle physics control room celebrating scientific results, large display has an unlabeled clean graph with a small peak, cutaway view into the immense cylindrical ATLAS detector suggested through a secondary background image. Grounded scientific editorial scene, no glowing magical particles. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-cf211ddb-9194-4a99-9b42-dad22c842374.png",
+      "output": "dist/assets/milestones/higgs-boson-discovery-scene.jpg"
+    },
+    {
+      "id": "crispr-first-fda-approval",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Modern 2023 cell therapy laboratory, diverse scientists using a biosafety cabinet with sealed cell culture bags and sample vials, a restrained translucent stylized DNA double helix above bench as educational motif, credible clean clinical research setting. No patient, no injection, no scissors literally cutting human tissue. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-41775259-0382-40ef-a39a-f741790fe820.png",
+      "output": "dist/assets/milestones/crispr-first-fda-approval-scene.jpg"
+    },
+    {
+      "id": "ur-wheeled-vehicles",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Ancient Sumerian Ur around 2500 BCE: craftspeople assemble a heavy wooden four-wheeled wagon with solid plank wheels on a packed-earth street, domesticated donkeys nearby, low mudbrick buildings, wool skirt garments. Early solid wooden wheels not spokes, no horses, no modern metal tools or enormous later ziggurat. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-27c00ae7-6d3a-4940-9a29-c06b36e17941.png",
+      "output": "dist/assets/milestones/ur-wheeled-vehicles-scene.jpg"
+    },
+    {
+      "id": "cai-lun-papermaking",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Eastern Han China around 105 CE, papermaking workshop at Luoyang. Craftspeople lift a rectangular screen mould with a thin layer of wet plant fibre pulp from a shallow wooden vat, bark fibres being pounded and sheets drying nearby, Han era robes, not a printing shop, no bamboo paper sheets with writing. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-5e9c7d46-24d0-4b33-93d6-29ba78790ef3.png",
+      "output": "dist/assets/milestones/cai-lun-papermaking-scene.jpg"
+    },
+    {
+      "id": "bi-sheng-movable-type",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Song dynasty China around 1040 CE: Bi Sheng and assistant arrange individual small baked-clay Chinese movable type blocks into an iron printing frame on a wooden bench, jars of ink and printed paper to the side. Clearly separate earthenware blocks, no European screw press, no metal alphabet type, no giant wooden carved page block. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-e89896de-d62a-4df0-9e84-16ab56470892.png",
+      "output": "dist/assets/milestones/bi-sheng-movable-type-scene.jpg"
+    },
+    {
+      "id": "shen-kuo-magnetic-needle",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Song dynasty scholar Shen Kuo at his study in Zhenjiang around 1088, closely examining a fine magnetized iron needle suspended horizontally from a single silk thread on a wooden frame, lodestone and brush manuscripts on desk, elegant simple Song interiors. Focus on suspended needle, not a modern compass dial or spoon compass. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-30ee353c-4713-4f01-9fcd-aa46b4d742cd.png",
+      "output": "dist/assets/milestones/shen-kuo-magnetic-needle-scene.jpg"
+    },
+    {
+      "id": "wright-first-powered-flight",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: December 17 1903 Kill Devil Hills North Carolina: Wright Flyer low above pale sand, Orville lying prone at controls, Wilbur running alongside, fragile wood and fabric biplane, forward canard elevator, two rear pusher propellers. Overcast windy dunes, no paved runway, no crowd, no modern aircraft. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-365b3da4-c607-4ff6-bbf2-bface0fd225d.png",
+      "output": "dist/assets/milestones/wright-first-powered-flight-scene.jpg"
+    },
+    {
+      "id": "intel-4004-introduced",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: 1971 electronics engineering workbench in California: tiny white ceramic 16-pin dual inline microprocessor package with gold lid next to circuit board and Busicom-style desktop calculator, engineer with period shirt testing circuit with oscilloscope. Macro foreground, no modern flat screens, no large contemporary CPU cooler. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-38d35965-5e8b-4d88-9fda-521d06d72a84.png",
+      "output": "dist/assets/milestones/intel-4004-introduced-scene.jpg"
+    },
+    {
+      "id": "frontier-exascale",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Oak Ridge National Laboratory 2022 Frontier supercomputer, long rows of black HPE Cray server cabinets with restrained orange panels, polished computing facility floor, engineer inspecting aisle, subtle scientific simulation on nearby monitor. Realistic supercomputer racks and cooling not quantum chandelier, no made-up logos or lettering. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-deb5f90d-fe4a-4a42-8f8a-d6cfef964430.png",
+      "output": "dist/assets/milestones/frontier-exascale-scene.jpg"
+    },
+    {
+      "id": "luna-two-moon-impact",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Luna 2 Soviet spherical metal spacecraft with antenna rods approaching rugged sunlit lunar terrain in September 1959 just before impact, no rocket flame, no landing legs, no soft landing, no solar panels, deep black space. Clearly spherical probe rather than Sputnik's simple ball, instrument protrusions. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-716f6233-0a5f-47a4-9931-a87654547fc7.png",
+      "output": "dist/assets/milestones/luna-two-moon-impact-scene.jpg"
+    },
+    {
+      "id": "mariner-four-mars-flyby",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Mariner 4 flying past Mars in July 1965, compact octagonal spacecraft body with four rectangular solar panels in a cross, large parabolic communications dish and long boom, cratered reddish Mars curving below. Period spacecraft illustration, no rover or lander, no flames, not a modern orbiter. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-840eeaed-2339-4309-9102-4ac978feb700.png",
+      "output": "dist/assets/milestones/mariner-four-mars-flyby-scene.jpg"
+    },
+    {
+      "id": "hubble-launched",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Hubble Space Telescope being deployed from Space Shuttle Discovery in April 1990, gleaming silver cylindrical telescope with two rectangular solar arrays suspended on robotic arm above open shuttle payload bay, blue Earth below, no astronauts standing on it, accurate scale and no James Webb mirrors. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-cdfffdea-3a21-485c-86bb-7609bfd276ea.png",
+      "output": "dist/assets/milestones/hubble-launched-scene.jpg"
+    },
+    {
+      "id": "mars-pathfinder-landing",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Mars Pathfinder landing site July 1997 at Ares Vallis: tiny six-wheeled Sojourner rover on rocky salmon-red Martian plain beside low three-petaled Pathfinder lander with solar panels and a slender camera mast, deflated pale airbags visible behind. No large Curiosity rover, no helicopter, no humans, thin dusty atmosphere. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-8f7ca5d5-4234-42f7-93b2-58f63bc02f51.png",
+      "output": "dist/assets/milestones/mars-pathfinder-landing-scene.jpg"
+    },
+    {
+      "id": "new-horizons-pluto-flyby",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: New Horizons probe passing Pluto in July 2015: compact gold foil triangular spacecraft, prominent white parabolic dish, black cylindrical radioisotope power source on a boom, no solar panels. Pluto below has pale heart-shaped Tombaugh Regio, distant tiny Sun, no landing or firing engines. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-6e15ab01-3671-4e6b-b781-034742579d78.png",
+      "output": "dist/assets/milestones/new-horizons-pluto-flyby-scene.jpg"
+    },
+    {
+      "id": "dart-asteroid-deflection",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: DART spacecraft approaching small rubble-covered asteroid Dimorphos in September 2022, boxlike craft with two very long narrow blue roll-out solar arrays and instrument camera, larger Didymos in distance. Seconds before deliberate impact, no nuclear explosion, no threatening Earth looming in background. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-24d40ccf-00e9-49cc-9482-7e23c74cf2a9.png",
+      "output": "dist/assets/milestones/dart-asteroid-deflection-scene.jpg"
+    },
+    {
+      "id": "blue-ghost-lunar-landing",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for a Thai world history timeline. Landscape 3:2 composition, detailed warm editorial painted realism, consistent museum educational illustration style, readable central subject at thumbnail size. Scene: Blue Ghost Mission 1 upright on Moon's Mare Crisium March 2025: squat gold-foil-covered boxlike robotic lander on four landing legs, dark side-mounted solar panels, science payloads and antenna, flat grey basalt plain with shallow craters, black sky and distant small Earth. No astronauts, no cartoon ghost, no glowing engine on surface. No captions, no watermark, no labels, no readable text. Scientific and historical accuracy over spectacle.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ef68381a-88d1-43bd-8ba2-900344d2e1c2.png",
+      "output": "dist/assets/milestones/blue-ghost-lunar-landing-scene.jpg"
+    },
+    {
+      "id": "artemis-two-crewed-flyby",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, detailed warm editorial painted realism. NASA Artemis II April 2026 crewed lunar flyby: accurate Orion spacecraft in deep space near the Moon, white conical crew capsule attached to cylindrical European service module with four rectangular blue solar array wings arranged in an X; small blue Earth distant above rugged lunar horizon. No landing legs, no lunar surface landing, no astronauts outside, no space shuttle, no Apollo lunar module, no engine flame. Clearly scientific illustrated reconstruction, no text, no watermark.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-072d9af7-51c1-4a05-90a3-bfa5887699f6.png",
+      "output": "dist/assets/milestones/artemis-two-crewed-flyby-scene.jpg"
+    }
+  ]
+}

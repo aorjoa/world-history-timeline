@@ -1,17 +1,17 @@
-import { migrateLegacySpaceView } from "./view-migrations.js?v=science-tech-space";
-import { events, groups, lanes, present } from "./history.js?v=science-tech-space";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=science-expanded";
+import { events, groups, lanes, present } from "./history.js?v=science-expanded";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=science-tech-space";
+import { topics, topicFor } from "./topics.js?v=science-expanded";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=science-tech-space";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=science-tech-space";
+import { icon, mountIcons } from "./icons.js?v=science-expanded";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=science-expanded";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=science-tech-space";
+import { milestoneMap } from "./milestone-maps.js?v=science-expanded";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=science-tech-space";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=science-expanded";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);
