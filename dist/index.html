@@ -1,94 +1,136 @@
 <!doctype html>
-<html lang="en">
+<html lang="th">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Compare civilizations, empires, and ideas across time and regions with an illustrated, interactive world history timeline.">
-  <title>World History Timeline</title>
+  <meta name="description" content="สำรวจและเปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดจากโลกโบราณถึงปัจจุบัน ผ่านเส้นเวลาประวัติศาสตร์โลกพร้อมภาพประกอบ">
+  <title>เส้นเวลาประวัติศาสตร์โลก</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="./timeline.css">
-  <script type="module" src="./timeline.js"></script>
+  <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./timeline.css?v=clean-date-ruler">
+  <script type="module" src="./timeline.js?v=compact-milestones"></script>
 </head>
 <body>
-  <a class="skip-link" href="#history">Skip to timeline</a>
+  <a class="skip-link" href="#history" data-i18n="skip">ข้ามไปยังเส้นเวลา</a>
   <header class="app-header">
     <div class="masthead">
-      <div class="wordmark"><span data-icon="temple" aria-hidden="true"></span><h1>World History Timeline</h1></div>
-      <p class="tagline">Compare civilizations, empires, and ideas across time and regions</p>
+      <div class="wordmark"><span data-icon="temple" aria-hidden="true"></span><h1 data-i18n="appTitle">เส้นเวลาประวัติศาสตร์โลก</h1></div>
+      <p class="tagline" data-i18n="tagline">เปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดข้ามยุคสมัยและภูมิภาค</p>
       <div class="top-actions">
         <div class="search" role="search">
-          <label for="event-search" class="sr-only">Search events, people, or places</label>
+          <label for="event-search" class="sr-only" data-i18n="search">ค้นหาเหตุการณ์ บุคคล หรือสถานที่</label>
           <span data-icon="search" aria-hidden="true"></span>
-          <input id="event-search" type="search" placeholder="Search events, people, or places…" spellcheck="false" autocomplete="off" aria-controls="search-results" aria-expanded="false" role="combobox" aria-autocomplete="list">
-          <div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+          <input id="event-search" type="search" placeholder="ค้นหาเหตุการณ์ บุคคล หรือสถานที่…" data-i18n-placeholder="searchPlaceholder" spellcheck="false" autocomplete="off" aria-controls="search-results" aria-expanded="false" role="combobox" aria-autocomplete="list">
+          <div class="search-results" id="search-results" role="listbox" aria-label="Search results" data-i18n-aria-label="searchResults" hidden></div>
         </div>
-        <div class="zoom" role="group" aria-label="Timeline zoom">
-          <button id="zoom-out" type="button" aria-label="Zoom out" title="Zoom out"><span data-icon="minus" aria-hidden="true"></span></button>
-          <button id="zoom-reset" type="button" aria-label="Reset to 100 percent zoom" title="Reset zoom">100%</button>
-          <button id="zoom-in" type="button" aria-label="Zoom in" title="Zoom in"><span data-icon="plus" aria-hidden="true"></span></button>
+        <div class="zoom" role="group" aria-label="Timeline zoom" data-i18n-aria-label="zoom">
+          <button id="zoom-out" type="button" aria-label="Zoom out" data-i18n-aria-label="zoomOut" title="Zoom out" data-i18n-title="zoomOut"><span data-icon="minus" aria-hidden="true"></span></button>
+          <button id="zoom-reset" type="button" aria-label="Reset to 100 percent zoom" data-i18n-aria-label="zoomReset" title="Reset zoom" data-i18n-title="resetZoom">100%</button>
+          <button id="zoom-in" type="button" aria-label="Zoom in" data-i18n-aria-label="zoomIn" title="Zoom in" data-i18n-title="zoomIn"><span data-icon="plus" aria-hidden="true"></span></button>
         </div>
-        <button id="share" type="button" class="pill share"><span data-icon="share" aria-hidden="true"></span>Share</button>
+        <button id="share" type="button" class="pill share"><span data-icon="share" aria-hidden="true"></span><span data-i18n="share">แชร์</span></button>
+      </div>
+      <div id="language" class="language-switch">
+        <button id="language-trigger" class="language-trigger" type="button" aria-label="ภาษา" data-i18n-aria-label="language" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu">
+          <span class="language-current" data-current-language="th" aria-hidden="true"><svg class="flag-icon" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><path fill="#a51931" d="M0 0h30v20H0z"/><path fill="#f4f5f8" d="M0 3.333h30v13.334H0z"/><path fill="#2d2a4a" d="M0 6.667h30v6.666H0z"/></svg></span>
+          <span class="language-current" data-current-language="en" aria-hidden="true" hidden><svg class="flag-icon" viewBox="0 0 60 40" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40m0-40L0 40"/><path stroke="#c8102e" stroke-width="3" d="m0 0 60 40m0-40L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></span>
+        </button>
+        <div id="language-menu" class="language-menu" role="menu" aria-label="ภาษา" data-i18n-aria-label="language" hidden>
+          <button class="language-option" type="button" role="menuitemradio" data-language="th" lang="th" aria-label="ไทย" title="ไทย" aria-checked="true" tabindex="-1"><svg class="flag-icon" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><path fill="#a51931" d="M0 0h30v20H0z"/><path fill="#f4f5f8" d="M0 3.333h30v13.334H0z"/><path fill="#2d2a4a" d="M0 6.667h30v6.666H0z"/></svg></button>
+          <button class="language-option" type="button" role="menuitemradio" data-language="en" lang="en" aria-label="English" title="English" aria-checked="false" tabindex="-1"><svg class="flag-icon" viewBox="0 0 60 40" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40m0-40L0 40"/><path stroke="#c8102e" stroke-width="3" d="m0 0 60 40m0-40L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
+        </div>
       </div>
     </div>
     <div class="filter-bar">
       <div class="groups" role="group" aria-labelledby="group-label">
-        <span class="filter-label" id="group-label">Group</span>
+        <span class="sr-only" id="group-label" data-i18n="group">หมวด</span>
         <div id="groups" class="group-options"></div>
       </div>
       <div class="range-filters">
-        <label class="filter-label" for="region">Region</label>
-        <div class="select-wrap pill">
-          <select id="region"><option value="all">All Regions</option></select>
-          <span data-icon="chevron-down" aria-hidden="true"></span>
+        <div class="perspective-field">
+          <button type="button" class="pill perspective-trigger" id="column-perspective" popovertarget="perspective-chooser" aria-controls="perspective-chooser" aria-expanded="false" aria-labelledby="perspective-label perspective-value">
+            <span class="perspective-trigger-icon" aria-hidden="true"></span><span class="perspective-trigger-copy"><span id="perspective-label" data-i18n="perspectiveLabel">จัดคอลัมน์ตาม</span><strong id="perspective-value">อัตโนมัติ</strong></span><span data-icon="chevron-down" aria-hidden="true"></span>
+          </button>
+          <div class="perspective-chooser" id="perspective-chooser" popover role="group" aria-labelledby="perspective-title">
+            <div class="perspective-header">
+              <div><h2 id="perspective-title" data-i18n="perspectiveTitle">จัดคอลัมน์เส้นเวลา</h2><p data-i18n="perspectiveIntro">เลือกว่าจะแสดงอะไรในแต่ละคอลัมน์ ตัวกรองที่เลือกไว้ยังมีผล</p></div>
+              <button type="button" class="perspective-close" popovertarget="perspective-chooser" popovertargetaction="hide" aria-label="Close" data-i18n-aria-label="perspectiveClose"><span data-icon="close" aria-hidden="true"></span></button>
+            </div>
+            <fieldset class="perspective-options" id="perspective-options" aria-labelledby="perspective-title"></fieldset>
+          </div>
         </div>
-        <span class="filter-label" id="range-label">Time Range</span>
-        <button class="pill range-pill" id="range" type="button" aria-labelledby="range-label range-value" aria-haspopup="dialog">
-          <span id="range-value">800 BCE – 400 BCE</span><span data-icon="chevron-down" aria-hidden="true"></span>
-        </button>
+        <div class="filter-field">
+          <label class="filter-label" for="region" data-i18n="region">ภูมิภาค</label>
+          <div class="select-wrap pill">
+            <select id="region"><option value="all" data-i18n="allRegions">ทุกภูมิภาค</option></select>
+            <span data-icon="chevron-down" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="filter-field">
+          <span class="filter-label" id="range-label" data-i18n="timeRange">ช่วงเวลา</span>
+          <button class="pill range-pill" id="range" type="button" aria-labelledby="range-label range-value" aria-haspopup="dialog">
+            <span id="range-value">800 – 400 ปีก่อน ค.ศ.</span><span data-icon="chevron-down" aria-hidden="true"></span>
+          </button>
+        </div>
       </div>
     </div>
   </header>
 
   <main class="workspace" id="history">
-    <section class="timeline" id="timeline" aria-label="Interactive world history timeline" aria-describedby="timeline-instructions" tabindex="0">
+    <section class="timeline" id="timeline" aria-label="Interactive world history timeline" data-i18n-aria-label="timeline" aria-describedby="timeline-instructions" tabindex="0">
       <div class="ruler">
         <div class="ruler-art" aria-hidden="true"></div>
         <div class="timeline-guide">
-          <p id="timeline-instructions"><span data-icon="hand" aria-hidden="true"></span><span><span class="guide-selection">Select an event for details. </span>Drag to move through time.</span></p>
-          <div class="pan-controls" role="group" aria-label="Move through time">
-            <button id="earlier" type="button" aria-label="Earlier dates" title="Earlier dates"><span data-icon="chevron-left" aria-hidden="true"></span></button>
-            <button id="later" type="button" aria-label="Later dates" title="Later dates"><span data-icon="chevron-right" aria-hidden="true"></span></button>
+          <p id="timeline-instructions"><span data-icon="hand" aria-hidden="true"></span><span><span class="guide-selection" data-i18n="selectGuide">เลือกเหตุการณ์หรือยุคเพื่ออ่านรายละเอียด </span><span data-i18n="dragGuide">เลื่อนขึ้นเพื่อดูช่วงเวลาก่อนหน้า หรือลงเพื่อดูช่วงเวลาถัดไป</span></span></p>
+          <div class="timeline-controls">
+            <button id="optimize-space" class="optimize-space" type="button" role="switch" aria-checked="true" aria-controls="timeline-scroll" aria-describedby="optimize-space-help" data-i18n-title="optimizeSpaceHelp">
+              <span class="optimize-indicator" aria-hidden="true"></span><span data-i18n="optimizeSpace">ปรับระยะอัตโนมัติ</span>
+            </button>
+            <span id="optimize-space-help" class="sr-only" data-i18n="optimizeSpaceHelp">ข้ามช่วงที่ไม่มีข้อมูลและแสดงแต่ละเหตุการณ์แยกกัน</span>
+            <div class="pan-controls" role="group" aria-label="Move through time" data-i18n-aria-label="pan">
+              <button id="earlier" type="button" aria-label="Earlier dates" data-i18n-aria-label="earlier" title="Earlier dates" data-i18n-title="earlier"><span data-icon="chevron-down" aria-hidden="true"></span></button>
+              <button id="later" type="button" aria-label="Later dates" data-i18n-aria-label="later" title="Later dates" data-i18n-title="later"><span data-icon="chevron-down" aria-hidden="true"></span></button>
+            </div>
           </div>
         </div>
-        <div class="plot ruler-plot" id="ruler" aria-hidden="true"></div>
       </div>
-      <div class="lanes" id="lanes"></div>
+      <div id="timeline-scroll" class="timeline-scroll" tabindex="0" role="region" aria-label="Scroll timeline" data-i18n-aria-label="timelineScroll">
+        <div id="chronology" class="chronology">
+          <div class="ruler-column">
+            <div class="date-heading"><span data-i18n="dateHeading">ปี</span><span data-icon="chevron-down" aria-hidden="true"></span></div>
+            <div class="ruler-plot" id="ruler" aria-hidden="true"></div>
+          </div>
+          <div class="lanes" id="lanes"></div>
+        </div>
+        <div id="timeline-empty" class="empty-timeline" hidden></div>
+      </div>
     </section>
-    <aside class="detail" id="detail" aria-label="Event details"></aside>
+    <aside class="detail" id="detail" aria-label="Event details" data-i18n-aria-label="details"></aside>
   </main>
 
   <dialog id="range-dialog" aria-labelledby="range-title">
     <form id="range-form">
-      <div class="dialog-header"><h2 id="range-title">Time Range</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close time range"><span data-icon="close" aria-hidden="true"></span></button></div>
-      <p>Choose any dates from 3000 BCE to the present.</p>
+      <div class="dialog-header"><h2 id="range-title" data-i18n="timeRange">ช่วงเวลา</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close time range" data-i18n-aria-label="closeRange"><span data-icon="close" aria-hidden="true"></span></button></div>
+      <p data-i18n="rangeHelp">เลือกช่วงเวลาได้ตั้งแต่ 3000 ปีก่อน ค.ศ. จนถึงปัจจุบัน</p>
       <div class="range-inputs">
-        <label>From<input id="range-from" name="from" type="text" required placeholder="800 BCE" autocomplete="off"></label>
-        <label>To<input id="range-to" name="to" type="text" required placeholder="400 BCE" autocomplete="off"></label>
+        <label><span data-i18n="from">ตั้งแต่</span><input id="range-from" name="from" type="text" required placeholder="800 ปีก่อน ค.ศ." data-i18n-placeholder="fromPlaceholder" autocomplete="off"></label>
+        <label><span data-i18n="to">ถึง</span><input id="range-to" name="to" type="text" required placeholder="400 ปีก่อน ค.ศ." data-i18n-placeholder="toPlaceholder" autocomplete="off"></label>
       </div>
       <p id="range-error" class="form-error" role="alert" hidden></p>
-      <div class="dialog-actions"><button type="button" class="pill" id="range-reset">Opening view</button><button type="submit" class="primary">Apply range</button></div>
+      <div class="dialog-actions"><button type="button" class="pill" id="range-reset" data-i18n="opening">กลับสู่มุมมองเริ่มต้น</button><button type="submit" class="primary" data-i18n="applyRange">ใช้ช่วงเวลานี้</button></div>
     </form>
   </dialog>
 
   <dialog id="event-dialog" aria-labelledby="event-list-title">
-    <div class="dialog-header"><h2 id="event-list-title">Events in this view</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close event list"><span data-icon="close" aria-hidden="true"></span></button></div>
+    <div class="dialog-header"><h2 id="event-list-title" data-i18n="eventsInView">เหตุการณ์ในมุมมองนี้</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close event list" data-i18n-aria-label="closeEventList"><span data-icon="close" aria-hidden="true"></span></button></div>
     <div class="event-list" id="event-list"></div>
   </dialog>
 
   <dialog id="share-dialog" aria-labelledby="share-title">
-    <div class="dialog-header"><h2 id="share-title">Share this view</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close share dialog"><span data-icon="close" aria-hidden="true"></span></button></div>
-    <p>Copy this link to reopen the same dates, filters, and selected event.</p>
-    <label class="sr-only" for="share-link">Link to this view</label><input id="share-link" type="url" readonly>
+    <div class="dialog-header"><h2 id="share-title" data-i18n="shareView">แชร์มุมมองนี้</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close share dialog" data-i18n-aria-label="closeShare"><span data-icon="close" aria-hidden="true"></span></button></div>
+    <p data-i18n="shareHelp">คัดลอกลิงก์เพื่อเปิดช่วงเวลา ตัวกรอง เหตุการณ์ และภาษาเดียวกันอีกครั้ง</p>
+    <label class="sr-only" for="share-link" data-i18n="shareLink">ลิงก์ของมุมมองนี้</label><input id="share-link" type="url" readonly>
   </dialog>
   <div id="status" class="status" role="status" aria-live="polite"></div>
 </body>

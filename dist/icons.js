@@ -9,6 +9,8 @@ const glyphs = {
   "chevron-down": '<path d="m5 9 7 7 7-7"/>',
   "chevron-left": '<path d="m15 5-7 7 7 7"/>',
   "chevron-right": '<path d="m9 5 7 7-7 7"/>',
+  cross: '<path d="M12 3v18M5 9h14"/>',
+  crescent: '<path d="M19.5 16.5A8.5 8.5 0 0 1 9 4.5 8.5 8.5 0 1 0 19.5 16.5Z"/>',
   more: '<circle cx="4" cy="12" r="1.55" fill="currentColor"/><circle cx="12" cy="12" r="1.55" fill="currentColor"/><circle cx="20" cy="12" r="1.55" fill="currentColor"/>',
   pin: '<path d="M20 9.5c0 5.2-8 12-8 12s-8-6.8-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="9" r="2.1"/>',
   hand: '<path fill="currentColor" stroke-width="1.2" d="M9.9 11.6V6.5a1.4 1.4 0 0 1 2.8 0v4.7l1.1-1.6c.7-.8 2-.4 2.1.7l.1 1 .9-.6c.8-.4 1.9.2 1.9 1.2v.7c1.1-.4 2.2.3 2.2 1.5v3.2c0 2.6-1.7 4.7-4.6 4.7h-2.2c-1.9 0-3.3-1-4.4-2.8l-3.4-5c-.6-1 .5-2.1 1.5-1.5l2 1.5Z"/><path d="M4 6V4m3 2V3m4-.7V1"/>',

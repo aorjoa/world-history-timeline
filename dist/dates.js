@@ -20,7 +20,9 @@ export function rangeLabel(range) {
 }
 
 export function parseYear(text) {
-  const clean = text.trim().toUpperCase().replace(/[.,]/g, "");
+  const clean = text.trim().replace(/[๐-๙]/g, (digit) => String("๐๑๒๓๔๕๖๗๘๙".indexOf(digit)))
+    .replace(/(?:ปี)?ก่อน\s*ค\.?ศ\.?/g, " BCE").replace(/ค\.?ศ\.?/g, " CE")
+    .toUpperCase().replace(/[.,]/g, "").replace(/^\s*(CE|AD)\s*(\d+)/, "$2 $1").trim();
   const match = /^([+-]?\d{1,4})\s*(BCE|BC|CE|AD)?$/.exec(clean);
   if (!match) return null;
   const number = Number(match[1]);
@@ -35,20 +37,23 @@ export function fitRange(start, end, limits) {
   return { start: left, end: left + span };
 }
 
-export function timelineTicks(range, width) {
-  const maxTicks = Math.max(2, Math.floor(width / 88));
+export function timelineTicks(range, width, { spacing = 88, overscan = 0 } = {}) {
+  const maxTicks = Math.max(1, Math.floor(width / spacing));
   const minimumStep = (range.end - range.start) / maxTicks;
   const options = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000];
-  const step = options.find((candidate) => candidate >= minimumStep) ?? 5000;
+  // Interpolated dates can make a 400-year span differ by a tiny fraction.
+  // Keep that rounding noise from switching between two tick intervals.
+  const tolerance = Math.max(1, minimumStep) * 1e-9;
+  let step = options.find((candidate) => candidate + tolerance >= minimumStep) ?? 5000;
+  if (maxTicks === 1 && step > range.end - range.start + tolerance) {
+    step = options.findLast((candidate) => candidate <= range.end - range.start + tolerance) ?? 1;
+  }
   const years = [];
-  const first = Math.ceil(toYear(range.start) / step) * step;
-  for (let year = first; year <= toYear(range.end); year += step) {
-    if (year !== 0) years.push(year);
+  const first = (Math.floor(toYear(range.start) / step) - overscan) * step;
+  const last = (Math.ceil(toYear(range.end) / step) + overscan) * step;
+  for (let year = first; year <= last; year += step) {
+    if (year !== 0 && (overscan || (toAxis(year) >= range.start - tolerance && toAxis(year) <= range.end + tolerance))) years.push(year);
   }
-  if (!years.length) return [toYear(range.start), toYear(range.end)];
-  for (const endpoint of [toYear(range.start), toYear(range.end)]) {
-    const near = years.some((year) => Math.abs(toAxis(year) - toAxis(endpoint)) < step * 0.6);
-    if (!near) years.push(endpoint);
-  }
+  if (range.start <= 1 && range.end >= 1 && !years.includes(1)) years.push(1);
   return years.sort((a, b) => a - b);
 }

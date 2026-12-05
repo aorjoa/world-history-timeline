@@ -1,0 +1,115 @@
+export const topics = {
+  empires: {
+    "south-asian-empires": ["South Asian empires", "จักรวรรดิเอเชียใต้"],
+    "chinese-dynasties": ["Chinese states and dynasties", "รัฐและราชวงศ์จีน"],
+    "persian-empires": ["Persian empires and dynasties", "จักรวรรดิและราชวงศ์เปอร์เซีย"],
+    "roman-empire": ["Roman Kingdom and Empire", "อาณาจักรและจักรวรรดิโรมัน"],
+    "byzantine-empire": ["Byzantine Empire", "จักรวรรดิไบแซนไทน์"],
+    "ottoman-empire": ["Ottoman Empire", "จักรวรรดิออตโตมัน"],
+    "mongol-empire": ["Mongol Empire", "จักรวรรดิมองโกล"],
+  },
+  religions: {
+    buddhism: ["Buddhism", "พุทธศาสนา"],
+    christianity: ["Christianity", "คริสต์ศาสนา"],
+    islam: ["Islam", "ศาสนาอิสลาม"],
+  },
+  philosophies: {
+    confucianism: ["Confucianism", "ลัทธิขงจื๊อ"],
+    "greek-philosophy": ["Greek philosophy", "ปรัชญากรีก"],
+  },
+  civilizations: {
+    "south-asia": ["South Asia", "เอเชียใต้"],
+    greece: ["Greece", "กรีซ"],
+    "rome-italy": ["Rome and Italy", "โรมและอิตาลี"],
+    china: ["China", "จีน"],
+    "persia-iran": ["Persia and Iran", "เปอร์เซียและอิหร่าน"],
+    mesopotamia: ["Mesopotamia", "เมโสโปเตเมีย"],
+    egypt: ["Egypt", "อียิปต์"],
+    andes: ["Andean civilizations", "อารยธรรมแอนดีส"],
+  },
+  others: {
+    "space-exploration": ["Space exploration", "การสำรวจอวกาศ"],
+  },
+};
+
+const laneTopics = {
+  empires: {
+    buddhism: "south-asian-empires", china: "chinese-dynasties", persia: "persian-empires",
+    greece: "byzantine-empire", rome: "roman-empire",
+  },
+  religions: { buddhism: "buddhism" },
+  philosophies: { china: "confucianism", greece: "greek-philosophy" },
+  civilizations: {
+    buddhism: "south-asia", greece: "greece", rome: "rome-italy", china: "china", persia: "persia-iran",
+  },
+  others: { connections: "space-exploration" },
+};
+
+const entryTopics = {
+  "early-buddhist-carvings-china": "buddhism",
+  "hagia-sophia-dedicated": "christianity",
+  "mansa-musa-pilgrimage": "islam",
+  "constantinople-dedicated": "byzantine-empire",
+  "rome-sacks-corinth": "roman-empire",
+  "greece-ottoman-rule": "ottoman-empire",
+  "fall-of-constantinople": "ottoman-empire",
+  "mongol-capture-of-baghdad": "mongol-empire",
+  "yuan-dynasty-proclaimed": "mongol-empire",
+  "china-yuan-dynasty": "mongol-empire",
+  "sumerian-city-states": "mesopotamia",
+  "great-pyramid-of-giza": "egypt",
+  "machu-picchu-built": "andes",
+};
+
+export function topicFor(entry) {
+  return entryTopics[entry.id] ?? laneTopics[entry.group][entry.lane];
+}
+
+export const continents = {
+  asia: { name: "Asia", color: "china", image: "tang-dynasty-founded" },
+  europe: { name: "Europe", color: "greece", image: "florence-cathedral-dome" },
+  africa: { name: "Africa", color: "buddhism", image: "great-pyramid-of-giza" },
+  "north-america": { name: "North America", color: "rome", image: "apollo-11-moon-landing" },
+  "south-america": { name: "South America", color: "persia", image: "machu-picchu-built" },
+  oceania: { name: "Oceania", color: "connections" },
+  americas: { name: "Americas", color: "connections" },
+};
+
+export const topicBanners = {
+  "south-asian-empires": "ashoka-lumbini-pillar",
+  "chinese-dynasties": "tang-dynasty-founded",
+  "persian-empires": "cyrus-founds-achaemenid-empire",
+  "roman-empire": "octavian-becomes-augustus",
+  "byzantine-empire": "constantinople-dedicated",
+  "ottoman-empire": "fall-of-constantinople",
+  "mongol-empire": "yuan-dynasty-proclaimed",
+  buddhism: "buddhas-enlightenment",
+  christianity: "hagia-sophia-dedicated",
+  islam: "mansa-musa-pilgrimage",
+  confucianism: "birth-of-confucius",
+  "greek-philosophy": "aristotle-lyceum",
+  "south-asia": "harappan-cities",
+  greece: "solons-reforms",
+  "rome-italy": "florence-cathedral-dome",
+  china: "zheng-he-first-voyage",
+  "persia-iran": "safavid-dynasty-founded",
+  mesopotamia: "sumerian-city-states",
+  egypt: "great-pyramid-of-giza",
+  andes: "machu-picchu-built",
+  "space-exploration": "apollo-11-moon-landing",
+};
+
+const regionContinents = {
+  "Central Asia": "asia", "East Asia": "asia", "South Asia": "asia",
+  "Southeast Asia": "asia", "West Asia": "asia", Europe: "europe", Africa: "africa",
+  "North America": "north-america", "South America": "south-america",
+  Americas: "americas", Oceania: "oceania",
+};
+const americanEntries = {
+  "machu-picchu-built": "south-america",
+  "apollo-11-moon-landing": "north-america",
+};
+
+export function continentFor(entry) {
+  return americanEntries[entry.id] ?? regionContinents[entry.region];
+}

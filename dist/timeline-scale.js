@@ -1,0 +1,46 @@
+import { toAxis } from "./dates.js?v=stable-grid";
+
+// Between entries, leave room for the next card without drawing the missing years.
+const milestoneSpacing = 24;
+export const minCompactPixelsPerUnit = 44 / milestoneSpacing;
+export const maxCompactPixelsPerUnit = 56 / milestoneSpacing;
+
+export function createTimelineScale({ start, end }, events = [], eras = []) {
+  if (!events.length && !eras.length) {
+    return { start, end, total: end - start, landmarks: [], toUnits: (axis) => axis - start, toAxis: (units) => units + start };
+  }
+
+  const eraRanges = eras.map(({ from, to }) => [Math.max(start, toAxis(from)), Math.min(end, toAxis(to))]);
+  const landmarks = [...new Set([...events.map(({ year }) => toAxis(year)), ...eraRanges.flat()])].sort((a, b) => a - b);
+  // A single milestone still needs a scrollable coordinate range for zoom and navigation.
+  const dates = landmarks.length > 1 ? landmarks :
+    landmarks[0] < end ? [landmarks[0], landmarks[0] + 1] : [landmarks[0] - 1, landmarks[0]];
+  // Era boundaries share the compact spacing so long eras do not reopen empty gaps.
+  const positions = dates.map((_, index) => index * milestoneSpacing);
+
+  function interpolate(value, input, output) {
+    let low = 0;
+    let high = input.length - 1;
+    while (high - low > 1) {
+      const index = (low + high) >> 1;
+      if (input[index] <= value) low = index;
+      else high = index;
+    }
+    const fraction = (value - input[low]) / (input[high] - input[low]);
+    return output[low] + fraction * (output[high] - output[low]);
+  }
+
+  return {
+    start: dates[0],
+    end: dates.at(-1),
+    total: positions.at(-1),
+    landmarks,
+    yearIsCovered: (axis) => eraRanges.some(([from, to]) => axis >= from && axis <= to),
+    toUnits(axis) {
+      return interpolate(axis, dates, positions);
+    },
+    toAxis(units) {
+      return interpolate(units, positions, dates);
+    },
+  };
+}
