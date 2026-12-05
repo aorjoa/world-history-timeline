@@ -1,17 +1,17 @@
-import { migrateLegacySpaceView } from "./view-migrations.js?v=math-masters";
-import { events, groups, lanes, present } from "./history.js?v=math-masters";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=modern-math";
+import { events, groups, lanes, present } from "./history.js?v=modern-math";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=math-masters";
+import { topics, topicFor } from "./topics.js?v=modern-math";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=math-masters";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=math-masters";
+import { icon, mountIcons } from "./icons.js?v=modern-math";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=modern-math";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=math-masters";
+import { milestoneMap } from "./milestone-maps.js?v=modern-math";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=math-masters";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=modern-math";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);

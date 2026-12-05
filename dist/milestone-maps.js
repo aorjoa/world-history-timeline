@@ -19,6 +19,15 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "godel-incompleteness-paper": [48.213, 16.36, "europe", "University of Vienna, Austria", true],
+  "turing-computable-numbers": [52.205, 0.117, "europe", "King’s College Cambridge, England", true],
+  "kolmogorov-probability-axioms": [52.52, 13.405, "europe", "Berlin, Germany", true],
+  "grothendieck-ega-first-volume": [48.856, 2.352, "europe", "Paris, France", true],
+  "cohen-forcing-independence": [37.427, -122.17, "north-america", "Stanford University, California", true],
+  "wiles-fermat-proof-published": [40.348, -74.655, "north-america", "Princeton University, New Jersey", true],
+  "perelman-ricci-flow-preprints": [59.934, 30.335, "europe", "Saint Petersburg, Russia", true],
+  "mirzakhani-fields-medal": [37.512, 127.059, "asia", "COEX Convention and Exhibition Center, Seoul", true],
+
   "euler-konigsberg-bridges": [59.934, 30.335, "europe", "Saint Petersburg, Russia", true],
   "euler-introductio-analysis": [46.519, 6.632, "europe", "Lausanne, Switzerland", true],
   "gauss-disquisitiones": [51.34, 12.374, "europe", "Leipzig, Germany", true],

@@ -1,0 +1,53 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "godel-incompleteness-paper",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, detailed warm editorial painted realism consistent with historical museum illustrations. Young Kurt Gödel age 25 in Vienna 1931, slim mathematician with round spectacles studying formal-logic manuscripts at a modest desk, sparse abstract logical symbols on paper and a small chalkboard, early twentieth-century university study. No older Princeton-era portrait, no computer, no giant paradox slogan. Clear central subject, one continuous scene, no collage or inset panels, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ae7ec0f1-770b-49d7-b6cc-f5f327486bf9.png",
+      "output": "dist/assets/milestones/godel-incompleteness-paper-scene.jpg"
+    },
+    {
+      "id": "turing-computable-numbers",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, detailed warm editorial painted realism consistent with historical museum illustrations. Young Alan Turing age 24 Cambridge England 1936, seated studying mathematical notes beside a conceptual paper tape divided into squares and a hand-drawn finite-state diagram. The tape is a theoretical model, not an electronic computer. No Bombe machine, no Enigma, no modern computer, no wartime imagery. Clear central subject, one continuous scene, no collage or inset panels, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-88219bc4-f7b6-424e-aaff-d3ae95bddd3f.png",
+      "output": "dist/assets/milestones/turing-computable-numbers-scene.jpg"
+    },
+    {
+      "id": "kolmogorov-probability-axioms",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, detailed warm editorial painted realism consistent with historical museum illustrations. Andrey Kolmogorov around 1933 at a Moscow scholarly desk explaining probability with a simple set diagram and sample outcome counters on paper, period blackboard with restrained measure-theory notation, no casino scene, no computer, no giant modern statistical dashboard. Clear central subject, one continuous scene, no collage or inset panels, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-5d3a4f60-9617-43a5-bd77-33c2437a1e4c.png",
+      "output": "dist/assets/milestones/kolmogorov-probability-axioms-scene.jpg"
+    },
+    {
+      "id": "grothendieck-ega-first-volume",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, detailed warm editorial painted realism consistent with historical museum illustrations. Alexander Grothendieck and Jean Dieudonné collaborating near Paris around 1960, two mathematicians studying printed folio manuscripts and blackboard with abstract geometric patches and connecting arrows, modest academic office, no modern laptops, no older reclusive Grothendieck, no claim one author alone. Clear central subject, one continuous scene, no collage or inset panels, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-1a993e70-82dc-44f4-a376-f0fcd873d101.png",
+      "output": "dist/assets/milestones/grothendieck-ega-first-volume-scene.jpg"
+    },
+    {
+      "id": "cohen-forcing-independence",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, detailed warm editorial painted realism consistent with historical museum illustrations. Paul Cohen at Stanford in 1963, young mathematician with dark hair reviewing a set-theory manuscript, a small branching partial-order diagram on paper and chalkboard, campus light, early 1960s academic setting. No computer, no claim continuum hypothesis numerically proved true or false. Clear central subject, one continuous scene, no collage or inset panels, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-399120cc-6bb6-44aa-9f4b-1d690d3274d3.png",
+      "output": "dist/assets/milestones/cohen-forcing-independence-scene.jpg"
+    },
+    {
+      "id": "wiles-fermat-proof-published",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, detailed warm editorial painted realism consistent with historical museum illustrations. Andrew Wiles and Richard Taylor around 1994-1995 at Princeton mathematical office checking proof manuscripts together, chalkboard with restrained elliptic curve and modular-form motifs, books and printed paper, accurate middle-aged Wiles and younger Taylor. No giant triumphant unsupported final equation, no claim proof completed without collaboration. Clear central subject, one continuous scene, no collage or inset panels, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-a8293733-3eef-43db-bbda-0c7b27bb60a8.png",
+      "output": "dist/assets/milestones/wiles-fermat-proof-published-scene.jpg"
+    },
+    {
+      "id": "perelman-ricci-flow-preprints",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, detailed warm editorial painted realism consistent with historical museum illustrations. Grigori Perelman in Saint Petersburg around 2003, bearded Russian mathematician at simple desk reviewing geometric-analysis manuscript with sketches of curved three-dimensional shapes smoothing under Ricci flow, a modest early 2000s computer aside with plain preprint page. No award ceremony, no Fields Medal acceptance, no fantasy four-dimensional portal. Clear central subject, one continuous scene, no collage or inset panels, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-3e219e9c-6c7a-4c30-a51b-5c537fd1dec8.png",
+      "output": "dist/assets/milestones/perelman-ricci-flow-preprints-scene.jpg"
+    },
+    {
+      "id": "mirzakhani-fields-medal",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational timeline illustration. Landscape 3:2, detailed warm editorial painted realism consistent with historical museum illustrations. Maryam Mirzakhani receiving recognition at 2014 International Congress of Mathematicians in Seoul, Iranian woman mathematician with short dark hair holding a small medal case in restrained conference setting, subtle background blackboard drawings of curved surfaces. Respectful editorial illustration, no invented readable banners, no male-centric scene, no exact documentary photo claim. Clear central subject, one continuous scene, no collage or inset panels, no captions, no watermark, no readable text.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-a70da088-a9d1-4a3b-ae10-95ce628a6d0b.png",
+      "output": "dist/assets/milestones/mirzakhani-fields-medal-scene.jpg"
+    }
+  ]
+}
