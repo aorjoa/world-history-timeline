@@ -19,6 +19,12 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "naqada-predynastic-development": [25.902, 32.722, "africa", "Naqada, Qena, Egypt", true],
+  "egypt-unification-narmer": [25.097, 32.779, "africa", "Hierakonpolis, Nekhen, Egypt", true],
+  "djoser-step-pyramid": [29.871, 31.216, "africa", "Pyramid of Djoser, Saqqara, Egypt", false],
+  "sneferu-bent-pyramid": [29.791, 31.209, "africa", "Bent Pyramid, Dahshur, Egypt", false],
+  "sneferu-red-pyramid": [29.808, 31.206, "africa", "Red Pyramid, Dahshur, Egypt", false],
+
   "apries-accession-egypt": [29.849, 31.254, "africa", "Memphis archaeological site, Mit Rahina, Egypt", true],
   "amasis-saite-egypt": [30.965, 30.768, "africa", "Sais archaeological site, Sa el-Hagar, Egypt", true],
   "naukratis-trade-amasis": [30.904, 30.59, "africa", "Naukratis archaeological site, Egypt", true],

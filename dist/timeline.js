@@ -1,17 +1,17 @@
-import { migrateLegacySpaceView } from "./view-migrations.js?v=late-egypt";
-import { events, groups, lanes, present } from "./history.js?v=late-egypt";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=early-egypt";
+import { events, groups, lanes, present, earliestYear } from "./history.js?v=early-egypt";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=late-egypt";
+import { topics, topicFor } from "./topics.js?v=early-egypt";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=late-egypt";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=late-egypt";
+import { icon, mountIcons } from "./icons.js?v=early-egypt";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=early-egypt";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=late-egypt";
+import { milestoneMap } from "./milestone-maps.js?v=early-egypt";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=late-egypt";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=early-egypt";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);
@@ -60,7 +60,7 @@ const religionEvents = events.filter((event) => event.group === "religions");
 const defaultGroups = Object.keys(groups).filter((name) => name !== "others");
 const regions = [...new Set([...byId.values()].map((entry) => entry.region))].sort();
 const openingRange = { start: toAxis(-800), end: toAxis(-400) };
-const limits = { start: toAxis(-3000), end: toAxis(present) };
+const limits = { start: toAxis(earliestYear), end: toAxis(present) };
 const openingEvent = "birth-of-confucius";
 const compactDetail = matchMedia("(max-width: 680px)");
 const compactToolbar = matchMedia("(max-width: 790px)");
@@ -218,7 +218,7 @@ function readView(params) {
   params = migrateLegacySpaceView(params);
   const from = parseYear(params.get("from") ?? "");
   const to = parseYear(params.get("to") ?? "");
-  const validRange = from !== null && to !== null && from >= -3000 && to <= present && from < to;
+  const validRange = from !== null && to !== null && from >= earliestYear && to <= present && from < to;
   const savedRange = rememberedView?.range;
   const exactRange = Number.isFinite(savedRange?.start) && Number.isFinite(savedRange?.end) &&
     savedRange.start >= limits.start && savedRange.end <= limits.end && savedRange.start < savedRange.end;
@@ -1394,7 +1394,7 @@ $("#range-form").addEventListener("submit", (event) => {
   const from = parseYear($("#range-from").value);
   const to = parseYear($("#range-to").value);
   const error = $("#range-error");
-  if (from === null || to === null || from < -3000 || to > present || from >= to) {
+  if (from === null || to === null || from < earliestYear || to > present || from >= to) {
     error.textContent = t("rangeError", { year: present });
     error.hidden = false;
     return;

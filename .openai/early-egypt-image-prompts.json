@@ -1,0 +1,35 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "naqada-predynastic-development",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for an educational history timeline. Landscape 3:2, detailed warm editorial painted realism, clear central subject. Predynastic Naqada Upper Egypt around 3500 BCE, Nile village with mudbrick houses, potters shaping red pottery with black rims, small wooden riverboat carrying goods, early craft workshop and fields. No pharaoh crown, no hieroglyph-covered temples, no pyramids, no Roman architecture. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Plausible reconstruction rather than documented scene.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-b4c45e69-8827-4e06-b002-40ed0cfd5155.png",
+      "output": "dist/assets/milestones/naqada-predynastic-development-scene.jpg"
+    },
+    {
+      "id": "egypt-unification-narmer",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for an educational history timeline. Landscape 3:2, detailed warm editorial painted realism, clear central subject. Early Egyptian unification around 3100 BCE, symbolic administrative gathering at an early royal centre in Upper Egypt: ruler associated with Narmer, simple white crown, attendants and scribes with early seal impressions and goods, plain mudbrick setting. Nonviolent scene, no Narmer Palette exact copy, no claim documented coronation, no pyramids or later grand temples. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Plausible reconstruction rather than documented scene.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2402d3b0-4bd4-4aab-b1a3-b6d1d2831d74.png",
+      "output": "dist/assets/milestones/egypt-unification-narmer-scene.jpg"
+    },
+    {
+      "id": "djoser-step-pyramid",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for an educational history timeline. Landscape 3:2, detailed warm editorial painted realism, clear central subject. Saqqara Egypt around 2650 BCE: Djoser's six-tier Step Pyramid nearing completion, stepped limestone monument with visible horizontal terraces and workers on modest surrounding construction areas, accurate six steps not a smooth triangle, simple wooden sledges and stone blocks. No modern cranes, no wheeled carts, no chain gangs, no Giza pyramids in background. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Plausible reconstruction rather than documented scene.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-585059b8-c79c-4c1f-9627-8e1bb6ec6946.png",
+      "output": "dist/assets/milestones/djoser-step-pyramid-scene.jpg"
+    },
+    {
+      "id": "sneferu-bent-pyramid",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for an educational history timeline. Landscape 3:2, detailed warm editorial painted realism, clear central subject. Dahshur Egypt around 2600 BCE: Bent Pyramid of Sneferu nearly complete with distinct change of slope from steep lower half to shallower upper half, pale limestone casing and modest workers moving stone blocks on wooden sledges nearby. Scientifically recognizable bent silhouette, no staircase pyramid, no modern cranes, no forced-slave fantasy. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Plausible reconstruction rather than documented scene.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-58681d81-8fdf-4d07-91be-823dc38249af.png",
+      "output": "dist/assets/milestones/sneferu-bent-pyramid-scene.jpg"
+    },
+    {
+      "id": "sneferu-red-pyramid",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for an educational history timeline. Landscape 3:2, detailed warm editorial painted realism, clear central subject. Dahshur Egypt around 2590 BCE: Red Pyramid of Sneferu near completion, wide smooth triangular profile at a shallow consistent slope, reddish limestone core and partial white casing, modest construction crews and wooden sledges with stone blocks. No stepped tiers, no bent angle change, no modern cranes or wheeled vehicles, no Giza skyline. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Plausible reconstruction rather than documented scene.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-9a70c971-87cf-404f-bc75-5814aaad3717.png",
+      "output": "dist/assets/milestones/sneferu-red-pyramid-scene.jpg"
+    }
+  ]
+}

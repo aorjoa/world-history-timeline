@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=late-egypt";
+import { thaiEvents } from "./events-th.js?v=early-egypt";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
@@ -26,10 +26,10 @@ const en = {
   minimapZoom: "Map zoom", minimapHelp: "Zoom in, then drag or use the arrow keys to move around.", journeyResetMap: "Reset map", journeyMapHelp: "Zoom in, then drag or use the arrow keys to move around. Select a pin to open Google Maps.",
   xuanzangRoute: "Xuanzang’s route", zhengHeRoute: "Zheng He’s first voyage", mansaMusaRoute: "Mansa Musa’s pilgrimage", journeyApproximateStop: "{place} (approximate)", journeyApproximatePin: "Open circles mark uncertain stops or approximate locations.", journeyOutbound: "Outbound", journeyReturn: "Return", journeyApproximate: "Selected documented stops. Lines show the approximate route.", journeyStops: "View stops in order", journeySource: "Route source",
   milestoneMapAlt: "{continent} map showing {place}", representativeLocation: "Representative location — {place}", sampleCollectionSite: "lunar sample collection site", lunarMapCredit: "Lunar imagery: NASA",
-  closeRange: "Close time range", rangeHelp: "Choose any dates from 3000 BCE to the present.", from: "From", to: "To", fromPlaceholder: "800 BCE", toPlaceholder: "400 BCE", opening: "Opening view", applyRange: "Apply range",
+  closeRange: "Close time range", rangeHelp: "Choose any dates from 4000 BCE to the present.", from: "From", to: "To", fromPlaceholder: "800 BCE", toPlaceholder: "400 BCE", opening: "Opening view", applyRange: "Apply range",
   eventsInView: "Events in this view", closeEventList: "Close event list", shareView: "Share this view", closeShare: "Close share dialog", shareHelp: "Copy this link to reopen the same dates, filters, column view, language, and selected event or era.", shareLink: "Link to this view",
   nearbyEvents: "Show {count} nearby events", selectedEvent: "Selected event: {title}", noEntries: "No entries in this view", widerRange: "Try a wider date range or change the filters.", showAll: "Show all groups and regions", eventCount: "{count} events",
-  google: "Search Google for {title} (opens in a new tab)", noResults: "No events found. Try a name, place, or date.", rangeError: "Enter a start date before the end date, from 3000 BCE to {year} CE.", copied: "Link to this view copied", cultureExample: " (e.g., Cultures)", illustration: "Illustration of {title}",
+  google: "Search Google for {title} (opens in a new tab)", noResults: "No events found. Try a name, place, or date.", rangeError: "Enter a start date before the end date, from 4000 BCE to {year} CE.", copied: "Link to this view copied", cultureExample: " (e.g., Cultures)", illustration: "Illustration of {title}",
 };
 const th = {
   appTitle: "เส้นเวลาประวัติศาสตร์โลก", tagline: "เปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดข้ามยุคสมัยและภูมิภาค",
@@ -57,10 +57,10 @@ const th = {
   minimapZoom: "การซูมแผนที่", minimapHelp: "ซูมเข้าแล้วลากหรือใช้ปุ่มลูกศรเพื่อเลื่อนแผนที่", journeyResetMap: "คืนมุมมอง", journeyMapHelp: "ซูมเข้าแล้วลากหรือใช้ปุ่มลูกศรเพื่อเลื่อนแผนที่ เลือกหมุดเพื่อเปิด Google Maps",
   xuanzangRoute: "เส้นทางของพระเสวียนจั้ง", zhengHeRoute: "การเดินเรือครั้งแรกของเจิ้งเหอ", mansaMusaRoute: "การเดินทางไปประกอบพิธีฮัจญ์ของมานซา มูซา", journeyApproximateStop: "{place} (โดยประมาณ)", journeyApproximatePin: "วงกลมโปร่งหมายถึงจุดแวะที่ยังไม่แน่ชัดหรือตำแหน่งโดยประมาณ", journeyOutbound: "ขาไป", journeyReturn: "ขากลับ", journeyApproximate: "แสดงจุดแวะสำคัญตามหลักฐาน เส้นทางเป็นการประมาณ", journeyStops: "ดูจุดแวะตามลำดับ", journeySource: "แหล่งข้อมูลเส้นทาง",
   milestoneMapAlt: "แผนที่{continent}แสดงตำแหน่ง{place}", representativeLocation: "จุดอ้างอิง — {place}", sampleCollectionSite: "จุดเก็บตัวอย่างบนดวงจันทร์", lunarMapCredit: "ภาพพื้นผิวดวงจันทร์จาก NASA",
-  closeRange: "ปิดช่วงเวลา", rangeHelp: "เลือกช่วงเวลาได้ตั้งแต่ 3000 ปีก่อน ค.ศ. จนถึงปัจจุบัน", from: "ตั้งแต่", to: "ถึง", fromPlaceholder: "800 ปีก่อน ค.ศ.", toPlaceholder: "400 ปีก่อน ค.ศ.", opening: "กลับสู่มุมมองเริ่มต้น", applyRange: "ใช้ช่วงเวลานี้",
+  closeRange: "ปิดช่วงเวลา", rangeHelp: "เลือกช่วงเวลาได้ตั้งแต่ 4000 ปีก่อน ค.ศ. จนถึงปัจจุบัน", from: "ตั้งแต่", to: "ถึง", fromPlaceholder: "800 ปีก่อน ค.ศ.", toPlaceholder: "400 ปีก่อน ค.ศ.", opening: "กลับสู่มุมมองเริ่มต้น", applyRange: "ใช้ช่วงเวลานี้",
   eventsInView: "เหตุการณ์ในมุมมองนี้", closeEventList: "ปิดรายการเหตุการณ์", shareView: "แชร์มุมมองนี้", closeShare: "ปิดหน้าต่างแชร์", shareHelp: "คัดลอกลิงก์เพื่อเปิดช่วงเวลา ตัวกรอง การจัดคอลัมน์ ภาษา และเหตุการณ์หรือยุคที่เลือกเดียวกันอีกครั้ง", shareLink: "ลิงก์ของมุมมองนี้",
   nearbyEvents: "แสดง {count} เหตุการณ์ใกล้เคียง", selectedEvent: "เหตุการณ์ที่เลือก: {title}", noEntries: "ไม่มีข้อมูลในมุมมองนี้", widerRange: "ลองขยายช่วงเวลาหรือเปลี่ยนตัวกรอง", showAll: "แสดงทุกหมวดและภูมิภาค", eventCount: "{count} เหตุการณ์",
-  google: "ค้นหา {title} ด้วย Google (เปิดในแท็บใหม่)", noResults: "ไม่พบเหตุการณ์ ลองค้นหาชื่อ สถานที่ หรือปี", rangeError: "กรอกปีเริ่มต้นก่อนปีสิ้นสุด โดยอยู่ระหว่าง 3000 ปีก่อน ค.ศ. ถึง ค.ศ. {year}", copied: "คัดลอกลิงก์มุมมองนี้แล้ว", cultureExample: " (เช่น วัฒนธรรม)", illustration: "ภาพประกอบเหตุการณ์ {title}",
+  google: "ค้นหา {title} ด้วย Google (เปิดในแท็บใหม่)", noResults: "ไม่พบเหตุการณ์ ลองค้นหาชื่อ สถานที่ หรือปี", rangeError: "กรอกปีเริ่มต้นก่อนปีสิ้นสุด โดยอยู่ระหว่าง 4000 ปีก่อน ค.ศ. ถึง ค.ศ. {year}", copied: "คัดลอกลิงก์มุมมองนี้แล้ว", cultureExample: " (เช่น วัฒนธรรม)", illustration: "ภาพประกอบเหตุการณ์ {title}",
 };
 export const phrases = {
   "Egypt": "อียิปต์",

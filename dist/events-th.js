@@ -1,21 +1,23 @@
-import { lateEgyptThaiEvents } from "./history-egypt-buddha-era.js?v=late-egypt";
-import { asianMathematicsThaiEvents } from "./history-indian-chinese-mathematics.js?v=late-egypt";
-import { buddhaEraMathematicsThaiEvents } from "./history-buddha-era-mathematics.js?v=late-egypt";
-import { modernMathematicsThaiEvents } from "./history-modern-mathematics.js?v=late-egypt";
-import { mathematicsMastersThaiEvents } from "./history-mathematics-masters.js?v=late-egypt";
-import { mathematicsScienceThaiEvents } from "./history-mathematics-science.js?v=late-egypt";
-import { scienceDiscoveryThaiEvents } from "./history-science-discoveries.js?v=late-egypt";
-import { digitalThaiEvents } from "./history-digital.js?v=late-egypt";
-import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=late-egypt";
-import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=late-egypt";
-import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=late-egypt";
-import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=late-egypt";
-import { otherReligionThaiEvents } from "./history-other-religions.js?v=late-egypt";
-import { buddhistThaiEvents } from "./history-buddhism.js?v=late-egypt";
+import { earlyEgyptThaiEvents } from "./history-early-egypt.js?v=early-egypt";
+import { lateEgyptThaiEvents } from "./history-egypt-buddha-era.js?v=early-egypt";
+import { asianMathematicsThaiEvents } from "./history-indian-chinese-mathematics.js?v=early-egypt";
+import { buddhaEraMathematicsThaiEvents } from "./history-buddha-era-mathematics.js?v=early-egypt";
+import { modernMathematicsThaiEvents } from "./history-modern-mathematics.js?v=early-egypt";
+import { mathematicsMastersThaiEvents } from "./history-mathematics-masters.js?v=early-egypt";
+import { mathematicsScienceThaiEvents } from "./history-mathematics-science.js?v=early-egypt";
+import { scienceDiscoveryThaiEvents } from "./history-science-discoveries.js?v=early-egypt";
+import { digitalThaiEvents } from "./history-digital.js?v=early-egypt";
+import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=early-egypt";
+import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=early-egypt";
+import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=early-egypt";
+import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=early-egypt";
+import { otherReligionThaiEvents } from "./history-other-religions.js?v=early-egypt";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=early-egypt";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 
 export const thaiEvents = {
+  ...earlyEgyptThaiEvents,
   ...lateEgyptThaiEvents,
   ...asianMathematicsThaiEvents,
   ...buddhaEraMathematicsThaiEvents,
@@ -46,7 +48,8 @@ export const thaiEvents = {
     significance: ["เมืองเหล่านี้เป็นส่วนหนึ่งของเครือข่ายชุมชนทั่วเอเชียใต้ด้านตะวันตกเฉียงเหนือ"],
   },
   "great-pyramid-of-giza": {
-    title: "มหาพีระมิดแห่งกิซา", place: "กิซา อียิปต์",
+    note: "ใช้ปีราว 2580 ตามกรอบรัชกาลคูฟู 2589–2566 ปีก่อน ค.ศ. ของแหล่งกระทรวง ไม่ใช่ปีเริ่มก่อสร้างที่ทราบแน่นอน ลำดับเวลาอื่นอาจให้ปีต่างกัน มหาพีระมิดไม่ใช่พีระมิดอียิปต์แห่งแรก",
+    title: "สร้างมหาพีระมิดคูฟูแห่งกิซา", place: "กิซา อียิปต์",
     summary: "ฟาโรห์คูฟูโปรดให้สร้างมหาพีระมิดในราชวงศ์ที่ 4 ของอียิปต์ พีระมิดเป็นศูนย์กลางของกลุ่มสิ่งก่อสร้างเพื่อประกอบพิธีศพของกษัตริย์บนที่ราบสูงกิซา",
     significance: ["กลุ่มโบราณสถานเป็นหลักฐานด้านสถาปัตยกรรม วิศวกรรม และประเพณีการฝังพระศพในสมัยราชอาณาจักรเก่า"],
   },

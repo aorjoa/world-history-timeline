@@ -1,19 +1,20 @@
-import { lateEgyptEvents } from "./history-egypt-buddha-era.js?v=late-egypt";
-import { asianMathematicsEvents } from "./history-indian-chinese-mathematics.js?v=late-egypt";
-import { buddhaEraMathematicsEvents } from "./history-buddha-era-mathematics.js?v=late-egypt";
-import { modernMathematicsEvents } from "./history-modern-mathematics.js?v=late-egypt";
-import { mathematicsMastersEvents } from "./history-mathematics-masters.js?v=late-egypt";
-import { mathematicsScienceEvents } from "./history-mathematics-science.js?v=late-egypt";
-import { scienceDiscoveryEvents } from "./history-science-discoveries.js?v=late-egypt";
-import { digitalEvents } from "./history-digital.js?v=late-egypt";
-import { expandedScienceEvents } from "./history-science-expanded.js?v=late-egypt";
-import { scienceTechnologySpaceEvents } from "./history-science-technology-space.js?v=late-egypt";
-import { societiesIdeasEvents } from "./history-societies-ideas.js?v=late-egypt";
-import { additionalFaithEvents } from "./history-additional-faiths.js?v=late-egypt";
-import { otherReligionEvents } from "./history-other-religions.js?v=late-egypt";
-import { buddhistEvents } from "./history-buddhism.js?v=late-egypt";
-import { ancientEvents } from "./history-ancient.js";
-import { laterEvents } from "./history-later.js?v=late-egypt";
+import { earlyEgyptEvents } from "./history-early-egypt.js?v=early-egypt";
+import { lateEgyptEvents } from "./history-egypt-buddha-era.js?v=early-egypt";
+import { asianMathematicsEvents } from "./history-indian-chinese-mathematics.js?v=early-egypt";
+import { buddhaEraMathematicsEvents } from "./history-buddha-era-mathematics.js?v=early-egypt";
+import { modernMathematicsEvents } from "./history-modern-mathematics.js?v=early-egypt";
+import { mathematicsMastersEvents } from "./history-mathematics-masters.js?v=early-egypt";
+import { mathematicsScienceEvents } from "./history-mathematics-science.js?v=early-egypt";
+import { scienceDiscoveryEvents } from "./history-science-discoveries.js?v=early-egypt";
+import { digitalEvents } from "./history-digital.js?v=early-egypt";
+import { expandedScienceEvents } from "./history-science-expanded.js?v=early-egypt";
+import { scienceTechnologySpaceEvents } from "./history-science-technology-space.js?v=early-egypt";
+import { societiesIdeasEvents } from "./history-societies-ideas.js?v=early-egypt";
+import { additionalFaithEvents } from "./history-additional-faiths.js?v=early-egypt";
+import { otherReligionEvents } from "./history-other-religions.js?v=early-egypt";
+import { buddhistEvents } from "./history-buddhism.js?v=early-egypt";
+import { ancientEvents } from "./history-ancient.js?v=early-egypt";
+import { laterEvents } from "./history-later.js?v=early-egypt";
 
 const buddhaSource = ["The Metropolitan Museum of Art", "https://www.metmuseum.org/essays/life-of-the-buddha"];
 const buddhaNote = "These approximate dates follow the traditional chronology used for this view. Other chronologies place the Buddha’s life later.";
@@ -107,8 +108,9 @@ const referenceEvents = [
   },
 ];
 
+export const earliestYear = -4000;
 export const present = new Date().getFullYear();
-export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents, ...asianMathematicsEvents, ...lateEgyptEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
+export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents, ...asianMathematicsEvents, ...lateEgyptEvents, ...earlyEgyptEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {
   empires: { label: "Empires", singular: "Empire", icon: "crown", color: "#e69b00" },
