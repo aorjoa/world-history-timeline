@@ -1,3 +1,4 @@
+import { buddhistEvents } from "./history-buddhism.js";
 import { ancientEvents } from "./history-ancient.js";
 import { laterEvents } from "./history-later.js";
 
@@ -94,7 +95,7 @@ const referenceEvents = [
 ];
 
 export const present = new Date().getFullYear();
-export const events = [...ancientEvents, ...referenceEvents, ...laterEvents].sort((a, b) => a.year - b.year);
+export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents].sort((a, b) => a.year - b.year);
 
 export const groups = {
   empires: { label: "Empires", singular: "Empire", icon: "crown", color: "#e69b00" },

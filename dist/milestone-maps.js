@@ -18,6 +18,20 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "buddha-first-sermon": [25.381, 83.025, "asia", "Dhamek Stupa, Sarnath, India"],
+  "first-buddhist-council": [25.017, 85.414, "asia", "Saptaparni Cave, Rajgir, India", true],
+  "sanchi-buddhist-sanctuary": [23.479, 77.74, "asia", "Sanchi Stupa, India"],
+  "mahinda-sri-lanka": [8.35, 80.516, "asia", "Mihintale, Sri Lanka"],
+  "pali-canon-written": [7.497, 80.621, "asia", "Aluvihare Rock Temple, Matale, Sri Lanka"],
+  "mogao-caves-founded": [40.04, 94.804, "asia", "Mogao Caves, Dunhuang, China"],
+  "nalanda-monastic-learning": [25.136, 85.443, "asia", "Nalanda Mahavihara, India"],
+  "buddhism-japan-introduction": [34.471, 135.82, "asia", "Asuka, Nara, Japan", true],
+  "diamond-sutra-printed": [40.04, 94.804, "asia", "Mogao Caves, Dunhuang, China", true],
+  "tripitaka-koreana-carved": [35.802, 128.098, "asia", "Haeinsa Temple, South Korea", true],
+  "siam-nikaya-sri-lanka": [7.288, 80.641, "asia", "Malwathu Maha Viharaya, Kandy, Sri Lanka", true],
+  "kuthodaw-canon-inscribed": [22.005, 96.113, "asia", "Kuthodaw Pagoda, Mandalay, Myanmar"],
+  "sixth-buddhist-council": [16.87, 96.128, "asia", "Maha Pasana Cave, Yangon, Myanmar"],
+  "ambedkar-embraces-buddhism": [21.128, 79.067, "asia", "Deekshabhoomi, Nagpur, India"],
   "proto-elamite-tablets": [32.19, 48.26, "asia", "Susa Archaeological Site, Shush, Iran"],
   "sumerian-city-states": [31.32, 45.64, "asia", "Uruk, Warka, Iraq", true],
   "harappan-cities": [27.33, 68.14, "asia", "Mohenjo-daro, Pakistan", true],

@@ -1,13 +1,13 @@
-import { events, groups, lanes, present } from "./history.js";
+import { events, groups, lanes, present } from "./history.js?v=buddhist-milestones";
 import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=column-banners";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=filter-columns";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=perspective-chooser";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=buddhist-milestones";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js";
+import { milestoneMap } from "./milestone-maps.js?v=buddhist-milestones";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
 import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js";
@@ -472,7 +472,7 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
         button.dataset.cluster = key;
       } else {
         button.dataset.event = event.id;
-        button.innerHTML = '<span class="milestone-media"><img src="./assets/milestones/' + event.id +
+        button.innerHTML = '<span class="milestone-media"><img src="./assets/milestones/' + (event.image ?? event.id) +
           '.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"></span>' +
           '<span class="milestone-copy"></span>';
       }
@@ -643,7 +643,7 @@ function renderTimeline(fittedRange = state.range) {
     const theme = definition.theme ?? (list[0] ?? bars[0]).lane;
     const image = banner
       ? "./assets/banners/" + banner + ".webp"
-      : "./assets/milestones/" + (list[0]?.id ?? bars[0].image) + ".jpg";
+      : "./assets/milestones/" + (list[0]?.image ?? list[0]?.id ?? bars[0].image) + ".jpg";
     columns.push({ id, title, image, list, bars, theme, glyph });
   }
   clusterEvents = new Map();
@@ -796,10 +796,11 @@ function renderDetail() {
     '</span>' + icon("chevron-down") + '</button><div class="detail-body" id="event-details-body">' +
     '<div class="detail-hero ' + chosen.lane + '">' +
     '<img class="milestone-image" src="./assets/milestones/' + (chosen.image ?? chosen.id) + '.jpg" alt="' +
-    escape(t(chosen.kind === "era" ? "eraIllustration" : "illustration", { title: chosen.title })) + '" width="1200" height="800" decoding="async">' +
+    escape(chosen.imageCaption ?? t(chosen.kind === "era" ? "eraIllustration" : "illustration", { title: chosen.title })) + '" width="1200" height="800" decoding="async">' +
     '<a class="google-search hero-google" href="' + escape(googleSearch.href) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
     escape(searchLabel) + '" title="' + escape(searchLabel) + '"><span aria-hidden="true">G</span></a></div>' +
-    '<div class="detail-content"><div class="event-heading"><h2 id="event-title" tabindex="-1">' + escape(chosen.title) +
+    '<div class="detail-content">' + (chosen.imageCaption ? '<p class="detail-image-caption">' + escape(chosen.imageCaption) + '</p>' : '') +
+    '<div class="event-heading"><h2 id="event-title" tabindex="-1">' + escape(chosen.title) +
     '</h2></div><div class="date-chip">' + escape(eventDate(chosen)) +
     '</div><div class="detail-meta"><span>' + icon("temple") + "<span>" + escape(context) + '</span></span><span class="meta-category">' +
     icon(chosen.group === "philosophies" ? "lotus" : category.icon) + "<span>" + escape(phrase(category.singular, language)) + "</span></span><span>" + icon("pin") +
