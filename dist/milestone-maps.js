@@ -19,6 +19,25 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "sukhothai-traiphum-composed": [17.427,99.789,"asia","Si Satchanalai Historical Park, Thailand",true],
+  "wat-si-chum-inscription": [17.033,99.693,"asia","Wat Si Chum, Sukhothai, Thailand",true],
+  "lithai-nakhon-chum-relic": [16.476,99.513,"asia","Wat Phra Borommathat, Nakhon Chum, Kamphaeng Phet, Thailand",true],
+  "lithai-ordination-pa-mamuang": [17.015,99.678,"asia","Wat Pa Mamuang, Sukhothai, Thailand",true],
+  "sumanakut-inscription-pilgrimage": [16.985,99.671,"asia","Khao Phra Bat Yai, Sukhothai, Thailand",true],
+  "si-satchanalai-sangkhalok-trade": [17.467,99.79,"asia","Ban Ko Noi Kilns, Si Satchanalai, Thailand",true],
+  "mangrai-hariphunchai-integration": [18.577,99.008,"asia","Lamphun old town, Thailand",true],
+  "phayu-wat-phra-singh-foundation": [18.7885,98.9814,"asia","Wat Phra Singh, Chiang Mai, Thailand",false],
+  "kuena-wat-suan-dok": [18.7883,98.9674,"asia","Wat Suan Dok, Chiang Mai, Thailand",false],
+  "doi-suthep-shrine-foundation": [18.8049,98.9215,"asia","Wat Phra That Doi Suthep, Chiang Mai, Thailand",false],
+  "tilokarat-pali-council": [18.809,98.972,"asia","Wat Chet Yot, Chiang Mai, Thailand",false],
+  "chedi-luang-enlargement": [18.787,98.9878,"asia","Wat Chedi Luang, Chiang Mai, Thailand",false],
+  "borommaracha-ratchaburana": [14.3587,100.5678,"asia","Wat Ratchaburana, Ayutthaya, Thailand",false],
+  "wat-phra-si-sanphet-royal-chedis": [14.3559,100.5588,"asia","Wat Phra Si Sanphet, Ayutthaya, Thailand",false],
+  "naresuan-mueang-khraeng-break": [17.1,97.25,"asia","Mon State, Myanmar",true],
+  "prasat-thong-wat-chaiwatthanaram": [14.343,100.5409,"asia","Wat Chaiwatthanaram, Ayutthaya, Thailand",false],
+  "narai-lopburi-palace-building": [14.799,100.611,"asia","King Narai Palace, Lopburi, Thailand",false],
+  "chaumont-ayutthaya-embassy": [14.359,100.558,"asia","Ayutthaya Royal Palace, Thailand",true],
+
   "dvaravati-nakhon-pathom": [13.8162, 100.0958, "asia", "Wat Phra Prathon Chedi, Nakhon Pathom, Thailand", true],
   "si-thep-dvaravati-centre": [15.467, 101.144, "asia", "Si Thep Historical Park, Phetchabun, Thailand", true],
   "hariphunchai-mon-centre": [18.577, 99.008, "asia", "Lamphun old town, Thailand", true],

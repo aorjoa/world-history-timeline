@@ -1,3 +1,4 @@
+import { thaiKingdomDetailThaiEvents } from "./history-thai-kingdoms-expanded.js?v=thai-kingdoms-expanded";
 import { thaiKingdomThaiEvents } from "./history-thai-kingdoms.js?v=thai-kingdoms";
 import { europeBuddhaThaiEvents } from "./history-europe-buddha-era.js?v=europe-buddha";
 import { earlyEgyptThaiEvents } from "./history-early-egypt.js?v=early-egypt";
@@ -22,6 +23,7 @@ export const thaiEvents = {
   ...earlyEgyptThaiEvents,
   ...europeBuddhaThaiEvents,
   ...thaiKingdomThaiEvents,
+  ...thaiKingdomDetailThaiEvents,
   ...lateEgyptThaiEvents,
   ...asianMathematicsThaiEvents,
   ...buddhaEraMathematicsThaiEvents,
