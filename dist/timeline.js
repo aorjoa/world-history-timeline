@@ -890,6 +890,7 @@ function zoom(factor, reset = false) {
 
 function selectEvent(event, origin = "timeline", focus = false) {
   if (!event) return;
+  rangeMotion.cancel();
   cancelWheelGesture();
   const axis = toAxis(event.year);
   const searchRange = origin === "search" && span() > 400 ? fitRange(axis - 200, axis + 200, limits) : null;
@@ -907,12 +908,11 @@ function selectEvent(event, origin = "timeline", focus = false) {
   state.event = event.id;
   detailExpanded = compactDetail.matches;
   renderDetail();
-  if (searchRange || filtersChanged) renderTimeline(searchRange ?? state.range);
+  if (origin !== "timeline" && (searchRange || filtersChanged)) renderTimeline(searchRange ?? state.range);
   else updateSelection();
-  const center = searchRange ? axisScale.toUnits(searchRange.start) + viewUnits / 2 : axisScale.toUnits(axis);
-  const start = clamp(center - viewUnits / 2, 0, Math.max(0, axisScale.total - viewUnits));
-  rangeMotion.cancel();
-  if (!keepComparison) {
+  if (origin !== "timeline" && !keepComparison) {
+    const center = searchRange ? axisScale.toUnits(searchRange.start) + viewUnits / 2 : axisScale.toUnits(axis);
+    const start = clamp(center - viewUnits / 2, 0, Math.max(0, axisScale.total - viewUnits));
     if (Math.abs(start - axisScale.toUnits(state.range.start)) > 1e-7) scrollToUnits(start);
     revealMilestone();
   }
