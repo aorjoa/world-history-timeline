@@ -78,7 +78,7 @@ button, input, select, h1, h2, h3, p { margin: 0; }
   position: fixed; z-index: 20; top: 12px; left: 12px;
   padding: 12px 16px; color: white; background: #073e70; border-radius: 10px;
 }
-.app-header, .workspace { width: 100%; max-width: 1920px; margin-inline: auto; }
+.app-header, .workspace { width: 100%; margin-inline: auto; }
 .app-header { position: relative; z-index: 5; padding-inline: clamp(12px, 1vw, 20px); }
 .masthead {
   display: flex; align-items: center; gap: 12px;
@@ -325,6 +325,7 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
   --date-width: 104px;
   --axis-inset: 20px;
   display: grid; grid-template-columns: var(--date-width) repeat(var(--columns, 1), minmax(var(--column-min), 1fr));
+  width: 100%;
   min-width: calc(var(--date-width) + var(--columns, 1) * var(--column-min));
   height: var(--lane-height, auto);
 }
@@ -509,8 +510,8 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 }
 .event-button {
   position: absolute; inset: var(--card-top, 0px) auto auto var(--card-start);
-  display: inline-grid; grid-template-columns: 39px minmax(0, 1fr); width: max-content;
-  max-width: min(256px, calc(100% - var(--card-start) - 9px));
+  display: inline-grid; grid-template-columns: 39px minmax(0, 1fr);
+  width: calc(100% - var(--card-start) - 9px); max-width: 100%;
   min-height: 44px; padding: 0; border: 1px solid rgb(20 28 54 / 18%);
   border-radius: 9px; overflow: hidden; background: var(--pale); color: var(--ink);
   text-align: left; font-size: var(--text-sm); font-weight: 600; line-height: 1.4; pointer-events: auto;
