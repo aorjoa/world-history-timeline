@@ -1,4 +1,4 @@
-import { buddhaLifeEvents, buddhaLifeThaiEvents } from "./history-buddha-life.js?v=science-discoveries";
+import { buddhaLifeEvents, buddhaLifeThaiEvents } from "./history-buddha-life.js?v=math-science";
 
 // Additional milestones with Thai translations and reusable Buddhist illustration.
 export const buddhistEvents = [

@@ -1,15 +1,17 @@
-import { scienceDiscoveryThaiEvents } from "./history-science-discoveries.js?v=science-discoveries";
-import { digitalThaiEvents } from "./history-digital.js?v=science-discoveries";
-import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=science-discoveries";
-import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=science-discoveries";
-import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=science-discoveries";
-import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=science-discoveries";
-import { otherReligionThaiEvents } from "./history-other-religions.js?v=science-discoveries";
-import { buddhistThaiEvents } from "./history-buddhism.js?v=science-discoveries";
+import { mathematicsScienceThaiEvents } from "./history-mathematics-science.js?v=math-science";
+import { scienceDiscoveryThaiEvents } from "./history-science-discoveries.js?v=math-science";
+import { digitalThaiEvents } from "./history-digital.js?v=math-science";
+import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=math-science";
+import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=math-science";
+import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=math-science";
+import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=math-science";
+import { otherReligionThaiEvents } from "./history-other-religions.js?v=math-science";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=math-science";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 
 export const thaiEvents = {
+  ...mathematicsScienceThaiEvents,
   ...scienceDiscoveryThaiEvents,
   ...digitalThaiEvents,
   ...expandedScienceThaiEvents,

@@ -19,6 +19,19 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "aryabhatiya-composed": [25.61, 85.14, "asia", "Patna, Bihar, India", true],
+  "brahmagupta-zero-rules": [24.999, 72.273, "asia", "Bhinmal, Rajasthan, India", true],
+  "al-khwarizmi-algebra": [33.315, 44.366, "asia", "Baghdad, Iraq", true],
+  "descartes-geometry-published": [52.16, 4.497, "europe", "Leiden, Netherlands", true],
+  "leibniz-calculus-paper": [51.34, 12.374, "europe", "Leipzig, Germany", true],
+  "noether-symmetry-theorem": [51.539, 9.935, "europe", "University of Göttingen, Germany", true],
+  "hooke-micrographia": [51.507, -0.128, "europe", "London, England", true],
+  "leeuwenhoek-microorganism-letter": [52.012, 4.36, "europe", "Delft, Netherlands", true],
+  "maxwell-electromagnetic-paper": [51.511, -0.116, "europe", "King’s College London, Strand, England", true],
+  "thomson-electron-experiment": [52.202, 0.12, "europe", "Old Cavendish Laboratory, Cambridge, England", true],
+  "planck-quantum-hypothesis": [52.518, 13.394, "europe", "Humboldt University of Berlin, Germany", true],
+  "chadwick-neutron-discovery": [52.202, 0.12, "europe", "Old Cavendish Laboratory, Cambridge, England", true],
+
   "euclid-elements": [31.2, 29.918, "africa", "Alexandria, Egypt", true],
   "galileo-jupiter-moons": [45.407, 11.877, "europe", "Padua, Italy", true],
   "harvey-blood-circulation": [50.111, 8.682, "europe", "Frankfurt am Main, Germany", true],

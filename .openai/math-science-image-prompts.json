@@ -1,0 +1,77 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "aryabhatiya-composed",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. Indian mathematician Aryabhata around 499 CE in Kusumapura, seated in a modest Gupta-period scholarly courtyard writing numerical astronomy on a manuscript, simple circle geometry and counting board, no telescope, no later Mughal architecture, no modern numerals in readable text. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-ba6b75d2-b8ae-40b2-a54a-b8fa89cfd7e9.png",
+      "output": "dist/assets/milestones/aryabhatiya-composed-scene.jpg"
+    },
+    {
+      "id": "brahmagupta-zero-rules",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. Indian mathematician Brahmagupta in 628 CE at a simple scholarly desk in Rajasthan, discussing a manuscript with empty place counters, positive and negative quantities represented by two sets of counting stones. No modern chalkboard or algebra symbols, no later Islamic domes, no telescope. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-c263a0c9-c9bc-4c5f-9831-e89b609346f5.png",
+      "output": "dist/assets/milestones/brahmagupta-zero-rules-scene.jpg"
+    },
+    {
+      "id": "al-khwarizmi-algebra",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. Al-Khwarizmi in early ninth-century Abbasid Baghdad study, explaining completion of a square with paper geometric diagrams and pen manuscript to a student, modest brick courtyard and books, no modern symbolic equations, no European Renaissance clothing. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-2b94f649-478f-4445-82aa-f975967fa9df.png",
+      "output": "dist/assets/milestones/al-khwarizmi-algebra-scene.jpg"
+    },
+    {
+      "id": "descartes-geometry-published",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. René Descartes in 1637 Dutch scholarly room examining geometric curves with straightedge on manuscript beside printed folio, seventeenth-century clothes and modest leaded window, diagram connects a curve to measured line segments, no modern large Cartesian axes on glass screen. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-5d799c53-5d43-4a51-b93a-a0a8893d3fb2.png",
+      "output": "dist/assets/milestones/descartes-geometry-published-scene.jpg"
+    },
+    {
+      "id": "leibniz-calculus-paper",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. Gottfried Wilhelm Leibniz in 1684 Hanover study writing differential-calculus notes beside a diagram showing a smooth curve and its tangent, long dark period wig, quill and folio papers, no calculator or modern computer, no invented readable equations. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-0b19098d-332f-47d7-8f6d-87b98d96feed.png",
+      "output": "dist/assets/milestones/leibniz-calculus-paper-scene.jpg"
+    },
+    {
+      "id": "noether-symmetry-theorem",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. Emmy Noether at Göttingen in 1918 working with mathematical notes and a chalkboard showing restrained abstract symmetry and variational diagrams, period modest academic room, woman mathematician in accurate early twentieth-century clothing, no futuristic particle graphics, no male scientist credited centrally. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-5c7f782f-068f-467e-a28d-fae6dd072394.png",
+      "output": "dist/assets/milestones/noether-symmetry-theorem-scene.jpg"
+    },
+    {
+      "id": "hooke-micrographia",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. Robert Hooke London 1665 using a period compound microscope with wooden and brass tube, examining a thin cork slice and drawing honeycomb-like compartments in an open manuscript, oil lamp and glass globe illuminator, no modern microscope, no living animal cells visible to naked eye. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-bf3cbc28-2d03-4962-b741-7c2a398bd9e2.png",
+      "output": "dist/assets/milestones/hooke-micrographia-scene.jpg"
+    },
+    {
+      "id": "leeuwenhoek-microorganism-letter",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. Antoni van Leeuwenhoek Delft 1676 holding a tiny single-lens brass microscope very close to one eye, small pepper-water sample on specimen pin, manuscript sketches of tiny organisms on wooden desk, Dutch interior, no large compound microscope, no Petri dishes, no modern bacteria graphics. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-16db2cb0-5b7f-4374-b6af-29f727e00f0c.png",
+      "output": "dist/assets/milestones/leeuwenhoek-microorganism-letter-scene.jpg"
+    },
+    {
+      "id": "maxwell-electromagnetic-paper",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. James Clerk Maxwell at King's College London around 1865 in a study developing electromagnetic-field theory, handwritten mathematical manuscript, small wire coils and a prism nearby, restrained curved field-line sketch on paper, no radio tower, no neon waves, no modern four-equation poster. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-4e079ca9-dda0-41d1-9282-c320148cabb9.png",
+      "output": "dist/assets/milestones/maxwell-electromagnetic-paper-scene.jpg"
+    },
+    {
+      "id": "thomson-electron-experiment",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. J J Thomson Cavendish Laboratory Cambridge 1897 studying a glass cathode ray tube with metal electrodes, deflection coils and a small glowing spot inside tube, induction apparatus on wooden bench, period clothing. No visible orbiting electrons, no modern monitor, no atomic bomb imagery. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-124e4608-a144-4e3e-b3b0-4cd432a5d9da.png",
+      "output": "dist/assets/milestones/thomson-electron-experiment-scene.jpg"
+    },
+    {
+      "id": "planck-quantum-hypothesis",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. Max Planck Berlin 1900 theoretical physicist writing on paper with plotted blackbody radiation curves and an idealized cavity apparatus sketch, books and warm desk lamp, period clothing, no laser, no atom orbit symbols, no modern quantum computer. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-578aea7b-5d92-4486-827b-aba6943c3320.png",
+      "output": "dist/assets/milestones/planck-quantum-hypothesis-scene.jpg"
+    },
+    {
+      "id": "chadwick-neutron-discovery",
+      "prompt": "Use case: historical-scene. Asset type: specific historical event illustration for educational timeline. Landscape 3:2, warm detailed editorial painted realism, clear central subject suitable for a milestone card. James Chadwick Cambridge Cavendish laboratory 1932 studying compact radiation apparatus on wooden workbench: small enclosed source holder, beryllium target and paraffin block next to ionization chamber and analog electrometer, scientific observational scene, no reactor, no explosion, no glowing radiation. One continuous scene, no collage or inset panels, no captions, no readable text, no watermark. Accurate historical objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-8deec859-aedc-47e9-a141-d56b9e552940.png",
+      "output": "dist/assets/milestones/chadwick-neutron-discovery-scene.jpg"
+    }
+  ]
+}
