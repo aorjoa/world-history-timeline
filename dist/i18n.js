@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=buddha-era-math";
+import { thaiEvents } from "./events-th.js?v=asian-math";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",

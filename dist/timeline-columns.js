@@ -1,5 +1,5 @@
-import { groups } from "./history.js?v=buddha-era-math";
-import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=buddha-era-math";
+import { groups } from "./history.js?v=asian-math";
+import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=asian-math";
 
 const overviewModes = ["auto", "continents", "regions", "categories", "topics"];
 const religionStyles = {

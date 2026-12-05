@@ -1,0 +1,59 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "baudhayana-sulbasutra",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational world history timeline illustration. Landscape 3:2, detailed warm editorial painted realism, clear central mathematical activity. Ancient Indian geometric altar construction around 800-500 BCE, a scholarly ritual geometry practitioner stretching a measuring cord between wooden pegs to lay out a square and its diagonal on level earth, simple brick altar nearby, plain early Vedic clothing. No modern equations, no later Mughal architecture, no claim exact historical portrait. One continuous scene, no inset panels or collage, no readable text, no caption, no watermark. Historically plausible reconstruction, not documentary photography.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-6354dd2e-7f73-4015-949b-ccee0c1d92f7.png",
+      "output": "dist/assets/milestones/baudhayana-sulbasutra-scene.jpg"
+    },
+    {
+      "id": "apastamba-sulbasutra",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational world history timeline illustration. Landscape 3:2, detailed warm editorial painted realism, clear central mathematical activity. Ancient Indian cord geometry around 600 BCE, scholar and assistant using rope and wooden pegs to transform a rectangular area into an equivalent square on packed earth, geometric sketch on plain wooden board, modest early Indian setting. No modern calculator, no later temple towers, no readable symbols. One continuous scene, no inset panels or collage, no readable text, no caption, no watermark. Historically plausible reconstruction, not documentary photography.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-bca1036f-9b44-49ab-b819-9137ef065eef.png",
+      "output": "dist/assets/milestones/apastamba-sulbasutra-scene.jpg"
+    },
+    {
+      "id": "pingala-prosody-combinations",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational world history timeline illustration. Landscape 3:2, detailed warm editorial painted realism, clear central mathematical activity. Ancient Indian scholar of Sanskrit metre around 200 BCE studying sequences of short and long syllables represented by two types of counters arranged in rows, manuscript and oral recitation with a student. No modern binary digits, no Pascal triangle falsely attributed directly, no printing press. One continuous scene, no inset panels or collage, no readable text, no caption, no watermark. Historically plausible reconstruction, not documentary photography.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-6fbca2b6-2bbe-460b-9a19-cf85eb97a235.png",
+      "output": "dist/assets/milestones/pingala-prosody-combinations-scene.jpg"
+    },
+    {
+      "id": "bhaskara-one-commentary",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational world history timeline illustration. Landscape 3:2, detailed warm editorial painted realism, clear central mathematical activity. Bhaskara I in Valabhi western India around 629 CE studying an astronomy mathematics manuscript, a simple circle with chord construction and calculation notes beside him, early medieval Gujarati scholarly courtyard, no telescope, no modern sine curve poster, no confusion with twelfth century Bhaskara II. One continuous scene, no inset panels or collage, no readable text, no caption, no watermark. Historically plausible reconstruction, not documentary photography.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-7b3699a8-5eb5-4fcf-818d-0fbe464f8ce4.png",
+      "output": "dist/assets/milestones/bhaskara-one-commentary-scene.jpg"
+    },
+    {
+      "id": "suanshushu-bamboo-manuscript",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational world history timeline illustration. Landscape 3:2, detailed warm editorial painted realism, clear central mathematical activity. Early Han China around 186 BCE, a mathematical scribe preparing bamboo strips beside a counting board with rod numerals, grain baskets and measuring vessel nearby, plain Han robes and modest wooden interior. Bamboo strips not a printed book, no abacus, no modern numbers. One continuous scene, no inset panels or collage, no readable text, no caption, no watermark. Historically plausible reconstruction, not documentary photography.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-34a89e9f-b8b6-44da-a942-037f86a2b6d1.png",
+      "output": "dist/assets/milestones/suanshushu-bamboo-manuscript-scene.jpg"
+    },
+    {
+      "id": "nine-chapters-mathematics",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational world history timeline illustration. Landscape 3:2, detailed warm editorial painted realism, clear central mathematical activity. Han-era Chinese mathematical teaching around 200 BCE to 100 CE: instructor demonstrates surveying a rectangular field model and calculating with counting rods, bamboo manuscript on desk, grain measure nearby, simple Han courtyard. No abacus, no paper printed codex, no giant modern algebra equations. One continuous scene, no inset panels or collage, no readable text, no caption, no watermark. Historically plausible reconstruction, not documentary photography.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-dfe42b5e-ebae-47a1-afdb-8dae1396dedf.png",
+      "output": "dist/assets/milestones/nine-chapters-mathematics-scene.jpg"
+    },
+    {
+      "id": "liu-hui-nine-chapters-commentary",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational world history timeline illustration. Landscape 3:2, detailed warm editorial painted realism, clear central mathematical activity. Chinese mathematician Liu Hui around 263 CE investigating a circle with inscribed polygons on a wooden board, cutting and rearranging geometric pieces beside counting rods and manuscript, modest Three Kingdoms-era study. No modern pi symbol, no abacus, no later Ming architecture. One continuous scene, no inset panels or collage, no readable text, no caption, no watermark. Historically plausible reconstruction, not documentary photography.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-7bfef769-50d4-49aa-beda-159d3ad2bf0e.png",
+      "output": "dist/assets/milestones/liu-hui-nine-chapters-commentary-scene.jpg"
+    },
+    {
+      "id": "sunzi-remainder-problem",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational world history timeline illustration. Landscape 3:2, detailed warm editorial painted realism, clear central mathematical activity. Chinese mathematical scholar around fourth century CE arranging 23 small counting stones into groups of three, five and seven to explore a remainder problem, wooden counting rods and manuscript nearby, early medieval Chinese study. No Sun Tzu warrior, no sword, no modern algebra symbols, no abacus. One continuous scene, no inset panels or collage, no readable text, no caption, no watermark. Historically plausible reconstruction, not documentary photography.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-6e00088b-6606-484c-8f6e-7cbcd49848f3.png",
+      "output": "dist/assets/milestones/sunzi-remainder-problem-scene.jpg"
+    },
+    {
+      "id": "zu-chongzhi-pi-approximation",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational world history timeline illustration. Landscape 3:2, detailed warm editorial painted realism, clear central mathematical activity. Zu Chongzhi in fifth-century Jiankang China studying circle measurement with finely divided inscribed polygon drawing, counting rods and careful calculation manuscript on wooden desk, early southern dynasties scholarly clothing, modest room. No modern pi symbol or calculator, no large modern circular machinery, no seventeenth century abacus. One continuous scene, no inset panels or collage, no readable text, no caption, no watermark. Historically plausible reconstruction, not documentary photography.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-c27972f7-1ae2-4337-a108-d78341e5d87c.png",
+      "output": "dist/assets/milestones/zu-chongzhi-pi-approximation-scene.jpg"
+    }
+  ]
+}

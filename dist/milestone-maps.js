@@ -19,6 +19,16 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "baudhayana-sulbasutra": [20.594, 78.963, "asia", "India", true],
+  "apastamba-sulbasutra": [20.594, 78.963, "asia", "India", true],
+  "pingala-prosody-combinations": [20.594, 78.963, "asia", "India", true],
+  "bhaskara-one-commentary": [21.887, 71.879, "asia", "Vallabhipur, Gujarat, India", true],
+  "suanshushu-bamboo-manuscript": [30.35, 112.18, "asia", "Zhangjiashan, Jingzhou, Hubei, China", true],
+  "nine-chapters-mathematics": [35.861, 104.195, "asia", "China", true],
+  "liu-hui-nine-chapters-commentary": [35.861, 104.195, "asia", "China", true],
+  "sunzi-remainder-problem": [35.861, 104.195, "asia", "China", true],
+  "zu-chongzhi-pi-approximation": [32.06, 118.797, "asia", "Nanjing, Jiangsu, China", true],
+
   "thales-early-geometry": [37.531, 27.277, "asia", "Miletus Archaeological Site, Türkiye", true],
   "anaximander-mathematical-geography": [37.531, 27.277, "asia", "Miletus Archaeological Site, Türkiye", true],
   "pythagoras-croton-community": [39.081, 17.127, "europe", "Crotone, Calabria, Italy", true],

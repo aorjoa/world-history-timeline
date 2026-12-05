@@ -1,17 +1,17 @@
-import { migrateLegacySpaceView } from "./view-migrations.js?v=buddha-era-math";
-import { events, groups, lanes, present } from "./history.js?v=buddha-era-math";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=asian-math";
+import { events, groups, lanes, present } from "./history.js?v=asian-math";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=buddha-era-math";
+import { topics, topicFor } from "./topics.js?v=asian-math";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=buddha-era-math";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=buddha-era-math";
+import { icon, mountIcons } from "./icons.js?v=asian-math";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=asian-math";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=buddha-era-math";
+import { milestoneMap } from "./milestone-maps.js?v=asian-math";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=buddha-era-math";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=asian-math";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);
