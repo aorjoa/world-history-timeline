@@ -1,16 +1,18 @@
-import { mathematicsScienceThaiEvents } from "./history-mathematics-science.js?v=math-science";
-import { scienceDiscoveryThaiEvents } from "./history-science-discoveries.js?v=math-science";
-import { digitalThaiEvents } from "./history-digital.js?v=math-science";
-import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=math-science";
-import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=math-science";
-import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=math-science";
-import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=math-science";
-import { otherReligionThaiEvents } from "./history-other-religions.js?v=math-science";
-import { buddhistThaiEvents } from "./history-buddhism.js?v=math-science";
+import { mathematicsMastersThaiEvents } from "./history-mathematics-masters.js?v=math-masters";
+import { mathematicsScienceThaiEvents } from "./history-mathematics-science.js?v=math-masters";
+import { scienceDiscoveryThaiEvents } from "./history-science-discoveries.js?v=math-masters";
+import { digitalThaiEvents } from "./history-digital.js?v=math-masters";
+import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=math-masters";
+import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=math-masters";
+import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=math-masters";
+import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=math-masters";
+import { otherReligionThaiEvents } from "./history-other-religions.js?v=math-masters";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=math-masters";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 
 export const thaiEvents = {
+  ...mathematicsMastersThaiEvents,
   ...mathematicsScienceThaiEvents,
   ...scienceDiscoveryThaiEvents,
   ...digitalThaiEvents,

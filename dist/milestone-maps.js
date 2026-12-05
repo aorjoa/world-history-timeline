@@ -19,6 +19,17 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "euler-konigsberg-bridges": [59.934, 30.335, "europe", "Saint Petersburg, Russia", true],
+  "euler-introductio-analysis": [46.519, 6.632, "europe", "Lausanne, Switzerland", true],
+  "gauss-disquisitiones": [51.34, 12.374, "europe", "Leipzig, Germany", true],
+  "riemann-geometry-lecture": [51.539, 9.935, "europe", "University of Göttingen, Germany", true],
+  "riemann-prime-zeta-paper": [51.539, 9.935, "europe", "University of Göttingen, Germany", true],
+  "ramanujan-letter-hardy": [13.083, 80.27, "asia", "Chennai, Tamil Nadu, India", true],
+  "hardy-ramanujan-partitions": [52.206, 0.116, "europe", "Trinity College Cambridge, England", true],
+  "galois-final-mathematical-letter": [48.856, 2.352, "europe", "Paris, France", true],
+  "cantor-uncountability-paper": [51.486, 11.969, "europe", "Martin Luther University Halle-Wittenberg, Halle, Germany", true],
+  "hilbert-paris-problems": [48.849, 2.343, "europe", "Sorbonne, Paris, France", true],
+
   "aryabhatiya-composed": [25.61, 85.14, "asia", "Patna, Bihar, India", true],
   "brahmagupta-zero-rules": [24.999, 72.273, "asia", "Bhinmal, Rajasthan, India", true],
   "al-khwarizmi-algebra": [33.315, 44.366, "asia", "Baghdad, Iraq", true],

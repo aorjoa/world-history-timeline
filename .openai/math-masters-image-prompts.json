@@ -1,0 +1,65 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "euler-konigsberg-bridges",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for educational history timeline. Landscape 3:2, warm detailed editorial painted realism, central subject clear at thumbnail size. Leonhard Euler in an early eighteenth-century Saint Petersburg study examining a hand-drawn simplified map of Königsberg's river and seven bridges beside an abstract four-vertex graph drawn on paper. Focus on reasoning about bridges, quill and simple notebooks, no modern city skyline, no claim Euler visited the bridges. One continuous scene, no panels or collage, no captions, no watermark, no readable text. Historically accurate objects and clothing.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-1e315151-281e-4170-83a7-cdbf48c93298.png",
+      "output": "dist/assets/milestones/euler-konigsberg-bridges-scene.jpg"
+    },
+    {
+      "id": "euler-introductio-analysis",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for educational history timeline. Landscape 3:2, warm detailed editorial painted realism, central subject clear at thumbnail size. Leonhard Euler around 1748 in Berlin writing mathematical analysis, simple exponential and sine curves drawn on paper and printed folio volumes nearby, eighteenth-century wig and scholarly clothing, clear focus on function curves, no modern computer, no exact readable equations. One continuous scene, no panels or collage, no captions, no watermark, no readable text. Historically accurate objects and clothing.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-25631f5b-69bd-44c8-9197-3438f0d47326.png",
+      "output": "dist/assets/milestones/euler-introductio-analysis-scene.jpg"
+    },
+    {
+      "id": "gauss-disquisitiones",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for educational history timeline. Landscape 3:2, warm detailed editorial painted realism, central subject clear at thumbnail size. Young Carl Friedrich Gauss age 24 around 1801, modest German study, carefully preparing number-theory manuscript with tables of integers and a geometric regular polygon diagram, short dark hair and period clothing. No elderly white-haired Gauss portrait, no telescope, no modern chalkboard. One continuous scene, no panels or collage, no captions, no watermark, no readable text. Historically accurate objects and clothing.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-e87d8c03-f101-40cc-8557-7caf31c20c62.png",
+      "output": "dist/assets/milestones/gauss-disquisitiones-scene.jpg"
+    },
+    {
+      "id": "riemann-geometry-lecture",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for educational history timeline. Landscape 3:2, warm detailed editorial painted realism, central subject clear at thumbnail size. Bernhard Riemann at Göttingen 1854 lecture in a modest university room, bearded young nineteenth-century mathematician at chalkboard with curved-surface geometric sketches and local grid on a sphere, a few scholarly listeners. No spacetime wormhole, no Einstein, no modern relativity equations. One continuous scene, no panels or collage, no captions, no watermark, no readable text. Historically accurate objects and clothing.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-cd5e07d8-e902-4900-9ab6-c016e8e7504b.png",
+      "output": "dist/assets/milestones/riemann-geometry-lecture-scene.jpg"
+    },
+    {
+      "id": "riemann-prime-zeta-paper",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for educational history timeline. Landscape 3:2, warm detailed editorial painted realism, central subject clear at thumbnail size. Bernhard Riemann 1859 in Göttingen study writing a short mathematical manuscript, restrained complex-plane diagram on paper with a vertical line and small points, books and quill, mathematical research atmosphere. No assertion hypothesis proved, no computer, no fantasy prime-number tunnel. One continuous scene, no panels or collage, no captions, no watermark, no readable text. Historically accurate objects and clothing.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-bca48115-589c-435d-ab97-f9f8bf34e3cf.png",
+      "output": "dist/assets/milestones/riemann-prime-zeta-paper-scene.jpg"
+    },
+    {
+      "id": "ramanujan-letter-hardy",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for educational history timeline. Landscape 3:2, warm detailed editorial painted realism, central subject clear at thumbnail size. Srinivasa Ramanujan age 25 in Madras India January 1913, young clean-shaven Indian mathematician in simple early twentieth-century shirt writing a letter with mathematical notes at a small wooden desk, notebooks and envelope nearby, modest colonial-era room. No older Ramanujan, no British scholar in room, no laptop. One continuous scene, no panels or collage, no captions, no watermark, no readable text. Historically accurate objects and clothing.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-c260f694-48ba-4081-8470-d0773593702a.png",
+      "output": "dist/assets/milestones/ramanujan-letter-hardy-scene.jpg"
+    },
+    {
+      "id": "hardy-ramanujan-partitions",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for educational history timeline. Landscape 3:2, warm detailed editorial painted realism, central subject clear at thumbnail size. Srinivasa Ramanujan and G H Hardy collaborating in Cambridge around 1918, Ramanujan a young Indian man and Hardy a British mathematician, both studying number-partition calculations on paper, a few small counters grouped in different arrangements on desk, period academic study. No modern computer, no claim single person wrote work. One continuous scene, no panels or collage, no captions, no watermark, no readable text. Historically accurate objects and clothing.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-462dea4c-3d13-4cb2-b43a-563deba97ab8.png",
+      "output": "dist/assets/milestones/hardy-ramanujan-partitions-scene.jpg"
+    },
+    {
+      "id": "galois-final-mathematical-letter",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for educational history timeline. Landscape 3:2, warm detailed editorial painted realism, central subject clear at thumbnail size. Young Évariste Galois age 20 in Paris May 1832 writing a mathematical letter at a simple desk with existing manuscripts and restrained sketches of permutations, period student clothes, sober focused atmosphere. No duel, no guns, no injury, no fantasy last-minute invention of entire theory. One continuous scene, no panels or collage, no captions, no watermark, no readable text. Historically accurate objects and clothing.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-b94f7189-fc76-43be-8542-936bc16ad9f8.png",
+      "output": "dist/assets/milestones/galois-final-mathematical-letter-scene.jpg"
+    },
+    {
+      "id": "cantor-uncountability-paper",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for educational history timeline. Landscape 3:2, warm detailed editorial painted realism, central subject clear at thumbnail size. Georg Cantor around 1874 in Halle study, bearded nineteenth-century mathematician arranging lists of numbers on manuscript and an interval drawn on paper, focus on exploring different infinities, books and simple ink pen. No diagonal matrix proof from 1891, no modern computer, no giant infinity symbol floating in air. One continuous scene, no panels or collage, no captions, no watermark, no readable text. Historically accurate objects and clothing.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-08907c3a-b290-4b33-aaac-77623f988498.png",
+      "output": "dist/assets/milestones/cantor-uncountability-paper-scene.jpg"
+    },
+    {
+      "id": "hilbert-paris-problems",
+      "prompt": "Use case: historical-scene. Asset type: event-specific illustration for educational history timeline. Landscape 3:2, warm detailed editorial painted realism, central subject clear at thumbnail size. David Hilbert presenting mathematical problems at Paris International Congress of Mathematicians in August 1900, period lecture hall with mathematicians listening, chalkboard with restrained varied geometric sketches and a short numbered problem list without readable text. No claim all 23 were spoken aloud, no modern projector, no Einstein-centered crowd. One continuous scene, no panels or collage, no captions, no watermark, no readable text. Historically accurate objects and clothing.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-1b74510a-6cff-47d0-8b92-2b6b46a01cf6.png",
+      "output": "dist/assets/milestones/hilbert-paris-problems-scene.jpg"
+    }
+  ]
+}
