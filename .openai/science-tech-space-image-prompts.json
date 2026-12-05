@@ -1,0 +1,80 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "newton-principia-published",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Isaac Newton in1687 Cambridge, long dark hair and seventeenth-century coat, seated at a wooden study desk beside a newly bound scientific book, quill, brass dividers and geometric diagrams without labels, daylight through a leaded window, small early reflecting telescope nearby, no falling apple scene, no electric lighting or modern lab.",
+      "output": "dist/assets/milestones/newton-principia-published-scene.jpg"
+    },
+    {
+      "id": "darwin-origin-published",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Charles Darwin around1859, middle-aged man with receding hair and short beard, at Down House study reviewing a bound natural-history volume and specimen notes, magnifying lens, seed specimens and preserved beetles on a neat desk, green Kent garden through window. No modern lab, no inaccurate ladder-of-progress illustration, no letters readable on book.",
+      "output": "dist/assets/milestones/darwin-origin-published-scene.jpg"
+    },
+    {
+      "id": "curies-radium-discovery",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Marie Curie and Pierre Curie in their modest1898 Paris research shed, late nineteenth-century work clothes, wooden benches with glass vessels, mineral sample trays, an electrometer and a simple balance, focused collaborative measurements. No glowing green radioactive liquid, no modern protective suit, no electronic display, no fantastical radiation rays. Show careful experimental work, not magic.",
+      "output": "dist/assets/milestones/curies-radium-discovery-scene.jpg"
+    },
+    {
+      "id": "einstein-special-relativity",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Young Albert Einstein age26 in1905 Bern, dark unruly hair and a small moustache, ordinary early twentieth-century suit seated at a modest apartment desk, pens and loose papers with no readable equations, pocket watch and daylight through window over Bern rooftops. No elderly white-haired Einstein, no atom bombs, no chalkboard E=mc2 text.",
+      "output": "dist/assets/milestones/einstein-special-relativity-scene.jpg"
+    },
+    {
+      "id": "dna-double-helix-model",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Cambridge laboratory in1953: James Watson and Francis Crick examining a tall accurate right-handed double-helix wire-and-metal molecular model, two antiparallel spiral backbones connected by paired interior rungs, modest mid-century laboratory with paper diffraction photographs visible at an unreadable distance. No computer screens, no modern plastic toy, no claim they worked alone. Carefully render one clear double helix, not a triple helix.",
+      "output": "dist/assets/milestones/dna-double-helix-model-scene.jpg"
+    },
+    {
+      "id": "gutenberg-bible-printed",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Mainz printing workshop around1455: Johannes Gutenberg and assistants operating a wooden screw printing press, hand-set metal type arranged in shallow trays, a fresh large-format two-column page at an oblique angle so no writing is readable, ink balls, stacks of sheets. Fifteenth-century German clothing, no steam-powered machine, no modern keyboard, no claim this is world's first printing.",
+      "output": "dist/assets/milestones/gutenberg-bible-printed-scene.jpg"
+    },
+    {
+      "id": "watt-separate-condenser-patent",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. James Watt around1769 in a Glasgow workshop, eighteenth-century work coat, demonstrating a small early steam-engine model with a distinct separate condenser vessel connected by a pipe, brass cylinder, simple beam and hand tools on wooden workbench. No locomotive, no giant nineteenth-century factory flywheel, no modern pressure gauges with readable numbers.",
+      "output": "dist/assets/milestones/watt-separate-condenser-patent-scene.jpg"
+    },
+    {
+      "id": "point-contact-transistor",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Bell Labs experiment in1947: close-up point-contact transistor prototype, a small triangular plastic wedge with delicate gold contacts touching a germanium crystal, mounted with spring and wires on a lab base, two scientists in mid-century shirts examining it with a magnifier, analog laboratory equipment blurred behind. Not a modern black three-pin packaged transistor, no silicon wafer factory, no digital displays.",
+      "output": "dist/assets/milestones/point-contact-transistor-scene.jpg"
+    },
+    {
+      "id": "kilby-integrated-circuit",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Jack Kilby's working integrated circuit demonstration at Texas Instruments in1958: close view of a tiny rectangular germanium sliver with fine gold wire connections supported on a glass slide at a modest electronics workbench, Kilby in1950s shirt and tie operating an analog oscilloscope in background. No modern black packaged microchip, no modern motherboard, no readable brand names.",
+      "output": "dist/assets/milestones/kilby-integrated-circuit-scene.jpg"
+    },
+    {
+      "id": "world-wide-web-proposal",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Tim Berners-Lee at CERN in1989 preparing a proposal in a modest office, late1980s computer workstation with a dark CRT screen showing only abstract connected document blocks and links, keyboard, mouse, papers with no readable text. No modern flat monitors, no smartphone, no contemporary browser logos. Convey linked information, not the invention of the entire Internet.",
+      "output": "dist/assets/milestones/world-wide-web-proposal-scene.jpg"
+    },
+    {
+      "id": "sputnik-one-launched",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Sputnik1 shortly after its1957 launch, polished metallic spherical satellite with FOUR long slender trailing antennas extending behind, orbiting over a curved blue-and-white Earth with thin atmosphere, deep dark space. Main subject one correctly shaped simple Sputnik sphere, no solar panels, no communications dish, no humans, no logos. Painterly historical mission reconstruction.",
+      "output": "dist/assets/milestones/sputnik-one-launched-scene.jpg"
+    },
+    {
+      "id": "gagarin-first-human-orbit",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Yuri Gagarin inside the compact Vostok1 capsule in1961, young face in white helmet and orange SK-1 pressure suit, tightly fitted seat, simple round analog instruments without readable dials and a small window with blue curved Earth, no modern touchscreen, no NASA patches, no Apollo cockpit, no spacewalk.",
+      "output": "dist/assets/milestones/gagarin-first-human-orbit-scene.jpg"
+    },
+    {
+      "id": "voyager-one-launched",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Voyager1 depicted deployed at the start of its1977 mission in deep space near a small receding Earth, large white high-gain dish, dark angular equipment bus, long instrument booms and a subtle gold record cover on the bus, technically plausible space probe with no giant solar panels, dark sky. Do not show Jupiter or Saturn beside Earth, no futuristic spaceship, no humans. Evocative mission illustration rather than launch-pad photograph.",
+      "output": "dist/assets/milestones/voyager-one-launched-scene.jpg"
+    },
+    {
+      "id": "iss-zarya-launched",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Zarya FIRST International Space Station module alone in Earth orbit just after November1998 launch: single long gray cylindrical module with darker docking sections and two modest opposed rectangular solar-array wings, curved blue Earth and clouds below. No completed ISS truss, no multiple later modules, no huge eight-array modern ISS, no astronauts floating outside.",
+      "output": "dist/assets/milestones/iss-zarya-launched-scene.jpg"
+    },
+    {
+      "id": "webb-telescope-launched",
+      "prompt": "Horizontal 3:2 original hand-painted history illustration, warm detailed painterly style, ochre, green and soft gold balanced with realistic scientific materials, natural light. No text, no readable letters, no formulas, no numbers, no border, no brand logos. Depict historically appropriate equipment. Ariane5 launching the James Webb Space Telescope from Kourou in December2021, a white central rocket with TWO solid side boosters and a rounded payload fairing, brilliant exhaust, tropical French Guiana vegetation and launch infrastructure below, blue daytime sky. Webb is folded safely INSIDE the closed fairing, do not show a deployed gold telescope attached outside the rocket, no spacecraft wings, no shuttle, no readable logos.",
+      "output": "dist/assets/milestones/webb-telescope-launched-scene.jpg"
+    }
+  ]
+}

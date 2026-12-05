@@ -1,6 +1,7 @@
 // Regional basemaps use Natural Earth 1:110m country boundaries.
 // The lunar map and landing coordinates come from NASA's CGI Moon Kit and NSSDCA.
 const frames = {
+  "north-america": { name: "North America", bounds: [-170, -45, 5, 84] },
   asia: { name: "Asia", bounds: [16, 197, -14, 82] },
   europe: { name: "Europe", bounds: [-18, 52, 31, 73] },
   africa: { name: "Africa", bounds: [-25, 61, -39, 39] },
@@ -18,6 +19,21 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "newton-principia-published": [52.206, 0.116, "europe", "Trinity College, Cambridge, England", true],
+  "darwin-origin-published": [51.331, 0.054, "europe", "Down House, Downe, England", true],
+  "curies-radium-discovery": [48.842, 2.346, "europe", "ESPCI Paris, France", true],
+  "einstein-special-relativity": [46.948, 7.45, "europe", "Einsteinhaus, Bern, Switzerland", true],
+  "dna-double-helix-model": [52.202, 0.12, "europe", "Old Cavendish Laboratory, Cambridge, England", true],
+  "gutenberg-bible-printed": [49.999, 8.274, "europe", "Gutenberg Museum, Mainz, Germany", true],
+  "watt-separate-condenser-patent": [55.872, -4.29, "europe", "University of Glasgow, Scotland", true],
+  "point-contact-transistor": [40.684, -74.405, "north-america", "Bell Labs, Murray Hill, New Jersey, USA", true],
+  "kilby-integrated-circuit": [32.917, -96.748, "north-america", "Texas Instruments, Dallas, Texas, USA", true],
+  "world-wide-web-proposal": [46.233, 6.055, "europe", "CERN, Geneva, Switzerland", true],
+  "sputnik-one-launched": [45.92, 63.342, "asia", "Baikonur Cosmodrome Site 1, Kazakhstan", true],
+  "gagarin-first-human-orbit": [45.92, 63.342, "asia", "Baikonur Cosmodrome Site 1, Kazakhstan", true],
+  "voyager-one-launched": [28.583, -80.583, "north-america", "Cape Canaveral Space Launch Complex 41, Florida, USA", true],
+  "iss-zarya-launched": [45.996, 63.564, "asia", "Baikonur Cosmodrome Site 81, Kazakhstan", true],
+  "webb-telescope-launched": [5.239, -52.769, "south-america", "Ariane Launch Area 3, Guiana Space Centre, Kourou", true],
   "maurya-empire-founded": [25.61, 85.14, "asia", "Patna, Bihar, India", true],
   "ashoka-kalinga-war": [20.193, 85.839, "asia", "Dhauli, Odisha, India", true],
   "justinian-accession": [41.005, 28.977, "europe", "Great Palace of Constantinople, Istanbul", true],

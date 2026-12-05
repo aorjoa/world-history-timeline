@@ -1,16 +1,17 @@
-import { events, groups, lanes, present } from "./history.js?v=societies-ideas";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=science-tech-space";
+import { events, groups, lanes, present } from "./history.js?v=science-tech-space";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=societies-ideas";
+import { topics, topicFor } from "./topics.js?v=science-tech-space";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=societies-ideas";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=societies-ideas";
+import { icon, mountIcons } from "./icons.js?v=science-tech-space";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=science-tech-space";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=societies-ideas";
+import { milestoneMap } from "./milestone-maps.js?v=science-tech-space";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=societies-ideas";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=science-tech-space";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);
@@ -214,6 +215,7 @@ function readRememberedView() {
 }
 
 function readView(params) {
+  params = migrateLegacySpaceView(params);
   const from = parseYear(params.get("from") ?? "");
   const to = parseYear(params.get("to") ?? "");
   const validRange = from !== null && to !== null && from >= -3000 && to <= present && from < to;

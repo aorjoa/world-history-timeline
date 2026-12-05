@@ -1,7 +1,8 @@
-import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=societies-ideas";
-import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=societies-ideas";
-import { otherReligionThaiEvents } from "./history-other-religions.js?v=societies-ideas";
-import { buddhistThaiEvents } from "./history-buddhism.js?v=societies-ideas";
+import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=science-tech-space";
+import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=science-tech-space";
+import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=science-tech-space";
+import { otherReligionThaiEvents } from "./history-other-religions.js?v=science-tech-space";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=science-tech-space";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 
@@ -10,6 +11,7 @@ export const thaiEvents = {
   ...otherReligionThaiEvents,
   ...additionalFaithThaiEvents,
   ...societiesIdeasThaiEvents,
+  ...scienceTechnologySpaceThaiEvents,
   "proto-elamite-tablets": {
     title: "การเขียนยุคแรกที่ซูซา", place: "ซูซา ทางตะวันตกเฉียงใต้ของอิหร่าน",
     summary: "ชาวซูซาบันทึกข้อมูลด้วยแผ่นดินเหนียว ตัวนับ และตราประทับ แผ่นจารึกที่ใช้อักษรโปรโตเอลาไมต์ซึ่งมีลักษณะเฉพาะยังหลงเหลืออยู่ตามแหล่งโบราณคดีทั่วอิหร่าน",

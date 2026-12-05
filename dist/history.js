@@ -1,9 +1,10 @@
-import { societiesIdeasEvents } from "./history-societies-ideas.js?v=societies-ideas";
-import { additionalFaithEvents } from "./history-additional-faiths.js?v=societies-ideas";
-import { otherReligionEvents } from "./history-other-religions.js?v=societies-ideas";
-import { buddhistEvents } from "./history-buddhism.js?v=societies-ideas";
+import { scienceTechnologySpaceEvents } from "./history-science-technology-space.js?v=science-tech-space";
+import { societiesIdeasEvents } from "./history-societies-ideas.js?v=science-tech-space";
+import { additionalFaithEvents } from "./history-additional-faiths.js?v=science-tech-space";
+import { otherReligionEvents } from "./history-other-religions.js?v=science-tech-space";
+import { buddhistEvents } from "./history-buddhism.js?v=science-tech-space";
 import { ancientEvents } from "./history-ancient.js";
-import { laterEvents } from "./history-later.js";
+import { laterEvents } from "./history-later.js?v=science-tech-space";
 
 const buddhaSource = ["The Metropolitan Museum of Art", "https://www.metmuseum.org/essays/life-of-the-buddha"];
 const buddhaNote = "These approximate dates follow the traditional chronology used for this view. Other chronologies place the Buddha’s life later.";
@@ -98,14 +99,16 @@ const referenceEvents = [
 ];
 
 export const present = new Date().getFullYear();
-export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
+export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {
   empires: { label: "Empires", singular: "Empire", icon: "crown", color: "#e69b00" },
   religions: { label: "Religions", singular: "Religion", icon: "lotus", color: "#f31862" },
   philosophies: { label: "Philosophies", singular: "Philosophy", icon: "temple", color: "#203870" },
   civilizations: { label: "Civilizations", singular: "Civilization", icon: "layers", color: "#f31862" },
-  others: { label: "Others", singular: "Culture", icon: "more", color: "#101b40" },
+  science: { label: "Science", singular: "Science", icon: "atom", color: "#087e8b" },
+  technology: { label: "Technology", singular: "Technology", icon: "chip", color: "#7651b8" },
+  space: { label: "Space Exploration", singular: "Space mission", icon: "rocket", color: "#2354a4" },
 };
 
 export const lanes = {

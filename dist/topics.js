@@ -32,8 +32,14 @@ export const topics = {
     egypt: ["Egypt", "อียิปต์"],
     andes: ["Andean civilizations", "อารยธรรมแอนดีส"],
   },
-  others: {
-    "space-exploration": ["Space exploration", "การสำรวจอวกาศ"],
+  science: {
+    physics: ["Physics", "ฟิสิกส์"], chemistry: ["Chemistry", "เคมี"], "life-sciences": ["Life sciences", "วิทยาศาสตร์ชีวภาพ"],
+  },
+  technology: {
+    printing: ["Printing", "การพิมพ์"], "industrial-engineering": ["Industrial engineering", "วิศวกรรมอุตสาหกรรม"], "electronics-computing": ["Electronics and computing", "อิเล็กทรอนิกส์และคอมพิวเตอร์"],
+  },
+  space: {
+    "robotic-missions": ["Robotic missions", "ภารกิจไร้คนขับ"], "human-spaceflight": ["Human spaceflight", "การบินอวกาศของมนุษย์"], "space-observatories": ["Space observatories", "หอดูดาวอวกาศ"],
   },
 };
 
@@ -47,7 +53,7 @@ const laneTopics = {
   civilizations: {
     buddhism: "south-asia", greece: "greece", rome: "rome-italy", china: "china", persia: "persia-iran",
   },
-  others: { connections: "space-exploration" },
+  science: {}, technology: {}, space: {},
 };
 
 const entryTopics = {
@@ -67,7 +73,7 @@ const entryTopics = {
 };
 
 export function topicFor(entry) {
-  return entry.topic ?? entryTopics[entry.id] ?? laneTopics[entry.group][entry.lane];
+  return entry.topic ?? entryTopics[entry.id] ?? laneTopics[entry.group]?.[entry.lane];
 }
 
 export const continents = {
@@ -106,7 +112,9 @@ export const topicBanners = {
   mesopotamia: "sumerian-city-states",
   egypt: "great-pyramid-of-giza",
   andes: "machu-picchu-built",
-  "space-exploration": "apollo-11-moon-landing",
+  physics: "newton-principia-published", chemistry: "curies-radium-discovery", "life-sciences": "dna-double-helix-model",
+  printing: "gutenberg-bible-printed", "industrial-engineering": "watt-separate-condenser-patent", "electronics-computing": "kilby-integrated-circuit",
+  "robotic-missions": "sputnik-one-launched", "human-spaceflight": "gagarin-first-human-orbit", "space-observatories": "webb-telescope-launched",
 };
 
 const regionContinents = {
