@@ -5,7 +5,7 @@ import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=maritime-empires";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=maritime-empires";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=expanded-groups";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=category-shortcuts";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=expanded-groups";
@@ -147,10 +147,9 @@ function applyLanguage() {
     const options = Object.entries(topics[key]).map(([value, labels]) =>
       '<label class="topic-option"><input type="checkbox" data-topic="' + value + '">' +
       '<span>' + escape(labels[language === "th" ? 1 : 0]) + '</span></label>').join("");
-    const shortcut = key === "religions"
-      ? '<button type="button" class="topic-shortcut" data-only-group="religions" popovertarget="' + menuId +
-        '" popovertargetaction="hide">' + escape(t("onlyReligion")) + '</button>'
-      : "";
+    const shortcutName = key === "religions" ? phrase(group.singular, language) : name;
+    const shortcut = '<button type="button" class="topic-shortcut" data-only-group="' + key + '" popovertarget="' + menuId +
+      '" popovertargetaction="hide">' + escape(t("onlyGroup", { name: shortcutName })) + '</button>';
     return '<div class="group-button" style="--group-color:' + group.color + '">' +
       '<button type="button" class="group-caption" popovertarget="' + menuId + '">' + icon(group.icon) +
       '<span class="group-caption-text"></span>' + icon("chevron-down") + '</button>' +
