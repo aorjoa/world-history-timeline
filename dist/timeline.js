@@ -7,7 +7,7 @@ import { icon, mountIcons } from "./icons.js?v=thai-kingdoms-expanded";
 import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=thai-kingdoms-expanded";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
-import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
+import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=shared-time-axis";
 import { milestoneMap } from "./milestone-maps.js?v=thai-kingdoms-expanded";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
@@ -66,7 +66,7 @@ const compactDetail = matchMedia("(max-width: 680px)");
 const compactToolbar = matchMedia("(max-width: 790px)");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const wheelZoomSensitivity = .0015;
-const axisInset = 20;
+let axisInset = 20;
 const headerHeight = 60;
 const cardGap = 6;
 const escaping = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
@@ -505,7 +505,7 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
     }
     if (layer.children[points.length] !== point) layer.insertBefore(point, layer.children[points.length] ?? null);
     existing.delete(key);
-    points.push({ point, button, y: axisY(marker.axis) });
+    points.push({ point, button, axis: marker.axis, y: axisY(marker.axis) });
   }
   for (const point of existing.values()) point.remove();
   return points;
@@ -520,6 +520,8 @@ function positionMilestones(points) {
     point.style.setProperty("--event-y", y + "px");
     point.style.setProperty("--card-top", top + "px");
     point.style.setProperty("--card-center", center + "px");
+    point.style.setProperty("--date-connector-top", Math.min(y, center) + "px");
+    point.style.setProperty("--date-connector-height", Math.abs(center - y) + "px");
     // Keep the original date marked when a card moves to clear another card.
     point.lastElementChild.hidden = Math.abs(center - y) < 7;
     bottom = top + height;
@@ -542,7 +544,7 @@ function updateSelection() {
       clusterEvents.get(button.dataset.cluster)?.some((event) => event.id === selected.id)));
     const point = button.parentElement;
     point.classList.toggle("has-selection", isSelected);
-    if (isSelected) center = point.style.getPropertyValue("--card-center");
+    if (isSelected) center = point.style.getPropertyValue("--event-y");
     if (button.dataset.event) button.setAttribute("aria-pressed", String(isSelected));
     else if (isSelected) button.setAttribute("aria-description", t("selectedEvent", { title: selected.title }));
     else button.removeAttribute("aria-description");
@@ -684,8 +686,32 @@ function renderTimeline(fittedRange = state.range) {
   for (const points of layouts) {
     for (const item of points) item.height = item.button.offsetHeight;
   }
+  // Wrapped cards and multiple milestones in one year determine space on the
+  // common ruler. Every column and era must use the resulting coordinates.
+  axisInset = Math.max(20, ...layouts.flatMap((points) => points.map(({ height }) => height / 2 + 6)));
+  chronology.style.setProperty("--axis-inset", axisInset + "px");
+  if (state.optimizeSpace) {
+    axisScale = createTimelineScale(limits, matchingEvents, matchingEras, layouts, cardGap);
+  }
+  axisDepth = Math.max(1, timelineScroll.clientHeight - headerHeight - axisInset * 2);
+  const [minFittedUnits, maxFittedUnits] = viewUnitLimits();
+  viewUnits = clamp(axisScale.toUnits(clamp(fittedRange.end, axisScale.start, axisScale.end)) -
+    axisScale.toUnits(clamp(fittedRange.start, axisScale.start, axisScale.end)), minFittedUnits, maxFittedUnits);
+  pixelsPerUnit = Math.min(axisDepth / viewUnits, axisScale.landmarks.length ? maxCompactPixelsPerUnit : Infinity);
+  chronology.style.setProperty("--axis-depth", axisScale.total * pixelsPerUnit + "px");
+  columns.forEach(({ bars }, index) => {
+    const bands = laneContainer.children[index].querySelectorAll(".period-band");
+    bars.forEach((era, barIndex) => {
+      const top = axisY(Math.max(toAxis(era.from), limits.start));
+      bands[barIndex].style.setProperty("--period-y", top + "px");
+      bands[barIndex].style.setProperty("--period-length", axisY(Math.min(toAxis(era.to), limits.end)) - top + "px");
+    });
+  });
+  for (const points of layouts) {
+    for (const item of points) item.y = axisY(item.axis);
+  }
   const milestoneBottoms = layouts.map((points) => positionMilestones(points) + 12);
-  const contentHeight = Math.max(axisInset * 2 + totalDepth, ...milestoneBottoms);
+  const contentHeight = Math.max(axisInset * 2 + axisScale.total * pixelsPerUnit, ...milestoneBottoms);
   chronology.style.setProperty("--lane-height", headerHeight + contentHeight + "px");
   timelineScroll.scrollLeft = columnsChanged ? 0 : scrollLeft;
   scrollToUnits(axisScale.toUnits(state.range.start));

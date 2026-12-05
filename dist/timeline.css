@@ -450,7 +450,7 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
   content: ""; position: absolute; left: var(--pin-x); pointer-events: none;
 }
 .event-point::before {
-  z-index: 1; top: var(--card-center); width: 9px; height: 9px; transform: translate(-50%, -50%);
+  z-index: 1; top: var(--event-y); width: 9px; height: 9px; transform: translate(-50%, -50%);
   border-radius: 50%; border: 1px solid #fff; background: var(--accent);
 }
 .event-point::after {
@@ -458,8 +458,8 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
   transform: translateY(-50%); background: var(--accent);
 }
 .event-date-mark {
-  position: absolute; top: var(--event-y); left: calc(var(--pin-x) - 4px);
-  width: 4px; height: 1px; transform: translateY(-50%);
+  position: absolute; top: var(--date-connector-top); left: var(--pin-x);
+  width: 1px; height: var(--date-connector-height); transform: translateX(-50%);
   background: var(--accent); opacity: .65;
 }
 .event-point.has-selection { z-index: 5; }

@@ -5,7 +5,7 @@ const milestoneSpacing = 24;
 export const minCompactPixelsPerUnit = 44 / milestoneSpacing;
 export const maxCompactPixelsPerUnit = 56 / milestoneSpacing;
 
-export function createTimelineScale({ start, end }, events = [], eras = []) {
+export function createTimelineScale({ start, end }, events = [], eras = [], columns = [], cardGap = 6) {
   if (!events.length && !eras.length) {
     return { start, end, total: end - start, landmarks: [], toUnits: (axis) => axis - start, toAxis: (units) => units + start };
   }
@@ -16,7 +16,36 @@ export function createTimelineScale({ start, end }, events = [], eras = []) {
   const dates = landmarks.length > 1 ? landmarks :
     landmarks[0] < end ? [landmarks[0], landmarks[0] + 1] : [landmarks[0] - 1, landmarks[0]];
   // Era boundaries share the compact spacing so long eras do not reopen empty gaps.
-  const positions = dates.map((_, index) => index * milestoneSpacing);
+  // Reserve room on one shared axis, rather than pushing each column's cards
+  // independently into later years. Same-year cards share an anchor and stack
+  // within that year's block; the next date clears the deepest column.
+  const byDate = new Map();
+  columns.forEach((points, column) => {
+    for (const point of points) {
+      if (!byDate.has(point.axis)) byDate.set(point.axis, new Map());
+      const groups = byDate.get(point.axis);
+      if (!groups.has(column)) groups.set(column, []);
+      groups.get(column).push(point.height);
+    }
+  });
+  let previousBottom;
+  const positions = [];
+  for (const date of dates) {
+    const groups = byDate.get(date) ?? new Map();
+    let position = positions.length ? positions.at(-1) + milestoneSpacing : 0;
+    if (previousBottom !== undefined) {
+      const firstHalfHeight = Math.max(0, ...[...groups.values()].map((heights) => heights[0] / 2));
+      position = Math.max(position, previousBottom + (cardGap + firstHalfHeight) / minCompactPixelsPerUnit);
+    }
+    positions.push(position);
+    previousBottom = position;
+    for (const heights of groups.values()) {
+      const blockHeight = heights.reduce((sum, height) => sum + height, 0) +
+        cardGap * (heights.length - 1);
+      previousBottom = Math.max(previousBottom,
+        position + (blockHeight - heights[0] / 2) / minCompactPixelsPerUnit);
+    }
+  }
 
   function interpolate(value, input, output) {
     let low = 0;
