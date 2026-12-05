@@ -1,16 +1,17 @@
-import { modernMathematicsEvents } from "./history-modern-mathematics.js?v=modern-math";
-import { mathematicsMastersEvents } from "./history-mathematics-masters.js?v=modern-math";
-import { mathematicsScienceEvents } from "./history-mathematics-science.js?v=modern-math";
-import { scienceDiscoveryEvents } from "./history-science-discoveries.js?v=modern-math";
-import { digitalEvents } from "./history-digital.js?v=modern-math";
-import { expandedScienceEvents } from "./history-science-expanded.js?v=modern-math";
-import { scienceTechnologySpaceEvents } from "./history-science-technology-space.js?v=modern-math";
-import { societiesIdeasEvents } from "./history-societies-ideas.js?v=modern-math";
-import { additionalFaithEvents } from "./history-additional-faiths.js?v=modern-math";
-import { otherReligionEvents } from "./history-other-religions.js?v=modern-math";
-import { buddhistEvents } from "./history-buddhism.js?v=modern-math";
+import { buddhaEraMathematicsEvents } from "./history-buddha-era-mathematics.js?v=buddha-era-math";
+import { modernMathematicsEvents } from "./history-modern-mathematics.js?v=buddha-era-math";
+import { mathematicsMastersEvents } from "./history-mathematics-masters.js?v=buddha-era-math";
+import { mathematicsScienceEvents } from "./history-mathematics-science.js?v=buddha-era-math";
+import { scienceDiscoveryEvents } from "./history-science-discoveries.js?v=buddha-era-math";
+import { digitalEvents } from "./history-digital.js?v=buddha-era-math";
+import { expandedScienceEvents } from "./history-science-expanded.js?v=buddha-era-math";
+import { scienceTechnologySpaceEvents } from "./history-science-technology-space.js?v=buddha-era-math";
+import { societiesIdeasEvents } from "./history-societies-ideas.js?v=buddha-era-math";
+import { additionalFaithEvents } from "./history-additional-faiths.js?v=buddha-era-math";
+import { otherReligionEvents } from "./history-other-religions.js?v=buddha-era-math";
+import { buddhistEvents } from "./history-buddhism.js?v=buddha-era-math";
 import { ancientEvents } from "./history-ancient.js";
-import { laterEvents } from "./history-later.js?v=modern-math";
+import { laterEvents } from "./history-later.js?v=buddha-era-math";
 
 const buddhaSource = ["The Metropolitan Museum of Art", "https://www.metmuseum.org/essays/life-of-the-buddha"];
 const buddhaNote = "These approximate dates follow the traditional chronology used for this view. Other chronologies place the Buddha’s life later.";
@@ -105,7 +106,7 @@ const referenceEvents = [
 ];
 
 export const present = new Date().getFullYear();
-export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
+export const events = [...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {
   empires: { label: "Empires", singular: "Empire", icon: "crown", color: "#e69b00" },

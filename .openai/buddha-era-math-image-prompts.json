@@ -1,0 +1,29 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "thales-early-geometry",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational history timeline illustration. Landscape 3:2, warm detailed editorial painted realism. Thales of Miletus around 550 BCE explaining a simple circle with a diameter and triangle drawn in sand to a few listeners in an archaic Ionian courtyard. Plain sixth-century BCE Greek clothing, modest Ionian stone and mudbrick architecture. No Parthenon, no Hellenistic lighthouse, no pyramid demonstration asserted as documented fact, no algebra symbols. Clearly an illustrative reconstruction, central subject readable at thumbnail size, one continuous scene, no inset panels or collage, no readable text, no captions, no watermark. Historically plausible period objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-a9c5444b-c842-47e8-af69-f9549b95b595.png",
+      "output": "dist/assets/milestones/thales-early-geometry-scene.jpg"
+    },
+    {
+      "id": "anaximander-mathematical-geography",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational history timeline illustration. Landscape 3:2, warm detailed editorial painted realism. Anaximander in Miletus around 550 BCE examining a rough schematic map of the inhabited Mediterranean world on a plain wooden board, a vertical gnomon with shadow in nearby courtyard and simple measuring cord. Archaic Ionian setting, no modern accurate world map, no spherical Earth globe, no telescope, no Parthenon. Clearly an illustrative reconstruction, central subject readable at thumbnail size, one continuous scene, no inset panels or collage, no readable text, no captions, no watermark. Historically plausible period objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-f4509479-378c-463c-80f8-dc38f759f6d5.png",
+      "output": "dist/assets/milestones/anaximander-mathematical-geography-scene.jpg"
+    },
+    {
+      "id": "pythagoras-croton-community",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational history timeline illustration. Landscape 3:2, warm detailed editorial painted realism. Pythagoras and a small community in Croton southern Italy around 530 BCE discussing arrangements of pebbles into triangular and square patterns on a low table, simple measuring cords aside. Archaic Greek clothing, modest coastal courtyard, no claim of proving the Pythagorean theorem, no modern equation, no Euclid textbook, no grand Roman architecture. Clearly an illustrative reconstruction, central subject readable at thumbnail size, one continuous scene, no inset panels or collage, no readable text, no captions, no watermark. Historically plausible period objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-f268366e-ac44-4047-96bb-a38216f02dd4.png",
+      "output": "dist/assets/milestones/pythagoras-croton-community-scene.jpg"
+    },
+    {
+      "id": "babylon-cambyses-numerical-records",
+      "prompt": "Use case: historical-scene. Asset type: event-specific educational history timeline illustration. Landscape 3:2, warm detailed editorial painted realism. Babylonian scholar observing a partially eclipsed Moon from a modest mudbrick rooftop at night in 523 BCE, assistant records numerical observations on a small cuneiform clay tablet with reed stylus, simple straight sighting rod and timing notes. No telescope, no modern clocks, no huge invented celestial device, no Greek zodiac disk, no astrology poster. Clearly an illustrative reconstruction, central subject readable at thumbnail size, one continuous scene, no inset panels or collage, no readable text, no captions, no watermark. Historically plausible period objects.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-3de457db-7a96-4805-8e56-6d829809acd5.png",
+      "output": "dist/assets/milestones/babylon-cambyses-numerical-records-scene.jpg"
+    }
+  ]
+}

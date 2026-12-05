@@ -1,18 +1,20 @@
-import { modernMathematicsThaiEvents } from "./history-modern-mathematics.js?v=modern-math";
-import { mathematicsMastersThaiEvents } from "./history-mathematics-masters.js?v=modern-math";
-import { mathematicsScienceThaiEvents } from "./history-mathematics-science.js?v=modern-math";
-import { scienceDiscoveryThaiEvents } from "./history-science-discoveries.js?v=modern-math";
-import { digitalThaiEvents } from "./history-digital.js?v=modern-math";
-import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=modern-math";
-import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=modern-math";
-import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=modern-math";
-import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=modern-math";
-import { otherReligionThaiEvents } from "./history-other-religions.js?v=modern-math";
-import { buddhistThaiEvents } from "./history-buddhism.js?v=modern-math";
+import { buddhaEraMathematicsThaiEvents } from "./history-buddha-era-mathematics.js?v=buddha-era-math";
+import { modernMathematicsThaiEvents } from "./history-modern-mathematics.js?v=buddha-era-math";
+import { mathematicsMastersThaiEvents } from "./history-mathematics-masters.js?v=buddha-era-math";
+import { mathematicsScienceThaiEvents } from "./history-mathematics-science.js?v=buddha-era-math";
+import { scienceDiscoveryThaiEvents } from "./history-science-discoveries.js?v=buddha-era-math";
+import { digitalThaiEvents } from "./history-digital.js?v=buddha-era-math";
+import { expandedScienceThaiEvents } from "./history-science-expanded.js?v=buddha-era-math";
+import { scienceTechnologySpaceThaiEvents } from "./history-science-technology-space.js?v=buddha-era-math";
+import { societiesIdeasThaiEvents } from "./history-societies-ideas.js?v=buddha-era-math";
+import { additionalFaithThaiEvents } from "./history-additional-faiths.js?v=buddha-era-math";
+import { otherReligionThaiEvents } from "./history-other-religions.js?v=buddha-era-math";
+import { buddhistThaiEvents } from "./history-buddhism.js?v=buddha-era-math";
 
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 
 export const thaiEvents = {
+  ...buddhaEraMathematicsThaiEvents,
   ...modernMathematicsThaiEvents,
   ...mathematicsMastersThaiEvents,
   ...mathematicsScienceThaiEvents,

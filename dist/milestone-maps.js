@@ -19,6 +19,11 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "thales-early-geometry": [37.531, 27.277, "asia", "Miletus Archaeological Site, Türkiye", true],
+  "anaximander-mathematical-geography": [37.531, 27.277, "asia", "Miletus Archaeological Site, Türkiye", true],
+  "pythagoras-croton-community": [39.081, 17.127, "europe", "Crotone, Calabria, Italy", true],
+  "babylon-cambyses-numerical-records": [32.542, 44.421, "asia", "Babylon archaeological site, Iraq", true],
+
   "godel-incompleteness-paper": [48.213, 16.36, "europe", "University of Vienna, Austria", true],
   "turing-computable-numbers": [52.205, 0.117, "europe", "King’s College Cambridge, England", true],
   "kolmogorov-probability-axioms": [52.52, 13.405, "europe", "Berlin, Germany", true],
