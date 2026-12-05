@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=three-faiths";
+import { thaiEvents } from "./events-th.js?v=societies-ideas";
 
 const en = {
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
@@ -63,6 +63,7 @@ const th = {
   google: "ค้นหา {title} ด้วย Google (เปิดในแท็บใหม่)", noResults: "ไม่พบเหตุการณ์ ลองค้นหาชื่อ สถานที่ หรือปี", rangeError: "กรอกปีเริ่มต้นก่อนปีสิ้นสุด โดยอยู่ระหว่าง 3000 ปีก่อน ค.ศ. ถึง ค.ศ. {year}", copied: "คัดลอกลิงก์มุมมองนี้แล้ว", cultureExample: " (เช่น วัฒนธรรม)", illustration: "ภาพประกอบเหตุการณ์ {title}",
 };
 export const phrases = {
+  "Mongol Empire": "จักรวรรดิมองโกล", "Ottoman Empire": "จักรวรรดิออตโตมัน", "Greek philosophy": "ปรัชญากรีก", "Confucianism": "ลัทธิขงจื๊อ", "Daoist philosophy": "ปรัชญาเต๋า", "Stoicism": "ปรัชญาสโตอิก", "Mesopotamia": "เมโสโปเตเมีย", "Classical Athens": "เอเธนส์ยุคคลาสสิก", "Ancient China": "จีนโบราณ", "Ptolemaic Egypt": "อียิปต์สมัยปโตเลมี",
   "Empires": "จักรวรรดิ", "Empire": "จักรวรรดิ", "Religions": "ศาสนา", "Religion": "ศาสนา", "Philosophies": "ปรัชญา", "Philosophy": "ปรัชญา", "Civilizations": "อารยธรรม", "Civilization": "อารยธรรม", "Others": "อื่น ๆ", "Culture": "วัฒนธรรม",
   "Hinduism": "ศาสนาฮินดู", "Judaism": "ศาสนายิว", "Sikhism": "ศาสนาซิกข์",
   "Christianity": "คริสต์ศาสนา", "Islam": "ศาสนาอิสลาม",

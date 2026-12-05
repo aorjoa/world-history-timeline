@@ -1,0 +1,80 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "maurya-empire-founded",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Chandragupta Maurya establishing his court at Pataliputra around321BCE: young Indian ruler in restrained early Mauryan court dress listening to advisers in a timber-pillared palace, city palisade and river beyond, a few officials carrying closed documents, no Mughal architecture, no modern flags, no fantasy crown. Convey establishment of government, not battle.\nEdit refinement: Edit this early Mauryan court illustration to remove the anachronistic bound books and paper map. Replace ALL rectangular leatherbound codex books on the table AND held upright by the three standing officials with slender tied bundles of long narrow palm-leaf strips, or simple cloth-wrapped document bundles. Replace the central paper map with a plain woven mat and small wooden counting pieces, no drawn modern map. Replace the foreground scribe's paper sheet and pencil with a small plain wooden writing board and simple reed stylus, without readable writing. The scene is Pataliputra around321BCE, long before modern bound books and paper atlases. Preserve every person's face and pose, royal chair, palace timber columns, distant city, river, warm hand-painted style and composition. No text or labels.",
+      "output": "dist/assets/milestones/maurya-empire-founded-scene.jpg"
+    },
+    {
+      "id": "ashoka-kalinga-war",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Aftermath of the Kalinga war around261BCE near Dhauli: Ashoka in restrained Mauryan royal dress stands contemplatively overlooking a distant battlefield now quiet, abandoned shields and a damaged wooden cart, a small line of displaced civilians far away, river and eastern Indian hills, no corpses, no blood, no active fighting. Dignified sober scene rather than glorified conquest. No modern white peace pagoda.",
+      "output": "dist/assets/milestones/ashoka-kalinga-war-scene.jpg"
+    },
+    {
+      "id": "justinian-accession",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Justinian I begins his reign in527 Constantinople: a late antique emperor in purple robe and small jeweled diadem seated formally with officials in a sixth-century imperial audience hall, Roman stone columns and restrained mosaic wall, glimpses of Bosporus beyond. No Ottoman mosques, no minarets, no later medieval armor. Do not show the completed Hagia Sophia of537 because this is527.",
+      "output": "dist/assets/milestones/justinian-accession-scene.jpg"
+    },
+    {
+      "id": "genghis-khan-proclaimed",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Temujin proclaimed Chinggis Khan at a1206 Mongol kurultai: mature Mongol leader in historically plausible felt cap and layered steppe robe seated before a large felt ger, tribal chiefs gathered respectfully on a grassy river plain, tethered horses and white horsehair standards, distant low hills, no combat, no fantasy giant horned helmet, no modern national flags.",
+      "output": "dist/assets/milestones/genghis-khan-proclaimed-scene.jpg"
+    },
+    {
+      "id": "suleiman-accession",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Sultan Suleiman begins his reign in1520 Istanbul: young Ottoman sultan wearing a tall white turban and richly woven but restrained kaftan seated in an audience setting at Topkapi Palace, officials bow at respectful distance, Ottoman geometric tiles and timber eaves, garden and Bosporus beyond. No modern flags, no later seventeenth-century Blue Mosque.",
+      "output": "dist/assets/milestones/suleiman-accession-scene.jpg"
+    },
+    {
+      "id": "trial-of-socrates",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Trial of Socrates in399BCE Athens: elderly bald bearded Socrates in plain draped himation calmly addresses a gathering of adult male citizen jurors in a restrained classical civic court setting, wax tablets seen edge-on, serious attentive faces. No death scene, no hemlock drinking, no Roman togas or medieval judge costumes. Emphasize philosophical defense and civic judgment.",
+      "output": "dist/assets/milestones/trial-of-socrates-scene.jpg"
+    },
+    {
+      "id": "plato-academy-founded",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Plato teaching in the Academy near Athens around387BCE: middle-aged bearded Greek philosopher converses with adult students walking in an olive grove beside a simple gymnasium colonnade, a small sandboard with basic geometric shapes but no letters, gentle Attic landscape. No modern university lecture hall, no Renaissance clothing, no monumental School of Athens copying.",
+      "output": "dist/assets/milestones/plato-academy-founded-scene.jpg"
+    },
+    {
+      "id": "mencius-teaching",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Mencius's ethical teaching in fourth-century BCE China: mature Chinese scholar in plain Warring States period robe and cloth cap speaking to two students near a low wooden table, a simple bamboo slip bundle nearby with no readable writing, cultivated fields and village beyond, thoughtful compassionate atmosphere. No Qing queue hairstyle, no Ming imperial dragon robes, no invented calligraphy.",
+      "output": "dist/assets/milestones/mencius-teaching-scene.jpg"
+    },
+    {
+      "id": "daodejing-early-manuscripts",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. The Dao De Jing's early manuscript tradition around300BCE, evoking excavated Guodian bamboo slips: thoughtful still life of tied bamboo manuscript strips, brush and inkstone on a plain wooden desk inside a modest Warring States Chu study, soft light and bamboo grove outside. Strips viewed edge-on or rolled so NO readable writing. Do not portray Laozi as a documented author at a precise moment, no modern yin-yang logo.",
+      "output": "dist/assets/milestones/daodejing-early-manuscripts-scene.jpg"
+    },
+    {
+      "id": "zeno-stoic-school",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Zeno of Citium teaching in the Painted Stoa at Athens around300BCE: a lean bearded Greek philosopher in a simple brown himation converses with several adult listeners along a public colonnade, muted narrative wall paintings in background and Agora open market beyond. No Roman imperial monuments, no modern books or labels. Distinct public portico setting rather than Plato's olive grove.",
+      "output": "dist/assets/milestones/zeno-stoic-school-scene.jpg"
+    },
+    {
+      "id": "hammurabi-law-stele",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Babylon around1750BCE: an ancient Babylonian stone worker finishes a tall dark basalt stele with a rounded top and a small relief of a standing king before a seated deity at top; lower inscription area shown angled away so no readable text. A seated scribe and citizens in plausible Old Babylonian dress nearby, mudbrick courtyard, no Ishtar Gate from a millennium later.",
+      "output": "dist/assets/milestones/hammurabi-law-stele-scene.jpg"
+    },
+    {
+      "id": "persepolis-construction",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Construction begins at Persepolis around518BCE under Darius: Achaemenid stone workers lifting a column section on an immense limestone terrace, ropes and timber scaffolds, officials in Persian robes inspecting work, bull-capital components on ground, rugged Iranian mountains, no modern machinery. Partially built palace, not an already complete complex.",
+      "output": "dist/assets/milestones/persepolis-construction-scene.jpg"
+    },
+    {
+      "id": "cleisthenes-reforms",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Cleisthenes' reforms at Athens around508BCE: citizens in simple archaic Greek dress discussing civic organization in the open Agora, an official addressing attentive adult men, wooden voting or registration tokens and plain wax tablets, modest early civic buildings. No completed Parthenon, no modern parliament, no ballots with readable writing, no claim of universal suffrage.",
+      "output": "dist/assets/milestones/cleisthenes-reforms-scene.jpg"
+    },
+    {
+      "id": "dujiangyan-irrigation-built",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Original Dujiangyan irrigation works around256BCE: panoramic ancient Min River at edge of Sichuan mountains, workers in Warring States Chinese dress using woven bamboo cages filled with rocks to build an elegant river-diversion weir, split flowing channels guiding water toward green farmland, bamboo tools and simple rafts. No concrete dam, no modern bridge, no machinery.",
+      "output": "dist/assets/milestones/dujiangyan-irrigation-built-scene.jpg"
+    },
+    {
+      "id": "rosetta-decree-issued",
+      "prompt": "Horizontal 3:2 original hand-painted illustration for a world history timeline, warm earthy ochre, green and soft gold, natural light, respectful historically evocative reconstruction, no text, no readable writing, no numbers, no border, no modern objects. Memphis Egypt in196BCE: a priestly council in plain linen robes reviews a royal decree with a Greek-speaking scribe in a temple courtyard, a new dark stone stele nearby showing three inscription bands at an oblique unreadable angle, columns with Egyptian plant capitals. Convey multilingual administration in Ptolemaic Egypt. Not the1799 rediscovery, no Napoleon, no modern museum, no readable fake hieroglyphs.",
+      "output": "dist/assets/milestones/rosetta-decree-issued-scene.jpg"
+    }
+  ]
+}

@@ -18,6 +18,21 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "maurya-empire-founded": [25.61, 85.14, "asia", "Patna, Bihar, India", true],
+  "ashoka-kalinga-war": [20.193, 85.839, "asia", "Dhauli, Odisha, India", true],
+  "justinian-accession": [41.005, 28.977, "europe", "Great Palace of Constantinople, Istanbul", true],
+  "genghis-khan-proclaimed": [49.02, 111.61, "asia", "Dadal, Khentii, Mongolia", true],
+  "suleiman-accession": [41.012, 28.984, "europe", "Topkapi Palace, Istanbul", true],
+  "trial-of-socrates": [37.975, 23.723, "europe", "Ancient Agora of Athens, Greece", true],
+  "plato-academy-founded": [37.992, 23.709, "europe", "Plato Academy Archaeological Park, Athens", true],
+  "mencius-teaching": [35.402, 116.982, "asia", "Temple of Mencius, Zoucheng, China", true],
+  "daodejing-early-manuscripts": [31.03, 112.2, "asia", "Guodian, Jingmen, Hubei, China", true],
+  "zeno-stoic-school": [37.977, 23.722, "europe", "Stoa Poikile, Athens, Greece", true],
+  "hammurabi-law-stele": [32.543, 44.421, "asia", "Babylon archaeological site, Iraq", true],
+  "persepolis-construction": [29.935, 52.891, "asia", "Persepolis, Iran", true],
+  "cleisthenes-reforms": [37.975, 23.723, "europe", "Ancient Agora of Athens, Greece", true],
+  "dujiangyan-irrigation-built": [31.006, 103.609, "asia", "Dujiangyan Irrigation System, Sichuan, China", true],
+  "rosetta-decree-issued": [29.85, 31.254, "africa", "Memphis archaeological site, Egypt", true],
   "rigveda-oral-tradition": [31.15, 75.34, "asia", "Punjab, India", true],
   "early-upanishads": [25.318, 83.01, "asia", "Varanasi, India", true],
   "bhagavad-gita-composition": [29.969, 76.879, "asia", "Kurukshetra, Haryana, India", true],

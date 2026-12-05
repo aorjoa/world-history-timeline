@@ -1,5 +1,5 @@
-import { groups } from "./history.js?v=three-faiths";
-import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=three-faiths";
+import { groups } from "./history.js?v=societies-ideas";
+import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=societies-ideas";
 
 const overviewModes = ["auto", "continents", "regions", "categories", "topics"];
 const religionStyles = {

@@ -1,16 +1,16 @@
-import { events, groups, lanes, present } from "./history.js?v=three-faiths";
+import { events, groups, lanes, present } from "./history.js?v=societies-ideas";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=three-faiths";
+import { topics, topicFor } from "./topics.js?v=societies-ideas";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=three-faiths";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=rich-region";
+import { icon, mountIcons } from "./icons.js?v=societies-ideas";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=societies-ideas";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=three-faiths";
+import { milestoneMap } from "./milestone-maps.js?v=societies-ideas";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=three-faiths";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=societies-ideas";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);

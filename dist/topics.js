@@ -19,6 +19,8 @@ export const topics = {
   philosophies: {
     confucianism: ["Confucianism", "ลัทธิขงจื๊อ"],
     "greek-philosophy": ["Greek philosophy", "ปรัชญากรีก"],
+    daoism: ["Daoist philosophy", "ปรัชญาเต๋า"],
+    stoicism: ["Stoicism", "ปรัชญาสโตอิก"],
   },
   civilizations: {
     "south-asia": ["South Asia", "เอเชียใต้"],
@@ -94,6 +96,8 @@ export const topicBanners = {
   sikhism: "adi-granth-installed",
   confucianism: "birth-of-confucius",
   "greek-philosophy": "aristotle-lyceum",
+  daoism: "daodejing-early-manuscripts",
+  stoicism: "zeno-stoic-school",
   "south-asia": "harappan-cities",
   greece: "solons-reforms",
   "rome-italy": "florence-cathedral-dome",
