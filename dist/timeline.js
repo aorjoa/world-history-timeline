@@ -1,17 +1,17 @@
-import { migrateLegacySpaceView } from "./view-migrations.js?v=early-egypt";
-import { events, groups, lanes, present, earliestYear } from "./history.js?v=early-egypt";
+import { migrateLegacySpaceView } from "./view-migrations.js?v=europe-buddha";
+import { events, groups, lanes, present, earliestYear } from "./history.js?v=europe-buddha";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=early-egypt";
+import { topics, topicFor } from "./topics.js?v=europe-buddha";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
-import { icon, mountIcons } from "./icons.js?v=early-egypt";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=early-egypt";
+import { icon, mountIcons } from "./icons.js?v=europe-buddha";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=europe-buddha";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=compact-milestones";
-import { milestoneMap } from "./milestone-maps.js?v=early-egypt";
+import { milestoneMap } from "./milestone-maps.js?v=europe-buddha";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=early-egypt";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=europe-buddha";
 
 const viewStorageKey = "world-history-timeline-view";
 const linkParams = new URLSearchParams(location.search);

@@ -19,6 +19,16 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  "massalia-founded": [43.297, 5.374, "europe", "Jardin des Vestiges, Marseille, France", true],
+  "heuneburg-mudbrick-centre": [48.096, 9.412, "europe", "Heuneburg, Herbertingen, Germany", false],
+  "peisistratos-athens-rule": [37.975, 23.723, "europe", "Ancient Agora of Athens, Greece", true],
+  "hochdorf-princely-burial": [48.888817, 9.009667, "europe", "Keltenfurstengrab Hochdorf, Eberdingen, Germany", false],
+  "athens-red-figure-pottery": [37.979, 23.718, "europe", "Kerameikos, Athens, Greece", true],
+  "tarquinia-tomb-augurs": [42.248, 11.772, "europe", "Tomb of the Augurs, Tarquinia, Italy", true],
+  "capitoline-jupiter-dedication": [41.8929, 12.4824, "europe", "Temple of Jupiter Optimus Maximus, Rome, Italy", false],
+  "battle-of-salamis": [37.95, 23.565, "europe", "Straits of Salamis, Greece", true],
+  "roman-twelve-tables": [41.8925, 12.4853, "europe", "Roman Forum, Rome, Italy", true],
+
   "naqada-predynastic-development": [25.902, 32.722, "africa", "Naqada, Qena, Egypt", true],
   "egypt-unification-narmer": [25.097, 32.779, "africa", "Hierakonpolis, Nekhen, Egypt", true],
   "djoser-step-pyramid": [29.871, 31.216, "africa", "Pyramid of Djoser, Saqqara, Egypt", false],

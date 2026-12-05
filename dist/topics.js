@@ -23,6 +23,7 @@ export const topics = {
     stoicism: ["Stoicism", "ปรัชญาสโตอิก"],
   },
   civilizations: {
+    "celtic-europe": ["Early Celtic Europe", "ยุโรปเคลต์ยุคต้น"],
     "south-asia": ["South Asia", "เอเชียใต้"],
     greece: ["Greece", "กรีซ"],
     "rome-italy": ["Rome and Italy", "โรมและอิตาลี"],

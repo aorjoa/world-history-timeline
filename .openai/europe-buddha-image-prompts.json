@@ -1,0 +1,59 @@
+{
+  "method": "Built-in image generation",
+  "images": [
+    {
+      "id": "massalia-founded",
+      "prompt": "Use case: historical-scene. Asset type: unique event illustration for World History Timeline. Landscape 3:2 warm detailed editorial painted realism, clear subject, one continuous scene. Greek settlers establish Massalia around 600 BCE on the coast of present-day Marseille. Small archaic Greek wooden sailing vessel in sheltered Lacydon bay, settlers unloading amphorae beside local indigenous traders, low simple timber stone dwellings on shore. No modern Marseille, no grand Roman port, no tricolor flag. No collage, captions, readable text, watermark. Plausible historical reconstruction, not a documentary photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-c9f9c6ad-ff85-4453-90d8-3eea5b04a759.png",
+      "output": "dist/assets/milestones/massalia-founded-scene.jpg"
+    },
+    {
+      "id": "heuneburg-mudbrick-centre",
+      "prompt": "Use case: historical-scene. Asset type: unique event illustration for World History Timeline. Landscape 3:2 warm detailed editorial painted realism, clear subject, one continuous scene. Early Celtic Heuneburg above the upper Danube around 600 BCE. Hilltop settlement with pale mudbrick defensive wall on stone base, rectangular projecting bastions, timber houses with thatch roofs and craftwork, green river valley. No medieval castles, no horned helmets, no Roman stone city. No collage, captions, readable text, watermark. Plausible historical reconstruction, not a documentary photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-e43db49c-0fe6-4803-9d95-d4ee6dcd800d.png",
+      "output": "dist/assets/milestones/heuneburg-mudbrick-centre-scene.jpg"
+    },
+    {
+      "id": "peisistratos-athens-rule",
+      "prompt": "Use case: historical-scene. Asset type: unique event illustration for World History Timeline. Landscape 3:2 warm detailed editorial painted realism, clear subject, one continuous scene. Archaic Athens around 546 BCE under Peisistratos: an elite civic leader with attendants speaking with merchants in a modest agora, potters and baskets, low archaic buildings, rocky Acropolis in distance with only early modest sanctuary. No completed classical Parthenon, no modern parliament, no invented coronation. No collage, captions, readable text, watermark. Plausible historical reconstruction, not a documentary photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-30a92924-f043-456f-9b33-2e4b64c1a91e.png",
+      "output": "dist/assets/milestones/peisistratos-athens-rule-scene.jpg"
+    },
+    {
+      "id": "hochdorf-princely-burial",
+      "prompt": "Use case: historical-scene. Asset type: unique event illustration for World History Timeline. Landscape 3:2 warm detailed editorial painted realism, clear subject, one continuous scene. Hochdorf early Celtic elite burial around 530 BCE in a timber-lined burial chamber. Bronze couch with covered figure, ornate bronze cauldron with small lion figures, drinking horns hung along wooden wall, four wheeled wooden wagon nearby; attendants carefully arranging grave goods. Respectful, no visible corpse or bones, no crowns or medieval armor. No collage, captions, readable text, watermark. Plausible historical reconstruction, not a documentary photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-6362d075-bcc6-4d6a-ae24-5141aa63043c.png",
+      "output": "dist/assets/milestones/hochdorf-princely-burial-scene.jpg"
+    },
+    {
+      "id": "athens-red-figure-pottery",
+      "prompt": "Use case: historical-scene. Asset type: unique event illustration for World History Timeline. Landscape 3:2 warm detailed editorial painted realism, clear subject, one continuous scene. Archaic Athens pottery workshop around 530 BCE developing red-figure technique. Potter holding a terracotta amphora with reddish reserved human figures on glossy dark background, artisan applying dark slip with fine brush, modest kiln and clay bowls. No readable lettering, no modern painting tools, no Hellenistic sculpture. No collage, captions, readable text, watermark. Plausible historical reconstruction, not a documentary photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-695e8642-d33e-4f99-bea9-a2f90c22dc6d.png",
+      "output": "dist/assets/milestones/athens-red-figure-pottery-scene.jpg"
+    },
+    {
+      "id": "tarquinia-tomb-augurs",
+      "prompt": "Use case: historical-scene. Asset type: unique event illustration for World History Timeline. Landscape 3:2 warm detailed editorial painted realism, clear subject, one continuous scene. Etruscan painters decorating a chamber tomb at Tarquinia around 520 BCE. Modest underground rectangular plastered room with pitched ceiling, archaic stylized painted figures flanking a symbolic closed doorway, red blue black mineral pigments, artist with small brush. Show creation of an ancient mural, not modern tourists; no corpses, no Roman imperial frescoes, no readable text. No collage, captions, readable text, watermark. Plausible historical reconstruction, not a documentary photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-9e57a69d-b048-4199-8d3b-c8ab30e276b8.png",
+      "output": "dist/assets/milestones/tarquinia-tomb-augurs-scene.jpg"
+    },
+    {
+      "id": "capitoline-jupiter-dedication",
+      "prompt": "Use case: historical-scene. Asset type: unique event illustration for World History Timeline. Landscape 3:2 warm detailed editorial painted realism, clear subject, one continuous scene. Rome around 509 BCE at dedication of the archaic Temple of Jupiter on Capitoline hill. Tuscan-style temple on high podium, deep front porch with widely spaced columns, terracotta roof decorations and wooden superstructure, small civic procession in archaic garments. Early republican skyline, no Colosseum, no imperial marble forum, no eagle standards or imperial armor. No collage, captions, readable text, watermark. Plausible historical reconstruction, not a documentary photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-db39a0ba-2d90-4713-ab44-ddc6bb2ec4c8.png",
+      "output": "dist/assets/milestones/capitoline-jupiter-dedication-scene.jpg"
+    },
+    {
+      "id": "battle-of-salamis",
+      "prompt": "Use case: historical-scene. Asset type: unique event illustration for World History Timeline. Landscape 3:2 warm detailed editorial painted realism, clear subject, one continuous scene. Naval Battle of Salamis 480 BCE in narrow straits near Athens. Several plausible ancient Greek triremes with three banks of oars maneuvering among opposing Persian fleet ships, bronze ram prows, rocky Mediterranean shore and distant hills, energetic but clear educational wide view. No cannons, no modern warships, no gore, no fantasy oversized sails during battle. No collage, captions, readable text, watermark. Plausible historical reconstruction, not a documentary photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-085cf1cb-9a62-4986-a156-08313464e2a1.png",
+      "output": "dist/assets/milestones/battle-of-salamis-scene.jpg"
+    },
+    {
+      "id": "roman-twelve-tables",
+      "prompt": "Use case: historical-scene. Asset type: unique event illustration for World History Timeline. Landscape 3:2 warm detailed editorial painted realism, clear subject, one continuous scene. Early Roman Forum around 450 BCE, public reading of an early legal code: a small group of citizens in simple archaic Roman clothing listening to a magistrate beside arranged law tablets near plain low civic buildings. The tablets are plausible symbolic reconstruction with no readable writing. No Colosseum, no imperial marble forum, no modern law books, no modern equal-suffrage crowd. No collage, captions, readable text, watermark. Plausible historical reconstruction, not a documentary photograph.",
+      "original": "/Users/aj/.codex/generated_images/01a24488-0374-7db0-a526-adfb669dc835/exec-63a6d478-4fe0-4300-b292-5ef24079e857.png",
+      "output": "dist/assets/milestones/roman-twelve-tables-scene.jpg"
+    }
+  ]
+}

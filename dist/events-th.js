@@ -1,3 +1,4 @@
+import { europeBuddhaThaiEvents } from "./history-europe-buddha-era.js?v=europe-buddha";
 import { earlyEgyptThaiEvents } from "./history-early-egypt.js?v=early-egypt";
 import { lateEgyptThaiEvents } from "./history-egypt-buddha-era.js?v=early-egypt";
 import { asianMathematicsThaiEvents } from "./history-indian-chinese-mathematics.js?v=early-egypt";
@@ -18,6 +19,7 @@ const buddhaChronology = "วันที่โดยประมาณเหล
 
 export const thaiEvents = {
   ...earlyEgyptThaiEvents,
+  ...europeBuddhaThaiEvents,
   ...lateEgyptThaiEvents,
   ...asianMathematicsThaiEvents,
   ...buddhaEraMathematicsThaiEvents,
