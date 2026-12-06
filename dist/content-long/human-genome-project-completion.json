@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "An international project reaches its stated goal",
+        "paragraphs": [
+          "On 14 April 2003 the International Human Genome Sequencing Consortium announced the successful completion of the Human Genome Project. Launched in 1990, the public effort had organized laboratories across several countries around mapping and sequencing human DNA. The announcement marked a major improvement beyond the earlier draft, providing a high-quality reference that researchers could use as a shared foundation.",
+          "Completion must be understood in relation to the project’s goals and contemporary technical capabilities. The 2003 sequence covered about 92 percent of the whole genome, including nearly all of its euchromatic portion. Difficult repetitive regions remained unresolved. Calling the project complete therefore did not mean that every human DNA letter had been determined without gaps."
+        ]
+      },
+      {
+        "heading": "What a reference sequence provides",
+        "paragraphs": [
+          "DNA can be represented as a sequence of four chemical bases. Reading their order creates a coordinate system for locating genes and other features and comparing different samples. The reference was not a complete explanation of how a human being develops or how every biological process works. It was an extraordinarily useful resource for asking those questions.",
+          "Nor was it a universal personal genome shared identically by everyone. Human genomes differ, and the project’s reference drew on contributions from a limited set of donors. Later work on variation and more diverse references became necessary to represent human genetic diversity more adequately. A common reference and a complete account of a species’ variation are different achievements."
+        ]
+      },
+      {
+        "heading": "Maps, sequencing, and shared data",
+        "paragraphs": [
+          "The project required more than reading isolated fragments. Researchers constructed maps, assembled overlapping information, checked accuracy, and developed computational resources for storing and interpreting the results. Dividing work among centers made coordination and shared standards as important as the performance of individual instruments.",
+          "Rapid public release of sequence data was a defining feature of the international effort. Open access allowed researchers elsewhere to begin using new information without waiting for the entire project to finish. The resulting infrastructure helped turn genome-scale analysis into a common research practice, while the project also supported sequencing and comparison of other organisms."
+        ]
+      },
+      {
+        "heading": "A resource for biology and medicine",
+        "paragraphs": [
+          "The reference accelerated the search for genes associated with inherited conditions and provided tools for investigating how variation relates to health and disease. It also supported questions about regulation, evolution, and relationships among species. These applications depended on further experiments and interpretation; a sequence alone does not reveal the effect of every difference it contains.",
+          "Medical benefits consequently emerged unevenly rather than as an immediate solution to all disease in 2003. Many conditions involve multiple genes, environment, development, and social circumstances. Recognizing those complexities makes the achievement more precise: the project supplied an enabling foundation, while diagnosis, treatment, and equitable access required additional work."
+        ]
+      },
+      {
+        "heading": "Completion opened further projects",
+        "paragraphs": [
+          "Ethical, legal, and social questions were incorporated into the project from its early years. Privacy, discrimination, consent, and the implications of genetic information required investigation alongside technical progress. Those questions reflected the fact that a genome is biological data with consequences for individuals, families, and communities.",
+          "Later technologies and the Telomere-to-Telomere Consortium addressed much of the sequence that remained inaccessible in 2003, with a major gapless sequence reported in 2022. That later milestone complements rather than cancels the earlier one. The Human Genome Project’s lasting importance lies in the shared reference, collaborative practices, and new scale of inquiry it made possible, while its remaining gaps show how scientific completion is often defined within an evolving program."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NHGRI: April 2003 completion announcement",
+        "url": "https://www.genome.gov/11006929/2003-release-international-consortium-completes-hgp"
+      },
+      {
+        "label": "NHGRI: Human Genome Project fact sheet",
+        "url": "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project"
+      },
+      {
+        "label": "NHGRI: Project results",
+        "url": "https://www.genome.gov/human-genome-project/results"
+      },
+      {
+        "label": "NHGRI: Project timeline",
+        "url": "https://www.genome.gov/human-genome-project/timeline"
+      },
+      {
+        "label": "NIH: First complete human genome sequence",
+        "url": "https://www.nih.gov/news-events/nih-research-matters/first-complete-sequence-human-genome"
+      },
+      {
+        "label": "Your Genome: Project timeline",
+        "url": "https://www.yourgenome.org/theme/timeline-the-human-genome-project/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "โครงการนานาชาติถึงเป้าหมายที่กำหนด",
+        "paragraphs": [
+          "วันที่ 14 เมษายน ค.ศ. 2003 กลุ่มความร่วมมือจัดลำดับจีโนมมนุษย์นานาชาติประกาศความสำเร็จของโครงการจีโนมมนุษย์ โครงการภาครัฐเริ่มใน ค.ศ. 1990 และประสานห้องปฏิบัติการหลายประเทศเพื่อทำแผนที่และอ่านลำดับดีเอ็นเอมนุษย์ ผลฉบับสมบูรณ์ตามเป้าหมายมีคุณภาพสูงกว่าร่างก่อนหน้า และให้ข้อมูลอ้างอิงร่วมแก่ผู้วิจัย",
+          "คำว่าเสร็จต้องอ่านตามเป้าหมายและความสามารถทางเทคนิคเวลานั้น ลำดับ ค.ศ. 2003 ครอบคลุมประมาณร้อยละ 92 ของจีโนมทั้งหมด และเกือบทั้งหมดของส่วนยูโครมาติน บริเวณที่มีลำดับซ้ำอ่านยากยังมีช่องว่าง การเสร็จโครงการจึงไม่ได้หมายความว่าอ่านตัวอักษรดีเอ็นเอมนุษย์ทุกตำแหน่งครบโดยไม่มีส่วนขาดแล้ว"
+        ]
+      },
+      {
+        "heading": "ลำดับอ้างอิงให้อะไรแก่การค้นคว้า",
+        "paragraphs": [
+          "ดีเอ็นเอแทนได้ด้วยลำดับเบสเคมีสี่ชนิด การอ่านลำดับสร้างระบบพิกัดสำหรับหายีนและองค์ประกอบอื่น รวมทั้งเปรียบเทียบตัวอย่าง ข้อมูลอ้างอิงไม่ได้เป็นคำอธิบายครบถ้วนว่ามนุษย์พัฒนาหรือกระบวนการชีวภาพทุกอย่างทำงานอย่างไร แต่เป็นทรัพยากรสำคัญสำหรับตั้งและทดสอบคำถามเหล่านั้น",
+          "มันยังไม่ใช่จีโนมส่วนตัวสากลที่ทุกคนมีเหมือนกันทุกตำแหน่ง จีโนมมนุษย์แตกต่างกัน และข้อมูลโครงการมาจากผู้บริจาคจำนวนจำกัด งานเรื่องความแปรผันและข้อมูลอ้างอิงที่หลากหลายกว่าจึงจำเป็น การมีหลักอ้างอิงร่วมกับการอธิบายความหลากหลายของทั้งสปีชีส์เป็นความสำเร็จคนละระดับ"
+        ]
+      },
+      {
+        "heading": "แผนที่ การประกอบ และข้อมูลเปิด",
+        "paragraphs": [
+          "งานต้องทำมากกว่าการอ่านชิ้นดีเอ็นเอแยกกัน นักวิจัยสร้างแผนที่ ประกอบข้อมูลที่ซ้อนทับ ตรวจความแม่นยำ และพัฒนาระบบคอมพิวเตอร์เก็บกับตีความผล การแบ่งงานหลายศูนย์ทำให้การประสานและมาตรฐานร่วมสำคัญพอ ๆ กับความสามารถเครื่องมือของห้องหนึ่ง",
+          "การเผยแพร่ข้อมูลลำดับอย่างรวดเร็วสู่สาธารณะเป็นลักษณะเด่นของความร่วมมือ ผู้วิจัยที่อื่นใช้ข้อมูลใหม่ได้ก่อนรอทุกส่วนเสร็จ โครงสร้างพื้นฐานนี้ช่วยให้การวิเคราะห์ระดับจีโนมเป็นกิจกรรมแพร่หลาย และโครงการยังสนับสนุนการอ่านกับเปรียบเทียบจีโนมสิ่งมีชีวิตอื่นด้วย จึงสร้างทรัพยากรที่ให้ผลต่อเนื่องนอกงานมนุษย์โดยตรง"
+        ]
+      },
+      {
+        "heading": "ฐานสำหรับชีววิทยาและการแพทย์",
+        "paragraphs": [
+          "ข้อมูลอ้างอิงเร่งการค้นหายีนสัมพันธ์กับภาวะถ่ายทอดทางพันธุกรรม และให้เครื่องมือศึกษาความเชื่อมโยงระหว่างความแปรผันกับสุขภาพ อีกทั้งสนับสนุนเรื่องการควบคุมยีน วิวัฒนาการ และความสัมพันธ์ระหว่างสิ่งมีชีวิต การใช้งานต้องมีการทดลองและตีความต่อ เพราะลำดับเพียงอย่างเดียวไม่บอกผลของความต่างทุกตำแหน่ง",
+          "ประโยชน์ทางการแพทย์จึงเกิดไม่พร้อมกันและไม่ได้แก้โรคทุกชนิดทันทีใน ค.ศ. 2003 หลายภาวะเกี่ยวข้องกับหลายยีน สิ่งแวดล้อม พัฒนาการ และเงื่อนไขสังคม การเห็นความซับซ้อนทำให้เข้าใจความสำเร็จแม่นยำ โครงการให้ฐานที่เปิดโอกาส ส่วนการวินิจฉัย การรักษา และการเข้าถึงอย่างเป็นธรรมต้องพัฒนาต่อ"
+        ]
+      },
+      {
+        "heading": "จุดจบที่เปิดโครงการใหม่",
+        "paragraphs": [
+          "คำถามจริยธรรม กฎหมาย และสังคมอยู่ในโครงการตั้งแต่ระยะแรก ความเป็นส่วนตัว การเลือกปฏิบัติ ความยินยอม และผลของข้อมูลพันธุกรรมต้องศึกษาเคียงเทคนิค เพราะจีโนมเป็นข้อมูลชีวภาพที่ส่งผลต่อบุคคล ครอบครัว และชุมชน การสร้างฐานข้อมูลจึงมีความหมายกว้างกว่าการเพิ่มจำนวนตัวอักษรที่อ่านได้",
+          "เทคโนโลยีภายหลังกับกลุ่มเทโลเมียร์ถึงเทโลเมียร์ช่วยอ่านส่วนที่ยังเข้าถึงไม่ได้ โดยมีลำดับไร้ช่องว่างสำคัญรายงานใน ค.ศ. 2022 หมุดหมายหลังเสริมมิได้ลบความสำเร็จก่อนหน้า คุณค่าระยะยาวของโครงการอยู่ที่หลักอ้างอิง วิธีทำงานร่วมกัน และขนาดการตั้งคำถามใหม่ ส่วนช่องว่างที่เหลือเตือนว่าความเสร็จในวิทยาศาสตร์มักนิยามภายในแผนงานที่ยังเปลี่ยนและขยายอยู่เสมอ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NHGRI: April 2003 completion announcement",
+        "url": "https://www.genome.gov/11006929/2003-release-international-consortium-completes-hgp"
+      },
+      {
+        "label": "NHGRI: Human Genome Project fact sheet",
+        "url": "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project"
+      },
+      {
+        "label": "NHGRI: Project results",
+        "url": "https://www.genome.gov/human-genome-project/results"
+      },
+      {
+        "label": "NHGRI: Project timeline",
+        "url": "https://www.genome.gov/human-genome-project/timeline"
+      },
+      {
+        "label": "NIH: First complete human genome sequence",
+        "url": "https://www.nih.gov/news-events/nih-research-matters/first-complete-sequence-human-genome"
+      },
+      {
+        "label": "Your Genome: Project timeline",
+        "url": "https://www.yourgenome.org/theme/timeline-the-human-genome-project/"
+      }
+    ]
+  }
+}

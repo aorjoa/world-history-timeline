@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "From Scattered Theorems to Higher Arithmetic",
+        "paragraphs": [
+          "Before 1801, the study of whole numbers, often called higher arithmetic, lacked a unified theoretical framework. Across the seventeenth and eighteenth centuries, Pierre de Fermat, Leonhard Euler, Joseph-Louis Lagrange, and Adrien-Marie Legendre uncovered striking properties of primes, divisibility, and quadratic expressions, yet their findings remained scattered across letters and partial proofs. Born in Brunswick in 1777, Carl Friedrich Gauss confronted this fragmented inheritance at the Collegium Carolinum and the University of Göttingen.",
+          "Supported by Karl Wilhelm Ferdinand, Duke of Brunswick-Lüneburg, Gauss drafted most of his treatise by 1798 at age twenty-one, though printing delays pushed its release to the summer of 1801. Issued in Latin in Leipzig by publisher Gerhard Fleischer the Younger and dedicated to the Duke, Disquisitiones Arithmeticae transformed number theory from an assortment of isolated puzzles into a rigorous, self-contained mathematical discipline."
+        ]
+      },
+      {
+        "heading": "Congruences and Modular Arithmetic",
+        "paragraphs": [
+          "In the opening three sections, Gauss introduced a unifying language centered on congruence, bringing the triple-bar symbol into print to show that two integers leave the same remainder when divided by a fixed modulus. By treating congruence classes as algebraic objects capable of addition, subtraction, multiplication, and exponentiation, he replaced tedious divisibility calculations with concise structural reasoning across infinite sets of integers.",
+          "Using this modular framework, Gauss presented the first explicit, rigorous proof of the fundamental theorem of arithmetic, showing that every integer greater than one factors uniquely into primes regardless of order. He also systematized linear congruences, Fermat's little theorem, primitive roots, and arithmetic indices functioning as modular logarithms. These chapters gave mathematicians a standard toolkit for finite arithmetic systems long before formal group and ring theory."
+        ]
+      },
+      {
+        "heading": "Quadratic Residues and Binary Forms",
+        "paragraphs": [
+          "Section IV examined quadratic congruences and residues, culminating in the first complete proof of the law of quadratic reciprocity, a deep symmetry linking whether one odd prime is a square modulo another. Although Euler conjectured the rule and Legendre offered an incomplete argument assuming unproven prime distributions, Gauss independently proved it in 1796 and revered it as the golden theorem, eventually devising multiple distinct proofs.",
+          "Section V, the longest and most technically demanding part of the book, extended Lagrange's theory of binary quadratic forms, expressions of the type ax² + 2bxy + cy². Gauss grouped forms into equivalence classes, proved that the number of classes sharing a given determinant is finite, and defined an operation for composing classes, effectively constructing what modern algebraists recognize as the ideal class group of quadratic fields."
+        ]
+      },
+      {
+        "heading": "Cyclotomy and Regular Polygons",
+        "paragraphs": [
+          "In Section VII, devoted to equations defining sections of a circle, Gauss bridged integer arithmetic and Euclidean geometry by analyzing cyclotomic equations and complex roots of unity. On March 30, 1796, shortly before turning nineteen, he had achieved the breakthrough that persuaded him to choose mathematics over philology: proving that a regular 17-sided polygon, the heptadecagon, could be constructed with only straightedge and compass.",
+          "In the published work, Gauss expanded that insight into a general theory of circle division, proving that a regular n-gon is constructible by straightedge and compass whenever n is a power of two multiplied by distinct Fermat primes. Although Pierre Wantzel supplied the formal proof of necessity in 1837, Gauss's analysis resolved an ancient Greek geometric problem and linked prime factorization to polynomial solvability."
+        ]
+      },
+      {
+        "heading": "Reception and Lasting Influence",
+        "paragraphs": [
+          "Written in dense, austere Latin with few worked examples, Disquisitiones Arithmeticae initially intimidated many European readers, and its publisher faced sluggish sales. Its reputation grew steadily after Antoine-Charles Poullet-Delisle published a French translation in 1807 and after Peter Gustav Lejeune Dirichlet championed the treatise in Berlin, famously keeping a worn copy beside his bed and lecturing to unpack Gauss's compressed proofs.",
+          "Throughout the nineteenth and twentieth centuries, Gauss's treatise served as the foundational blueprint for modern number theory and abstract algebra. His cyclotomic equations inspired Niels Henrik Abel and Évariste Galois in developing Galois theory, while his composition of quadratic forms guided Ernst Kummer and Richard Dedekind toward algebraic number fields and ideal theory. Today, the modular arithmetic codified in 1801 underpins modern public-key cryptography."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Smithsonian Libraries · Disquisitiones Arithmeticae, 1801",
+        "url": "https://library.si.edu/digital-library/book/disquisitionesa00gaus"
+      },
+      {
+        "label": "Encyclopædia Britannica · Disquisitiones Arithmeticae",
+        "url": "https://www.britannica.com/topic/Disquisitiones-Arithmeticae"
+      },
+      {
+        "label": "Encyclopædia Britannica · Carl Friedrich Gauss",
+        "url": "https://www.britannica.com/biography/Carl-Friedrich-Gauss"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Carl Friedrich Gauss",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จากทฤษฎีที่กระจัดกระจายสู่ระบบเลขคณิตชั้นสูง",
+        "paragraphs": [
+          "ก่อนปี ค.ศ. 1801 การศึกษาจำนวนเต็มหรือเลขคณิตชั้นสูงยังขาดกรอบทฤษฎีที่เป็นเอกภาพ นักคณิตศาสตร์ยุโรปตั้งแต่แฟร์มา ออยเลอร์ ลากร็องฌ์ จนถึงเลอฌ็องดร์ ค้นพบสมบัติสำคัญของจำนวนเฉพาะและการหารลงตัวไว้มากมาย แต่ยังกระจัดกระจายอยู่ในจดหมายและบทพิสูจน์ที่ไม่สมบูรณ์ เกาส์ซึ่งเกิดที่เมืองเบราน์ชไวค์ในปี ค.ศ. 1777 ได้รวบรวมและทบทวนมรดกทางคณิตศาสตร์เหล่านี้ขณะศึกษาที่วิทยาลัยคาโรลินุมและมหาวิทยาลัยเกิททิงเงิน",
+          "ด้วยการอุปถัมภ์จากดยุกคาร์ล วิลเฮ็ล์ม แฟร์ดีนันท์ แห่งเบราน์ชไวค์-ลือเนอบวร์ค เกาส์เขียนต้นฉบับส่วนใหญ่เสร็จในปี ค.ศ. 1798 ขณะมีอายุเพียง 21 ปี ก่อนจะตีพิมพ์เป็นภาษาละตินในฤดูร้อนปี ค.ศ. 1801 โดยสำนักพิมพ์แกร์ฮาร์ท ฟไลเชอร์ ผู้เยาว์ ณ เมืองไลพ์ซิก ตำราดิสควิซิชิโอเนส อาริทเมทิเค ซึ่งอุทิศถวายแด่องค์ดยุกเล่มนี้ ได้ยกระดับทฤษฎีจำนวนให้กลายเป็นสาขาวิชาคณิตศาสตร์บริสุทธิ์ที่มีโครงสร้างรัดกุม"
+        ]
+      },
+      {
+        "heading": "สมภาคและโครงสร้างของเลขคณิตมอดุลาร์",
+        "paragraphs": [
+          "ในสามภาคแรกของตำรา เกาส์วางรากฐานภาษาทางคณิตศาสตร์ใหม่โดยใช้ความสัมพันธ์แบบสมภาค และนำสัญลักษณ์ขีดสามเส้นมาใช้ตีพิมพ์เป็นระบบเพื่อแสดงว่าจำนวนเต็มสองจำนวนมีเศษเหลือเท่ากันเมื่อหารด้วยตัวหารคงที่ การมองกลุ่มสมภาคเป็นวัตถุทางพีชคณิตที่บวก ลบ คูณ และยกกำลังได้ ช่วยแทนที่การคำนวณการหารลงตัวอันซับซ้อนด้วยเหตุผลเชิงโครงสร้างที่กระชับและชัดเจน",
+          "ภายใต้กรอบมอดุลาร์นี้ เกาส์ได้แสดงบทพิสูจน์ที่รัดกุมสมบูรณ์เป็นครั้งแรกของทฤษฎีบทหลักมูลของเลขคณิต ซึ่งยืนยันว่าจำนวนเต็มที่มากกว่าหนึ่งทุกจำนวนแยกตัวประกอบเฉพาะได้อย่างเดียวโดยไม่คำนึงถึงลำดับ นอกจากนี้ เขายังจัดระบบสมภาคเชิงเส้น ทฤษฎีบทเล็กของแฟร์มา รากปฐมฐาน และดัชนีเลขคณิตซึ่งทำหน้าที่คล้ายลอการิทึมในระบบจำกัด ก่อนที่ทฤษฎีกรุปและริงจะถือกำเนิดขึ้นอย่างเป็นทางการ"
+        ]
+      },
+      {
+        "heading": "เศษเหลือกำลังสอง ทฤษฎีบททองคำ และรูปแบบกำลังสอง",
+        "paragraphs": [
+          "ภาคที่สี่มุ่งศึกษาสมภาคกำลังสองและเศษเหลือกำลังสอง โดยมีจุดสูงสุดคือบทพิสูจน์สมบูรณ์ครั้งแรกของกฎส่วนกลับกำลังสอง ซึ่งเป็นสมมาตรอันลึกซึ้งที่เชื่อมโยงว่าจำนวนเฉพาะคี่หนึ่งจะเป็นกำลังสองในมอดุโลของอีกจำนวนหนึ่งหรือไม่ แม้เลอฌ็องดร์เคยเสนอบทพิสูจน์ไว้ก่อนหน้าแต่ยังมีช่องโหว่ เกาส์กลับพิสูจน์กฎนี้ได้โดยอิสระตั้งแต่ปี ค.ศ. 1796 และยกย่องให้เป็นทฤษฎีบททองคำ",
+          "ภาคที่ห้าซึ่งยาวและซับซ้อนที่สุดในเล่ม ได้ต่อยอดทฤษฎีของลากร็องฌ์ว่าด้วยรูปแบบกำลังสองสองตัวแปรในรูป ax² + 2bxy + cy² เกาส์จัดจำแนกรูปแบบเหล่านี้ออกเป็นชั้นสมมูล พิสูจน์ว่าจำนวนชั้นสมมูลสำหรับค่าดีเทอร์มิแนนต์หนึ่งมีจำกัด และนิยามการประกอบรูปแบบเพื่อรวมสองชั้นเข้าเป็นชั้นที่สาม แนวคิดนี้เองที่เป็นต้นแบบของกรุปชั้นไอดีลในทฤษฎีจำนวนเชิงพีชคณิตสมัยใหม่"
+        ]
+      },
+      {
+        "heading": "สมการแบ่งวงกลมและการสร้างรูปหลายเหลี่ยมด้านเท่า",
+        "paragraphs": [
+          "ในภาคที่เจ็ดว่าด้วยสมการแบ่งส่วนของวงกลม เกาส์เชื่อมโยงเลขคณิตของจำนวนเต็มเข้ากับเรขาคณิตแบบยุคลิดผ่านการศึกษาสมการไซโคลโทมิกและรากของหนึ่งเชิงซ้อน ย้อนกลับไปเมื่อวันที่ 30 มีนาคม ค.ศ. 1796 ก่อนวันเกิดครบรอบสิบเก้าปีไม่นาน เขาค้นพบวิธีพิสูจน์ว่ารูปสิบเจ็ดเหลี่ยมด้านเท่ามุมเท่าสามารถสร้างได้ด้วยสันตรงและวงเวียนเพียงอย่างเดียว ซึ่งเป็นแรงผลักดันสำคัญให้เขาเลือกอุทิศชีวิตแก่คณิตศาสตร์",
+          "ในตำราที่ตีพิมพ์ เกาส์ขยายผลการค้นพบดังกล่าวสู่ทฤษฎีทั่วไปของการแบ่งวงกลม โดยพิสูจน์ว่ารูปหลายเหลี่ยมด้านเท่าที่มีจำนวนด้าน n จะสร้างด้วยสันตรงและวงเวียนได้ เมื่อ n เป็นผลคูณของกำลังสองกับจำนวนเฉพาะแฟร์มาที่แตกต่างกัน แม้ส่วนพิสูจน์ความจำเป็นจะได้รับคำยืนยันอย่างสมบูรณ์จากปีแยร์ ว็องต์เซล ในปี ค.ศ. 1837 แต่งานของเกาส์ได้คลี่คลายโจทย์เรขาคณิตกรีกโบราณที่ค้างคามากว่าสองพันปี"
+        ]
+      },
+      {
+        "heading": "การตอบรับและอิทธิพลต่อคณิตศาสตร์สมัยใหม่",
+        "paragraphs": [
+          "ด้วยภาษาละตินที่รวบรัดเข้มข้นและแทบไม่มีตัวอย่างประกอบ ดิสควิซิชิโอเนส อาริทเมทิเค จึงเป็นตำราที่อ่านเข้าใจได้ยากสำหรับนักคณิตศาสตร์ร่วมสมัยและจำหน่ายได้ช้าในช่วงแรก ทว่าชื่อเสียงของงานชิ้นนี้ค่อยๆ เติบโตขึ้นหลังมีการแปลเป็นภาษาฝรั่งเศสในปี ค.ศ. 1807 และเมื่อเพเทอร์ กุสทัฟ เลอเฌิน ดีริคเล ได้นำบทพิสูจน์ของเกาส์มาบรรยายขยายความอย่างเป็นระบบจนเป็นที่แพร่หลายทั่วยุโรป",
+          "ตลอดคริสต์ศตวรรษที่ 19 และ 20 ตำราของเกาส์ทำหน้าที่เป็นพิมพ์เขียวหลักของทฤษฎีจำนวนและพีชคณิตนามธรรมสมัยใหม่ ทฤษฎีสมการแบ่งวงกลมจุดประกายแก่นีลส์ เฮนริก อาเบล และเอวาริสต์ กาลัว ในการสร้างทฤษฎีกาลัว ส่วนการประกอบรูปแบบกำลังสองได้ปูทางสู่ทฤษฎีฟีลด์จำนวนเชิงพีชคณิตและทฤษฎีไอดีลของริชชาร์ท เดเดอคินท์ ขณะที่เลขคณิตมอดุลาร์ยังคงเป็นหัวใจของวิทยาการเข้ารหัสลับกุญแจสาธารณะในยุคดิจิทัล"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Smithsonian Libraries · Disquisitiones Arithmeticae, 1801",
+        "url": "https://library.si.edu/digital-library/book/disquisitionesa00gaus"
+      },
+      {
+        "label": "Encyclopædia Britannica · Disquisitiones Arithmeticae",
+        "url": "https://www.britannica.com/topic/Disquisitiones-Arithmeticae"
+      },
+      {
+        "label": "Encyclopædia Britannica · Carl Friedrich Gauss",
+        "url": "https://www.britannica.com/biography/Carl-Friedrich-Gauss"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Carl Friedrich Gauss",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/"
+      }
+    ]
+  }
+}

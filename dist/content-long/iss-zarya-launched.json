@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "The first element of a station assembled in orbit",
+        "paragraphs": [
+          "On 20 November 1998 a Proton rocket launched the Zarya Functional Cargo Block from Baikonur, placing the first element of the International Space Station in orbit. The launch did not deliver a finished station or begin continuous human residence. It established the initial spacecraft around which a much larger orbital complex would be assembled.",
+          "Zarya means sunrise, an appropriate name for the beginning of a new program. Its ownership and construction also expressed the partnership’s complexity: the module was funded by the United States, built in Russia by Khrunichev under a subcontract through Boeing, and launched by Russia. National labels alone do not fully describe how the element came into being."
+        ]
+      },
+      {
+        "heading": "A temporary foundation for control and power",
+        "paragraphs": [
+          "The young station needed power, propulsion, storage, and control before its later service elements were available. Zarya supplied important early functions that allowed the initial configuration to operate in orbit. Its role was therefore practical as well as symbolic: it gave the growing assembly capabilities that subsequent components could build upon.",
+          "A first module must function before the infrastructure it will eventually depend on has been completed. That requirement shaped the sequence of construction. The station could not simply be divided into independent pieces launched in any order; each stage needed enough capability to survive and support the next stage."
+        ]
+      },
+      {
+        "heading": "Unity joins the assembly",
+        "paragraphs": [
+          "Space shuttle Endeavour launched on the STS-88 mission in December 1998 carrying Unity, the connecting node. On 6 December the crew used the shuttle’s robotic arm to capture Zarya and join it with Unity. Astronauts then worked outside the spacecraft to connect cables and other equipment.",
+          "The operation illustrates the difference between mechanical attachment and a functioning integrated system. Structures had to fit, but electrical connections, communication, access, and operational procedures also had to work together. Assembly in orbit combined robotics, close piloting, spacewalking, and extensive preparation on the ground."
+        ]
+      },
+      {
+        "heading": "An international project with an inherited history",
+        "paragraphs": [
+          "The ISS drew on earlier station planning and experience, including the American Space Station Freedom program and Russian orbital operations. Russia joined the partnership in the 1990s, alongside the United States, Canada, Japan, and the European partners. Zarya’s launch turned years of design and negotiation into a physical structure circling Earth.",
+          "The cooperation required interfaces and responsibilities that crossed organizational boundaries. Engineers had to connect hardware produced under different practices, while operators had to coordinate decisions across mission-control centers. The station was therefore an institutional construction as well as a technical one, dependent on agreements and working relationships that a launch photograph cannot show."
+        ]
+      },
+      {
+        "heading": "From initial assembly to sustained occupation",
+        "paragraphs": [
+          "Further elements were needed before long-duration crews could live aboard. The arrival of the Zvezda service module in 2000 was an important step, and Expedition 1 began continuous occupation in November that year. Those later dates should be distinguished from the first-element launch in 1998.",
+          "The milestone’s lasting significance is that an orbital laboratory began as an incomplete but carefully functional system and grew through repeated additions. Zarya made the first stage possible, while later modules changed the station’s capabilities and the early elements’ roles. Its story demonstrates how large scientific infrastructure can emerge through staged construction, shared standards, and sustained international operations rather than one all-at-once delivery."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: Zarya module",
+        "url": "https://www.nasa.gov/international-space-station/zarya-module/"
+      },
+      {
+        "label": "NASA: Unity module",
+        "url": "https://www.nasa.gov/international-space-station/unity-module/"
+      },
+      {
+        "label": "NASA: STS-88 mission",
+        "url": "https://www.nasa.gov/mission/sts-88/"
+      },
+      {
+        "label": "NASA: Space station construction begins",
+        "url": "https://www.nasa.gov/history/20-years-ago-space-station-construction-begins/"
+      },
+      {
+        "label": "NASA: Partners begin assembly retrospective",
+        "url": "https://www.nasa.gov/history/25-years-ago-nasa-partners-begin-space-station-assembly/"
+      },
+      {
+        "label": "ESA: Zarya and Unity 1998 archive",
+        "url": "https://www.esa.int/media/zarya-and-unity-index"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ชิ้นแรกของสถานีที่ต้องประกอบบนวงโคจร",
+        "paragraphs": [
+          "วันที่ 20 พฤศจิกายน ค.ศ. 1998 จรวดโปรตอนปล่อยโมดูลซาร์ยาจากไบโคนูร์ นำองค์ประกอบแรกของสถานีอวกาศนานาชาติขึ้นสู่วงโคจร การปล่อยไม่ได้ส่งสถานีที่เสร็จทั้งหมดหรือเริ่มการอยู่อาศัยต่อเนื่อง แต่สร้างยานเริ่มต้นที่ใช้ประกอบโครงสร้างใหญ่กว่าตามมา",
+          "ซาร์ยาหมายถึงรุ่งอรุณ เหมาะกับการเริ่มโครงการใหม่ ประวัติทุนกับการสร้างยังสะท้อนความซับซ้อนของความร่วมมือ โมดูลได้รับเงินสหรัฐ สร้างโดยครูนิเชฟในรัสเซียผ่านสัญญาช่วงกับโบอิง และปล่อยโดยรัสเซีย ป้ายสัญชาติเดียวจึงอธิบายที่มาของชิ้นส่วนนี้ไม่ครบ ต้องดูบทบาทที่แบ่งกันด้วย"
+        ]
+      },
+      {
+        "heading": "ฐานชั่วคราวด้านควบคุมและพลังงาน",
+        "paragraphs": [
+          "สถานีระยะแรกต้องมีไฟฟ้า การขับเคลื่อน ที่เก็บ และการควบคุม ก่อนองค์ประกอบบริการรุ่นหลังมาถึง ซาร์ยาให้หน้าที่สำคัญช่วงต้นซึ่งทำให้โครงสร้างเริ่มทำงานในวงโคจร บทบาทจึงเป็นทั้งสัญลักษณ์และการใช้งานจริง เพราะสร้างความสามารถให้ส่วนต่อไปเข้ามาต่อยอดได้",
+          "โมดูลแรกต้องทำงานก่อนโครงสร้างพื้นฐานที่จะพึ่งในอนาคตเสร็จ เงื่อนไขนี้กำหนดลำดับก่อสร้าง สถานีไม่อาจถูกแบ่งเป็นชิ้นอิสระแล้วส่งขึ้นลำดับใดก็ได้ แต่ละช่วงต้องมีความสามารถเพียงพออยู่รอดและรองรับช่วงถัดไป การเลือกสิ่งที่จะส่งก่อนจึงเป็นโจทย์วิศวกรรมสำคัญ"
+        ]
+      },
+      {
+        "heading": "ยูนิตีเข้ามาเชื่อมระบบ",
+        "paragraphs": [
+          "เดือนธันวาคม ค.ศ. 1998 กระสวยเอนเดฟเวอร์ในภารกิจเอสทีเอส 88 นำโหนดเชื่อมยูนิตีขึ้นไป วันที่ 6 ธันวาคม ลูกเรือใช้แขนกลจับซาร์ยาและประกบกับยูนิตี จากนั้นนักบินอวกาศออกไปเชื่อมสายและอุปกรณ์ด้านนอก เพื่อให้การต่อโครงสร้างกลายเป็นการเชื่อมระบบที่ใช้งานได้",
+          "ขั้นตอนแสดงความต่างระหว่างการติดชิ้นส่วนกับระบบบูรณาการ โครงต้องเข้ากัน แต่ไฟฟ้า การสื่อสาร ทางผ่าน และวิธีควบคุมต้องทำงานร่วมด้วย การประกอบในอวกาศจึงผสานหุ่นยนต์ การบินใกล้กัน การเดินอวกาศ และการเตรียมภาคพื้นอย่างละเอียด ไม่ใช่เพียงนำวัตถุสองชิ้นให้แตะกัน"
+        ]
+      },
+      {
+        "heading": "ความร่วมมือที่มีประวัติก่อนวันปล่อย",
+        "paragraphs": [
+          "สถานีสืบจากแผนและประสบการณ์ก่อนหน้า รวมทั้งโครงการฟรีดอมของสหรัฐและงานสถานีรัสเซีย รัสเซียเข้าร่วมในทศวรรษ 1990 กับสหรัฐ แคนาดา ญี่ปุ่น และหุ้นส่วนยุโรป การปล่อยซาร์ยาเปลี่ยนปีแห่งการออกแบบและเจรจาให้เป็นโครงสร้างที่เคลื่อนรอบโลกจริง",
+          "ความร่วมมือต้องมีส่วนต่อและความรับผิดชอบที่ข้ามองค์กร วิศวกรเชื่อมฮาร์ดแวร์จากกระบวนการต่างกัน ขณะที่ผู้ควบคุมต้องประสานการตัดสินใจระหว่างศูนย์ สถานีจึงเป็นการสร้างสถาบันด้วย ไม่ใช่เพียงเครื่องจักร ต้องอาศัยข้อตกลงและความสัมพันธ์ในการทำงานซึ่งภาพจรวดขึ้นฟ้าไม่อาจบอกทั้งหมด"
+        ]
+      },
+      {
+        "heading": "จากช่วงเริ่มสู่การอยู่อาศัยต่อเนื่อง",
+        "paragraphs": [
+          "ยังต้องมีองค์ประกอบเพิ่มก่อนลูกเรือระยะยาวอาศัยได้ การมาถึงของโมดูลบริการซเวซดาใน ค.ศ. 2000 เป็นขั้นสำคัญ และเอ็กซ์เพดิชัน 1 เริ่มการอยู่ต่อเนื่องเดือนพฤศจิกายนปีเดียวกัน ควรแยกวันที่หลังเหล่านี้ออกจากการส่งองค์ประกอบแรกใน ค.ศ. 1998 เพื่อไม่ให้ภาพการเติบโตหายไป",
+          "ความสำคัญยั่งยืนคือห้องปฏิบัติการวงโคจรเริ่มจากระบบที่ยังไม่ครบแต่ทำงานตามหน้าที่ได้อย่างตั้งใจ แล้วค่อยขยายผ่านการเพิ่มซ้ำ ซาร์ยาเปิดช่วงแรก ส่วนโมดูลต่อมาเปลี่ยนทั้งความสามารถสถานีและบทบาทชิ้นเดิม เรื่องนี้แสดงว่าโครงสร้างวิทยาศาสตร์ใหญ่เกิดได้จากการก่อสร้างเป็นขั้น มาตรฐานร่วม และการทำงานนานาชาติระยะยาว แทนการส่งสิ่งสมบูรณ์ทั้งหมดขึ้นไปในครั้งเดียว"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: Zarya module",
+        "url": "https://www.nasa.gov/international-space-station/zarya-module/"
+      },
+      {
+        "label": "NASA: Unity module",
+        "url": "https://www.nasa.gov/international-space-station/unity-module/"
+      },
+      {
+        "label": "NASA: STS-88 mission",
+        "url": "https://www.nasa.gov/mission/sts-88/"
+      },
+      {
+        "label": "NASA: Space station construction begins",
+        "url": "https://www.nasa.gov/history/20-years-ago-space-station-construction-begins/"
+      },
+      {
+        "label": "NASA: Partners begin assembly retrospective",
+        "url": "https://www.nasa.gov/history/25-years-ago-nasa-partners-begin-space-station-assembly/"
+      },
+      {
+        "label": "ESA: Zarya and Unity 1998 archive",
+        "url": "https://www.esa.int/media/zarya-and-unity-index"
+      }
+    ]
+  }
+}

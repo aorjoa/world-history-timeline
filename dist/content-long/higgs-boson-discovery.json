@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Theoretical Foundations of the Higgs Mechanism",
+        "paragraphs": [
+          "In the 1960s, particle physicists constructing a unified framework for subatomic interactions faced a fundamental mathematical puzzle. While local gauge symmetry required force-carrying particles to be massless, experiments demonstrated that the weak nuclear force acts only over subatomic distances, meaning its mediating bosons must carry substantial mass. Without a mechanism to reconcile symmetry with mass, theoretical equations yielded unphysical infinities.",
+          "In 1964, three independent groups proposed a solution based on spontaneous symmetry breaking across an all-pervading quantum field. Robert Brout and François Englert, Peter Higgs, and the trio of Gerald Guralnik, C. R. Hagen, and Tom Kibble showed that particles acquire mass by interacting with this field. Higgs explicitly noted that excitations of the field would manifest as a massive scalar boson, later integrated by Steven Weinberg and Abdus Salam into electroweak theory."
+        ]
+      },
+      {
+        "heading": "From Earlier Colliders to the Large Hadron Collider",
+        "paragraphs": [
+          "Finding the predicted boson became one of physics' longest experimental quests. During the 1990s, CERN's Large Electron-Positron Collider (LEP) excluded Higgs masses below 114.4 gigaelectronvolts, while Fermilab's Tevatron in the United States further narrowed the viable mass window before retiring in 2011. Reaching higher collision energies and luminosity required a machine of unprecedented scale.",
+          "Constructed inside LEP's 27-kilometre circular tunnel beneath the Franco-Swiss border near Geneva, the Large Hadron Collider (LHC) began circulating proton beams in 2008. After initial repairs, the superconducting collider operated at 7 teraelectronvolts in 2010 and 2011, then increased to 8 teraelectronvolts in 2012. Two independent, general-purpose detectors—ATLAS and CMS, each uniting roughly three thousand scientists from dozens of countries—were built at opposite cavern points to cross-check any potential discovery."
+        ]
+      },
+      {
+        "heading": "Detecting a Fleeting Particle in Collision Debris",
+        "paragraphs": [
+          "Because a Higgs boson decays within roughly 10⁻²² seconds, neither ATLAS nor CMS could observe it directly. Instead, physicists reconstructed fleeting intermediate states from stable particles streaming through layers of silicon trackers, calorimeters, and muon chambers. Among the rarest yet cleanest signatures were decays into two high-energy photons and decays into four charged leptons via pairs of Z bosons.",
+          "Isolating a genuine signal demanded sifting through hundreds of trillions of proton-proton collisions, where ordinary Standard Model background processes vastly outnumbered Higgs production. Working blind to avoid confirmation bias, separate analysis teams within ATLAS and CMS refined calibration, Monte Carlo simulations, and statistical models throughout early 2012. By June, both collaborations independently observed a pronounced excess of events clustering near the same mass region."
+        ]
+      },
+      {
+        "heading": "The Historic Announcement of 4 July 2012",
+        "paragraphs": [
+          "On 4 July 2012, CERN hosted a packed seminar in Geneva, broadcast globally to laboratories and universities, alongside the International Conference on High Energy Physics in Melbourne. CMS spokesperson Joe Incandela and ATLAS spokesperson Fabiola Gianotti presented combined 2011 and 2012 results, each reporting a newly discovered neutral boson with a mass around 125 to 126 gigaelectronvolts—roughly 133 times heavier than a proton.",
+          "Crucially, both collaborations achieved the five-sigma statistical threshold, indicating less than a one-in-3.5-million probability that background fluctuations mimicked the signal. With theorists Peter Higgs, François Englert, Gerald Guralnik, and Carl Hagen seated in the auditorium—while Robert Brout had passed away in 2011—CERN Director-General Rolf-Dieter Heuer cautiously announced a \"Higgs-like\" particle, stressing that spin, parity, and decay rates still needed verification."
+        ]
+      },
+      {
+        "heading": "Confirmation, Recognition, and Lasting Scientific Legacy",
+        "paragraphs": [
+          "Subsequent analysis of the complete Run 1 dataset by March 2013 confirmed that the particle possessed zero spin and positive parity, matching the Standard Model Higgs boson. Later LHC runs at 13 and 13.6 teraelectronvolts verified its couplings to force carriers and heavy matter fermions. In October 2013, François Englert and Peter Higgs received the Nobel Prize in Physics for their foundational theoretical breakthrough.",
+          "Beyond completing the Standard Model's roster of elementary particles, the discovery opened a new era in fundamental physics and international scientific governance. Precision measurements of the 125-gigaelectronvolt Higgs sector now serve as a sensitive probe for physics beyond the Standard Model, including dark matter interactions and cosmic vacuum stability, motivating the High-Luminosity LHC upgrade and global debates over next-generation colliders."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "CERN · How did we discover the Higgs boson?",
+        "url": "https://home.cern/science/physics/higgs-boson/how/"
+      },
+      {
+        "label": "CERN · The Higgs boson",
+        "url": "https://home.cern/science/physics/higgs-boson"
+      },
+      {
+        "label": "The Nobel Prize · The Nobel Prize in Physics 2013",
+        "url": "https://www.nobelprize.org/prizes/physics/2013/summary/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Higgs boson",
+        "url": "https://www.britannica.com/science/Higgs-boson"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "รากฐานทางทฤษฎีของกลไกฮิกส์",
+        "paragraphs": [
+          "ในช่วงทศวรรษ 1960 นักฟิสิกส์อนุภาคเผชิญปริศนาทางคณิตศาสตร์สำคัญ แม้หลักสมมาตรเกจจะกำหนดให้อนุภาคสื่อแรงไม่มีมวล แต่ผลการทดลองชี้ว่าแรงนิวเคลียร์อย่างอ่อนมีระยะทำการสั้นมาก ซึ่งหมายความว่าอนุภาคสื่อแรงต้องมีมวล หากขาดกลไกเชื่อมโยงสมมาตรกับมวล สมการจะเกิดค่าอนันต์ที่ไม่สอดคล้องกับธรรมชาติ",
+          "ในปี 1964 นักวิจัยสามกลุ่มได้แก่ โรเบิร์ต บรูต์ กับฟร็องซัวส์ อ็องแกลร์ ปีเตอร์ ฮิกส์ และกลุ่มของเจอรัลด์ กูรัลนิก คาร์ล เฮเกน กับทอม คิบเบิล เสนอการทำลายสมมาตรโดยธรรมชาติผ่านสนามควอนตัมที่แผ่ซ่านทั่วเอกภพ โดยฮิกส์ชี้ว่าการกระตุ้นสนามจะให้โบซอนมีมวล ก่อนที่สตีเวน ไวน์เบิร์ก และอับดุส ซาลาม จะผนวกเข้าสู่ทฤษฎีอิเล็กโทรวีค"
+        ]
+      },
+      {
+        "heading": "จากเครื่องเร่งอนุภาครุ่นก่อนสู่เครื่องแอลเอชซี",
+        "paragraphs": [
+          "การตามหาอนุภาคดังกล่าวกลายเป็นการทดลองที่ยาวนานที่สุดครั้งหนึ่ง ในทศวรรษ 1990 เครื่องแอลอีพีของเซิร์นตัดช่วงมวลที่ต่ำกว่า 114.4 กิกะอิเล็กตรอนโวลต์ออกไป ขณะที่เครื่องเทวาตรอนของเฟอร์มิแล็บในสหรัฐอเมริกาช่วยบีบช่วงมวลให้แคบลงก่อนยุติการทำงานในปี 2011 การไขคำตอบจึงต้องอาศัยเครื่องเร่งอนุภาคพลังงานสูงกว่าเดิมอย่างมาก",
+          "เครื่องเร่งอนุภาคแอลเอชซีซึ่งสร้างในอุโมงค์ยาว 27 กิโลเมตรใต้พรมแดนฝรั่งเศส-สวิตเซอร์แลนด์ใกล้กรุงเจนีวา เริ่มเดินเครื่องในปี 2008 และชนโปรตอนที่พลังงาน 7 เทระอิเล็กตรอนโวลต์ในปี 2010–2011 ก่อนเพิ่มเป็น 8 เทระอิเล็กตรอนโวลต์ในปี 2012 โดยมีเครื่องตรวจวัดอิสระสองเครื่องคือ ATLAS และ CMS ซึ่งแต่ละแห่งมีนักวิทยาศาสตร์ราวสามพันคนคอยตรวจสอบผลร่วมกัน"
+        ]
+      },
+      {
+        "heading": "การตรวจจับอนุภาคชั่วพริบตาจากเศษซากการชน",
+        "paragraphs": [
+          "เนื่องจากฮิกส์โบซอนสลายตัวภายในราว 10⁻²² วินาที ทั้ง ATLAS และ CMS จึงต้องประกอบภาพย้อนกลับจากอนุภาคเสถียรที่พุ่งผ่านอุปกรณ์ติดตามซิลิคอน เครื่องวัดพลังงาน และห้องตรวจวัดมิวออน ช่องทางที่หายากแต่คมชัดที่สุดคือการสลายตัวเป็นโฟตอนพลังงานสูงสองอนุภาค และเป็นเลปตอนมีประจุสี่อนุภาคผ่านคู่แซดโบซอน",
+          "การแยกสัญญาณจริงต้องกลั่นกรองจากการชนโปรตอนนับหลายร้อยล้านล้านครั้ง ซึ่งสัญญาณพื้นหลังมีจำนวนมากกว่าหลายเท่า ทีมวิเคราะห์ของ ATLAS และ CMS ต่างทำงานแบบปิดบังผลเพื่อเลี่ยงอคติ โดยปรับเทียบเครื่องมือและแบบจำลองสถิติตลอดต้นปี 2012 จนถึงเดือนมิถุนายน ทั้งสองคณะจึงพบเหตุการณ์ส่วนเกินกระจุกตัวในย่านมวลเดียวกัน"
+        ]
+      },
+      {
+        "heading": "การประกาศผลครั้งประวัติศาสตร์เมื่อวันที่ 4 กรกฎาคม 2012",
+        "paragraphs": [
+          "วันที่ 4 กรกฎาคม 2012 เซิร์นจัดสัมมนา ณ นครเจนีวาพร้อมถ่ายทอดสดทั่วโลกควบคู่กับการประชุมฟิสิกส์พลังงานสูงที่เมลเบิร์น โจ อินแคนเดลา โฆษก CMS และฟาบิโอลา จาโนตติ โฆษก ATLAS นำเสนอผลข้อมูลปี 2011–2012 โดยต่างรายงานการค้นพบโบซอนเป็นกลางทางไฟฟ้าชนิดใหม่ที่มีมวลราว 125–126 กิกะอิเล็กตรอนโวลต์ หรือหนักกว่าโปรตอนราว 133 เท่า",
+          "ทั้งสองคณะบรรลุระดับนัยสำคัญทางสถิติห้าซิกมา ซึ่งมีโอกาสเกิดจากความบังเอิญต่ำกว่าหนึ่งในสามล้านห้าแสน ท่ามกลางนักทฤษฎีผู้บุกเบิกอย่างฮิกส์ อ็องแกลร์ กูรัลนิก และเฮเกนที่ร่วมงาน ขณะที่บรูต์เสียชีวิตไปในปี 2011 รอล์ฟ-ดีเทอร์ ฮอยเออร์ ผู้อำนวยการใหญ่เซิร์นจึงประกาศว่าเป็นอนุภาคที่สอดคล้องกับฮิกส์โบซอน และย้ำว่าต้องตรวจวัดสปินกับพาริตีต่อ"
+        ]
+      },
+      {
+        "heading": "การยืนยันผล รางวัลเกียรติยศ และมรดกทางวิทยาศาสตร์ระยะยาว",
+        "paragraphs": [
+          "การวิเคราะห์ข้อมูลระยะที่หนึ่งครบถ้วนจนถึงมีนาคม 2013 ยืนยันว่าอนุภาคนี้มีสปินศูนย์และพาริตีบวกตรงตามแบบจำลองมาตรฐาน ส่วนการเดินเครื่องที่พลังงาน 13 และ 13.6 เทระอิเล็กตรอนโวลต์ในเวลาต่อมาช่วยยืนยันการจับคู่กับอนุภาคสื่อแรงและเฟอร์มิออนหนัก และในเดือนตุลาคม 2013 อ็องแกลร์กับฮิกส์ได้รับรางวัลโนเบลสาขาฟิสิกส์ร่วมกัน",
+          "นอกจากจะเติมเต็มอนุภาคมูลฐานในแบบจำลองมาตรฐานแล้ว การค้นพบนี้ยังเปิดพรมแดนใหม่ด้านฟิสิกส์และความร่วมมือระดับโลก การวัดสมบัติของฮิกส์โบซอนอย่างแม่นยำกลายเป็นเครื่องมือสืบค้นฟิสิกส์นอกเหนือแบบจำลองมาตรฐาน เช่น สสารมืดและเสถียรภาพสุญญากาศจักรวาล อันนำไปสู่โครงการแอลเอชซีความส่องสว่างสูงและแผนสร้างเครื่องชนอนุภาครุ่นใหม่"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "CERN · How did we discover the Higgs boson?",
+        "url": "https://home.cern/science/physics/higgs-boson/how/"
+      },
+      {
+        "label": "CERN · The Higgs boson",
+        "url": "https://home.cern/science/physics/higgs-boson"
+      },
+      {
+        "label": "The Nobel Prize · The Nobel Prize in Physics 2013",
+        "url": "https://www.nobelprize.org/prizes/physics/2013/summary/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Higgs boson",
+        "url": "https://www.britannica.com/science/Higgs-boson"
+      }
+    ]
+  }
+}

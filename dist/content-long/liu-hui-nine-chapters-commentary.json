@@ -1,0 +1,124 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "An explanation added to a classic",
+        "paragraphs": [
+          "In 263 CE Liu Hui completed a commentary on the Nine Chapters on the Mathematical Art, one of the most influential works in the Chinese mathematical tradition. The older text contained problems and procedures developed through a long process of compilation. Liu Hui’s contribution was therefore neither the invention of every method nor simply the copying of an established book: he explained, examined, corrected, and extended its reasoning.",
+          "Little is securely known about his life compared with the surviving mathematical work. He lived in the period of the Three Kingdoms, associated with the state of Wei. The date of the commentary is firmer than many details of his biography, so the milestone is best centered on the text and its intellectual practices."
+        ]
+      },
+      {
+        "heading": "Understanding why a procedure works",
+        "paragraphs": [
+          "The Nine Chapters addressed such matters as areas, proportions, grain exchange, construction, taxation, and simultaneous conditions. These settings supplied numerical problems, but the procedures could have a reach beyond the particular story in which they appeared. Liu Hui’s explanations help reveal that generality by analyzing the operations rather than merely repeating their results.",
+          "For a modern reader, an important question is how an algorithm can be justified. Showing that it works for one set of numbers is not enough to establish that it will work throughout its intended range. Liu Hui’s commentary offers forms of reasoning about the magnitudes and transformations involved. Historians therefore study it as evidence for mathematical demonstration in its own textual and material setting."
+        ]
+      },
+      {
+        "heading": "Shapes that explain calculation",
+        "paragraphs": [
+          "Cutting, rearranging, and comparing geometrical figures played important roles in these explanations. Transforming a shape while preserving its area or volume can show why a numerical rule gives the required result. Such reasoning links the visible organization of a figure with the sequence of operations prescribed in a procedure.",
+          "This approach should not be dismissed as an absence of proof because it differs from the literary form of a Greek proposition. Nor should it be rewritten automatically into modern algebra and then treated as if the symbolism were ancient. The historical task is to understand how the original explanation established correctness for its intended readers."
+        ]
+      },
+      {
+        "heading": "Approximating a circle carefully",
+        "paragraphs": [
+          "Liu Hui is particularly associated with the use of polygons to investigate a circle and improve its numerical treatment. Repeated subdivision allows a polygon to fit the curved boundary more closely. The remaining discrepancy becomes an object of reasoning, connecting a practical approximation with an explanation of why refinement improves it.",
+          "The significance lies in attention to both procedure and error. A decimal approximation can be useful, but its reliability depends on how it was obtained and what the reasoning says about the difference from the desired magnitude. Calling this modern calculus would blur historical distinctions; describing it as sophisticated analysis of approximation better identifies the achievement."
+        ]
+      },
+      {
+        "heading": "A continuing conversation in mathematics",
+        "paragraphs": [
+          "The commentary was itself studied and supplemented. Li Chunfeng and his collaborators presented a later layer of commentary in the seventh century, and subsequent readers interpreted the inherited procedures in changing ways. The work’s authority thus depended partly on a continuing conversation, not on a text remaining intellectually untouched.",
+          "Liu Hui’s milestone shows why commentary can be a creative form of mathematical writing. By asking what makes inherited procedures valid, a reader can reshape their meaning and reveal connections among problems. It also broadens the history of proof: systematic justification developed through multiple traditions, with different arrangements of words, figures, numbers, and operations serving the shared purpose of making results understandable."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Liu Hui",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hui/"
+      },
+      {
+        "label": "MacTutor: Nine Chapters",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/"
+      },
+      {
+        "label": "Springer: Teaching mathematical proof with Chinese documents",
+        "url": "https://link.springer.com/chapter/10.1007/978-94-007-2129-6_18"
+      },
+      {
+        "label": "Cambridge: Reading instructions of the past",
+        "url": "https://www.cambridge.org/core/journals/bjhs-themes/article/reading-instructions-of-the-past-classifying-them-and-reclassifying-them-commentaries-on-the-canon-the-nine-chapters-on-mathematical-procedures-from-the-third-to-the-thirteenth-centuries/F402B3DE252D1799135618C259E5C706"
+      },
+      {
+        "label": "Cambridge: Textual procedures and material operations",
+        "url": "https://www.cambridge.org/core/journals/science-in-context/article/interplay-between-textual-procedures-and-material-operations-from-the-viewpoint-of-chinese-mathematical-texts/7E654BC8863452F26F2E0C43892699F4"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "คำอธิบายที่เปลี่ยนการอ่านตำราคลาสสิก",
+        "paragraphs": [
+          "ค.ศ. 263 หลิวฮุยเขียนคำอธิบายตำราจิ่วจางซ่วนซู่ หรือเก้าบทว่าด้วยศิลปะการคำนวณ ซึ่งเป็นงานสำคัญอย่างยิ่งในประเพณีคณิตศาสตร์จีน ตัวตำราเดิมรวบรวมโจทย์และวิธีคำนวณที่ผ่านการสะสมมายาวนาน ผลงานของหลิวฮุยจึงไม่ใช่การประดิษฐ์ทุกวิธีขึ้นใหม่ และไม่ใช่เพียงคัดลอกข้อความเก่า แต่เป็นการตรวจสอบ อธิบาย แก้ไข และขยายเหตุผลของวิธีเหล่านั้น",
+          "รายละเอียดชีวิตของเขาที่ทราบแน่นอนมีน้อยเมื่อเทียบกับเนื้อหาคณิตศาสตร์ที่เหลืออยู่ เขาอยู่ในสมัยสามก๊กและเกี่ยวข้องกับรัฐวุย วันที่ของคำอธิบายมั่นคงกว่ารายละเอียดชีวประวัติหลายอย่าง หมุดหมายนี้จึงควรเน้นงานเขียนและวิธีสร้างความเข้าใจ มากกว่าสร้างเรื่องชีวิตที่หลักฐานยังไม่รองรับ"
+        ]
+      },
+      {
+        "heading": "จากคำตอบสู่เหตุผลของกระบวนวิธี",
+        "paragraphs": [
+          "เก้าบทครอบคลุมเรื่องพื้นที่ สัดส่วน การแลกเปลี่ยนธัญพืช งานก่อสร้าง ภาระทางการคลัง และเงื่อนไขหลายอย่างที่ต้องเป็นจริงพร้อมกัน สถานการณ์เหล่านี้ให้ตัวอย่างโจทย์ แต่กระบวนวิธีอาจใช้ได้กว้างกว่าตัวอย่างที่เล่า หลิวฮุยช่วยเปิดเผยความทั่วไปนั้นด้วยการวิเคราะห์การดำเนินการ ไม่ใช่เพียงย้ำว่าคำตอบสุดท้ายเป็นเท่าใด",
+          "คำถามสำคัญคือจะอธิบายอย่างไรว่าวิธีหนึ่งใช้ได้ การทดลองกับตัวเลขชุดเดียวไม่ได้ยืนยันว่าถูกต้องตลอดขอบเขตการใช้งาน คำอธิบายของหลิวฮุยพิจารณาปริมาณและการแปลงที่เกี่ยวข้อง นักประวัติศาสตร์จึงศึกษางานนี้ในฐานะหลักฐานของการให้เหตุผลทางคณิตศาสตร์ โดยต้องเข้าใจทั้งรูปแบบข้อความและกิจกรรมที่ผู้อ่านในยุคนั้นอาจใช้ประกอบ"
+        ]
+      },
+      {
+        "heading": "รูปทรงที่ทำให้เห็นความถูกต้อง",
+        "paragraphs": [
+          "การตัด การจัดเรียงใหม่ และการเปรียบเทียบรูปเรขาคณิตมีบทบาทในการอธิบาย เมื่อเปลี่ยนรูปโดยรักษาพื้นที่หรือปริมาตรไว้ได้ ก็แสดงความเชื่อมโยงระหว่างรูปเดิมกับกฎคำนวณ วิธีนี้ทำให้ลำดับการดำเนินการที่เป็นตัวเลขสัมพันธ์กับโครงสร้างของปริมาณที่ต้องการหา",
+          "การให้เหตุผลเช่นนี้ไม่ควรถูกตัดสินว่าไม่มีบทพิสูจน์ เพียงเพราะไม่ได้เขียนในรูปเดียวกับข้อเสนอเรขาคณิตกรีก ขณะเดียวกัน การแปลงทุกอย่างเป็นสมการสมัยใหม่แล้วถือว่าสัญลักษณ์เหล่านั้นอยู่ในต้นฉบับก็ทำให้ประวัติศาสตร์คลาดเคลื่อน งานศึกษาต้องถามว่าคำอธิบายเดิมทำให้ผู้อ่านที่ผ่านการฝึกเชื่อมเหตุและผลได้อย่างไร"
+        ]
+      },
+      {
+        "heading": "วงกลมกับความละเอียดของการประมาณ",
+        "paragraphs": [
+          "หลิวฮุยมีชื่อเสียงด้านการใช้รูปหลายเหลี่ยมศึกษาวงกลมและปรับปรุงค่าที่ใช้คำนวณ เมื่อแบ่งด้านให้ละเอียดขึ้น รูปหลายเหลี่ยมจะเข้าใกล้ขอบโค้งมากขึ้น ความคลาดเคลื่อนที่ยังเหลือจึงเป็นสิ่งที่ต้องพิจารณา ไม่ใช่เพียงละเลย การทำซ้ำเชื่อมการประมาณเชิงปฏิบัติเข้ากับคำอธิบายว่าทำไมวิธีจึงดีขึ้น",
+          "ความสำคัญอยู่ที่การสนใจทั้งวิธีทำและข้อจำกัดของผลลัพธ์ ค่าตัวเลขที่ละเอียดมีประโยชน์ แต่ความน่าเชื่อถือขึ้นกับที่มาและเหตุผลเกี่ยวกับส่วนต่างจากปริมาณที่ต้องการ การเรียกสิ่งนี้ว่าแคลคูลัสสมัยใหม่โดยตรงจะทำให้เส้นแบ่งทางประวัติศาสตร์เลือนลง คำอธิบายว่าเป็นการวิเคราะห์การประมาณอย่างลุ่มลึกจึงตรงกับหลักฐานมากกว่า"
+        ]
+      },
+      {
+        "heading": "ตำราที่มีชีวิตผ่านการตีความ",
+        "paragraphs": [
+          "คำอธิบายของหลิวฮุยถูกศึกษาและเสริมต่อ หลี่ฉุนเฟิงและผู้ร่วมงานนำเสนอคำอธิบายอีกชั้นหนึ่งในคริสต์ศตวรรษที่เจ็ด ผู้อ่านรุ่นต่อมายังจัดความสัมพันธ์ของโจทย์และวิธีต่างกันไป อำนาจของตำราจึงเกิดจากการสนทนาทางความคิดที่ต่อเนื่อง ไม่ใช่เพราะเนื้อหาอยู่นิ่งโดยไม่ถูกตั้งคำถาม",
+          "หมุดหมายนี้แสดงว่าอรรถกถาหรือคำอธิบายสามารถเป็นงานสร้างสรรค์ทางคณิตศาสตร์ได้ การถามว่ากระบวนวิธีเก่าถูกต้องเพราะอะไรอาจเปลี่ยนความหมายและเผยความเชื่อมโยงใหม่ระหว่างโจทย์ อีกทั้งช่วยขยายประวัติศาสตร์ของบทพิสูจน์ให้เห็นหลายประเพณี ซึ่งใช้ถ้อยคำ รูปภาพ ตัวเลข และการดำเนินการต่างรูปแบบเพื่อทำให้ผลลัพธ์เข้าใจได้ การอ่านอย่างรอบคอบจึงเห็นทั้งความรู้ที่ได้รับสืบมาและการมีส่วนร่วมเฉพาะของหลิวฮุย"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Liu Hui",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hui/"
+      },
+      {
+        "label": "MacTutor: Nine Chapters",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/"
+      },
+      {
+        "label": "Springer: Teaching mathematical proof with Chinese documents",
+        "url": "https://link.springer.com/chapter/10.1007/978-94-007-2129-6_18"
+      },
+      {
+        "label": "Cambridge: Reading instructions of the past",
+        "url": "https://www.cambridge.org/core/journals/bjhs-themes/article/reading-instructions-of-the-past-classifying-them-and-reclassifying-them-commentaries-on-the-canon-the-nine-chapters-on-mathematical-procedures-from-the-third-to-the-thirteenth-centuries/F402B3DE252D1799135618C259E5C706"
+      },
+      {
+        "label": "Cambridge: Textual procedures and material operations",
+        "url": "https://www.cambridge.org/core/journals/science-in-context/article/interplay-between-textual-procedures-and-material-operations-from-the-viewpoint-of-chinese-mathematical-texts/7E654BC8863452F26F2E0C43892699F4"
+      }
+    ]
+  }
+}

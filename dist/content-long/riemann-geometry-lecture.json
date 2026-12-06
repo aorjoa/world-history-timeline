@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "From Euclidean Certainty to the Göttingen Habilitation",
+        "paragraphs": [
+          "For over two millennia, Euclid’s Elements defined spatial reasoning, treating flat, three-dimensional space as an unquestionable truth of both mathematics and physical nature. By the early nineteenth century, however, investigations into the parallel postulate by Carl Friedrich Gauss, János Bolyai, and Nikolai Lobachevsky had revealed consistent non-Euclidean geometries of curved surfaces. Meanwhile, Gauss’s 1827 treatise on curved surfaces demonstrated that curvature could be measured intrinsically from within a surface without referring to any surrounding space.",
+          "Against this shifting intellectual backdrop, twenty-seven-year-old Bernhard Riemann sought qualification as an unpaid lecturer, or Privatdozent, at the University of Göttingen in 1854. Following German academic custom, Riemann submitted three candidate topics for his mandatory trial lecture. Although his first two proposals dealt with electricity and mathematical physics, the aging Gauss—making one of his final official decisions before his death—selected Riemann’s third and most speculative topic: the hypotheses underlying geometry."
+        ]
+      },
+      {
+        "heading": "The Lecture of June 10, 1854, and the Idea of a Manifold",
+        "paragraphs": [
+          "On June 10, 1854, Riemann delivered his habilitation lecture, “Über die Hypothesen, welche der Geometrie zu Grunde liegen” (“On the Hypotheses Which Lie at the Foundations of Geometry”), before the Göttingen philosophical faculty. Mindful that most attendees were not specialists in advanced analysis, Riemann omitted nearly all algebraic formulas. Instead, he offered a sweeping conceptual reconstruction of how continuous spaces of any dimension can be defined and understood.",
+          "Riemann began by replacing traditional geometric primitives such as points, lines, and planes with the broader notion of an n-fold extended magnitude, later termed a manifold (Mannigfaltigkeit). Within this framework, a space is characterized by the number of independent continuous parameters needed to specify a position, much as color sensations or musical tones form multi-dimensional continua. Crucially, a manifold possesses topological continuity even before any rule of distance or angle is imposed."
+        ]
+      },
+      {
+        "heading": "Intrinsic Measurement, Metrics, and Curvature",
+        "paragraphs": [
+          "Having separated the underlying continuum from its measurement, Riemann asked how lengths and distances are determined within a manifold. Assuming that infinitesimal displacements obey a generalized Pythagorean relation, he proposed measuring arc length through a positive-definite quadratic differential form—known today as the Riemannian metric tensor. Because different metrics can be assigned to the same underlying manifold, geometry ceases to be unique and instead depends on the chosen rule of measurement.",
+          "Riemann then generalized Gauss’s intrinsic theory of two-dimensional surfaces to spaces of arbitrary dimension. He showed that local deviations from flatness are captured at every point by curvatures along two-dimensional directions, a structure later codified in the Riemann curvature tensor. A space could thus be flat, positively curved like a sphere, negatively curved, or vary smoothly in curvature from place to place without ever being embedded in a higher-dimensional ambient space."
+        ]
+      },
+      {
+        "heading": "Posthumous Publication and Mathematical Expansion",
+        "paragraphs": [
+          "Although the shy Riemann had dreaded public speaking, his lecture deeply impressed the notoriously exacting Gauss, who walked home in rare, animated praise of his pupil’s originality. Yet Riemann never published the manuscript during his brief life. Only in 1868, two years after Riemann died of tuberculosis at age thirty-nine, did his friend Richard Dedekind edit and publish the lecture in the Abhandlungen of the Göttingen Royal Society.",
+          "Once in print, the paper catalyzed rapid breakthroughs across European mathematics and theoretical physics. In Britain, William Kingdon Clifford translated the text into English in 1873 and speculated that matter itself might consist of tiny ripples of spatial curvature. On the continent, Elwin Bruno Christoffel, Gregorio Ricci-Curbastro, and Tullio Levi-Civita built absolute differential calculus—modern tensor analysis—giving Riemann’s geometric vision a rigorous algebraic toolkit for curved spaces in arbitrary coordinates."
+        ]
+      },
+      {
+        "heading": "Empirical Space and Modern Mathematical Physics",
+        "paragraphs": [
+          "In the concluding section of his 1854 address, Riemann crossed deliberately from pure mathematics into physics. He argued that because Euclidean geometry is only one logical possibility among infinitely many, the actual metric structure of physical space cannot be deduced by pure reason alone, as Immanuel Kant had contended. Instead, Riemann proposed that the geometry of the universe—and even whether space remains continuous at microscopic scales—must be determined through empirical observation.",
+          "That audacious insight reached its full fruition sixty-one years later when Albert Einstein formulated the general theory of relativity in 1915. Drawing directly on Riemannian geometry and tensor calculus, Einstein replaced Newton’s gravitational force with the curvature of four-dimensional spacetime shaped by matter and energy. Beyond relativity, Riemann’s concept of curved manifolds remains foundational to modern differential geometry, topology, cosmology, and mathematical physics worldwide."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Nineteenth Century Geometry",
+        "url": "https://plato.stanford.edu/entries/geometry-19th/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Bernhard Riemann",
+        "url": "https://www.britannica.com/biography/Bernhard-Riemann"
+      },
+      {
+        "label": "Encyclopædia Britannica · Riemannian geometry",
+        "url": "https://www.britannica.com/science/Riemannian-geometry"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Georg Friedrich Bernhard Riemann",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จากความแน่นอนแบบยุคลิดสู่การสอบรับคุณสมบัติอาจารย์ที่เกิททิงเงิน",
+        "paragraphs": [
+          "เป็นเวลากว่าสองพันปีที่ตำราเอเลเมนต์ส (Elements) ของยุคลิดเป็นกรอบหลักของการคิดเชิงเรขาคณิต โดยถือว่าปริภูมิสามมิติที่แบนราบเป็นสัจธรรมตายตัวทั้งในคณิตศาสตร์และธรรมชาติ ทว่าในช่วงต้นคริสต์ศตวรรษที่สิบเก้า การศึกษาสัจพจน์เส้นขนานโดยคาร์ล ฟรีดริช เกาส์, ยาโนช โบยัย และนิโคไล โลบาเชฟสกี ได้เปิดเผยเรขาคณิตนอกแบบยุคลิดที่สอดคล้องเชิงตรรกะบนพื้นผิวโค้ง ขณะเดียวกัน บทความว่าด้วยพื้นผิวโค้งของเกาส์ในปี ค.ศ. 1827 ยังพิสูจน์ว่าความโค้งวัดได้จากภายในพื้นผิวเองโดยไม่อ้างอิงปริภูมิภายนอก",
+          "ท่ามกลางบรรยากาศทางปัญญาที่เปลี่ยนผ่านนี้ แบร์นฮาร์ด รีมันน์ วัยยี่สิบเจ็ดปี ได้ขอรับคุณสมบัติเป็นอาจารย์อิสระ (Privatdozent) ณ มหาวิทยาลัยเกิททิงเงินใน ค.ศ. 1854 ตามธรรมเนียมเยอรมัน ผู้สมัครต้องเสนอหัวข้อปาฐกถาสามเรื่องให้คณะกรรมการเลือก แม้หัวข้อสองข้อแรกของรีมันน์จะเกี่ยวกับไฟฟ้าและฟิสิกส์เชิงคณิตศาสตร์ แต่เกาส์ในวัยชราซึ่งปฏิบัติหน้าที่สำคัญท้าย ๆ ก่อนถึงแก่กรรม กลับเลือกหัวข้อที่สามอันลึกซึ้งและท้าทายที่สุด คือสมมติฐานที่เป็นรากฐานของเรขาคณิต"
+        ]
+      },
+      {
+        "heading": "ปาฐกถาวันที่ 10 มิถุนายน ค.ศ. 1854 และแนวคิดเรื่องแมนิโฟลด์",
+        "paragraphs": [
+          "เมื่อวันที่ 10 มิถุนายน ค.ศ. 1854 รีมันน์ได้แสดงปาฐกถาเรื่อง “Über die Hypothesen, welche der Geometrie zu Grunde liegen” (“ว่าด้วยสมมติฐานอันเป็นรากฐานของเรขาคณิต”) ต่อหน้าคณาจารย์คณะปรัชญาแห่งมหาวิทยาลัยเกิททิงเงิน ด้วยตระหนักว่าผู้ฟังส่วนใหญ่ไม่ได้เชี่ยวชาญคณิตวิเคราะห์ขั้นสูง รีมันน์จึงละเว้นสูตรคำนวณเชิงพีชคณิตเกือบทั้งหมด แล้วหันมาอธิบายการปฏิรูปมโนทัศน์ว่าด้วยปริภูมิต่อเนื่องในมิติใด ๆ อย่างกระจ่างชัดและเป็นระบบ",
+          "รีมันน์เริ่มต้นด้วยการแทนที่มโนทัศน์ดั้งเดิมอย่างจุด เส้นตรง และระนาบ ด้วยแนวคิดที่กว้างกว่าซึ่งเรียกว่าปริมาณที่มีการแผ่ขยายหลายเท่า หรือที่ต่อมาเรียกว่า แมนิโฟลด์ (manifold / Mannigfaltigkeit) ในกรอบคิดนี้ ปริภูมิถูกกำหนดโดยจำนวนตัวแปรอิสระแบบต่อเนื่องที่ใช้อ้างอิงตำแหน่ง เช่นเดียวกับระบบสีหรือเสียงที่จัดเป็นความต่อเนื่องหลายมิติ ประเด็นสำคัญคือแมนิโฟลด์มีความต่อเนื่องเชิงทอพอโลยีอยู่ก่อนแล้ว แม้ยังไม่ได้กำหนดวิธีวัดระยะทางหรือมุมใด ๆ ก็ตาม"
+        ]
+      },
+      {
+        "heading": "การวัดจากภายใน เมทริก และความโค้งของปริภูมิ",
+        "paragraphs": [
+          "เมื่อแยกความต่อเนื่องของแมนิโฟลด์ออกจากกฎการวัดแล้ว รีมันน์จึงตั้งคำถามว่าจะกำหนดความยาวและระยะทางภายในแมนิโฟลด์ได้อย่างไร โดยสมมติว่าการกระจัดขนาดเล็กในระดับอนันต์สอดคล้องกับความสัมพันธ์แบบพีทาโกรัสในรูปทั่วไป เขาเสนอให้วัดความยาวส่วนโค้งด้วยรูปแบบเชิงอนุพันธ์กำลังสองที่เป็นบวกแน่นอน ซึ่งปัจจุบันเรียกว่า เมทริกเทนเซอร์แบบรีมันน์ เนื่องจากแมนิโฟลด์เดียวกันสามารถกำหนดเมทริกต่างกันได้ เรขาคณิตจึงไม่ได้มีเพียงหนึ่งเดียว หากขึ้นอยู่กับกฎการวัดที่เลือกใช้",
+          "จากนั้นรีมันน์ได้ขยายทฤษฎีความโค้งภายในพื้นผิวสองมิติของเกาส์สู่ปริภูมิที่มีมิติสูงขึ้นโดยไม่จำกัด เขาแสดงให้เห็นว่าความเบี่ยงเบนเฉพาะที่จากความแบนราบ ณ ทุกจุดวัดได้จากความโค้งตามทิศทางสองมิติ ซึ่งเป็นโครงสร้างที่ต่อมาพัฒนาเป็น เทนเซอร์ความโค้งของรีมันน์ ปริภูมิจึงอาจแบนราบ มีความโค้งบวกคล้ายทรงกลม มีความโค้งลบ หรือมีความโค้งแปรผันอย่างราบรื่นจากบริเวณหนึ่งสู่อีกบริเวณหนึ่งได้ โดยไม่ต้องฝังตัวอยู่ในปริภูมิที่ใหญ่กว่าเลย"
+        ]
+      },
+      {
+        "heading": "การตีพิมพ์หลังมรณกรรมและการต่อยอดทางคณิตศาสตร์",
+        "paragraphs": [
+          "แม้รีมันน์ผู้ขี้อายจะเคยหวั่นวิตกการพูดในที่สาธารณะอย่างยิ่ง แต่ปาฐกถาครั้งนี้กลับสร้างความประทับใจอย่างลึกซึ้งแก่เกาส์ผู้เข้มงวด จนเกาส์เดินกลับบ้านพร้อมกล่าวชื่นชมความคิดริเริ่มอันล้ำลึกของศิษย์อย่างตื่นเต้นผิดวิสัย อย่างไรก็ดี รีมันน์ไม่ได้ตีพิมพ์ต้นฉบับนี้ในช่วงชีวิตอันสั้น จนกระทั่ง ค.ศ. 1868 สองปีหลังรีมันน์เสียชีวิตด้วยวัณโรคในวัยสามสิบเก้าปี ริชาร์ด เดเดคินด์ มิตรสหายจึงตรวจชำระและตีพิมพ์ผลงานนี้ในวารสารของราชสมาคมแห่งเกิททิงเงิน",
+          "เมื่อได้รับการตีพิมพ์ บทความนี้ได้กระตุ้นความก้าวหน้าอย่างรวดเร็วทั่วยุโรป ในสหราชอาณาจักร วิลเลียม คิงดอน คลิฟฟอร์ด แปลปาฐกถานี้เป็นภาษาอังกฤษใน ค.ศ. 1873 และตั้งข้อสันนิษฐานว่าสสารอาจเป็นระลอกของความโค้งในปริภูมิ ขณะที่บนภาคพื้นทวีปยุโรป เอลวิน บรูโน คริสทอฟเฟล, เกรกอริโอ ริชชี-คูร์บาสโตร และตุลลิโอ เลวี-ชีวิตา ได้พัฒนาแคลคูลัสเชิงอนุพันธ์สัมบูรณ์หรือการวิเคราะห์เทนเซอร์ เพื่อมอบเครื่องมือคำนวณที่เป็นระบบสำหรับปริภูมิโค้งในทุกระบบพิกัด"
+        ]
+      },
+      {
+        "heading": "ปริภูมิเชิงประจักษ์และจุดกำเนิดฟิสิกส์เชิงคณิตศาสตร์สมัยใหม่",
+        "paragraphs": [
+          "ในช่วงท้ายของปาฐกถา ค.ศ. 1854 รีมันน์ได้ก้าวข้ามพรมแดนจากคณิตศาสตร์บริสุทธิ์เข้าสู่ฟิสิกส์ เขาชี้ว่าเนื่องจากเรขาคณิตแบบยุคลิดเป็นเพียงหนึ่งในความเป็นไปได้ทางตรรกะนับไม่ถ้วน โครงสร้างเมทริกจริงของปริภูมิทางกายภาพจึงไม่อาจรู้ได้จากเหตุผลบริสุทธิ์เพียงอย่างเดียวดังที่อิมมานูเอล คานท์ เคยเสนอไว้ รีมันน์กลับเสนอว่าเรขาคณิตของเอกภพ รวมทั้งคำถามว่าปริภูมิยังคงต่อเนื่องหรือไม่ในระดับจุลภาคที่สุด ต้องอาศัยการสังเกตและประสบการณ์เชิงประจักษ์เป็นผู้ตัดสิน",
+          "แนวคิดอันล้ำหน้านี้ได้บรรลุผลสมบูรณ์ในอีกหกสิบเอ็ดปีต่อมา เมื่ออัลเบิร์ต ไอน์สไตน์ สถาปนาทฤษฎีสัมพัทธภาพทั่วไปใน ค.ศ. 1915 โดยอาศัยเรขาคณิตแบบรีมันน์และแคลคูลัสเทนเซอร์เป็นภาษาหลัก ไอน์สไตน์ได้แทนที่แรงโน้มถ่วงของนิวตันด้วยความโค้งของกาลอวกาศสี่มิติที่สัมพันธ์กับมวลและพลังงาน นอกเหนือจากทฤษฎีสัมพัทธภาพ แนวคิดแมนิโฟลด์และเมทริกของรีมันน์ยังคงเป็นรากฐานสำคัญของเรขาคณิตเชิงอนุพันธ์ ทอพอโลยี จักรวาลวิทยา และฟิสิกส์เชิงคณิตศาสตร์สืบมาจนปัจจุบัน"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia of Philosophy · เรขาคณิตในคริสต์ศตวรรษที่ 19 (Nineteenth Century Geometry)",
+        "url": "https://plato.stanford.edu/entries/geometry-19th/"
+      },
+      {
+        "label": "Encyclopædia Britannica · ชีวประวัติแบร์นฮาร์ด รีมันน์ (Bernhard Riemann)",
+        "url": "https://www.britannica.com/biography/Bernhard-Riemann"
+      },
+      {
+        "label": "Encyclopædia Britannica · เรขาคณิตแบบรีมันน์ (Riemannian geometry)",
+        "url": "https://www.britannica.com/science/Riemannian-geometry"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Georg Friedrich Bernhard Riemann",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/"
+      }
+    ]
+  }
+}

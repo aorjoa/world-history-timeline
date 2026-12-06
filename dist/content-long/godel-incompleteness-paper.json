@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A limit established by mathematical proof",
+        "paragraphs": [
+          "Kurt Gödel’s 1931 paper established the incompleteness theorems, among the most consequential results in mathematical logic. They concerned formal theories with effectively specified axioms and sufficient strength to express elementary arithmetic. The result was not that reasoning had failed, but that rigorous reasoning could prove limitations on what particular systems of reasoning could accomplish.",
+          "Gödel had announced the first result in 1930. Publication supplied the detailed construction and connected it with a second result about consistency. The work entered debates about the foundations of mathematics, especially the ambition to secure mathematical practice through precise formalization and proofs that formal systems could not produce contradictions."
+        ]
+      },
+      {
+        "heading": "The conditions are part of the theorem",
+        "paragraphs": [
+          "A formal theory provides axioms and rules for deriving statements. Consistency means that it does not prove a contradiction. Completeness, in the relevant sense, would mean that for every sentence in its language the theory proves either that sentence or its negation. Effective specification requires that the axioms or proofs can be handled by a mechanical procedure.",
+          "For sufficiently strong theories satisfying the relevant consistency assumptions, such completeness is impossible. The qualifications matter: there are complete weaker theories, and not every collection of truths has an effective axiomatization. Gödel’s original argument used an assumption stronger than ordinary consistency; later work by J. Barkley Rosser refined the first theorem’s requirements."
+        ]
+      },
+      {
+        "heading": "Arithmetic can encode proofs",
+        "paragraphs": [
+          "A decisive technique was to assign numbers to symbols, formulas, and finite sequences representing proofs. Properties of these expressions could then be represented through arithmetic. A theory capable of enough number theory could thereby express statements related to its own formal derivations without needing a mysterious new language outside mathematics.",
+          "Through a carefully controlled self-referential construction, Gödel obtained a sentence that, informally, asserts its own unprovability in the theory. The analogy with everyday self-reference can be helpful, but the mathematical coding and derivation are essential. This is a theorem with explicit assumptions, not simply the liar paradox restated as a slogan."
+        ]
+      },
+      {
+        "heading": "Consistency and the second theorem",
+        "paragraphs": [
+          "The second incompleteness theorem shows that a consistent theory of the relevant kind cannot prove its own consistency when that claim is formalized in the standard appropriate way. The statement depends on how provability and consistency are represented, so the technical conditions are not optional decoration.",
+          "This does not prevent one theory from proving the consistency of another using stronger assumptions. It also does not establish that a system is inconsistent merely because an internal proof is unavailable. The achievement was to identify a precise boundary on certain foundational ambitions, while leaving a substantial field of relative consistency proofs and other logical investigations open."
+        ]
+      },
+      {
+        "heading": "Consequences without exaggerated conclusions",
+        "paragraphs": [
+          "Truth in the intended natural-number interpretation and formal provability must be distinguished. Under suitable assumptions, the constructed sentence is true but unprovable in the specified theory. Adding new axioms can settle particular undecidable statements, yet an effective consistent extension of sufficient strength will face incompleteness again.",
+          "The theorems do not show that all opinions are equally valid or that human minds necessarily surpass every machine. Such claims require further philosophical arguments. Their lasting importance is more exact: mathematics can investigate its own expressive and deductive powers, revealing systematic differences among truth, proof, consistency, and computation. That insight transformed foundational research without diminishing the value of careful demonstration."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Incompleteness theorems",
+        "url": "https://plato.stanford.edu/entries/goedel-incompleteness/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Kurt Godel",
+        "url": "https://plato.stanford.edu/entries/goedel/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Proof theory",
+        "url": "https://plato.stanford.edu/entries/proof-theory/"
+      },
+      {
+        "label": "Solomon Feferman: Godel at IAS",
+        "url": "https://math.stanford.edu/~feferman/papers/Godel-IAS.pdf"
+      },
+      {
+        "label": "MacTutor: Godel scientific biography",
+        "url": "https://mathshistory.st-andrews.ac.uk/DSB/Godel.pdf"
+      },
+      {
+        "label": "Stanford: Computability and incompleteness lecture",
+        "url": "https://theory.stanford.edu/~trevisan/cs154-12/logic5.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ขอบเขตที่พิสูจน์ด้วยเหตุผลคณิตศาสตร์",
+        "paragraphs": [
+          "บทความ ค.ศ. 1931 ของเคิร์ท เกอเดิลแสดงทฤษฎีบทความไม่สมบูรณ์ ซึ่งเป็นผลสำคัญอย่างยิ่งของตรรกศาสตร์คณิตศาสตร์ งานเกี่ยวกับทฤษฎีรูปนัยที่กำหนดสัจพจน์ด้วยกระบวนการมีประสิทธิผล และมีพลังพอแสดงเลขคณิตพื้นฐาน ผลไม่ได้บอกว่าเหตุผลล้มเหลว แต่แสดงว่าเหตุผลที่เคร่งครัดพิสูจน์ข้อจำกัดของระบบให้เหตุผลบางชนิดได้",
+          "เกอเดิลประกาศผลแรกใน ค.ศ. 1930 การตีพิมพ์ให้รายละเอียดการสร้างและเชื่อมกับผลที่สองเรื่องความสอดคล้อง งานเข้าสู่การถกเถียงรากฐานคณิตศาสตร์ โดยเฉพาะความหวังว่าจะทำความรู้เป็นระบบรูปนัยชัดเจน และพิสูจน์ได้ว่าระบบไม่อาจนำไปสู่ข้อขัดแย้ง"
+        ]
+      },
+      {
+        "heading": "เงื่อนไขเป็นส่วนหนึ่งของข้อความ",
+        "paragraphs": [
+          "ทฤษฎีรูปนัยประกอบด้วยสัจพจน์และกฎอนุมาน ความสอดคล้องหมายถึงไม่พิสูจน์ข้อขัดแย้ง ส่วนความสมบูรณ์ในความหมายนี้คือทุกประโยคในภาษาของทฤษฎีมีบทพิสูจน์ตัวมันหรือประโยคปฏิเสธ การกำหนดอย่างมีประสิทธิผลต้องทำให้จัดการสัจพจน์หรือบทพิสูจน์ด้วยกระบวนการเชิงกลได้",
+          "สำหรับทฤษฎีที่เข้มแข็งพอและมีสมมติฐานความสอดคล้องตามที่กำหนด ความสมบูรณ์เช่นนั้นเป็นไปไม่ได้ เงื่อนไขสำคัญเพราะมีทฤษฎีที่อ่อนกว่าซึ่งสมบูรณ์ได้ และกลุ่มความจริงทุกกลุ่มไม่ได้มีสัจพจน์ที่แจกแจงอย่างมีประสิทธิผล เหตุผลเดิมของเกอเดิลใช้สมมติฐานเข้มกว่าความสอดคล้องธรรมดา งานภายหลังของเจ บาร์คลีย์ รอสเซอร์ปรับลดเงื่อนไขของทฤษฎีบทแรก"
+        ]
+      },
+      {
+        "heading": "เลขคณิตสามารถพูดถึงบทพิสูจน์",
+        "paragraphs": [
+          "เทคนิคสำคัญคือกำหนดจำนวนให้สัญลักษณ์ สูตร และลำดับจำกัดซึ่งแทนบทพิสูจน์ สมบัติของข้อความเหล่านี้จึงแสดงผ่านเลขคณิตได้ ทฤษฎีที่มีกำลังพอเกี่ยวกับจำนวนสามารถแสดงประโยคสัมพันธ์กับการอนุมานของตน โดยไม่ต้องอาศัยภาษาเร้นลับที่อยู่นอกคณิตศาสตร์",
+          "ผ่านการสร้างอ้างถึงตนเองอย่างควบคุม เกอเดิลได้ประโยคที่อธิบายอย่างไม่เป็นทางการว่า มันไม่อาจพิสูจน์ได้ในทฤษฎีนี้ การเปรียบกับการอ้างตนเองในชีวิตประจำวันช่วยเริ่มเข้าใจ แต่รหัสและขั้นอนุมานเป็นหัวใจ งานเป็นทฤษฎีบทที่มีสมมติฐานชัด ไม่ใช่เพียงปฏิทรรศน์คนโกหกที่เปลี่ยนถ้อยคำ"
+        ]
+      },
+      {
+        "heading": "ความสอดคล้องกับทฤษฎีบทที่สอง",
+        "paragraphs": [
+          "ทฤษฎีบทที่สองแสดงว่าทฤษฎีสอดคล้องชนิดที่กำหนดไม่อาจพิสูจน์ความสอดคล้องของตนเอง เมื่อข้อความนั้นถูกแสดงภายในด้วยวิธีมาตรฐานที่เหมาะสม ผลขึ้นกับการแทนความพิสูจน์ได้และความสอดคล้อง เงื่อนไขเทคนิคจึงไม่ใช่รายละเอียดตกแต่งที่ละออกได้ทั้งหมด",
+          "ผลไม่ได้ห้ามทฤษฎีหนึ่งพิสูจน์ความสอดคล้องของอีกทฤษฎีโดยใช้สมมติฐานแรงกว่า และไม่ได้บอกว่าระบบขัดแย้งเพียงเพราะหาบทพิสูจน์ภายในไม่ได้ ความสำเร็จคือการระบุขอบเขตอย่างแม่นยำของความหวังด้านรากฐานบางแบบ ขณะเดียวกัน ยังเปิดงานเรื่องความสอดคล้องสัมพัทธ์และการศึกษาตรรกศาสตร์อีกมาก"
+        ]
+      },
+      {
+        "heading": "นัยสำคัญที่ไม่ต้องขยายเกินหลักฐาน",
+        "paragraphs": [
+          "ความจริงในความหมายของจำนวนธรรมชาติที่ตั้งใจใช้ต้องแยกจากความพิสูจน์ได้ในรูปนัย ภายใต้สมมติฐานเหมาะสม ประโยคที่สร้างเป็นจริงแต่พิสูจน์ไม่ได้ในทฤษฎีที่ระบุ การเพิ่มสัจพจน์อาจตัดสินข้อความบางข้อ แต่ส่วนขยายที่ยังสอดคล้อง มีประสิทธิผล และเข้มแข็งพอก็เผชิญความไม่สมบูรณ์อีก",
+          "ทฤษฎีบทไม่ได้แสดงว่าความเห็นทุกอย่างถูกเท่ากัน หรือจิตมนุษย์จำเป็นต้องเหนือเครื่องจักรทุกชนิด ข้อสรุปเช่นนั้นต้องมีเหตุผลปรัชญาเพิ่มเติม ความสำคัญที่แน่นอนคือคณิตศาสตร์ศึกษาพลังการแสดงข้อความและการอนุมานของตนเองได้ และเผยความต่างอย่างเป็นระบบระหว่างความจริง บทพิสูจน์ ความสอดคล้อง และการคำนวณ ข้อเข้าใจนี้เปลี่ยนงานวิจัยรากฐานโดยไม่ได้ลดคุณค่าของการพิสูจน์ที่รอบคอบ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Incompleteness theorems",
+        "url": "https://plato.stanford.edu/entries/goedel-incompleteness/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Kurt Godel",
+        "url": "https://plato.stanford.edu/entries/goedel/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Proof theory",
+        "url": "https://plato.stanford.edu/entries/proof-theory/"
+      },
+      {
+        "label": "Solomon Feferman: Godel at IAS",
+        "url": "https://math.stanford.edu/~feferman/papers/Godel-IAS.pdf"
+      },
+      {
+        "label": "MacTutor: Godel scientific biography",
+        "url": "https://mathshistory.st-andrews.ac.uk/DSB/Godel.pdf"
+      },
+      {
+        "label": "Stanford: Computability and incompleteness lecture",
+        "url": "https://theory.stanford.edu/~trevisan/cs154-12/logic5.pdf"
+      }
+    ]
+  }
+}

@@ -1,11 +1,12 @@
 import { milestoneGroup, milestoneGroupById, milestoneGroupDates, milestoneGroupPanels } from "./milestone-groups.js?v=africa";
+import { createExpandedReading } from "./expanded-reading.js?v=long-content";
 import { migrateLegacySpaceView } from "./view-migrations.js?v=maritime-empires";
 import { events, groups, lanes, present, earliestYear } from "./history.js?v=africa";
 import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=africa";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=maritime-empires";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=content-width";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=long-content";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=expanded-groups";
@@ -116,6 +117,7 @@ contentWidthToggle.addEventListener("click", () => {
   contentWide = !contentWide;
   $("#history").classList.toggle("content-wide", contentWide);
   renderContentWidthToggle();
+  expandedReading.update();
   contentWidthTimer = setTimeout(finishContentWidthChange, contentWidthChanging ? 560 : 0);
 });
 function finishContentWidthChange() {
@@ -135,6 +137,14 @@ let drag = null;
 let wheelGesture = null;
 let wheelFrame = 0;
 let clusterEvents = new Map();
+const expandedReading = createExpandedReading({
+  container: detail,
+  selection: currentSelection,
+  language: () => language,
+  expanded: () => compactDetail.matches ? detailExpanded : contentWide,
+  labels: () => ({ heading: t("expandedReading"), references: t("readingReferences"), loading: t("readingLoading"), unavailable: t("readingUnavailable"), retry: t("readingRetry") }),
+});
+compactDetail.addEventListener("change", () => expandedReading.update());
 const rulerView = createRuler({ container: ruler, formatYear: yearLabel, limits });
 const rangeMotion = createRangeMotion({
   readRange: () => ({ start: axisScale.toUnits(state.range.start), end: axisScale.toUnits(state.range.end) }),
@@ -892,6 +902,7 @@ function renderMilestoneMap(event) {
 }
 
 function renderDetail() {
+  expandedReading.cancel();
   unmountMinimap?.();
   unmountMinimap = undefined;
   const chosen = currentSelection();
@@ -938,9 +949,11 @@ function renderDetail() {
     chosen.significance.map((item) => "<li>" + escape(item) + "</li>").join("") +
     '</ul></section><a class="source-link" href="' + escape(chosen.source[1]) + '" target="_blank" rel="noopener noreferrer">' +
     t("source") + " · " + escape(chosen.source[0]) + '</a>' + renderMilestoneMap(chosen) +
+    '<article class="expanded-reading" aria-label="' + t("expandedReading") + '" hidden></article>' +
     '</div><div class="detail-landscape" aria-hidden="true"></div></div>';
   detail.classList.toggle("detail-expanded", detailExpanded);
   unmountMinimap = mountMinimap(detail.querySelector(".detail-map-interactive"));
+  expandedReading.update();
 }
 
 function updateAll() {
@@ -1418,6 +1431,7 @@ detail.addEventListener("click", (event) => {
     detailExpanded = !detailExpanded;
     detail.classList.toggle("detail-expanded", detailExpanded);
     toggle.setAttribute("aria-expanded", String(detailExpanded));
+    expandedReading.update();
     return;
   }
 });

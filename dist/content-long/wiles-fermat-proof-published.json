@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A Centuries-Old Margin Note and Modern Bridges",
+        "paragraphs": [
+          "Around 1637, French mathematician Pierre de Fermat noted in the margin of Diophantus's Arithmetica that the equation xⁿ + yⁿ = zⁿ has no positive integer solutions for any integer exponent n greater than 2. Fermat claimed a remarkable proof, yet left none behind. Partial breakthroughs by Euler, Germain, Dirichlet, Legendre, and Kummer forged modern algebraic number theory, though the general theorem remained unproved.",
+          "The decisive conceptual shift arrived in the late twentieth century through the Taniyama–Shimura–Weil conjecture, linking rational elliptic curves to modular forms. In 1984, Gerhard Frey proposed that a hypothetical counterexample to Fermat's equation would produce an extraordinary semistable elliptic curve that could not be modular. After Jean-Pierre Serre sharpened this connection into his epsilon conjecture, Kenneth Ribet proved it in 1986, reducing Fermat's Last Theorem to semistable modularity."
+        ]
+      },
+      {
+        "heading": "Seven Years of Solitary Research at Princeton",
+        "paragraphs": [
+          "Inspired by Ribet's 1986 breakthrough, British mathematician Andrew Wiles, a professor at Princeton University in New Jersey, recognized that Fermat's puzzle had finally come within reach. Fascinated by the problem since age ten in Cambridge and trained under John Coates in elliptic curve arithmetic, Wiles spent seven years working in near-total secrecy in his Princeton attic study, confiding only selectively in his colleague Nicholas Katz.",
+          "Rather than confronting Fermat's equation directly, Wiles targeted the modularity of all semistable elliptic curves over the rational numbers. Using Barry Mazur's deformation theory of Galois representations, he recast modularity as an isomorphism between a universal deformation ring R and a Hecke algebra T. To bound the associated Selmer group, he initially adapted the Kolyvagin–Flach Euler system, weaving together Iwasawa theory, class field theory, and commutative algebra."
+        ]
+      },
+      {
+        "heading": "The 1993 Cambridge Announcement and the Hidden Gap",
+        "paragraphs": [
+          "In June 1993, Wiles presented a three-lecture series at the Isaac Newton Institute in Cambridge, England, titled \"Modular Forms, Elliptic Curves and Galois Representations.\" As word spread among attending specialists, tension mounted inside the lecture hall. Concluding his third talk on June 23, 1993, Wiles wrote Fermat's Last Theorem on the chalkboard and announced that his proof of semistable modularity was complete, triggering global media celebration.",
+          "Triumph soon met the exacting standards of refereeing for the Annals of Mathematics. Six referees scrutinized distinct sections of the two-hundred-page draft, with Nicholas Katz pressing Wiles on intricate arguments in the third chapter. By late 1993, they uncovered a critical gap: the Kolyvagin–Flach construction did not yield the required Selmer group bound. In December 1993, Wiles publicly acknowledged the flaw and withdrew the draft."
+        ]
+      },
+      {
+        "heading": "Collaboration with Richard Taylor and the 1995 Publication",
+        "paragraphs": [
+          "After months of exhausting, solitary effort failed to mend the Euler system, Wiles invited his former doctoral student Richard Taylor to join him in Princeton in early 1994. Together they explored ways to rescue the Kolyvagin–Flach approach while revisiting an older Hecke-algebra method Wiles had previously discarded. On September 19, 1994, while examining why the Euler system failed, Wiles suddenly saw how to complete the proof.",
+          "Pairing Wiles's insight with Taylor's commutative-algebraic analysis allowed them to bypass the Euler system completely and seal the gap. After independent verification by referees including Gerd Faltings and Hendrik Lenstra, the landmark work appeared in the May 1995 issue of Annals of Mathematics (Volume 141, Number 3): Wiles's 109-page article \"Modular elliptic curves and Fermat's Last Theorem\" alongside Taylor and Wiles's \"Ring-theoretic properties of certain Hecke algebras.\""
+        ]
+      },
+      {
+        "heading": "Transformative Legacy in Modern Number Theory",
+        "paragraphs": [
+          "The 1995 publication settled a 358-year-old problem and reshaped modern number theory. Beyond closing Fermat's margin note, the Taylor–Wiles patching method inaugurated modularity lifting theorems, proving R = T identities for broad classes of Galois representations. Building directly on this machinery, Christophe Breuil, Brian Conrad, Fred Diamond, and Richard Taylor proved the full Modularity Theorem for all rational elliptic curves in 2001.",
+          "In subsequent decades, Wiles and Taylor's techniques drove major advances across the Langlands program, underpinning proofs of Serre's modularity conjecture and the Sato–Tate conjecture while deepening links between geometry and arithmetic. Wiles received a special silver plaque from the International Mathematical Union in 1998, the Wolf Prize, the Shaw Prize, a knighthood in 2000, and the 2016 Abel Prize, honoring the 1995 papers as a historic milestone."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Norwegian Academy of Science and Letters · Wiles Abel Prize citation (2016)",
+        "url": "https://abelprize.no/sites/default/files/2021-04/citation_en_2016_A.Wiles_.pdf"
+      },
+      {
+        "label": "Annals of Mathematics · Andrew Wiles, \"Modular elliptic curves and Fermat's Last Theorem\" (1995)",
+        "url": "https://annals.math.princeton.edu/1995/141-3/p01"
+      },
+      {
+        "label": "Encyclopædia Britannica · Fermat's Last Theorem",
+        "url": "https://www.britannica.com/science/Fermats-last-theorem"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Andrew John Wiles",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wiles/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บันทึกริมหน้ากระดาษและสะพานเชื่อมแนวคิดสมัยใหม่",
+        "paragraphs": [
+          "ราวปี 1637 ปีแยร์ เดอ แฟร์มาต์ นักคณิตศาสตร์ชาวฝรั่งเศส จดบันทึกไว้ที่ริมหน้ากระดาษหนังสือ Arithmetica ของไดโอแฟนตัสว่า สมการ xⁿ + yⁿ = zⁿ ไม่มีคำตอบเป็นจำนวนเต็มบวกเมื่อ n มากกว่า 2 แม้เขาอ้างว่ามีบทพิสูจน์อันน่าทึ่ง แต่ไม่พบหลักฐานใดในเอกสารที่หลงเหลืออยู่ ต่อมาออยเลอร์ แฌร์แม็ง ดีรีเคล เลอฌ็องดร์ และคุมเมอร์ พิสูจน์ได้บางกรณีและพัฒนาทฤษฎีจำนวนเชิงพีชคณิต ทว่ากรณีทั่วไปยังคงไร้บทพิสูจน์",
+          "จุดเปลี่ยนสำคัญเกิดขึ้นปลายคริสต์ศตวรรษที่ 20 จากข้อความคาดการณ์ทานิยามะ–ชิมูระ–เวย์ ซึ่งเสนอว่าเส้นโค้งวงรีเหนือจำนวนตรรกยะทุกเส้นสอดคล้องกับรูปแบบโมดูลาร์ ในปี 1984 แกร์ฮาร์ด ฟราย เสนอว่าคำตอบค้านสมการแฟร์มาต์จะสร้างเส้นโค้งวงรีกึ่งเสถียรที่ไม่อาจเป็นโมดูลาร์ หลังฌ็อง-ปีแยร์ แซร์ ขัดเกลาความเชื่อมโยง เคนเนธ ริเบต จึงพิสูจน์ได้ในปี 1986 ลดรูปปัญหาแฟร์มาต์สู่สมบัติโมดูลาร์"
+        ]
+      },
+      {
+        "heading": "เจ็ดปีแห่งการค้นคว้าอย่างเงียบงันที่พรินซ์ตัน",
+        "paragraphs": [
+          "เมื่อทราบผลของริเบตในปี 1986 แอนดรูว์ ไวลส์ ศาสตราจารย์ชาวอังกฤษแห่งมหาวิทยาลัยพรินซ์ตันในรัฐนิวเจอร์ซีย์ ตระหนักว่าโจทย์ประวัติศาสตร์นี้อยู่ในระยะเอื้อมถึง ไวลส์ผู้หลงใหลปัญหาแฟร์มาต์ตั้งแต่วัยสิบขวบและศึกษากับจอห์น โคตส์ จึงปลีกตัววิจัยอย่างลับ ๆ ในห้องใต้หลังคาที่พรินซ์ตันนานเจ็ดปี โดยปรึกษาเพียงนิโคลัส แคตซ์ เพื่อนร่วมงานใกล้ชิดเท่านั้น",
+          "แทนที่จะเผชิญหน้ากับสมการแฟร์มาต์โดยตรง ไวลส์มุ่งพิสูจน์ว่าเส้นโค้งวงรีกึ่งเสถียรเหนือจำนวนตรรกยะทุกเส้นมีสมบัติโมดูลาร์ เขาประยุกต์ทฤษฎีการแปรรูปการแทนค่ากาลัวส์ของแบร์รี เมเซอร์ เพื่อแปลงคำถามดังกล่าวเป็นการพิสูจน์สมสัณฐานระหว่างวงแหวน R กับพีชคณิตเฮคเคอ T และเพื่อจำกัดขนาดกลุ่มเซลเมอร์ เขาจึงดัดแปลงวิธีระบบออยเลอร์ของคอลีวากินและฟลัค ผสานทฤษฎีอิวาซาวะเข้ากับพีชคณิตสลับที่"
+        ]
+      },
+      {
+        "heading": "การประกาศที่เคมบริดจ์ในปี 1993 และช่องโหว่ที่ซ่อนเร้น",
+        "paragraphs": [
+          "เดือนมิถุนายน 1993 ไวลส์บรรยายชุดสามตอนที่สถาบันไอแซก นิวตัน เมืองเคมบริดจ์ เรื่องรูปแบบโมดูลาร์ เส้นโค้งวงรี และการแทนค่ากาลัวส์ เมื่อข่าวลือแพร่สะพัด ความตื่นเต้นในห้องบรรยายก็ทวีขึ้น กระทั่งจบการบรรยายครั้งที่สามวันที่ 23 มิถุนายน 1993 ไวลส์เขียนทฤษฎีบทสุดท้ายของแฟร์มาต์บนกระดานดำและประกาศความสำเร็จในการพิสูจน์สมบัติโมดูลาร์กึ่งเสถียร จนกลายเป็นข่าวดังไปทั่วโลก",
+          "ทว่าความยินดีกลับต้องเผชิญการตรวจทานอย่างเข้มงวดจากวารสาร Annals of Mathematics ซึ่งแบ่งต้นฉบับยาวสองร้อยหน้าให้ผู้ทรงคุณวุฒิหกคนตรวจสอบ นิโคลัส แคตซ์ ซักถามรายละเอียดในบทที่สามอย่างต่อเนื่อง จนปลายปี 1993 ทั้งคู่พบช่องโหว่สำคัญเมื่อวิธีของคอลีวากิน–ฟลัคไม่อาจให้ขอบเขตของกลุ่มเซลเมอร์ได้ตามต้องการ ในเดือนธันวาคม 1993 ไวลส์จึงออกแถลงการณ์ยอมรับข้อบกพร่องและระงับการเผยแพร่ต้นฉบับชั่วคราว"
+        ]
+      },
+      {
+        "heading": "ความร่วมมือกับริชาร์ด เทย์เลอร์ และการตีพิมพ์ในปี 1995",
+        "paragraphs": [
+          "หลังพยายามซ่อมระบบออยเลอร์ตามลำพังหลายเดือนแต่ไม่สำเร็จ ต้นปี 1994 ไวลส์จึงเชิญริชาร์ด เทย์เลอร์ อดีตลูกศิษย์ มาร่วมงานที่พรินซ์ตัน ทั้งคู่ช่วยกันอุดรอยรั่วของวิธีคอลีวากิน–ฟลัค พร้อมทบทวนเทคนิคพีชคณิตเฮคเคอที่ไวลส์เคยละทิ้งไป ต่อมาวันที่ 19 กันยายน 1994 ระหว่างวิเคราะห์สาเหตุความล้มเหลวของระบบออยเลอร์ ไวลส์กลับเห็นทางต่อยอดวิธีพีชคณิตเฮคเคอให้สมบูรณ์ได้โดยฉับพลัน",
+          "การผสานแนวคิดของไวลส์เข้ากับการวิเคราะห์เชิงพีชคณิตสลับที่ของเทย์เลอร์ช่วยให้ทั้งคู่ข้ามผ่านระบบออยเลอร์ที่มีปัญหาและปิดช่องโหว่ได้อย่างหมดจด หลังผ่านการตรวจทานจากผู้เชี่ยวชาญอย่างแกร์ด ฟาลทิงส์ และเฮนดริก เลนสตรา บทพิสูจน์ฉบับสมบูรณ์จึงตีพิมพ์ในวารสาร Annals of Mathematics ฉบับพฤษภาคม 1995 เล่มที่ 141 ฉบับที่ 3 ทั้งบทความหลักของไวลส์ความยาว 109 หน้าและบทความร่วมกับเทย์เลอร์"
+        ]
+      },
+      {
+        "heading": "มรดกอันยั่งยืนต่อทฤษฎีจำนวนสมัยใหม่",
+        "paragraphs": [
+          "การตีพิมพ์ในปี 1995 ปิดฉากปริศนาอายุ 358 ปีและพลิกโฉมเรขาคณิตเลขคณิต วิธีของเทย์เลอร์–ไวลส์ได้เปิดศักราชทฤษฎีบทการยกสมบัติโมดูลาร์ เพื่อพิสูจน์ความเท่ากันแบบ R = T สำหรับการแทนค่ากาลัวส์หลากหลายตระกูล จากรากฐานดังกล่าว ในปี 2001 เบรยล์ คอนราด ไดมอนด์ และเทย์เลอร์ จึงต่อยอดพิสูจน์ทฤษฎีบทโมดูลาร์ฉบับสมบูรณ์สำหรับเส้นโค้งวงรีเหนือจำนวนตรรกยะทุกเส้นได้สำเร็จ",
+          "ตลอดหลายทศวรรษต่อมา เทคนิคของไวลส์และเทย์เลอร์ขับเคลื่อนความก้าวหน้าในโครงการแลงแลนดส์ รวมถึงบทพิสูจน์ข้อความคาดการณ์โมดูลาร์ของแซร์และข้อความคาดการณ์ซาโต–เทต พร้อมเชื่อมโยงเลขคณิตกับเรขาคณิตให้แนบแน่นยิ่งขึ้น ผลงานนี้ทำให้ไวลส์ได้รับโล่เงินพิเศษจากสหภาพคณิตศาสตร์นานาชาติในปี 1998 รางวัลวูล์ฟ รางวัลชอว์ บรรดาศักดิ์อัศวินในปี 2000 และรางวัลอาเบลในปี 2016 ยืนยันสถานะหมุดหมายสำคัญแห่งวิทยาศาสตร์สมัยใหม่"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "สถาบันวิทยาศาสตร์และอักษรศาสตร์แห่งนอร์เวย์ · คำประกาศเกียรติคุณรางวัลอาเบลของไวลส์ (2016)",
+        "url": "https://abelprize.no/sites/default/files/2021-04/citation_en_2016_A.Wiles_.pdf"
+      },
+      {
+        "label": "Annals of Mathematics · บทความ \"Modular elliptic curves and Fermat's Last Theorem\" ของแอนดรูว์ ไวลส์ (1995)",
+        "url": "https://annals.math.princeton.edu/1995/141-3/p01"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา · ทฤษฎีบทสุดท้ายของแฟร์มาต์",
+        "url": "https://www.britannica.com/science/Fermats-last-theorem"
+      },
+      {
+        "label": "คลังประวัติศาสตร์คณิตศาสตร์ MacTutor · ชีวประวัติแอนดรูว์ จอห์น ไวลส์",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wiles/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Intellectual Origins in Paris and Hanover",
+        "paragraphs": [
+          "In October 1684, Gottfried Wilhelm Leibniz laid the public foundation for modern mathematical analysis, yet his breakthrough had emerged a decade earlier in Paris. Arriving there in 1672 on a diplomatic mission, the young German scholar studied under the Dutch mathematician Christiaan Huygens. Reading René Descartes, Blaise Pascal, Pierre de Fermat, and Isaac Barrow, Leibniz recognized that finding tangents to curves and calculating areas beneath them were inverse operations.",
+          "Between late 1675 and 1676, Leibniz filled his Paris notebooks with a new symbolic language, introducing the differential d alongside the elongated S symbol for summation. Relocating to Hanover in 1676 as court counselor and librarian, he refined these methods through European correspondence. When Otto Mencke founded Acta Eruditorum in Leipzig in 1682 as Germany's premier scholarly journal, Leibniz gained an international venue to publish his system."
+        ]
+      },
+      {
+        "heading": "Publication of Nova Methodus in Acta Eruditorum",
+        "paragraphs": [
+          "Leibniz's landmark paper appeared in the October 1684 issue of Acta Eruditorum under the Latin title Nova methodus pro maximis et minimis, itemque tangentibus, quae nec fractas nec irrationales quantitates moratur, et singulare pro illis calculi genus. Translated as a new method for maxima, minima, and tangents unhampered by fractional or irrational quantities, the article became the first systematic account of differential calculus ever printed.",
+          "Spanning only seven pages, the memoir was famously terse, presenting algorithmic rules without formal geometric proofs or explicit limits. Earlier tangent methods by Descartes, Fermat, and René-François de Sluse worked on polynomial curves but bogged down when roots or fractions appeared. Leibniz bypassed those tedious eliminations by treating infinitesimal differences as algebraic quantities governed by uniform rules, turning geometric puzzles into routine symbolic calculation."
+        ]
+      },
+      {
+        "heading": "Core Rules, Notation, and Analytical Applications",
+        "paragraphs": [
+          "At the center of the 1684 paper stood Leibniz's differential notation, with symbols such as dx, dy, and dv representing infinitesimal changes in variables along a curve. He stated the fundamental rules concisely: the differential of a constant is zero, differentials distribute across sums and differences, the product rule gives d(xv) = x dv + v dx, and parallel formulas handle quotients as well as integer and fractional powers.",
+          "Leibniz then showed how these rules solved classical problems in geometry and natural philosophy. Setting the ordinate's differential equal to zero identified horizontal tangents at local maxima and minima, while second-order differentials distinguished peaks, valleys, and points of inflection. To prove the method's reach beyond pure geometry, he derived the sine law of optical refraction by optimizing a light ray's path, linking calculus directly to physical law."
+        ]
+      },
+      {
+        "heading": "Continental Reception and the Priority Dispute",
+        "paragraphs": [
+          "Because Leibniz compressed so much novelty into a few cryptic pages, many contemporaries struggled to follow his reasoning. In Basel, however, Jacob and Johann Bernoulli spent several years decoding the 1684 paper, mastering its techniques and extending them into integral calculus and differential equations. Johann Bernoulli later tutored the Marquis de l'Hôpital in Paris, whose 1696 textbook introduced Leibnizian differential calculus across continental Europe.",
+          "Publication also ignited a fierce priority dispute with Isaac Newton, who had developed his method of fluxions in the mid-1660s—nearly two decades earlier—but circulated it only in private manuscripts. Accusations of plagiarism escalated after 1699 and culminated in a 1712 Royal Society inquiry favoring Newton. Although modern historians confirm independent discovery, loyalty to Newton's fluxional dots kept British mathematicians isolated from continental analysis for over a century."
+        ]
+      },
+      {
+        "heading": "Enduring Legacy in Mathematics and Modern Science",
+        "paragraphs": [
+          "The lasting triumph of Leibniz's 1684 paper owed as much to notation as to mathematical substance. Guided by his lifelong quest for a universal symbolic language, Leibniz designed dx, dy, and differential ratios so that the symbols themselves suggested valid operations. Relations like the chain rule and variable substitution became nearly automatic to apply, enabling mathematicians to manipulate complex expressions without rebuilding geometric diagrams.",
+          "Extended by Leonhard Euler, Joseph-Louis Lagrange, and later rigorous analysts such as Augustin-Louis Cauchy and Bernhard Riemann, Leibniz's calculus became the central engine of mathematical analysis. Today, the notation introduced in Leipzig underpins physics, engineering, astronomy, economics, and computational modeling worldwide. By transforming continuous change into an accessible symbolic system, the 1684 treatise reshaped how humanity describes motion, growth, and physical law."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · Gottfried Leibniz",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Gottfried Wilhelm Leibniz",
+        "url": "https://plato.stanford.edu/entries/leibniz/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Gottfried Wilhelm Leibniz",
+        "url": "https://www.britannica.com/biography/Gottfried-Wilhelm-Leibniz"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "รากฐานทางความคิดจากปารีสสู่ฮันโนเวอร์",
+        "paragraphs": [
+          "แม้ผลงานสำคัญของกอทท์ฟรีด วิลเฮล์ม ไลบ์นิซจะตีพิมพ์ในปี ค.ศ. 1684 แต่แนวคิดหลักได้ก่อตัวขึ้นตั้งแต่ทศวรรษก่อนในกรุงปารีส ไลบ์นิซเดินทางมายังเมืองหลวงฝรั่งเศสในปี ค.ศ. 1672 เพื่อปฏิบัติภารกิจทางการทูตและศึกษากับคริสตียาน เฮยเคินส์ จากการอ่านงานของเดการ์ต ปัสกาล แฟร์มา และบาร์โรว์ เขาจึงค้นพบว่าปัญหาเส้นสัมผัสกับปัญหาพื้นที่ใต้เส้นโค้งเชื่อมโยงแบบผกผันต่อกัน",
+          "ระหว่างปลายปี ค.ศ. 1675 ถึง ค.ศ. 1676 ไลบ์นิซบันทึกสัญกรณ์เชิงสัญลักษณ์ใหม่ลงในสมุดโน้ตที่ปารีส โดยนำตัวอักษร d มาแทนผลต่างเชิงอนุพันธ์ควบคู่กับเครื่องหมาย S ทรงยาวสำหรับผลรวม เมื่อย้ายไปรับตำแหน่งที่ปรึกษาและบรรณารักษ์ประจำราชสำนักฮันโนเวอร์ในปี ค.ศ. 1676 เขายังคงขัดเกลาวิธีนี้ผ่านจดหมายโต้ตอบทั่วยุโรป จนเมื่ออ็อทโท เมิงเคอ ก่อตั้งวารสาร Acta Eruditorum ที่ไลพ์ซิกในปี ค.ศ. 1682 ไลบ์นิซจึงมีเวทีสำคัญในการเผยแพร่ระบบของตน"
+        ]
+      },
+      {
+        "heading": "การตีพิมพ์บทความ Nova Methodus ในวารสาร Acta Eruditorum",
+        "paragraphs": [
+          "บทความหมุดหมายของไลบ์นิซตีพิมพ์ในวารสาร Acta Eruditorum ณ เมืองไลพ์ซิก ฉบับเดือนตุลาคม ค.ศ. 1684 ภายใต้ชื่อภาษาละตินว่า Nova methodus pro maximis et minimis, itemque tangentibus, quae nec fractas nec irrationales quantitates moratur, et singulare pro illis calculi genus ชื่อเรื่องประกาศถึงวิธีใหม่ในการหาค่าสูงสุด ค่าต่ำสุด และเส้นสัมผัสที่ไม่ติดขัดด้วยเศษส่วนหรือรากอตรรกยะ นับเป็นการเผยแพร่หลักแคลคูลัสเชิงอนุพันธ์สู่สาธารณะเป็นครั้งแรกในประวัติศาสตร์การพิมพ์ทางวิทยาศาสตร์ยุโรป",
+          "บทความชิ้นนี้ยาวเพียงเจ็ดหน้ากระดาษและเขียนอย่างรวบรัด โดยเสนอกฎเชิงอัลกอริทึมโดยไม่แสดงบทพิสูจน์เรขาคณิตหรือนิยามลิมิต วิธีหาเส้นสัมผัสเดิมของเดการ์ต แฟร์มา และเรอเน-ฟร็องซัว เดอ สลูส มักติดขัดเมื่อสมการมีรากหรือเศษส่วน แต่ไลบ์นิซจัดการผลต่างอันน้อยนิดเหล่านั้นด้วยกฎพีชคณิต ทำให้โจทย์เรขาคณิตที่ยุ่งยากกลายเป็นการคำนวณเชิงสัญลักษณ์ตามขั้นตอนได้ทันที"
+        ]
+      },
+      {
+        "heading": "กฎหลัก สัญกรณ์ และการประยุกต์เชิงวิเคราะห์",
+        "paragraphs": [
+          "หัวใจของบทความปี ค.ศ. 1684 คือสัญกรณ์อนุพันธ์อย่าง dx, dy และ dv ซึ่งแทนความเปลี่ยนแปลงอันน้อยนิดของตัวแปรบนเส้นโค้ง ไลบ์นิซวางกฎพื้นฐานของการหาอนุพันธ์ไว้อย่างกระชับ ได้แก่ อนุพันธ์ของค่าคงตัวมีค่าเป็นศูนย์ กฎเชิงเส้นสำหรับการบวกและการลบ กฎผลคูณในรูป d(xv) = x dv + v dx ตลอดจนกฎผลหารและกฎเลขชี้กำลังซึ่งใช้ได้ทั้งกับเลขจำนวนเต็มและเลขเศษส่วนโดยไม่ต้องกำจัดเครื่องหมายรากทิ้งก่อน",
+          "จากนั้นไลบ์นิซแสดงวิธีนำกฎเหล่านี้ไปแก้ปัญหาคลาสสิก การกำหนดให้ผลต่างของพิกัดตั้งเท่ากับศูนย์ช่วยระบุเส้นสัมผัสแนวนอนที่เป็นจุดสูงสุดหรือต่ำสุดเฉพาะที่ ส่วนอนุพันธ์อันดับสองช่วยแยกจุดยอด จุดต่ำ และจุดเปลี่ยนเว้า นอกจากนี้ เขายังใช้หลักค่าสุดขีดพิสูจน์กฎการหักเหของแสง เชื่อมโยงแคลคูลัสเข้ากับกฎฟิสิกส์โดยตรง"
+        ]
+      },
+      {
+        "heading": "การแพร่หลายในภาคพื้นทวีปยุโรปและข้อพิพาทกับนิวตัน",
+        "paragraphs": [
+          "เนื่องจากไลบ์นิซย่อแนวคิดใหม่ทั้งหมดไว้ในหน้ากระดาษอันจำกัด นักคณิตศาสตร์ร่วมสมัยจำนวนมากจึงอ่านไม่เข้าใจในระยะแรก ทว่าสองพี่น้องยาคอบและโยฮันน์ แบร์นูลลี แห่งเมืองบาเซิล กลับใช้เวลาหลายปีถอดรหัสบทความ ค.ศ. 1684 จนเชี่ยวชาญและต่อยอดสู่แคลคูลัสเชิงปริพันธ์กับสมการเชิงอนุพันธ์ ต่อมาโยฮันน์ยังถ่ายทอดวิชานี้แก่มาควิส เดอ โลปิตาล ซึ่งตีพิมพ์ตำราเล่มแรกในปี ค.ศ. 1696 จนแพร่หลายไปทั่วยุโรป",
+          "การตีพิมพ์ยังจุดชนวนข้อพิพาทเรื่องผู้ค้นพบคนแรกกับไอแซก นิวตัน ผู้พัฒนาวิธีฟลักชันส์ตั้งแต่กลางทศวรรษ 1660 แต่เก็บไว้ในต้นฉบับส่วนตัว ข้อกล่าวหาเรื่องการลอกเลียนแบบรุนแรงขึ้นหลังปี ค.ศ. 1699 จนราชสมาคมลอนดอนออกรายงานเข้าข้างนิวตันในปี ค.ศ. 1712 แม้ปัจจุบันยืนยันว่าทั้งคู่ค้นพบอย่างอิสระ แต่การยึดติดสัญกรณ์จุดทำให้คณิตศาสตร์อังกฤษล้าหลังภาคพื้นทวีปกว่าศตวรรษ"
+        ]
+      },
+      {
+        "heading": "มรดกอันยั่งยืนต่อคณิตศาสตร์และวิทยาศาสตร์สมัยใหม่",
+        "paragraphs": [
+          "ความสำเร็จระยะยาวของบทความปี ค.ศ. 1684 ไม่ได้เกิดจากเนื้อหาเท่านั้น หากยังมาจากพลังของสัญกรณ์ ไลบ์นิซออกแบบ dx, dy และอัตราส่วนเชิงอนุพันธ์ตามอุดมการณ์ภาษาสัญลักษณ์สากล จนเครื่องหมายช่วยชี้นำการคำนวณอย่างเป็นธรรมชาติ กฎลูกโซ่และการเปลี่ยนตัวแปรจึงเขียนและจดจำได้แทบอัตโนมัติ ช่วยให้จัดการนิพจน์ซับซ้อนโดยไม่ต้องย้อนไปสร้างรูปเรขาคณิตใหม่ทุกครั้ง",
+          "เมื่อต่อยอดโดยเลออนฮาร์ด ออยเลอร์ โฌแซ็ฟ-หลุยส์ ลากร็องฌ์ ตลอดจนโอกุสแต็ง-หลุยส์ โกชี และแบร์นฮาร์ด รีมันน์ แคลคูลัสของไลบ์นิซจึงกลายเป็นแกนหลักของคณิตวิเคราะห์ ปัจจุบันสัญกรณ์จากไลพ์ซิกเป็นรากฐานของฟิสิกส์ วิศวกรรมศาสตร์ ดาราศาสตร์ เศรษฐศาสตร์ และแบบจำลองคำนวณทั่วโลก บทความปี ค.ศ. 1684 จึงเปลี่ยนวิธีอธิบายการเคลื่อนที่ การเปลี่ยนแปลง และกฎธรรมชาติของมนุษยชาติอย่างถาวร"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · กอทท์ฟรีด ไลบ์นิซ (Gottfried Leibniz)",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy · กอทท์ฟรีด วิลเฮล์ม ไลบ์นิซ",
+        "url": "https://plato.stanford.edu/entries/leibniz/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · กอทท์ฟรีด วิลเฮล์ม ไลบ์นิซ",
+        "url": "https://www.britannica.com/biography/Gottfried-Wilhelm-Leibniz"
+      }
+    ]
+  }
+}

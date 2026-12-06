@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A mathematical model rather than a built machine",
+        "paragraphs": [
+          "Alan Turing’s On Computable Numbers, with an Application to the Entscheidungsproblem was submitted in 1936 and appeared in the Proceedings of the London Mathematical Society in the 1936–1937 volume. The paper introduced abstract machines to investigate what could be calculated by a definite mechanical procedure. It was a foundational contribution to computation, not the announcement of a completed electronic computer.",
+          "The word computer in its historical setting could refer to a person performing calculations. Turing analyzed the elementary actions such a person could carry out while following explicit rules. By reducing those actions to a simple formal model, he could ask both what procedures could achieve and where their limitations lay."
+        ]
+      },
+      {
+        "heading": "A tape, symbols, and finite rules",
+        "paragraphs": [
+          "In the familiar description, a machine works with a tape divided into squares, a finite collection of symbols, and a reading and writing head. Its current state and the symbol being read determine the next action: writing, moving, and changing state. A finite instruction table specifies the behavior.",
+          "The tape supplies potentially unbounded working space, while each individual step is local and precisely described. This combination matters. The model does not assume that an actual physical device possesses infinite storage at once; it abstracts away a fixed storage limit so that the question concerns procedure rather than the size of a particular manufactured machine."
+        ]
+      },
+      {
+        "heading": "One machine can interpret another",
+        "paragraphs": [
+          "Turing showed how machine descriptions could themselves be encoded and supplied as data. A universal machine could then simulate the behavior of a machine described to it. Different tasks did not require a completely unrelated theoretical device, provided that the relevant instructions were represented in the appropriate form.",
+          "This is a deep connection between instructions and information. It helps explain why the paper became important to later thinking about general-purpose computers. The relationship should not erase the engineering history of stored-program machines, however. Building fast, reliable hardware and workable memory systems required many additional contributions and design choices."
+        ]
+      },
+      {
+        "heading": "A boundary to general decision procedures",
+        "paragraphs": [
+          "The investigation also produced negative results. Some questions about the behavior of arbitrary machines cannot be settled by one mechanical procedure that always gives the correct answer. Modern discussions often illustrate this through the halting problem; Turing’s original argument used its own formulations involving machine behavior and computable sequences.",
+          "He applied the analysis to the Entscheidungsproblem, the decision problem for first-order logic. There could be no general mechanical method deciding every case of the required kind. Alonzo Church independently reached a related negative conclusion through a different formal approach, and the relationship among these approaches became central to the theory of computation."
+        ]
+      },
+      {
+        "heading": "What the model does and does not promise",
+        "paragraphs": [
+          "The Church–Turing thesis connects effectively calculable procedures with the functions computable by these formal models. Because the informal idea of an effective procedure is involved, the thesis has a different status from a theorem proved entirely inside a specified formal system. Its support includes the convergence of independently developed models.",
+          "The paper did not show that every mathematical question is computable, or that a universal machine can solve every task efficiently. Computability and the resources required for computation are distinct questions. This milestone established a durable language for studying both possibility and limitation, transforming calculation from a practical activity alone into an object of precise mathematical investigation."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Turing: Original paper Stanford copy",
+        "url": "https://theory.stanford.edu/~trevisan/cs172-07/turing36.pdf"
+      },
+      {
+        "label": "Stanford Encyclopedia: Turing machines",
+        "url": "https://plato.stanford.edu/entries/turing-machine/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Computability",
+        "url": "https://plato.stanford.edu/entries/computability/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Computing history",
+        "url": "https://plato.stanford.edu/entries/computing-history/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Church-Turing thesis",
+        "url": "https://plato.stanford.edu/entries/church-turing/"
+      },
+      {
+        "label": "Centre for Computing History: Turing 1936",
+        "url": "https://www.computinghistory.org.uk/det/6028/In%201936"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "แบบจำลองคณิตศาสตร์ มิใช่เครื่องที่สร้างเสร็จ",
+        "paragraphs": [
+          "แอลัน ทัวริงส่งบทความว่าด้วยจำนวนที่คำนวณได้พร้อมการประยุกต์กับปัญหาการตัดสินใน ค.ศ. 1936 งานปรากฏในวารสารสมาคมคณิตศาสตร์ลอนดอนเล่มปี 1936–1937 โดยเสนอเครื่องนามธรรมเพื่อศึกษาว่าอะไรคำนวณได้ด้วยกระบวนการเชิงกลที่แน่นอน นี่เป็นรากฐานของทฤษฎีการคำนวณ ไม่ใช่ประกาศเครื่องคอมพิวเตอร์อิเล็กทรอนิกส์ที่สร้างเสร็จแล้ว",
+          "คำว่าคอมพิวเตอร์ในบริบทเดิมอาจหมายถึงคนทำการคำนวณ ทัวริงวิเคราะห์การกระทำพื้นฐานของคนที่ทำตามกฎอย่างชัดเจน แล้วลดให้เป็นแบบจำลองรูปนัยเรียบง่าย วิธีนี้ทำให้ถามได้ทั้งว่ากระบวนวิธีทำอะไรสำเร็จ และมีขอบเขตที่ใด โดยไม่ต้องเริ่มจากรายละเอียดเครื่องจักรเฉพาะรุ่น"
+        ]
+      },
+      {
+        "heading": "เทป สัญลักษณ์ และกฎจำกัด",
+        "paragraphs": [
+          "คำอธิบายที่คุ้นใช้เทปแบ่งเป็นช่อง ชุดสัญลักษณ์จำนวนจำกัด และหัวอ่านเขียน สถานะปัจจุบันกับสัญลักษณ์ที่อ่านกำหนดการกระทำต่อไป ได้แก่ เขียน เลื่อน และเปลี่ยนสถานะ ตารางคำสั่งซึ่งมีความยาวจำกัดกำหนดพฤติกรรมทั้งหมด จึงตรวจได้ว่าแต่ละขั้นเกิดจากกฎใด",
+          "เทปให้พื้นที่ทำงานที่ขยายได้โดยไม่กำหนดขอบเขตตายตัว ขณะที่แต่ละก้าวเกี่ยวข้องกับตำแหน่งจำกัดและมีคำอธิบายแม่นยำ แบบจำลองไม่ได้อ้างว่าอุปกรณ์จริงต้องมีหน่วยเก็บข้อมูลอนันต์พร้อมกัน แต่ละข้อจำกัดพื้นที่คงที่ออกเพื่อให้คำถามเป็นเรื่องกระบวนวิธี ไม่ใช่ขนาดเครื่องที่โรงงานผลิตได้ในเวลาหนึ่ง"
+        ]
+      },
+      {
+        "heading": "เครื่องเดียวอ่านคำอธิบายเครื่องอื่น",
+        "paragraphs": [
+          "ทัวริงแสดงว่าคำอธิบายเครื่องสามารถเข้ารหัสและป้อนเป็นข้อมูล เครื่องสากลจึงจำลองการทำงานของเครื่องที่ถูกบรรยายให้ได้ งานแต่ละชนิดไม่จำเป็นต้องมีอุปกรณ์ทางทฤษฎีที่แยกขาดทั้งหมด หากแทนคำสั่งในรูปที่เครื่องสากลอ่านได้",
+          "นี่เป็นความสัมพันธ์ลึกระหว่างคำสั่งกับข้อมูล และช่วยอธิบายว่าทำไมบทความสำคัญต่อความคิดเรื่องคอมพิวเตอร์อเนกประสงค์ภายหลัง แต่ไม่ควรลบประวัติวิศวกรรมของเครื่องเก็บโปรแกรม การสร้างฮาร์ดแวร์ที่เร็ว เชื่อถือได้ และมีหน่วยความจำใช้จริงยังต้องอาศัยผลงานและทางเลือกออกแบบอีกจำนวนมาก"
+        ]
+      },
+      {
+        "heading": "ขอบเขตของวิธีตัดสินทั่วไป",
+        "paragraphs": [
+          "การศึกษายังให้ผลด้านความเป็นไปไม่ได้ คำถามบางชนิดเกี่ยวกับพฤติกรรมเครื่องใดก็ได้ไม่อาจตัดสินด้วยกระบวนการเดียวที่ตอบถูกและจบเสมอ การอธิบายปัจจุบันมักใช้ปัญหาการหยุดทำงาน ส่วนบทความเดิมมีรูปแบบเฉพาะเกี่ยวกับพฤติกรรมเครื่องและลำดับที่คำนวณได้ จึงควรแยกภาษาสอนสมัยใหม่จากข้อความเดิม",
+          "ทัวริงนำผลไปใช้กับปัญหาการตัดสินสำหรับตรรกศาสตร์อันดับหนึ่ง ซึ่งไม่อาจมีวิธีเชิงกลทั่วไปตัดสินทุกกรณีตามเงื่อนไข อลอนโซ เชิร์ชได้ข้อสรุปด้านลบที่เกี่ยวข้องอย่างเป็นอิสระด้วยวิธีรูปนัยอีกแบบ ความสัมพันธ์ระหว่างแนวทางเหล่านี้กลายเป็นหัวใจของทฤษฎีการคำนวณ"
+        ]
+      },
+      {
+        "heading": "สิ่งที่ความเป็นสากลไม่ได้รับประกัน",
+        "paragraphs": [
+          "วิทยานิพนธ์เชิร์ช–ทัวริงเชื่อมแนวคิดกระบวนการคำนวณที่มีประสิทธิผลกับฟังก์ชันที่แบบจำลองเหล่านี้คำนวณได้ เนื่องจากเกี่ยวข้องกับแนวคิดไม่เป็นทางการเรื่องวิธีทำ จึงมีสถานะต่างจากทฤษฎีบทภายในระบบรูปนัยที่กำหนดไว้ครบ การที่แบบจำลองอิสระหลายแบบให้ขอบเขตตรงกันเป็นส่วนสำคัญของเหตุผลสนับสนุน",
+          "บทความไม่ได้บอกว่าคำถามคณิตศาสตร์ทุกข้อคำนวณได้ หรือเครื่องสากลแก้ทุกงานอย่างรวดเร็ว ความคำนวณได้กับทรัพยากรที่ต้องใช้เป็นคนละคำถาม หมุดหมายสร้างภาษาที่ใช้ศึกษาทั้งความเป็นไปได้และข้อจำกัด ทำให้การคำนวณไม่ใช่เพียงกิจกรรมปฏิบัติ แต่เป็นสิ่งที่ตรวจด้วยคณิตศาสตร์อย่างแม่นยำ และเปิดทางให้งานตรรกศาสตร์กับคอมพิวเตอร์พัฒนาร่วมกันต่อไป"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Turing: Original paper Stanford copy",
+        "url": "https://theory.stanford.edu/~trevisan/cs172-07/turing36.pdf"
+      },
+      {
+        "label": "Stanford Encyclopedia: Turing machines",
+        "url": "https://plato.stanford.edu/entries/turing-machine/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Computability",
+        "url": "https://plato.stanford.edu/entries/computability/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Computing history",
+        "url": "https://plato.stanford.edu/entries/computing-history/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Church-Turing thesis",
+        "url": "https://plato.stanford.edu/entries/church-turing/"
+      },
+      {
+        "label": "Centre for Computing History: Turing 1936",
+        "url": "https://www.computinghistory.org.uk/det/6028/In%201936"
+      }
+    ]
+  }
+}

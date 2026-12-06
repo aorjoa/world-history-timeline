@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A five-game match in Seoul",
+        "paragraphs": [
+          "From 9 to 15 March 2016 DeepMind’s AlphaGo played the South Korean professional Lee Sedol in a five-game Go match in Seoul. AlphaGo won four games and Lee won one. The result demonstrated that a computer system could defeat a player of the highest professional level in a game long considered an especially demanding challenge for artificial intelligence.",
+          "The achievement should be stated at the scale of the contest. It was a landmark in Go performance, not a proof that the system possessed every form of human intelligence. The public match made a specialized technical result unusually visible, allowing audiences to follow the decisions of both competitors move by move."
+        ]
+      },
+      {
+        "heading": "Why Go was a difficult target",
+        "paragraphs": [
+          "Go combines relatively simple rules with a vast space of possible positions and sequences. A program cannot practically examine every continuation to the end of a full game. Strong play therefore requires selecting promising moves and evaluating positions without exhaustively searching every possibility.",
+          "Human experts use experience and pattern recognition as well as deliberate reading of variations. AlphaGo approached the problem through learned models and search. The comparison helps explain the challenge without assuming that the computer experienced intuition, understanding, or pressure in the same way as its opponent. Similar outward performance does not establish identical internal processes."
+        ]
+      },
+      {
+        "heading": "Learning guided the search",
+        "paragraphs": [
+          "AlphaGo combined deep neural networks with Monte Carlo tree search. Policy-related networks helped identify promising moves, while a value network helped estimate the likely outcome of positions. Search then explored selected continuations rather than treating every possible move as equally worth examining.",
+          "The system used both learning from human games and reinforcement learning through self-play. This distinction is important because later AlphaGo Zero research, published in 2017, emphasized learning without human game examples. Assigning that later approach unchanged to the version that faced Lee would collapse different stages of the research."
+        ]
+      },
+      {
+        "heading": "The games revealed strength and vulnerability",
+        "paragraphs": [
+          "The first three wins secured the match for AlphaGo. Lee’s victory in the fourth game showed that the system could still encounter difficult positions and make consequential mistakes. The final game produced the four-to-one result. A match score gives a clear outcome while the individual games reveal a more nuanced interaction.",
+          "Observers closely examined moves that seemed unconventional or difficult to anticipate. Those moments encouraged players to reconsider assumptions about strong play. They did not by themselves prove creativity or consciousness in a philosophical sense, but they showed that a learned system could generate strategically effective choices outside familiar human expectations."
+        ]
+      },
+      {
+        "heading": "A benchmark with wider consequences",
+        "paragraphs": [
+          "The match helped demonstrate the value of combining learned representations with planning and search. It also encouraged investigation of reinforcement learning in settings beyond board games. Transferring such methods requires care, because real-world tasks may lack complete rules, reliable simulations, clear rewards, or the ability to generate enormous numbers of practice games.",
+          "The milestone’s lasting importance is therefore methodological and public. A long-standing benchmark was crossed in a transparent contest, and the result changed expectations about what machine learning could accomplish. Its precise lesson is not that every problem had become solvable, but that carefully designed learning and search could reach exceptional performance in a complex domain once thought to rely heavily on uniquely human judgment."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "DeepMind: AlphaGo research",
+        "url": "https://deepmind.google/research/alphago/"
+      },
+      {
+        "label": "British Go Association: Match report",
+        "url": "https://britgo.org/alphago-leesedol"
+      },
+      {
+        "label": "Nature: Neural networks and tree search",
+        "url": "https://doi.org/10.1038/nature16961"
+      },
+      {
+        "label": "DeepMind: Lessons from Seoul",
+        "url": "https://blog.google/innovation-and-ai/products/what-we-learned-in-seoul-with-alphago/"
+      },
+      {
+        "label": "British Go Association: Fourth game",
+        "url": "https://www.britgo.org/news/2016/alphago4"
+      },
+      {
+        "label": "Nature: Later AlphaGo Zero research",
+        "url": "https://www.nature.com/articles/nature24270"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การแข่งขันห้าเกมที่กรุงโซล",
+        "paragraphs": [
+          "ระหว่างวันที่ 9–15 มีนาคม ค.ศ. 2016 อัลฟาโกของดีปมายด์แข่งหมากล้อมห้าเกมกับอีเซดล นักเล่นอาชีพเกาหลีใต้ ที่กรุงโซล ระบบชนะสี่เกม ส่วนอีชนะหนึ่ง ผลแสดงว่าคอมพิวเตอร์เอาชนะผู้เล่นระดับยอดเยี่ยมได้ในเกมที่ถือเป็นความท้าทายยากของปัญญาประดิษฐ์มายาวนาน",
+          "ควรระบุความสำเร็จตามขนาดการแข่งขัน นี่เป็นหลักหมายสมรรถนะหมากล้อม ไม่ใช่บทพิสูจน์ว่าระบบมีสติปัญญามนุษย์ทุกด้าน การแข่งสาธารณะทำให้ผลเทคนิคเฉพาะมองเห็นกว้าง ผู้ชมติดตามการตัดสินใจของทั้งสองฝ่ายทีละตา จึงประเมินผลงานผ่านเหตุการณ์จริง ไม่ใช่เพียงคะแนนที่ผู้สร้างประกาศ"
+        ]
+      },
+      {
+        "heading": "เหตุใดหมากล้อมเป็นเป้าหมายยาก",
+        "paragraphs": [
+          "หมากล้อมมีกฎค่อนข้างเรียบง่าย แต่มีตำแหน่งและลำดับตาที่เป็นไปได้มหาศาล โปรแกรมไม่อาจตรวจทุกทางจนจบเกมเต็มอย่างปฏิบัติได้ การเล่นเก่งจึงต้องเลือกตาที่มีแนวโน้มดีและประเมินตำแหน่งโดยไม่ค้นทุกความเป็นไปได้เท่ากัน",
+          "ผู้เชี่ยวชาญมนุษย์ใช้ประสบการณ์ การจำแบบแผน และการอ่านลำดับอย่างตั้งใจ อัลฟาโกใช้แบบจำลองเรียนรู้กับการค้น การเปรียบช่วยอธิบายโจทย์โดยไม่สมมติว่าคอมพิวเตอร์มีประสบการณ์สัญชาตญาณ ความเข้าใจ หรือแรงกดดันเหมือนคู่แข่ง ผลภายนอกคล้ายกันไม่ยืนยันว่ากระบวนการภายในเหมือนกัน"
+        ]
+      },
+      {
+        "heading": "การเรียนรู้ช่วยนำการค้น",
+        "paragraphs": [
+          "อัลฟาโกรวมโครงข่ายประสาทลึกกับการค้นต้นไม้แบบมอนติคาร์โล เครือข่ายด้านนโยบายช่วยเลือกตาน่าสนใจ ส่วนเครือข่ายค่าช่วยประมาณผลจากตำแหน่ง การค้นจึงสำรวจแนวทางที่เลือก แทนถือว่าทุกตาควรถูกตรวจด้วยแรงเท่ากัน โครงสร้างนี้ทำให้การเรียนรู้และการวางแผนทำงานเสริมกัน",
+          "ระบบใช้ทั้งตัวอย่างเกมมนุษย์และการเรียนรู้เสริมกำลังผ่านเล่นกับตนเอง ต้องแยกจากอัลฟาโกซีโรที่ตีพิมพ์ ค.ศ. 2017 ซึ่งเน้นเรียนโดยไม่ใช้ตัวอย่างเกมมนุษย์ การนำแนวทางหลังไปใส่ในรุ่นที่แข่งกับอีทั้งหมดจะยุบพัฒนาการต่างช่วง และทำให้เข้าใจที่มาความสามารถผิด"
+        ]
+      },
+      {
+        "heading": "เกมเผยทั้งพลังและช่องอ่อน",
+        "paragraphs": [
+          "การชนะสามเกมแรกทำให้อัลฟาโกชนะชุดแน่นอนแล้ว ชัยชนะของอีในเกมสี่แสดงว่าระบบยังพบตำแหน่งยากและทำพลาดสำคัญได้ เกมสุดท้ายทำผลรวมสี่ต่อหนึ่ง คะแนนให้ผลตัดสินชัด แต่เกมแต่ละเกมเผยปฏิสัมพันธ์ละเอียดกว่าคำว่ามนุษย์แพ้เครื่องเพียงประโยคเดียว",
+          "ผู้ชมศึกษาตาที่ดูนอกแบบหรือคาดยากอย่างใกล้ชิด ช่วงเหล่านี้ชวนให้ผู้เล่นทบทวนสมมติฐานเรื่องการเล่นดี แต่ไม่ได้พิสูจน์ความสร้างสรรค์หรือจิตสำนึกในความหมายปรัชญาด้วยตัวเอง สิ่งที่แสดงคือระบบเรียนรู้สร้างทางเลือกเชิงกลยุทธ์มีผลได้ ซึ่งอยู่นอกความคาดหมายที่คุ้นของมนุษย์"
+        ]
+      },
+      {
+        "heading": "เกณฑ์วัดที่ส่งผลออกนอกกระดาน",
+        "paragraphs": [
+          "การแข่งขันช่วยแสดงคุณค่าของการรวมการแทนข้อมูลที่เรียนรู้กับการวางแผนและค้นหา และกระตุ้นการศึกษาการเรียนรู้เสริมกำลังนอกเกม การย้ายวิธีต้องระวัง เพราะงานจริงอาจไม่มีกฎครบ แบบจำลองเชื่อถือได้ รางวัลชัด หรือโอกาสสร้างเกมฝึกจำนวนมหาศาลเหมือนระบบนี้",
+          "ความสำคัญยั่งยืนจึงเป็นทั้งวิธีวิจัยและเหตุการณ์สาธารณะ เกณฑ์วัดที่ยากถูกข้ามในการแข่งที่ติดตามได้ และเปลี่ยนความคาดหมายต่อการเรียนรู้ของเครื่อง บทเรียนแม่นยำไม่ใช่ทุกปัญหาแก้ได้แล้ว แต่การออกแบบการเรียนรู้กับการค้นอย่างรอบคอบให้สมรรถนะยอดเยี่ยมในโดเมนซับซ้อนซึ่งเคยคิดว่าต้องพึ่งวิจารณญาณมนุษย์เป็นพิเศษ การรักษาขอบเขตนี้ทำให้เห็นความสำเร็จโดยไม่ขยายคำกล่าวเกินหลักฐาน"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "DeepMind: AlphaGo research",
+        "url": "https://deepmind.google/research/alphago/"
+      },
+      {
+        "label": "British Go Association: Match report",
+        "url": "https://britgo.org/alphago-leesedol"
+      },
+      {
+        "label": "Nature: Neural networks and tree search",
+        "url": "https://doi.org/10.1038/nature16961"
+      },
+      {
+        "label": "DeepMind: Lessons from Seoul",
+        "url": "https://blog.google/innovation-and-ai/products/what-we-learned-in-seoul-with-alphago/"
+      },
+      {
+        "label": "British Go Association: Fourth game",
+        "url": "https://www.britgo.org/news/2016/alphago4"
+      },
+      {
+        "label": "Nature: Later AlphaGo Zero research",
+        "url": "https://www.nature.com/articles/nature24270"
+      }
+    ]
+  }
+}

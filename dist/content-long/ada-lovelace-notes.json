@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A translation becomes an original contribution",
+        "paragraphs": [
+          "In 1843, Ada Lovelace published an English translation of Luigi Menabrea’s account of Charles Babbage’s proposed Analytical Engine, accompanied by seven extensive notes of her own. The result was much more than a translation. It explained the machine’s organization, explored how operations could be arranged, and considered what a general calculating machine might do. The publication gave readers access to an ambitious design that had not been completed as a working machine.",
+          "Lovelace worked in correspondence with Babbage, so the notes belong to a collaborative intellectual setting. Their relationship does not erase her authorship, but it cautions against presenting the text as an invention produced in complete isolation. The milestone is the publication of a detailed explanation and example of machine-directed calculation, rather than the successful operation of an electronic computer."
+        ]
+      },
+      {
+        "heading": "Beyond a machine for one fixed calculation",
+        "paragraphs": [
+          "Babbage’s earlier Difference Engine was intended for a particular class of numerical table-making. The Analytical Engine was a more general design, with a way to store quantities and a mechanism for carrying out operations. Instructions would be supplied using punched cards. This separation between a machine’s physical structure and the sequence of operations it could perform was central to the possibilities Lovelace examined.",
+          "A general-purpose design does not mean a machine automatically knows which problem to solve. Someone must express a process in a form the mechanism can follow. Lovelace’s notes described relationships among operations, variables, and repeated steps. They therefore help readers see the intellectual work needed to turn a mathematical expression into a procedure, rather than imagining computation as the direct mechanical reading of a familiar equation."
+        ]
+      },
+      {
+        "heading": "The Bernoulli-number example",
+        "paragraphs": [
+          "The most celebrated part, Note G, included a table showing how the engine could calculate Bernoulli numbers. The table tracked successive operations and the use of stored quantities. Historians frequently identify it as the first published computer program, although its form can also be described more precisely as a detailed execution scheme for a proposed machine. The terminology depends partly on how a historian defines programming.",
+          "This qualification does not make the example unimportant. It showed a procedure in enough detail to connect mathematics with the organization of a machine. It also exposed the need to manage intermediate results, reuse values, and arrange operations in a valid order. Because the Analytical Engine was not completed, the table was an intellectual demonstration of intended execution, not a record of a fully built engine running the calculation successfully."
+        ]
+      },
+      {
+        "heading": "Symbols and the limits of the machine",
+        "paragraphs": [
+          "Lovelace considered whether the engine’s methods could apply beyond ordinary numbers, provided relationships could be expressed in a suitable symbolic form. Her discussion of music is often remembered for this reason. The importance is not that the unfinished machine actually composed music, but that she recognized a distinction between physical calculation and the meanings assigned to the symbols being manipulated.",
+          "She also considered limits. A machine follows operations that people know how to specify; claims about what such a system originates require careful examination. Reading these passages in their nineteenth-century context is more informative than treating them as exact predictions of every modern debate about artificial intelligence. They show a thinker asking what formal operations could represent and what assumptions are involved in attributing creativity to machinery."
+        ]
+      },
+      {
+        "heading": "A publication whose reputation grew later",
+        "paragraphs": [
+          "The notes became a major reference point in later histories of computing and in recognition of women’s contributions to mathematics and technology. Their enduring value includes technical detail as well as imaginative scope. The 1843 milestone joins translation, mathematical explanation, collaboration, and a vision of symbolic computation. It should be understood through the surviving text and correspondence, with a clear distinction between the proposed machine, the published procedure, and the much later computers through which readers came to recognize the significance of both."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science Museum Group — Ada Lovelace",
+        "url": "https://collection.sciencemuseumgroup.org.uk/people/cp38764/ada-lovelace"
+      },
+      {
+        "label": "Computer History Museum — Lovelace and the engine",
+        "url": "https://www.computerhistory.org/babbage/adalovelace"
+      },
+      {
+        "label": "Computer History Museum — Babbage history",
+        "url": "https://www.computerhistory.org/babbage/history/"
+      },
+      {
+        "label": "York University — 1843 text and notes",
+        "url": "https://psychclassics.yorku.ca/Lovelace/lovelace.htm"
+      },
+      {
+        "label": "Mathematical Association of America — Historical interpretation",
+        "url": "https://old.maa.org/press/periodicals/convergence/helping-ada-lovelace-with-her-homework-classroom-exercises-from-a-victorian-calculus-course"
+      },
+      {
+        "label": "IEEE Annals — Creation of the 1843 notes",
+        "url": "https://ieeexplore.ieee.org/abstract/document/1253887"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "งานแปลที่กลายเป็นผลงานต้นฉบับ",
+        "paragraphs": [
+          "ในปี ค.ศ. 1843 เอดา เลิฟเลซเผยแพร่คำแปลภาษาอังกฤษของบทความลุยจี เมนาเบรีย ซึ่งอธิบายเครื่องวิเคราะห์ที่ชาลส์ แบบเบจเสนอ พร้อมบันทึกเพิ่มเติมเจ็ดส่วนของเธอเอง ผลงานจึงมากกว่าการแปลภาษา อธิบายการจัดระบบเครื่อง สำรวจการเรียงลำดับปฏิบัติการ และพิจารณาว่าเครื่องคำนวณอเนกประสงค์อาจทำอะไรได้ สิ่งพิมพ์ทำให้ผู้อ่านเข้าถึงแบบที่ทะเยอทะยาน ซึ่งยังไม่ได้สร้างเสร็จเป็นเครื่องทำงานจริง",
+          "เลิฟเลซทำงานผ่านการติดต่อกับแบบเบจ บันทึกจึงอยู่ในบริบทความร่วมมือทางความคิด ความสัมพันธ์นี้ไม่ได้ลบความเป็นผู้เขียนของเธอ แต่ช่วยเตือนไม่ให้เล่าว่าข้อความเกิดขึ้นอย่างโดดเดี่ยวทั้งหมด หมุดหมายคือการเผยแพร่คำอธิบายละเอียดและตัวอย่างการคำนวณที่เครื่องทำตามขั้นตอน ไม่ใช่การทำงานสำเร็จของคอมพิวเตอร์อิเล็กทรอนิกส์"
+        ]
+      },
+      {
+        "heading": "จากเครื่องคำนวณเฉพาะงานสู่แบบทั่วไป",
+        "paragraphs": [
+          "เครื่องผลต่างก่อนหน้านั้นของแบบเบจตั้งใจสำหรับสร้างตารางตัวเลขประเภทหนึ่ง ส่วนเครื่องวิเคราะห์เป็นแบบที่ทั่วไปกว่า มีวิธีเก็บปริมาณและกลไกดำเนินปฏิบัติการ คำสั่งจะป้อนด้วยบัตรเจาะรู การแยกโครงสร้างกายภาพของเครื่องออกจากลำดับปฏิบัติการที่สั่งให้ทำ เป็นหัวใจของความเป็นไปได้ที่เลิฟเลซศึกษา",
+          "การออกแบบอเนกประสงค์ไม่ได้หมายความว่าเครื่องรู้เองว่าจะต้องแก้ปัญหาใด ต้องมีผู้แสดงกระบวนการในรูปแบบที่กลไกทำตามได้ บันทึกของเลิฟเลซอธิบายความสัมพันธ์ระหว่างปฏิบัติการ ตัวแปร และขั้นที่ทำซ้ำ จึงช่วยให้มองเห็นงานทางความคิดที่จำเป็นต่อการเปลี่ยนนิพจน์คณิตศาสตร์เป็นขั้นตอน แทนจินตนาการว่าการคำนวณเกิดจากเครื่องอ่านสมการที่คุ้นเคยแล้วทำงานได้โดยตรง"
+        ]
+      },
+      {
+        "heading": "ตัวอย่างจำนวนแบร์นูลลี",
+        "paragraphs": [
+          "ส่วนที่มีชื่อเสียงที่สุดคือบันทึก G มีตารางแสดงว่าเครื่องจะคำนวณจำนวนแบร์นูลลีอย่างไร ตารางติดตามปฏิบัติการตามลำดับและการใช้ค่าที่เก็บไว้ นักประวัติศาสตร์มักเรียกว่าโปรแกรมคอมพิวเตอร์ที่ตีพิมพ์ครั้งแรก แต่สามารถอธิบายอย่างจำเพาะว่าเป็นแผนการดำเนินงานละเอียดของเครื่องที่เสนอไว้ คำศัพท์ขึ้นอยู่ส่วนหนึ่งกับนิยามคำว่าเขียนโปรแกรมของผู้ศึกษา",
+          "การระบุข้อจำกัดนี้ไม่ได้ทำให้ตัวอย่างหมดความสำคัญ เพราะมันแสดงกระบวนการละเอียดพอที่จะเชื่อมคณิตศาสตร์กับการจัดระบบเครื่อง อีกทั้งทำให้เห็นความจำเป็นต้องจัดการผลระหว่างทาง ใช้ค่าซ้ำ และเรียงปฏิบัติการในลำดับถูกต้อง เนื่องจากเครื่องวิเคราะห์ไม่ได้สร้างเสร็จ ตารางจึงเป็นการสาธิตเชิงความคิดว่าตั้งใจให้ทำงานอย่างไร ไม่ใช่รายงานว่าเครื่องที่เสร็จแล้วคำนวณสำเร็จจริง"
+        ]
+      },
+      {
+        "heading": "สัญลักษณ์และขอบเขตเครื่องจักร",
+        "paragraphs": [
+          "เลิฟเลซพิจารณาว่าวิธีของเครื่องอาจใช้เกินตัวเลขธรรมดาได้หรือไม่ หากความสัมพันธ์แสดงในรูปสัญลักษณ์ที่เหมาะสม การอภิปรายเรื่องดนตรีเป็นที่จดจำด้วยเหตุนี้ ประเด็นสำคัญไม่ใช่เครื่องที่ยังสร้างไม่เสร็จเคยแต่งเพลงจริง แต่คือเธอมองเห็นความแตกต่างระหว่างการคำนวณทางกายภาพกับความหมายที่ผู้คนกำหนดให้สัญลักษณ์ที่ถูกจัดการ",
+          "เธอยังพิจารณาข้อจำกัด เครื่องทำตามปฏิบัติการที่คนรู้วิธีระบุ ข้อกล่าวอ้างว่าระบบเช่นนี้ริเริ่มอะไรเองจึงต้องตรวจอย่างรอบคอบ การอ่านข้อความในบริบทคริสต์ศตวรรษที่สิบเก้าให้ความเข้าใจมากกว่าการถือว่าเป็นคำทำนายตรงทุกประเด็นปัญญาประดิษฐ์สมัยใหม่ ข้อความแสดงนักคิดที่ถามว่าปฏิบัติการเชิงรูปแบบแทนสิ่งใดได้ และมีสมมติฐานอะไรเมื่อให้คุณสมบัติสร้างสรรค์แก่เครื่องจักร"
+        ]
+      },
+      {
+        "heading": "ชื่อเสียงที่เติบโตภายหลัง",
+        "paragraphs": [
+          "บันทึกกลายเป็นจุดอ้างอิงสำคัญในประวัติศาสตร์คอมพิวเตอร์ และในการยอมรับผลงานผู้หญิงต่อคณิตศาสตร์กับเทคโนโลยี คุณค่าที่ยั่งยืนมีทั้งรายละเอียดเทคนิคและขอบเขตจินตนาการ หมุดหมายปี 1843 รวมงานแปล การอธิบายคณิตศาสตร์ ความร่วมมือ และภาพอนาคตของการคำนวณด้วยสัญลักษณ์ ควรเข้าใจผ่านข้อความและจดหมายที่เหลืออยู่ พร้อมแยกเครื่องที่เสนอ ขั้นตอนที่ตีพิมพ์ และคอมพิวเตอร์ในยุคหลังมาก ซึ่งทำให้ผู้อ่านมองเห็นความสำคัญของทั้งสองอย่าง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science Museum Group — Ada Lovelace",
+        "url": "https://collection.sciencemuseumgroup.org.uk/people/cp38764/ada-lovelace"
+      },
+      {
+        "label": "Computer History Museum — Lovelace and the engine",
+        "url": "https://www.computerhistory.org/babbage/adalovelace"
+      },
+      {
+        "label": "Computer History Museum — Babbage history",
+        "url": "https://www.computerhistory.org/babbage/history/"
+      },
+      {
+        "label": "York University — 1843 text and notes",
+        "url": "https://psychclassics.yorku.ca/Lovelace/lovelace.htm"
+      },
+      {
+        "label": "Mathematical Association of America — Historical interpretation",
+        "url": "https://old.maa.org/press/periodicals/convergence/helping-ada-lovelace-with-her-homework-classroom-exercises-from-a-victorian-calculus-course"
+      },
+      {
+        "label": "IEEE Annals — Creation of the 1843 notes",
+        "url": "https://ieeexplore.ieee.org/abstract/document/1253887"
+      }
+    ]
+  }
+}

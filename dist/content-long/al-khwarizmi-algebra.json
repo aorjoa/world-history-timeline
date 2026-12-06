@@ -1,0 +1,124 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A systematic book on unknown quantities",
+        "paragraphs": [
+          "Around 820 CE al-Khwārizmī composed a concise Arabic treatise on calculation by al-jabr and al-muqābala. The date is approximate, while the dedication places the work in the reign of the Abbasid caliph al-Maʾmūn. Baghdad provided an important setting for mathematical and astronomical scholarship, including the engagement with earlier knowledge from several linguistic traditions.",
+          "The book did not introduce humanity to unknown quantities for the first time. Earlier Egyptian, Babylonian, Greek, and Indian work had addressed problems we can describe algebraically. Its distinctive importance was the systematic organization of a subject: kinds of equation, standard operations, rules of solution, explanations, and applications were brought together in a teachable account."
+        ]
+      },
+      {
+        "heading": "Six forms rather than one modern formula",
+        "paragraphs": [
+          "Al-Khwārizmī worked with numbers, roots or unknown quantities, and squares. Because the treatment used positive quantities, equations that a modern student combines into one quadratic formula appeared as several distinct forms. The classification into six types was a way to organize the possibilities permitted by those conventions.",
+          "The reasoning was written in words rather than in the symbolic notation now familiar from classrooms. Translating a statement into an equation can help a modern reader, but the translation should not conceal the original achievement. General procedures could be communicated without using letters for variables or an equals sign, provided that the terms and operations were clearly explained."
+        ]
+      },
+      {
+        "heading": "Completion and balancing",
+        "paragraphs": [
+          "The operations named in the title transformed a problem into a recognized form. Al-jabr is associated with restoration or completion, while al-muqābala concerns balancing or comparing corresponding terms. Their historical meanings require attention to the actual procedures, rather than merely attaching a modern label to an Arabic word.",
+          "A familiar example is the problem that becomes, in modern notation, a square plus ten roots equal to thirty-nine. Taking half of ten, squaring that five, and adding twenty-five produces a complete square with area sixty-four. Its side is eight; removing the added five gives three. This explanation illustrates completing the square, while the original book also supplied geometrical justification."
+        ]
+      },
+      {
+        "heading": "Geometry and practical problems",
+        "paragraphs": [
+          "Squares and rectangles made the transformations understandable as relationships among magnitudes. A geometrical explanation could show why adding a particular area completed a larger square. The diagram was therefore part of the justification for a rule, linking a sequence of verbal instructions to a spatial relationship.",
+          "The work also addressed practical needs, including inheritance, commercial transactions, and measurement. These applications help explain why systematic solution methods mattered. Inheritance questions in particular could involve legal assumptions as well as arithmetic; reading them responsibly requires recognizing that a numerical calculation was embedded in a specific social and juridical setting."
+        ]
+      },
+      {
+        "heading": "Transmission and lasting vocabulary",
+        "paragraphs": [
+          "The treatise circulated through later manuscripts and medieval Latin translations. The copies that survive are witnesses to transmission, not physical pages written by the author himself. Comparing versions and translations is consequently part of understanding how the work was read and changed over time.",
+          "The word algebra derives from al-jabr in the title. The word algorithm has a different connection, arising through the Latin reception of al-Khwārizmī’s name and his arithmetic tradition. Keeping those histories distinct clarifies his multiple contributions. This milestone marks a powerful act of mathematical organization whose influence extended through teaching, translation, and further developments by many later scholars."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Al-Khwarizmi",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+      },
+      {
+        "label": "MAA: Equation types and the Compendium",
+        "url": "https://old.maa.org/press/periodicals/convergence/algebra-tiles-explorations-of-al-khw-rizm-s-equation-types-al-khw-rizm-s-compendium-on-calculating?device=mobile"
+      },
+      {
+        "label": "MAA: Latin manuscript of the Algebra",
+        "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-latin-manuscript-of-al-khwarizmis-algebra"
+      },
+      {
+        "label": "Ghent University: Arabic algebraic tradition",
+        "url": "https://www.logica.ugent.be/sites/default/files/publications/ArabAlgebra.pdf"
+      },
+      {
+        "label": "University of Kentucky: Algebraic explanations",
+        "url": "https://www.ms.uky.edu/~sohum/ma330/files/eqns_1.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การจัดความรู้เรื่องปริมาณที่ยังไม่ทราบ",
+        "paragraphs": [
+          "ประมาณ ค.ศ. 820 อัลควาริซมีแต่งตำราภาษาอาหรับว่าด้วยการคำนวณด้วยอัลญับร์และอัลมุกอบะละฮ์ วันที่เป็นค่าประมาณ แต่คำอุทิศผูกงานกับรัชกาลเคาะลีฟะฮ์อัลมะอ์มูนแห่งอับบาซียะฮ์ กรุงแบกแดดเป็นศูนย์กลางสำคัญของคณิตศาสตร์และดาราศาสตร์ ซึ่งมีการเรียนรู้จากงานเก่าในหลายภาษาและหลายประเพณี",
+          "ตำราไม่ได้ทำให้มนุษย์พบปริมาณที่ไม่ทราบค่าเป็นครั้งแรก งานอียิปต์ บาบิโลน กรีก และอินเดียก่อนหน้านั้นมีโจทย์ที่เราอธิบายในภาษาพีชคณิตได้ ความโดดเด่นของอัลควาริซมีคือการจัดหัวข้อให้เป็นระบบ รวมชนิดสมการ การดำเนินการมาตรฐาน วิธีหาคำตอบ เหตุผล และการประยุกต์ไว้ในงานที่สามารถสอนและเรียนต่อได้"
+        ]
+      },
+      {
+        "heading": "สมการหกแบบภายใต้ข้อตกลงเดิม",
+        "paragraphs": [
+          "เขาใช้จำนวน รากหรือปริมาณไม่ทราบค่า และกำลังสองเป็นองค์ประกอบหลัก เนื่องจากการอธิบายใช้ปริมาณบวก สมการที่นักเรียนปัจจุบันรวมไว้ด้วยสูตรกำลังสองสูตรเดียวจึงแยกเป็นหลายรูปแบบ การแบ่งหกชนิดเป็นวิธีจัดความเป็นไปได้ตามข้อตกลงของงาน ไม่ใช่ความสับสนที่เกิดจากการยังไม่มีสูตรสมัยใหม่",
+          "เหตุผลและขั้นตอนเขียนเป็นถ้อยคำ ไม่ได้ใช้สัญลักษณ์แบบในห้องเรียนปัจจุบัน การแปลเป็นสมการช่วยให้ผู้อ่านตามความคิดได้ง่าย แต่ไม่ควรปิดบังความสำเร็จดั้งเดิม กระบวนวิธีทั่วไปสามารถสื่อสารได้โดยไม่ใช้ตัวอักษรแทนตัวแปรหรือเครื่องหมายเท่ากับ หากอธิบายชนิดปริมาณและการดำเนินการอย่างชัดเจน"
+        ]
+      },
+      {
+        "heading": "การเติมเต็มและการจัดสมดุล",
+        "paragraphs": [
+          "คำในชื่อเรื่องบอกการแปลงโจทย์ให้เข้าสู่รูปมาตรฐาน อัลญับร์สัมพันธ์กับการคืนหรือเติมให้สมบูรณ์ ส่วนอัลมุกอบะละฮ์เกี่ยวกับการเปรียบเทียบหรือจัดสมดุลของพจน์ที่สอดคล้องกัน การเข้าใจความหมายต้องดูวิธีทำในตำรา ไม่ใช่นำคำแปลสั้น ๆ ไปแทนการอ่านเนื้อหาทั้งหมด",
+          "ตัวอย่างที่มีชื่อเสียงกล่าวถึงกำลังสองรวมกับสิบรากเท่ากับสามสิบเก้า หากเขียนด้วยแนวคิดปัจจุบัน การนำครึ่งหนึ่งของสิบคือห้าไปยกกำลังสอง แล้วเพิ่มยี่สิบห้า ทำให้ได้สี่เหลี่ยมจัตุรัสสมบูรณ์ที่มีพื้นที่หกสิบสี่ ด้านยาวแปด เมื่อลบห้าที่เพิ่มเข้ามาจึงเหลือสาม ตัวอย่างนี้แสดงโครงสร้างของการทำกำลังสองให้สมบูรณ์ และตำรายังให้คำอธิบายเรขาคณิตประกอบ"
+        ]
+      },
+      {
+        "heading": "รูปทรงกับโจทย์ในสังคม",
+        "paragraphs": [
+          "สี่เหลี่ยมจัตุรัสและผืนผ้าทำให้การแปลงปริมาณมองเห็นเป็นความสัมพันธ์เชิงพื้นที่ แผนภาพช่วยแสดงว่าทำไมการเพิ่มพื้นที่ที่กำหนดจึงเติมรูปให้เป็นจัตุรัสใหญ่ได้ จึงเป็นส่วนหนึ่งของเหตุผลรองรับกฎ ไม่ใช่เพียงภาพตกแต่งที่ใส่หลังคำตอบ",
+          "ตำรายังกล่าวถึงความต้องการใช้จริง เช่น มรดก การค้า และการวัด สิ่งเหล่านี้อธิบายว่าทำไมวิธีแก้โจทย์อย่างเป็นระบบจึงมีความสำคัญ โดยเฉพาะโจทย์มรดกซึ่งเกี่ยวข้องกับสมมติฐานทางกฎหมายควบคู่กับเลขคณิต การอ่านอย่างรอบคอบต้องเห็นว่าการคำนวณอยู่ในบริบทสังคมและนิติศาสตร์เฉพาะ มิใช่ปัญหาตัวเลขที่แยกขาดจากชีวิตผู้คน"
+        ]
+      },
+      {
+        "heading": "อิทธิพลผ่านต้นฉบับและการแปล",
+        "paragraphs": [
+          "งานแพร่ผ่านสำเนารุ่นหลังและคำแปลภาษาละตินในยุคกลาง ต้นฉบับที่เหลือเป็นพยานของการถ่ายทอด ไม่ใช่กระดาษที่ผู้แต่งเขียนด้วยมือตนเองโดยตรง การเทียบฉบับและคำแปลจึงช่วยให้เข้าใจทั้งความต่อเนื่องและความเปลี่ยนแปลงในการอ่านตำรา",
+          "คำว่าแอลจีบราในภาษาอังกฤษมาจากอัลญับร์ในชื่อเรื่อง ส่วนอัลกอริทึมมีเส้นทางต่างกัน โดยสัมพันธ์กับการรับชื่ออัลควาริซมีและงานเลขคณิตผ่านภาษาละติน การแยกสองประวัติช่วยให้เห็นผลงานหลายด้าน หมุดหมายนี้จึงบันทึกการจัดระเบียบความรู้ที่ทรงพลัง ซึ่งเติบโตต่อผ่านการสอน การแปล และการพัฒนาของนักปราชญ์รุ่นหลังจำนวนมาก ไม่ควรลดกระบวนการยาวนานทั้งหมดให้เหลือเพียงคำกล่าวว่าบุคคลเดียวคิดค้นพีชคณิตทุกอย่างขึ้นในวันหนึ่ง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Al-Khwarizmi",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+      },
+      {
+        "label": "MAA: Equation types and the Compendium",
+        "url": "https://old.maa.org/press/periodicals/convergence/algebra-tiles-explorations-of-al-khw-rizm-s-equation-types-al-khw-rizm-s-compendium-on-calculating?device=mobile"
+      },
+      {
+        "label": "MAA: Latin manuscript of the Algebra",
+        "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-latin-manuscript-of-al-khwarizmis-algebra"
+      },
+      {
+        "label": "Ghent University: Arabic algebraic tradition",
+        "url": "https://www.logica.ugent.be/sites/default/files/publications/ArabAlgebra.pdf"
+      },
+      {
+        "label": "University of Kentucky: Algebraic explanations",
+        "url": "https://www.ms.uky.edu/~sohum/ma330/files/eqns_1.pdf"
+      }
+    ]
+  }
+}

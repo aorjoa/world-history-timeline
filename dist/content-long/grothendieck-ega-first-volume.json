@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Historical Foundations Before Schemes",
+        "paragraphs": [
+          "In the early twentieth century, algebraic geometry achieved remarkable geometric insights through the Italian school of Guido Castelnuovo, Federigo Enriques, and Francesco Severi, yet many of its proofs relied on intuition rather than rigorous algebraic foundations. During the 1930s and 1940s, Oscar Zariski and André Weil rebuilt parts of the subject using commutative algebra and abstract valuations, especially to handle equations over finite fields.",
+          "By the 1950s, French mathematicians transformed the field again through topological and homological methods. Jean-Pierre Serre introduced sheaf theory and coherent algebraic sheaves in 1955, demonstrating how local algebraic data could be patched into global geometric objects. Even with these advances, algebraic geometry still lacked a unified language capable of treating varieties over fields alongside solutions of polynomial equations over arbitrary commutative rings."
+        ]
+      },
+      {
+        "heading": "Grothendieck, Dieudonné, and Early IHÉS",
+        "paragraphs": [
+          "The institutional setting for this synthesis emerged in 1958 when businessman and mathematician Léon Motchane founded the Institut des Hautes Études Scientifiques (IHÉS) in Paris as a dedicated center for pure research without teaching obligations. Modeled partly on Princeton's Institute for Advanced Study, the young institute recruited Alexander Grothendieck and Jean Dieudonné as permanent mathematics professors, creating an extraordinarily focused environment for foundational work.",
+          "Grothendieck and Dieudonné formed an unusually complementary partnership in composing Éléments de géométrie algébrique (EGA). Drawing on his background in functional analysis and his monumental 1957 Tohoku paper on homological algebra, Grothendieck conceived sweeping structural definitions and outlines. Dieudonné, a veteran architect of the Bourbaki collective, drafted the polished French text with relentless clarity, turning Grothendieck's dense conceptual vision into a systematic reference treatise."
+        ]
+      },
+      {
+        "heading": "The Language of Schemes in EGA I",
+        "paragraphs": [
+          "Published in 1960 as the fourth volume of Publications Mathématiques de l'IHÉS, EGA I bore the subtitle Le langage des schémas (\"The Language of Schemes\"). Its central construction associated to every commutative ring A an affine scheme, built from the set of prime ideals Spec(A) equipped with the Zariski topology and a structure sheaf of local rings that captured algebraic functions on open subsets.",
+          "Gluing affine schemes together produced general schemes—initially called preschemes in the 1960 edition—that generalized classical varieties in two crucial directions. First, schemes permitted nilpotent elements in their local rings, preserving infinitesimal geometric structure such as tangent directions and intersection multiplicities. Second, shifting attention to morphisms between schemes made geometry relative, allowing families of spaces and arithmetic objects over the integers to be treated uniformly."
+        ]
+      },
+      {
+        "heading": "Expansion of the Treatise and the IHÉS Seminars",
+        "paragraphs": [
+          "Although Grothendieck originally sketched a twelve-chapter blueprint for EGA, the published series reached four chapters across eight installments between 1960 and 1967, totaling more than fifteen hundred pages. Subsequent volumes covered morphisms (EGA II, 1961), cohomological properties of coherent sheaves (EGA III, 1961–1963), and the local theory of schemes and morphisms (EGA IV, 1964–1967), establishing an exhaustive toolkit used daily by researchers worldwide.",
+          "Alongside the written volumes of EGA, Grothendieck launched the Séminaire de Géométrie Algébrique (SGA), attracting leading mathematicians from France, Europe, Japan, and North America to the IHÉS, which relocated to Bures-sur-Yvette in 1962. In these seminars, Grothendieck and collaborators developed étale cohomology, descent theory, and the Grothendieck–Riemann–Roch theorem, directly addressing Weil's conjectures on counting solutions to polynomial equations over finite fields."
+        ]
+      },
+      {
+        "heading": "Long-Term Mathematical and Global Legacy",
+        "paragraphs": [
+          "The scheme-theoretic framework launched in EGA I permanently unified algebraic geometry and number theory into modern arithmetic geometry. Grothendieck received the Fields Medal in 1966, and though he departed IHÉS in 1970 over military funding disputes, his conceptual architecture proved decisive in landmark breakthroughs: Pierre Deligne's 1974 proof of the final Weil conjecture, Gerd Faltings's 1983 proof of the Mordell conjecture, and Andrew Wiles's proof of Fermat's Last Theorem.",
+          "Beyond famous theorems, EGA reshaped how mathematicians worldwide frame abstraction, structure, and generality. Its categorical viewpoint—treating objects through their maps and universal properties—permeated commutative algebra, representation theory, cryptography via elliptic curves, and mathematical physics. Even decades after 1960, EGA I remains a foundational reference and a defining monument of twentieth-century mathematics, illustrating how a new conceptual language can reorganize entire scientific disciplines."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Grothendieck & Dieudonné · EGA I, original 1960 volume (PDF)",
+        "url": "https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/EGA/EGAI.pdf"
+      },
+      {
+        "label": "Numdam · Publications Mathématiques de l'IHÉS, Tome 4 (1960): Éléments de géométrie algébrique I",
+        "url": "https://www.numdam.org/articles/10.1007/BF02684778/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Alexandre Grothendieck",
+        "url": "https://www.britannica.com/biography/Alexandre-Grothendieck"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Alexander Grothendieck",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Grothendieck/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "รากฐานเรขาคณิตพีชคณิตก่อนยุคสกีม",
+        "paragraphs": [
+          "ในช่วงต้นคริสต์ศตวรรษที่ 20 สาขาเรขาคณิตพีชคณิตมีความก้าวหน้าอย่างมากจากผลงานของสำนักอิตาลี นำโดยกีโด กัสเตลนูโอโว เฟเดรีโก เอนรีเกส และฟรันเชสโก เซเวรี ทว่าบทพิสูจน์จำนวนมากในยุคนั้นยังอาศัยสัญชาตญาณทางเรขาคณิตมากกว่าความรัดกุมเชิงตรรกะ ต่อมาในทศวรรษ 1930 และ 1940 ออสการ์ ซาริสกี และอ็องเดร เวล ได้วางรากฐานของศาสตร์นี้ขึ้นใหม่ด้วยพีชคณิตสลับที่และทฤษฎีการประเมินค่า โดยเฉพาะเพื่อให้สามารถศึกษาสมการพหุนามบนฟีลด์จำกัดได้อย่างแม่นยำ",
+          "ครั้นถึงทศวรรษ 1950 นักคณิตศาสตร์ชาวฝรั่งเศสได้ปฏิรูปเรขาคณิตพีชคณิตอีกครั้งด้วยการผสานทอพอโลยีเชิงพีชคณิตและพีชคณิตเชิงฮอโมโลยีเข้ามาใช้ ฌอง-ปิแอร์ แซร์ ได้บุกเบิกการใช้ทฤษฎีชีฟในงานวิจัยเมื่อปี 1955 เพื่อเชื่อมโยงข้อมูลเชิงพีชคณิตระดับเฉพาะที่เข้ากับโครงสร้างทางเรขาคณิตระดับองค์รวม อย่างไรก็ตาม วงการคณิตศาสตร์ในเวลานั้นยังขาดภาษาที่เป็นเอกภาพซึ่งสามารถรองรับทั้งวาไรตีบนฟีลด์แบบดั้งเดิมและผลเฉลยของสมการพหุนามบนริงสลับที่ใดๆ ได้พร้อมกัน"
+        ]
+      },
+      {
+        "heading": "โกรเทนดีค ดีเอดอเน และบรรยากาศวิจัยยุคแรกของ IHÉS",
+        "paragraphs": [
+          "บริบททางสถาบันที่เอื้อต่อการสร้างรากฐานใหม่นี้เกิดขึ้นในปี 1958 เมื่อเลอง มอตชาน นักธุรกิจและนักคณิตศาสตร์ ก่อตั้งสถาบัน IHÉS (Institut des Hautes Études Scientifiques) ขึ้นในกรุงปารีสเพื่อเป็นศูนย์วิจัยบริสุทธิ์ที่ปลอดจากภาระการสอน สถาบันแห่งใหม่นี้ได้ต้นแบบส่วนหนึ่งมาจากสถาบันเพื่อการศึกษาขั้นสูงแห่งพรินซ์ตัน และเชิญอเล็กซานเดอร์ โกรเทนดีค กับฌอง ดีเอดอเน เข้ามาดำรงตำแหน่งศาสตราจารย์ประจำด้านคณิตศาสตร์ ก่อให้เกิดสภาพแวดล้อมทางวิชาการที่เข้มข้นอย่างยิ่งสำหรับงานบุกเบิกเชิงทฤษฎี",
+          "อเล็กซานเดอร์ โกรเทนดีค และฌอง ดีเอดอเน ทำงานร่วมกันในฐานะคู่หูที่เกื้อหนุนกันอย่างลงตัวในการจัดทำชุดตำรา Éléments de géométrie algébrique หรือที่เรียกย่อว่า EGA โดยโกรเทนดีคผู้มีพื้นฐานโดดเด่นด้านการวิเคราะห์เชิงฟังก์ชันและเพิ่งสร้างชื่อจากบทความโทโฮกุว่าด้วยพีชคณิตเชิงฮอโมโลยีในปี 1957 เป็นผู้วางโครงร่างแนวคิดและนิยามเชิงโครงสร้างอันกว้างไกล ส่วนดีเอดอเนซึ่งเป็นสมาชิกคนสำคัญของกลุ่มบูร์บากีรับหน้าที่เรียบเรียงต้นฉบับภาษาฝรั่งเศสให้เป็นระบบ ชัดเจน และแม่นยำตามมาตรฐานตำราอ้างอิงชั้นสูง"
+        ]
+      },
+      {
+        "heading": "ภาษาแห่งสกีมใน EGA เล่มแรก",
+        "paragraphs": [
+          "หนังสือ EGA เล่มแรกตีพิมพ์ในปี 1960 ในฐานะฉบับที่สี่ของวารสาร Publications Mathématiques de l'IHÉS ภายใต้ชื่อรองว่า Le langage des schémas หรือภาษาแห่งสกีม แนวคิดแกนกลางของงานชิ้นนี้คือการจับคู่ริงสลับที่ทุกชนิดเข้ากับวัตถุเรขาคณิตที่เรียกว่าแอฟฟีนสกีม ซึ่งสร้างขึ้นจากเซตของไอดีลเฉพาะ Spec(A) ที่ติดตั้งทอพอโลยีแบบซาริสกีและชีฟโครงสร้างของริงเฉพาะที่ เพื่อใช้แทนฟังก์ชันพีชคณิตบนเซตเปิดต่างๆ อย่างเป็นระบบ",
+          "การนำแอฟฟีนสกีมมาเชื่อมต่อกันก่อให้เกิดสกีมทั่วไป ซึ่งในฉบับปี 1960 ใช้คำว่าเพรสกีม สำหรับขยายแนวคิดวาไรตีแบบดั้งเดิมออกไปในสองมิติสำคัญ ประการแรก สกีมอนุญาตให้มีสมาชิกนิลโพเทนต์ภายในริงเฉพาะที่ ทำให้สามารถเก็บรักษาข้อมูลเชิงกณิกาเล็กๆ เช่น ทิศทางเส้นสัมผัสและภาวะซ้ำของการตัดกันไว้ได้ ประการที่สอง การย้ายจุดสนใจมาที่มอร์ฟิซึมระหว่างสกีมทำให้เรขาคณิตกลายเป็นศาสตร์เชิงสัมพัทธ์ สามารถศึกษาครอบครัวของปริภูมิและวัตถุเชิงเลขคณิตบนริงของจำนวนเต็มได้ด้วยกรอบคิดเดียวกัน"
+        ]
+      },
+      {
+        "heading": "การขยายชุดตำรา EGA และสัมมนาวิจัยที่ IHÉS",
+        "paragraphs": [
+          "แม้โกรเทนดีคจะเคยวางแผนแม่บทสำหรับชุดตำรา EGA ไว้ถึงสิบสองบท แต่ฉบับที่ตีพิมพ์จริงระหว่างปี 1960 ถึง 1967 ครอบคลุมเนื้อหาสี่บทใหญ่แบ่งเป็นแปดเล่มย่อย รวมความยาวกว่าหนึ่งพันห้าร้อยหน้า โดยเล่มถัดมาได้วางรากฐานเรื่องมอร์ฟิซึมใน EGA II ปี 1961 โคฮอโมโลยีของชีฟโคฮีเรนต์ใน EGA III ระหว่างปี 1961 ถึง 1963 และทฤษฎีเฉพาะที่ของสกีมกับมอร์ฟิซึมใน EGA IV ระหว่างปี 1964 ถึง 1967 จนกลายเป็นคู่มือมาตรฐานที่นักวิจัยทั่วโลกใช้งานเป็นประจำ",
+          "ควบคู่ไปกับการจัดพิมพ์ EGA โกรเทนดีคยังได้จัดสัมมนา Séminaire de Géométrie Algébrique หรือ SGA ที่สถาบัน IHÉS ซึ่งต่อมาย้ายที่ตั้งไปยังเมืองบูร์-ซูร์-อีแว็ตในปี 1962 การสัมมนานี้ดึงดูดนักคณิตศาสตร์ชั้นนำจากฝรั่งเศส ยุโรป ญี่ปุ่น และอเมริกาเหนือให้มาร่วมพัฒนาเครื่องมือใหม่ๆ อาทิ โคฮอโมโลยีแบบเอตาล ทฤษฎีการสืบลง และทฤษฎีบทโกรเทนดีค-รีมันน์-รอค เพื่อใช้บุกเบิกเส้นทางสู่การพิสูจน์ข้อความคาดการณ์ของเวลเกี่ยวกับการนับจำนวนผลเฉลยของสมการบนฟีลด์จำกัด"
+        ]
+      },
+      {
+        "heading": "มรดกทางคณิตศาสตร์และผลกระทบระดับโลกในระยะยาว",
+        "paragraphs": [
+          "กรอบคิดเรื่องสกีมที่เริ่มต้นใน EGA เล่มแรกได้หลอมรวมเรขาคณิตพีชคณิตเข้ากับทฤษฎีจำนวนจนเกิดเป็นเรขาคณิตเลขคณิตยุคใหม่ โกรเทนดีคได้รับเหรียญรางวัลฟีลดส์ในปี 1966 และแม้เขาจะลาออกจาก IHÉS ในปี 1970 จากความขัดแย้งเรื่องเงินทุนวิจัยที่เกี่ยวข้องกับกองทัพ แต่โครงสร้างทางความคิดที่เขาวางไว้ก็เป็นกุญแจสำคัญเบื้องหลังความสำเร็จระดับประวัติศาสตร์ ทั้งการพิสูจน์ข้อความคาดการณ์สุดท้ายของเวลโดยปีแยร์ เดอลีญ ในปี 1974 การพิสูจน์ข้อความคาดการณ์มอร์เดลล์โดยแกร์ด ฟัลทิงส์ ในปี 1983 และการพิสูจน์ทฤษฎีบทสุดท้ายของแฟร์มาต์โดยแอนดรูว์ ไวล์ส",
+          "นอกเหนือจากบทพิสูจน์อันโด่งดังแล้ว EGA ยังเปลี่ยนวิธีคิดของนักคณิตศาสตร์ทั่วโลกเกี่ยวกับนามธรรม โครงสร้าง และความเป็นสากล มุมมองเชิงแคทีกอรีที่ทำความเข้าใจวัตถุผ่านการส่งและสมบัติสากลได้แทรกซึมเข้าสู่พีชคณิตสลับที่ ทฤษฎีตัวแทน วิทยาการรหัสลับบนเส้นโค้งวงรี ตลอดจนฟิสิกส์เชิงคณิตศาสตร์ แม้เวลาจะผ่านไปหลายทศวรรษนับจากปี 1960 แต่ EGA I ยังคงเป็นเอกสารอ้างอิงพื้นฐานและอนุสรณ์สำคัญแห่งคณิตศาสตร์คริสต์ศตวรรษที่ 20 ที่แสดงให้เห็นว่าภาษาเชิงมโนทัศน์ใหม่สามารถจัดระเบียบศาสตร์ทั้งแขนงขึ้นใหม่ได้อย่างไร"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Grothendieck & Dieudonné · เอกสารต้นฉบับ EGA I ปี 1960 (PDF)",
+        "url": "https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/EGA/EGAI.pdf"
+      },
+      {
+        "label": "Numdam · คลังเอกสาร Publications Mathématiques de l'IHÉS เล่ม 4 (1960)",
+        "url": "https://www.numdam.org/articles/10.1007/BF02684778/"
+      },
+      {
+        "label": "Encyclopædia Britannica · ชีวประวัติและผลงานของ Alexandre Grothendieck",
+        "url": "https://www.britannica.com/biography/Alexandre-Grothendieck"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Alexander Grothendieck",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Grothendieck/"
+      }
+    ]
+  }
+}

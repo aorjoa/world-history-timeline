@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A semiconductor amplifies a signal",
+        "paragraphs": [
+          "In December 1947, John Bardeen and Walter Brattain achieved transistor action at Bell Telephone Laboratories. Their experimental device used two closely spaced contacts on germanium. It demonstrated that a small electrical input could control a larger response in a solid-state component. The successful experiment and the demonstration to laboratory supervisors were separate moments within the same month; accounts commonly distinguish the breakthrough on 16 December from the presentation on 23 December.",
+          "This achievement addressed a practical problem. Electronic systems needed components that could amplify signals reliably. Vacuum tubes already performed amplification, but their size, heat, power requirements, and maintenance needs encouraged research into alternatives. The point-contact transistor was therefore both a scientific investigation of semiconductor behaviour and a response to the engineering demands of communications."
+        ]
+      },
+      {
+        "heading": "Understanding a difficult material",
+        "paragraphs": [
+          "Semiconductors are not simply weak versions of metal wires. Their electrical behaviour depends on material properties, impurities, and the conditions at contacts and surfaces. Bell Labs researchers were trying to understand how those properties could be used to control current. Earlier ideas did not immediately yield a working amplifier, making experiments on the material’s surface especially important.",
+          "Bardeen contributed theoretical understanding while Brattain brought deep experimental experience. William Shockley directed the research group and pursued related approaches. Their roles should be distinguished rather than blended into the image of three people performing one identical action. The history reveals how explanations, experimental adjustments, and institutional support interacted. The eventual device emerged from sustained research, not from merely noticing that germanium could conduct electricity."
+        ]
+      },
+      {
+        "heading": "The point-contact arrangement",
+        "paragraphs": [
+          "The famous early assembly used narrow gold contacts pressed close together against a piece of germanium. One contact functioned as an emitter and another as a collector. Under suitable electrical conditions, activity near one contact affected current at the other, making amplification possible. The appearance of the assembly was improvised compared with the polished packages of later electronic components, but its purpose was a precise physical test.",
+          "The names of the contacts describe their roles within the circuit, not separate miniature batteries supplying unlimited energy. An amplifier requires an external power source; the input controls how energy from that source appears in the output. This distinction helps explain the significance of transistor action without treating the device as an energy-producing machine. The experiment showed a new way to regulate electrical behaviour in a solid material."
+        ]
+      },
+      {
+        "heading": "From demonstration to other transistor designs",
+        "paragraphs": [
+          "The initial point-contact device was not the final form used throughout electronics. Shockley developed a different junction-transistor approach, and later work improved materials, manufacturing, reliability, and circuit design. A historical milestone should preserve these distinctions. The first working effect opened possibilities, while turning those possibilities into dependable products required additional inventions and production methods.",
+          "Bardeen, Brattain, and Shockley received the 1956 Nobel Prize in Physics for semiconductor research and the transistor effect. That later recognition can make the 1947 experiment seem like an inevitable beginning, but contemporary researchers still faced uncertainty. Patents, publication, demonstrations, and industrial development had different schedules. The date of an experiment is not interchangeable with the date of a patent grant or the arrival of a widely available product."
+        ]
+      },
+      {
+        "heading": "Why the experiment became a turning point",
+        "paragraphs": [
+          "Transistors became fundamental building blocks for amplification and switching. Their later integration into circuits made possible kinds of electronic systems far beyond the original laboratory demonstration. Nevertheless, those later systems were not contained fully formed in the first germanium assembly. The historical importance lies in establishing a reproducible physical capability that other researchers and engineers could develop. Reading the early technical descriptions alongside institutional histories keeps both parts visible: a specific experimental breakthrough and the long collective effort needed to turn it into modern semiconductor technology."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Computer History Museum — Invention of the point-contact transistor",
+        "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+      },
+      {
+        "label": "Computer History Museum — Demonstration on 23 December",
+        "url": "https://www.computerhistory.org/tdih/december/23/"
+      },
+      {
+        "label": "Bardeen and Brattain — Physical principles of transistor action",
+        "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.75.1208"
+      },
+      {
+        "label": "American Physical Society — Birth of modern electronics",
+        "url": "https://physics.aps.org/story/v23/st16"
+      },
+      {
+        "label": "National Academies — John Bardeen biography",
+        "url": "https://www.nationalacademies.org/read/10372/chapter/9"
+      },
+      {
+        "label": "Semiconductor History Museum of Japan — Germanium device",
+        "url": "https://www.shmj.or.jp/english/pdf/dis/exhibi304E.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "สารกึ่งตัวนำขยายสัญญาณได้",
+        "paragraphs": [
+          "เดือนธันวาคม ค.ศ. 1947 จอห์น บาร์ดีนและวอลเตอร์ แบรตเทนทำให้เกิดการทำงานแบบทรานซิสเตอร์ที่ห้องปฏิบัติการเบลล์ อุปกรณ์ทดลองใช้หน้าสัมผัสสองจุดที่อยู่ใกล้กันบนเจอร์เมเนียม แสดงว่าสัญญาณไฟฟ้าขนาดเล็กควบคุมการตอบสนองที่มากกว่าในอุปกรณ์สารสถานะของแข็งได้ การทดลองสำเร็จกับการสาธิตต่อผู้บริหารห้องปฏิบัติการเป็นคนละช่วงภายในเดือนเดียวกัน เอกสารมักแยกความสำเร็จวันที่ 16 ธันวาคมออกจากการนำเสนอวันที่ 23 ธันวาคม",
+          "ความสำเร็จตอบปัญหาที่ใช้งานจริง ระบบอิเล็กทรอนิกส์ต้องมีชิ้นส่วนขยายสัญญาณที่เชื่อถือได้ หลอดสุญญากาศทำหน้าที่นี้อยู่แล้ว แต่ขนาด ความร้อน การใช้พลังงาน และภาระบำรุงรักษา กระตุ้นให้ค้นหาทางเลือก ทรานซิสเตอร์แบบจุดสัมผัสจึงเป็นทั้งการศึกษาพฤติกรรมสารกึ่งตัวนำทางวิทยาศาสตร์ และคำตอบต่อความต้องการวิศวกรรมการสื่อสาร"
+        ]
+      },
+      {
+        "heading": "ทำความเข้าใจวัสดุที่ซับซ้อน",
+        "paragraphs": [
+          "สารกึ่งตัวนำไม่ได้เป็นเพียงสายโลหะที่นำไฟฟ้าได้น้อยกว่า พฤติกรรมไฟฟ้าขึ้นอยู่กับสมบัติวัสดุ สิ่งเจือปน และสภาพบริเวณหน้าสัมผัสกับผิว นักวิจัยเบลล์พยายามเข้าใจว่าจะใช้สมบัติเหล่านี้ควบคุมกระแสอย่างไร แนวคิดก่อนหน้านั้นไม่ได้ให้เครื่องขยายที่ทำงานทันที การทดลองเรื่องผิววัสดุจึงมีความสำคัญเป็นพิเศษ",
+          "บาร์ดีนสนับสนุนความเข้าใจเชิงทฤษฎี ขณะที่แบรตเทนมีประสบการณ์การทดลองลึกซึ้ง วิลเลียม ช็อกลีย์เป็นผู้นำกลุ่มวิจัยและศึกษาแนวทางที่เกี่ยวข้อง ควรแยกบทบาทเหล่านี้แทนการรวมเป็นภาพว่าทั้งสามทำงานเดียวกันทุกอย่าง เรื่องราวแสดงการโต้ตอบระหว่างคำอธิบาย การปรับการทดลอง และแรงสนับสนุนจากสถาบัน อุปกรณ์เกิดจากงานวิจัยต่อเนื่อง ไม่ใช่เพียงการสังเกตว่าเจอร์เมเนียมนำไฟฟ้าได้"
+        ]
+      },
+      {
+        "heading": "การจัดหน้าสัมผัสสองจุด",
+        "paragraphs": [
+          "ชุดทดลองยุคแรกที่เป็นที่รู้จักใช้หน้าสัมผัสทองคำแคบ กดลงบนเจอร์เมเนียมในตำแหน่งใกล้กัน หน้าสัมผัสหนึ่งทำหน้าที่อิมิตเตอร์ อีกหน้าที่คอลเลกเตอร์ ภายใต้สภาวะไฟฟ้าเหมาะสม การทำงานใกล้จุดหนึ่งมีผลต่อกระแสที่อีกจุด จึงทำให้ขยายสัญญาณได้ รูปลักษณ์ของชุดประกอบดูเฉพาะกิจเมื่อเทียบกับชิ้นส่วนบรรจุสำเร็จในเวลาต่อมา แต่มุ่งทดสอบปรากฏการณ์กายภาพอย่างเจาะจง",
+          "ชื่อหน้าสัมผัสบอกบทบาทในวงจร ไม่ใช่แบตเตอรี่เล็กแยกกันที่ให้พลังงานไม่จำกัด เครื่องขยายต้องใช้แหล่งจ่ายภายนอก สัญญาณขาเข้าควบคุมว่าพลังงานจากแหล่งนั้นจะปรากฏในขาออกอย่างไร ความแตกต่างนี้ช่วยอธิบายความสำคัญของทรานซิสเตอร์โดยไม่ทำให้ดูเหมือนเครื่องสร้างพลังงาน การทดลองแสดงวิธีใหม่ในการควบคุมพฤติกรรมไฟฟ้าภายในวัสดุของแข็ง"
+        ]
+      },
+      {
+        "heading": "จากการสาธิตสู่รูปแบบอื่น",
+        "paragraphs": [
+          "อุปกรณ์จุดสัมผัสแรกไม่ได้เป็นรูปแบบสุดท้ายที่ใช้ทั่วไปในอิเล็กทรอนิกส์ ช็อกลีย์พัฒนาแนวทางทรานซิสเตอร์รอยต่อที่ต่างออกไป และงานภายหลังปรับปรุงวัสดุ กระบวนการผลิต ความน่าเชื่อถือ และการออกแบบวงจร หมุดหมายทางประวัติศาสตร์ควรรักษาความแตกต่างเหล่านี้ ผลการทำงานครั้งแรกเปิดความเป็นไปได้ แต่การเปลี่ยนเป็นผลิตภัณฑ์เชื่อถือได้ต้องอาศัยสิ่งประดิษฐ์และวิธีผลิตเพิ่มเติม",
+          "บาร์ดีน แบรตเทน และช็อกลีย์ได้รับรางวัลโนเบลฟิสิกส์ปี 1956 สำหรับงานวิจัยสารกึ่งตัวนำและปรากฏการณ์ทรานซิสเตอร์ การยกย่องภายหลังอาจทำให้การทดลองปี 1947 ดูเป็นจุดเริ่มที่หลีกเลี่ยงไม่ได้ แต่ผู้วิจัยในเวลานั้นยังเผชิญความไม่แน่นอน สิทธิบัตร การตีพิมพ์ การสาธิต และการพัฒนาอุตสาหกรรมมีตารางเวลาต่างกัน วันทดลองจึงไม่ใช่วันเดียวกับการอนุมัติสิทธิบัตรหรือการมีผลิตภัณฑ์ใช้งานแพร่หลาย"
+        ]
+      },
+      {
+        "heading": "เหตุใดจึงเป็นจุดเปลี่ยน",
+        "paragraphs": [
+          "ทรานซิสเตอร์กลายเป็นชิ้นส่วนพื้นฐานของการขยายสัญญาณและการสวิตช์ การรวมชิ้นส่วนลงในวงจรภายหลังเปิดทางให้ระบบอิเล็กทรอนิกส์ที่ไกลเกินการสาธิตในห้องทดลอง แต่ระบบเหล่านั้นไม่ได้มีรูปแบบสมบูรณ์ซ่อนอยู่ในเจอร์เมเนียมชุดแรกทั้งหมด ความสำคัญทางประวัติศาสตร์อยู่ที่การยืนยันความสามารถทางกายภาพซึ่งทำซ้ำและพัฒนาต่อได้ การอ่านคำอธิบายเทคนิคยุคต้นร่วมกับประวัติสถาบันช่วยให้เห็นทั้งความสำเร็จเฉพาะครั้ง และความพยายามร่วมกันยาวนานที่เปลี่ยนมันเป็นเทคโนโลยีสารกึ่งตัวนำสมัยใหม่"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Computer History Museum — Invention of the point-contact transistor",
+        "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+      },
+      {
+        "label": "Computer History Museum — Demonstration on 23 December",
+        "url": "https://www.computerhistory.org/tdih/december/23/"
+      },
+      {
+        "label": "Bardeen and Brattain — Physical principles of transistor action",
+        "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.75.1208"
+      },
+      {
+        "label": "American Physical Society — Birth of modern electronics",
+        "url": "https://physics.aps.org/story/v23/st16"
+      },
+      {
+        "label": "National Academies — John Bardeen biography",
+        "url": "https://www.nationalacademies.org/read/10372/chapter/9"
+      },
+      {
+        "label": "Semiconductor History Museum of Japan — Germanium device",
+        "url": "https://www.shmj.or.jp/english/pdf/dis/exhibi304E.pdf"
+      }
+    ]
+  }
+}

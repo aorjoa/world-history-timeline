@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Reconsidering cathode rays",
+        "paragraphs": [
+          "In 1897, Joseph John Thomson presented experiments supporting the idea that cathode rays consisted of negatively charged particles far smaller in mass than an atom. He spoke at the Royal Institution in April and published his detailed paper Cathode Rays in October. The particles he called corpuscles became associated with the name electron, a term already proposed for a unit of electricity. The milestone concerns experimental identification and interpretation, not the invention of that word.",
+          "Cathode rays had been studied by many researchers before Thomson. They appeared in experiments involving electrical discharges in low-pressure gases, and their nature was disputed. Some explanations emphasized waves or disturbances in a medium; others treated them as streams of particles. Thomson’s work contributed a combination of tests that constrained what those rays could be."
+        ]
+      },
+      {
+        "heading": "Connecting charge with the beam",
+        "paragraphs": [
+          "One question was whether the negative charge associated with a discharge actually travelled with the visible beam. Thomson investigated how the beam and charge responded when redirected. This linked a measurable electrical property to the rays themselves, rather than treating the surrounding apparatus as the only source of the observed charge.",
+          "Electric and magnetic fields supplied further ways to examine their behaviour. A charged moving particle responds to such fields, so deflection could reveal information about the beam. The experiment did not involve seeing an individual electron as a tiny photographed ball. It relied on a controlled apparatus, the position of observable effects, and reasoning about the forces acting on whatever carried the beam."
+        ]
+      },
+      {
+        "heading": "A ratio with a surprising implication",
+        "paragraphs": [
+          "By comparing electrical and magnetic effects, Thomson obtained a relationship between the particles’ charge and mass. The ratio differed greatly from that associated with familiar charged atoms. Interpreting the result required asking whether the charge was unusually large or the mass unusually small. His broader argument favoured small constituents of matter.",
+          "The observed relationship did not depend in the expected way on the particular gas or electrode material. That consistency helped support a general conclusion: the particles were not simply atoms of one special substance. They appeared to be common constituents. The result challenged the view of atoms as indivisible endpoints of physical analysis, making internal atomic structure a problem to investigate experimentally."
+        ]
+      },
+      {
+        "heading": "A discovery with predecessors and limits",
+        "paragraphs": [
+          "Thomson worked at Cambridge’s Cavendish Laboratory with equipment and assistance, including contributions from his assistant Ebenezer Everett. Earlier experiments by researchers such as Jean Perrin informed the questions he pursued. The history therefore includes a community’s accumulated work as well as the particular synthesis identified with Thomson.",
+          "The 1897 measurements did not provide a complete modern description of electrons or atoms. Other experiments would refine the electron’s charge and mass, and later theories would alter how its behaviour was understood. Thomson himself proposed an atomic model that was subsequently replaced. These developments show why an important experimental discovery need not make every theory associated with its discoverer permanently correct."
+        ]
+      },
+      {
+        "heading": "Opening the interior of matter",
+        "paragraphs": [
+          "The electron’s identification changed the questions physicists could ask about matter and electricity. Electrical conduction, radiation, and atomic organization could be studied in terms of constituents smaller than atoms. Later electronics depended on a much larger body of knowledge and engineering, so it would be misleading to treat modern devices as completed consequences of one experiment. The enduring significance of the 1897 work is the evidential bridge it built: observable beam behaviour supported a claim about a shared, previously hidden constituent of matter."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Institute of Physics — Experiments",
+        "url": "https://history.aip.org/exhibits/electron/jj1897.htm"
+      },
+      {
+        "label": "American Institute of Physics — Corpuscles and electrons",
+        "url": "https://history.aip.org/exhibits/electron/jjelectr.htm"
+      },
+      {
+        "label": "American Physical Society — Discovery history",
+        "url": "https://www.aps.org/apsnews/2000/10/discovery-of-the-electron"
+      },
+      {
+        "label": "Science History Institute — J. J. Thomson",
+        "url": "https://www.sciencehistory.org/education/scientific-biographies/joseph-john-j-j-thomson/"
+      },
+      {
+        "label": "Science Museum Group — Experimental tube",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co5644/tube-used-in-the-discovery-of-the-electron-about-1896"
+      },
+      {
+        "label": "Purdue University — Charge-to-mass interpretation",
+        "url": "https://chemed.chem.purdue.edu/genchem/history/thomson.html"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ทบทวนธรรมชาติของรังสีแคโทด",
+        "paragraphs": [
+          "ในปี ค.ศ. 1897 โจเซฟ จอห์น ทอมสันเสนอการทดลองที่สนับสนุนว่ารังสีแคโทดเป็นอนุภาคประจุลบ มีมวลเล็กกว่าอะตอมมาก เขาบรรยายที่ราชสถาบันเดือนเมษายน และตีพิมพ์บทความละเอียด Cathode Rays เดือนตุลาคม อนุภาคที่เขาเรียกคอร์พัสเคิลต่อมาใช้ชื่ออิเล็กตรอน ซึ่งเคยเสนอเป็นคำเรียกหน่วยไฟฟ้ามาก่อน หมุดหมายเกี่ยวกับการระบุและตีความด้วยทดลอง ไม่ใช่การประดิษฐ์คำนี้",
+          "นักวิจัยหลายคนศึกษารังสีแคโทดก่อนทอมสัน มันปรากฏในการทดลองปล่อยกระแสไฟฟ้าผ่านก๊าซความดันต่ำ และยังถกเถียงธรรมชาติ บางคำอธิบายเน้นคลื่นหรือการรบกวนตัวกลาง อีกกลุ่มมองเป็นกระแสอนุภาค งานทอมสันนำการทดสอบหลายอย่างมารวมเพื่อจำกัดว่ารังสีเป็นอะไรได้บ้าง"
+        ]
+      },
+      {
+        "heading": "เชื่อมประจุเข้ากับลำรังสี",
+        "paragraphs": [
+          "คำถามหนึ่งคือประจุลบที่พบในหลอดเดินทางมากับลำที่เห็นจริงหรือไม่ ทอมสันศึกษาว่าลำรังสีกับประจุตอบสนองอย่างไรเมื่อเปลี่ยนทิศ วิธีนี้เชื่อมสมบัติไฟฟ้าที่วัดได้กับรังสีเอง แทนถือว่าอุปกรณ์รอบข้างเป็นแหล่งประจุเพียงอย่างเดียว",
+          "สนามไฟฟ้าและสนามแม่เหล็กให้วิธีตรวจพฤติกรรมเพิ่ม อนุภาคมีประจุที่กำลังเคลื่อนตอบสนองต่อสนาม การเบี่ยงเบนจึงให้ข้อมูลเกี่ยวกับลำได้ การทดลองไม่ได้มองเห็นอิเล็กตรอนรายตัวเป็นลูกบอลเล็กในภาพถ่าย แต่อาศัยอุปกรณ์ควบคุม ตำแหน่งผลที่สังเกต และการใช้เหตุผลเรื่องแรงต่อสิ่งที่พาลำรังสี"
+        ]
+      },
+      {
+        "heading": "อัตราส่วนที่ให้ข้อสรุปน่าประหลาดใจ",
+        "paragraphs": [
+          "การเปรียบเทียบผลไฟฟ้ากับแม่เหล็กทำให้ทอมสันหาความสัมพันธ์ประจุกับมวลได้ อัตราส่วนต่างมากจากอะตอมมีประจุที่คุ้นเคย การตีความต้องถามว่าประจุใหญ่ผิดปกติ หรือมวลเล็กผิดปกติ ข้อโต้แย้งโดยรวมสนับสนุนองค์ประกอบสสารขนาดเล็ก",
+          "ความสัมพันธ์ที่พบไม่ได้เปลี่ยนตามชนิดก๊าซหรือวัสดุขั้วอย่างที่บางคำอธิบายคาด ความสม่ำเสมอช่วยสนับสนุนข้อสรุปทั่วไปว่าอนุภาคไม่ใช่เพียงอะตอมสารพิเศษชนิดหนึ่ง แต่ดูเป็นส่วนประกอบร่วม ผลท้าทายความคิดว่าอะตอมแบ่งแยกต่อไม่ได้ และทำให้โครงสร้างภายในอะตอมเป็นโจทย์ที่ตรวจด้วยทดลองได้"
+        ]
+      },
+      {
+        "heading": "ผู้มาก่อนและขอบเขตการค้นพบ",
+        "paragraphs": [
+          "ทอมสันทำงานที่ห้องปฏิบัติการคาเวนดิช เคมบริดจ์ โดยมีเครื่องมือและความช่วยเหลือ รวมถึงเอเบเนเซอร์ เอเวอเร็ตต์ ผู้ช่วยของเขา การทดลองก่อนหน้า เช่น ของฌอง แปร์แร็ง มีส่วนกำหนดคำถาม ประวัติศาสตร์จึงรวมงานสะสมของชุมชนและการสังเคราะห์เฉพาะที่ผูกกับชื่อทอมสัน",
+          "การวัดปี 1897 ไม่ให้คำอธิบายสมัยใหม่ครบเรื่องอิเล็กตรอนหรืออะตอม การทดลองอื่นปรับค่าประจุและมวลภายหลัง ทฤษฎีใหม่เปลี่ยนความเข้าใจพฤติกรรมด้วย ทอมสันเสนอแบบจำลองอะตอมซึ่งต่อมาถูกแทนที่ พัฒนาการแสดงว่าการค้นพบสำคัญไม่จำเป็นต้องทำให้ทุกทฤษฎีของผู้ค้นพบถูกต้องถาวร"
+        ]
+      },
+      {
+        "heading": "เปิดการศึกษาภายในสสาร",
+        "paragraphs": [
+          "การระบุอิเล็กตรอนเปลี่ยนคำถามที่นักฟิสิกส์ถามได้เกี่ยวกับสสารและไฟฟ้า การนำไฟฟ้า การแผ่รังสี และการจัดอะตอมศึกษาในแง่องค์ประกอบเล็กกว่าอะตอมได้ อิเล็กทรอนิกส์ภายหลังอาศัยความรู้และวิศวกรรมกว้างกว่ามาก จึงไม่ควรถืออุปกรณ์สมัยใหม่เป็นผลสำเร็จครบจากทดลองเดียว คุณค่ายั่งยืนของงานปี 1897 คือการสร้างสะพานหลักฐาน พฤติกรรมลำที่สังเกตได้สนับสนุนข้อกล่าวอ้างถึงองค์ประกอบร่วมของสสารที่ก่อนหน้านั้นซ่อนอยู่ การแยกการสังเกต การอนุมาน และทฤษฎีภายหลังยังช่วยให้มองเห็นวิธีพัฒนาความรู้ โดยไม่ต้องใช้เรื่องเล่าความสำเร็จแบบฉับพลันเพียงอย่างเดียว"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Institute of Physics — Experiments",
+        "url": "https://history.aip.org/exhibits/electron/jj1897.htm"
+      },
+      {
+        "label": "American Institute of Physics — Corpuscles and electrons",
+        "url": "https://history.aip.org/exhibits/electron/jjelectr.htm"
+      },
+      {
+        "label": "American Physical Society — Discovery history",
+        "url": "https://www.aps.org/apsnews/2000/10/discovery-of-the-electron"
+      },
+      {
+        "label": "Science History Institute — J. J. Thomson",
+        "url": "https://www.sciencehistory.org/education/scientific-biographies/joseph-john-j-j-thomson/"
+      },
+      {
+        "label": "Science Museum Group — Experimental tube",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co5644/tube-used-in-the-discovery-of-the-electron-about-1896"
+      },
+      {
+        "label": "Purdue University — Charge-to-mass interpretation",
+        "url": "https://chemed.chem.purdue.edu/genchem/history/thomson.html"
+      }
+    ]
+  }
+}

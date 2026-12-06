@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A regulatory milestone in December 2023",
+        "paragraphs": [
+          "On 8 December 2023 the United States Food and Drug Administration approved Casgevy, its first treatment using CRISPR-based genome editing. The initial authorization concerned sickle cell disease in patients aged twelve and older with recurrent vaso-occlusive crises. The decision marked a transition from a powerful laboratory technique to an approved clinical product with a defined indication.",
+          "This was the first FDA approval of its kind, not the first authorization anywhere in the world. The United Kingdom’s regulator had authorized Casgevy in November 2023. Keeping the jurisdiction explicit makes the milestone accurate and distinguishes a national regulatory decision from the wider international development of the therapy."
+        ]
+      },
+      {
+        "heading": "The disease and the therapeutic strategy",
+        "paragraphs": [
+          "Sickle cell disease involves abnormal hemoglobin that can cause red blood cells to deform and contribute to blocked blood flow, pain, and organ damage. Casgevy does not simply repair the original disease-causing variant in every cell of the body. Instead, it changes the regulation of hemoglobin production in the patient’s blood-forming cells.",
+          "The therapy edits an erythroid-specific enhancer associated with BCL11A, helping reactivate fetal hemoglobin. That form of hemoglobin can reduce the tendency toward sickling. The strategy grew from research on the natural switch between fetal and adult hemoglobin, showing how understanding gene regulation can supply an alternative to directly correcting a particular mutation."
+        ]
+      },
+      {
+        "heading": "Editing cells outside the body",
+        "paragraphs": [
+          "Blood-forming stem and progenitor cells are collected from the patient and edited outside the body. The modified cells are then infused after conditioning treatment creates space for them to establish themselves. Their descendants can produce red blood cells with increased fetal hemoglobin, linking an intervention in stem cells with a continuing blood-cell population.",
+          "Because the cells come from the patient, the approach avoids the need for a matched external donor. It remains a complex transplantation-like process, however, involving collection, specialized manufacturing, conditioning, infusion, and recovery. Describing it merely as a single injection would conceal most of the clinical work required."
+        ]
+      },
+      {
+        "heading": "Evidence and the limits of an approval",
+        "paragraphs": [
+          "The FDA assessed clinical evidence showing that most evaluable participants in the supporting study were free of severe vaso-occlusive crises for the specified observation period. Such an endpoint is meaningful, but it is not equivalent to proving that every treated person will remain free of every complication for a lifetime. Long-term follow-up remained important.",
+          "The treatment process also carries risks, including those associated with intensive conditioning and blood-cell recovery. The milestone is therefore an approval based on a benefit-risk assessment for a specified population, rather than a declaration that genome editing is harmless or appropriate for everyone. Those distinctions are necessary to understanding the historical claim."
+        ]
+      },
+      {
+        "heading": "A wider transition with practical challenges",
+        "paragraphs": [
+          "The FDA also approved Lyfgenia for sickle cell disease that day. It uses a different gene-therapy approach and should not be described as the same CRISPR treatment under another name. The simultaneous decisions reflected several decades of research into blood disorders, stem cells, gene delivery, and gene regulation.",
+          "Access presented another challenge: specialized facilities, demanding treatment schedules, and substantial resources were necessary to deliver these therapies. Approval alone did not guarantee availability to all affected communities. This milestone’s significance lies in demonstrating that targeted genome editing could reach regulated medical practice, while opening further work on durability, safety, affordability, and the practical conditions under which scientific capability becomes patient benefit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "FDA: December 2023 approval announcement",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+      },
+      {
+        "label": "NIH: Statement on approved sickle cell therapies",
+        "url": "https://www.nhlbi.nih.gov/news/2023/nih-statement-new-fda-approved-gene-therapies-sickle-cell-disease"
+      },
+      {
+        "label": "NEJM: Exagamglogene autotemcel trial",
+        "url": "https://doi.org/10.1056/NEJMoa2309676"
+      },
+      {
+        "label": "MHRA: November 2023 authorization",
+        "url": "https://www.gov.uk/government/news/mhra-authorises-world-first-gene-therapy-that-aims-to-cure-sickle-cell-disease-and-transfusion-dependent-thalassemia"
+      },
+      {
+        "label": "Cell and Gene Therapy Catapult: December regulatory review",
+        "url": "https://ct.catapult.org.uk/news/regulatory-round-up-december-2023"
+      },
+      {
+        "label": "FDA: 2023 biological approvals",
+        "url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2023-biological-license-application-approvals"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "หมุดหมายการอนุมัติในเดือนธันวาคม",
+        "paragraphs": [
+          "วันที่ 8 ธันวาคม ค.ศ. 2023 องค์การอาหารและยาสหรัฐอนุมัติแคสเจวี เป็นการรักษาแรกของหน่วยงานที่ใช้การแก้ไขจีโนมด้วยคริสเปอร์ ข้อบ่งใช้เริ่มต้นคือโรคเม็ดเลือดแดงรูปเคียวในผู้มีอายุตั้งแต่สิบสองปีที่เกิดวิกฤตหลอดเลือดอุดตันซ้ำ การตัดสินแสดงการเปลี่ยนจากเทคนิคห้องปฏิบัติการสู่ผลิตภัณฑ์รักษาที่ผ่านการประเมินและมีประชากรเป้าหมายชัดเจน",
+          "นี่เป็นการอนุมัติครั้งแรกของหน่วยงานสหรัฐ ไม่ใช่ครั้งแรกทั่วโลก เพราะหน่วยงานกำกับสหราชอาณาจักรอนุญาตแคสเจวีในเดือนพฤศจิกายน ค.ศ. 2023 การระบุเขตอำนาจทำให้หมุดหมายแม่นยำ และแยกการตัดสินระดับประเทศออกจากพัฒนาการระหว่างประเทศของการรักษา"
+        ]
+      },
+      {
+        "heading": "โรคกับกลยุทธ์ที่ใช้เปลี่ยนการสร้างเลือด",
+        "paragraphs": [
+          "โรคเกี่ยวข้องกับฮีโมโกลบินผิดปกติ ซึ่งทำให้เม็ดเลือดแดงเปลี่ยนรูปและมีส่วนต่อการอุดตัน ความปวด และความเสียหายอวัยวะ แคสเจวีไม่ได้ซ่อมความแปรผันต้นเหตุในเซลล์ทุกส่วนของร่างกายโดยตรง แต่เปลี่ยนการควบคุมการผลิตฮีโมโกลบินในเซลล์ต้นกำเนิดเลือดของผู้รับ",
+          "การแก้ไขมุ่งบริเวณเอนแฮนเซอร์เฉพาะสายเม็ดเลือดแดงที่เกี่ยวข้องกับ BCL11A เพื่อเพิ่มการสร้างฮีโมโกลบินทารกในครรภ์ ฮีโมโกลบินแบบนี้ช่วยลดแนวโน้มการเกิดรูปเคียว กลยุทธ์เติบโตจากการศึกษาการเปลี่ยนจากฮีโมโกลบินระยะทารกไปเป็นแบบผู้ใหญ่ จึงแสดงว่าความเข้าใจการควบคุมยีนให้ทางเลือกนอกเหนือการแก้ตำแหน่งกลายพันธุ์โดยตรงได้"
+        ]
+      },
+      {
+        "heading": "แก้ไขเซลล์ภายนอกร่างกาย",
+        "paragraphs": [
+          "เซลล์ต้นกำเนิดและเซลล์ตั้งต้นสร้างเลือดถูกเก็บจากผู้รับ แล้วแก้ไขภายนอกร่างกาย ก่อนนำกลับหลังการเตรียมร่างกายเปิดพื้นที่ให้เซลล์ตั้งหลัก ลูกหลานของเซลล์ที่เปลี่ยนสามารถสร้างเม็ดเลือดแดงที่มีฮีโมโกลบินทารกสูงขึ้น การเปลี่ยนในต้นกำเนิดจึงสัมพันธ์กับประชากรเซลล์เลือดที่เกิดตามมา",
+          "เนื่องจากใช้เซลล์ของผู้รับเอง จึงไม่ต้องหาผู้บริจาคภายนอกที่เข้ากัน แต่ขั้นตอนยังซับซ้อนคล้ายการปลูกถ่าย มีทั้งการเก็บเซลล์ การผลิตเฉพาะทาง การเตรียมร่างกาย การให้เซลล์คืน และการฟื้นตัว การเรียกเพียงฉีดยาครั้งเดียวจะปิดบังงานทางคลินิกส่วนใหญ่ที่จำเป็น"
+        ]
+      },
+      {
+        "heading": "หลักฐานกับขอบเขตของคำว่าอนุมัติ",
+        "paragraphs": [
+          "หน่วยงานประเมินหลักฐานว่าผู้เข้าร่วมส่วนใหญ่ที่ประเมินได้ในการศึกษาสนับสนุนไม่มีวิกฤตรุนแรงตามช่วงติดตามที่กำหนด ผลลัพธ์มีความหมาย แต่ไม่เท่ากับพิสูจน์ว่าทุกคนจะปลอดทุกภาวะแทรกซ้อนตลอดชีวิต การติดตามระยะยาวยังจำเป็นต่อการเข้าใจความคงทนและผลที่เกิดช้า",
+          "กระบวนการมีความเสี่ยง รวมทั้งจากการเตรียมร่างกายอย่างเข้มข้นและการฟื้นจำนวนเซลล์เลือด หมุดหมายจึงเป็นการตัดสินประโยชน์เทียบความเสี่ยงสำหรับประชากรที่ระบุ ไม่ใช่ประกาศว่าการแก้จีโนมไร้อันตรายหรือเหมาะกับทุกคน การแยกความหมายเหล่านี้เป็นส่วนหนึ่งของการอ่านประวัติการแพทย์อย่างถูกต้อง"
+        ]
+      },
+      {
+        "heading": "การเปลี่ยนผ่านที่ยังต้องสร้างการเข้าถึง",
+        "paragraphs": [
+          "วันเดียวกันสหรัฐอนุมัติไลฟ์จีเนียสำหรับโรคนี้ด้วย แต่ใช้แนวทางยีนบำบัดต่างกัน จึงไม่ใช่ชื่ออีกชื่อของการรักษาคริสเปอร์เดียวกัน การตัดสินพร้อมกันสะท้อนงานหลายทศวรรษเรื่องโรคเลือด เซลล์ต้นกำเนิด การนำส่งยีน และการควบคุมการแสดงออก",
+          "การเข้าถึงยังเป็นโจทย์ เพราะต้องมีสถานพยาบาลเฉพาะ ตารางรักษาที่หนัก และทรัพยากรมาก การอนุมัติไม่ได้ทำให้ทุกชุมชนที่ได้รับผลกระทบเข้ารักษาได้ทันที ความสำคัญของหมุดหมายคือแสดงว่าการแก้จีโนมเป้าหมายเข้าสู่เวชปฏิบัติที่กำกับได้ พร้อมเปิดงานเรื่องระยะเวลาผล ความปลอดภัย ความสามารถรับภาระ และเงื่อนไขปฏิบัติที่ทำให้ศักยภาพวิทยาศาสตร์กลายเป็นประโยชน์แก่ผู้ป่วยจริง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "FDA: December 2023 approval announcement",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+      },
+      {
+        "label": "NIH: Statement on approved sickle cell therapies",
+        "url": "https://www.nhlbi.nih.gov/news/2023/nih-statement-new-fda-approved-gene-therapies-sickle-cell-disease"
+      },
+      {
+        "label": "NEJM: Exagamglogene autotemcel trial",
+        "url": "https://doi.org/10.1056/NEJMoa2309676"
+      },
+      {
+        "label": "MHRA: November 2023 authorization",
+        "url": "https://www.gov.uk/government/news/mhra-authorises-world-first-gene-therapy-that-aims-to-cure-sickle-cell-disease-and-transfusion-dependent-thalassemia"
+      },
+      {
+        "label": "Cell and Gene Therapy Catapult: December regulatory review",
+        "url": "https://ct.catapult.org.uk/news/regulatory-round-up-december-2023"
+      },
+      {
+        "label": "FDA: 2023 biological approvals",
+        "url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2023-biological-license-application-approvals"
+      }
+    ]
+  }
+}

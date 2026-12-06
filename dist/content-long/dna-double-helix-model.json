@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A model published with experimental evidence",
+        "paragraphs": [
+          "On 25 April 1953, Nature published three papers concerning the structure of DNA. James Watson and Francis Crick proposed a double-helical model. Papers by Maurice Wilkins, Alec Stokes, and Herbert Wilson, and by Rosalind Franklin and Raymond Gosling, presented related experimental evidence from King’s College London. Remembering all three papers gives a fuller account than treating the event as the work of only two individuals.",
+          "DNA itself had been identified long before 1953. The milestone concerns its molecular organization, not the first discovery that the substance existed. Researchers were trying to understand how a chemical molecule could be structured in a way consistent with the available measurements and its biological importance. A successful model had to fit chemistry as well as patterns obtained from physical experiments."
+        ]
+      },
+      {
+        "heading": "Learning from diffracted X-rays",
+        "paragraphs": [
+          "Franklin and Gosling investigated DNA using X-ray diffraction. In this technique, the arrangement of material affects the pattern formed by scattered X-rays. The resulting picture is not an ordinary magnified photograph of a molecule. Interpreting it requires knowledge of diffraction and of the conditions under which the sample was prepared.",
+          "Their well-known Photograph 51, made in 1952, recorded the B form of DNA and supplied important information about a helical arrangement. Careful experimental preparation was essential: the image was a product of deliberate research, not a lucky snapshot. Differences between forms of DNA and the role of hydration also mattered. The experimental history thus includes control of material conditions as well as the striking pattern that later became a public symbol."
+        ]
+      },
+      {
+        "heading": "Two chains and complementary pairing",
+        "paragraphs": [
+          "The proposed structure placed two chains around one another, with bases paired between them. The arrangement respected chemical constraints while explaining regularities that any plausible model had to accommodate. A useful physical model does more than resemble a spiral: it specifies how parts relate and generates consequences that researchers can investigate.",
+          "Complementary pairing suggested a possible basis for copying information. If one chain constrained the matching sequence on the other, separating the chains could provide templates. The 1953 structural proposal pointed toward this possibility, but it was not a complete experimental demonstration of every molecular process involved in replication. Later work was necessary to establish mechanisms and to explain how sequence information participates in the functioning of living systems."
+        ]
+      },
+      {
+        "heading": "Collaboration, access, and recognition",
+        "paragraphs": [
+          "The history involves interactions among Cambridge model builders and researchers at King’s. How experimental information reached Watson and Crick, and how contributions were represented, remains central to historical discussion. A balanced account recognizes the model-building achievement while giving the experimental work its own intellectual status. Measurements were not merely raw material awaiting thought by someone else; producing and interpreting them required expertise.",
+          "Watson, Crick, and Wilkins shared the 1962 Nobel Prize in Physiology or Medicine. Franklin had died in 1958. The award’s list of recipients therefore cannot serve as a complete list of contributors to the 1953 advance. Gosling, Stokes, Wilson, and others also belong in the story. Publication records and surviving experimental artifacts help readers examine that broader network without reducing it to a simple competition between heroes."
+        ]
+      },
+      {
+        "heading": "A structure that opened further questions",
+        "paragraphs": [
+          "The double helix became a foundation for molecular biology because it connected the organization of a molecule with questions about heredity and copying. It did not explain all biology in one step. The genetic code, gene regulation, cellular machinery, and the relationships between inheritance and environment required further investigation. The lasting significance of the 1953 papers is the meeting of a powerful structural explanation with experimental constraints, and the new research programme that this combination made possible."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "King’s College London — DNA research",
+        "url": "https://www.kcl.ac.uk/lsm/about/kings-and-dna"
+      },
+      {
+        "label": "Watson and Crick — Original proposal",
+        "url": "https://www.nature.com/articles/171737a0"
+      },
+      {
+        "label": "King’s College London — Photograph 51",
+        "url": "https://www.kcl.ac.uk/the-story-behind-photograph-51"
+      },
+      {
+        "label": "Science History Institute — Annotated diffraction image",
+        "url": "https://digital.sciencehistory.org/works/mjir8wn"
+      },
+      {
+        "label": "King’s College London — The three papers",
+        "url": "https://www.kcl.ac.uk/news/the-discovery-of-the-structure-of-dna-4"
+      },
+      {
+        "label": "Nature — Three original papers, archived together",
+        "url": "https://www.mun.ca/biology/scarr/Watson_Crick_Wilkins_Franklin_et_al_on_DNA_1953.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "แบบจำลองที่ตีพิมพ์พร้อมหลักฐานทดลอง",
+        "paragraphs": [
+          "วันที่ 25 เมษายน ค.ศ. 1953 วารสาร Nature เผยแพร่บทความสามฉบับเกี่ยวกับโครงสร้างดีเอ็นเอ เจมส์ วัตสันและฟรานซิส คริกเสนอแบบเกลียวคู่ ส่วนบทความของมอริซ วิลคินส์ อเล็ก สโตกส์ และเฮอร์เบิร์ต วิลสัน กับของโรซาลินด์ แฟรงคลินและเรย์มอนด์ กอสลิง เสนอหลักฐานทดลองที่เกี่ยวข้องจากคิงส์คอลเลจลอนดอน การจดจำทั้งสามฉบับให้เรื่องราวครบกว่าการถือว่าเหตุการณ์เป็นผลงานเพียงสองคน",
+          "สารดีเอ็นเอได้รับการระบุมานานก่อนปี 1953 หมุดหมายจึงเกี่ยวกับการจัดตัวระดับโมเลกุล ไม่ใช่การค้นพบว่ามีสารนี้ครั้งแรก นักวิจัยพยายามเข้าใจว่าโมเลกุลเคมีมีโครงสร้างอย่างไรให้สอดคล้องกับการวัดและความสำคัญทางชีววิทยา แบบจำลองสำเร็จต้องเข้ากับเคมีและรูปแบบที่ได้จากการทดลองกายภาพ"
+        ]
+      },
+      {
+        "heading": "เรียนรู้จากการเลี้ยวเบนรังสีเอกซ์",
+        "paragraphs": [
+          "แฟรงคลินและกอสลิงศึกษาดีเอ็นเอด้วยการเลี้ยวเบนรังสีเอกซ์ การจัดเรียงวัสดุมีผลต่อรูปแบบรังสีที่กระเจิง ภาพที่ได้ไม่ใช่ภาพถ่ายโมเลกุลขยายธรรมดา การตีความต้องรู้เรื่องการเลี้ยวเบนและสภาพที่เตรียมตัวอย่าง",
+          "ภาพหมายเลข 51 ซึ่งสร้างในปี 1952 บันทึกดีเอ็นเอรูป B และให้ข้อมูลสำคัญเรื่องการจัดตัวแบบเกลียว การเตรียมอย่างรอบคอบจำเป็น ภาพเป็นผลวิจัยที่ตั้งใจ ไม่ใช่ภาพบังเอิญ ความต่างระหว่างรูปดีเอ็นเอและบทบาทของความชื้นมีความสำคัญด้วย ประวัติการทดลองจึงรวมการควบคุมสภาพวัสดุ ไม่ใช่เพียงรูปแบบสะดุดตาที่ภายหลังกลายเป็นสัญลักษณ์สาธารณะ"
+        ]
+      },
+      {
+        "heading": "สองสายและการเข้าคู่เสริมกัน",
+        "paragraphs": [
+          "โครงสร้างที่เสนอวางสองสายพันรอบกัน โดยมีเบสเข้าคู่ระหว่างสาย การจัดตัวเคารพข้อจำกัดเคมีและอธิบายความสม่ำเสมอที่แบบจำลองน่าเชื่อถือต้องรองรับ แบบกายภาพที่มีประโยชน์ไม่ได้เพียงดูเหมือนเกลียว แต่ระบุความสัมพันธ์ส่วนต่าง ๆ และให้ผลตามมาที่ตรวจสอบได้",
+          "การเข้าคู่เสริมกันเสนอฐานที่อาจใช้คัดลอกข้อมูล หากสายหนึ่งกำหนดลำดับที่เข้าคู่บนอีกสาย การแยกสายอาจให้แม่แบบ ข้อเสนอโครงสร้างปี 1953 ชี้ความเป็นไปได้นี้ แต่ไม่ใช่การสาธิตทดลองครบทุกกระบวนการโมเลกุลของการจำลองดีเอ็นเอ ยังต้องมีงานภายหลังยืนยันกลไกและอธิบายว่าข้อมูลลำดับมีส่วนต่อการทำงานสิ่งมีชีวิตอย่างไร"
+        ]
+      },
+      {
+        "heading": "ความร่วมมือ การเข้าถึงข้อมูล และการยกย่อง",
+        "paragraphs": [
+          "ประวัติศาสตร์เกี่ยวข้องกับปฏิสัมพันธ์ระหว่างผู้สร้างแบบจำลองที่เคมบริดจ์กับนักวิจัยคิงส์ วิธีที่ข้อมูลทดลองไปถึงวัตสันและคริก และวิธีนำเสนอผลงานแต่ละคน เป็นประเด็นสำคัญของการศึกษาประวัติศาสตร์ บัญชีสมดุลยอมรับการสร้างแบบจำลอง พร้อมให้สถานะทางความคิดแก่งานทดลองเอง การวัดไม่ได้เป็นวัตถุดิบซึ่งรอให้ผู้อื่นคิดเท่านั้น เพราะการสร้างและตีความต้องมีความเชี่ยวชาญ",
+          "วัตสัน คริก และวิลคินส์ได้รับรางวัลโนเบลสรีรวิทยาหรือการแพทย์ร่วมในปี 1962 แฟรงคลินเสียชีวิตปี 1958 รายชื่อรางวัลจึงไม่ใช่รายชื่อครบของผู้มีส่วนในความก้าวหน้าปี 1953 กอสลิง สโตกส์ วิลสัน และคนอื่นอยู่ในเรื่องด้วย หลักฐานตีพิมพ์และวัตถุทดลองที่เหลือช่วยตรวจเครือข่ายกว้าง โดยไม่ลดเป็นการแข่งขันเรียบง่ายของวีรบุรุษ"
+        ]
+      },
+      {
+        "heading": "โครงสร้างที่เปิดคำถามต่อ",
+        "paragraphs": [
+          "เกลียวคู่เป็นรากฐานชีววิทยาโมเลกุล เพราะเชื่อมการจัดตัวสารกับคำถามการถ่ายทอดและคัดลอก แต่ไม่ได้อธิบายชีววิทยาทั้งหมดในคราวเดียว รหัสพันธุกรรม การควบคุมยีน เครื่องจักรเซลล์ และความสัมพันธ์ของพันธุกรรมกับสิ่งแวดล้อม ยังต้องศึกษาเพิ่มเติม ความสำคัญยั่งยืนของบทความปี 1953 อยู่ที่การรวมคำอธิบายโครงสร้างทรงพลังเข้ากับข้อจำกัดจากการทดลอง และแนวทางวิจัยใหม่ที่เกิดจากการรวมนี้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "King’s College London — DNA research",
+        "url": "https://www.kcl.ac.uk/lsm/about/kings-and-dna"
+      },
+      {
+        "label": "Watson and Crick — Original proposal",
+        "url": "https://www.nature.com/articles/171737a0"
+      },
+      {
+        "label": "King’s College London — Photograph 51",
+        "url": "https://www.kcl.ac.uk/the-story-behind-photograph-51"
+      },
+      {
+        "label": "Science History Institute — Annotated diffraction image",
+        "url": "https://digital.sciencehistory.org/works/mjir8wn"
+      },
+      {
+        "label": "King’s College London — The three papers",
+        "url": "https://www.kcl.ac.uk/news/the-discovery-of-the-structure-of-dna-4"
+      },
+      {
+        "label": "Nature — Three original papers, archived together",
+        "url": "https://www.mun.ca/biology/scarr/Watson_Crick_Wilkins_Franklin_et_al_on_DNA_1953.pdf"
+      }
+    ]
+  }
+}

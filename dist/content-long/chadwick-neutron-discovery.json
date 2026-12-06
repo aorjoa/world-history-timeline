@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Interpreting a penetrating radiation",
+        "paragraphs": [
+          "In 1932, James Chadwick reported experimental evidence for the neutron, an electrically neutral particle with a mass close to that of the proton. His short Nature communication in February was titled Possible Existence of a Neutron; a fuller account followed later that year. The cautious wording reflects a scientific argument taking shape, rather than uncertainty about whether the experiment had produced any effect at all.",
+          "The puzzle came from radiation associated with beryllium. Other investigators had studied its unusual penetrating behaviour. Irène and Frédéric Joliot-Curie observed that it could eject protons from hydrogen-containing material and interpreted the effect in terms of energetic gamma radiation. Chadwick considered whether collisions involving a previously unconfirmed neutral particle offered a better explanation."
+        ]
+      },
+      {
+        "heading": "Why a neutral particle mattered",
+        "paragraphs": [
+          "Physicists already distinguished the dense atomic nucleus from the surrounding electrons. Yet explaining nuclear mass and electrical charge remained difficult. A particle with substantial mass but no net electric charge could contribute to a nucleus without increasing its positive charge. That possibility offered a way to reconsider how nuclei were composed.",
+          "The neutron was therefore not simply an extra item added to a completed inventory of particles. It changed the framework in which nuclear observations were interpreted. Modern descriptions of isotopes use differing neutron numbers to explain how atoms of the same element can have different masses. That later clarity should not be projected backwards as though every property of the newly identified particle was already understood in the first report."
+        ]
+      },
+      {
+        "heading": "Inference from collisions rather than a picture",
+        "paragraphs": [
+          "Chadwick did not obtain an ordinary photograph of a neutron. He examined the effects produced when the radiation interacted with other matter and compared possible explanations. The energies and motions of recoiling particles placed constraints on what had struck them. A heavy neutral projectile could account for the observations without the difficulties raised by the gamma-ray interpretation.",
+          "This is a useful example of indirect measurement supporting the identification of an unseen object. The particle’s properties were inferred through observable consequences and physical reasoning. Such inference is not mere speculation: competing accounts must satisfy quantitative constraints. The strength of the argument came from the relationship between measured effects and the properties required of their cause."
+        ]
+      },
+      {
+        "heading": "A discovery within a research community",
+        "paragraphs": [
+          "Chadwick worked at the Cavendish Laboratory in Cambridge, where experimental nuclear physics had a long history. His result depended on earlier questions, instruments, and observations, including the work of researchers whose interpretation he challenged. Identifying the successful explanation does not make those preceding experiments irrelevant. They supplied the phenomenon that demanded explanation.",
+          "The surviving detector and published papers preserve different kinds of evidence. An instrument helps readers understand that the result required material apparatus and experimental skill. A paper records the argument by which the observations supported a claim. Reading both avoids two oversimplifications: that a discovery was only an inspired idea, or that an apparatus could produce a scientific conclusion without interpretation."
+        ]
+      },
+      {
+        "heading": "Consequences beyond the first report",
+        "paragraphs": [
+          "The neutron’s discovery opened new possibilities for investigating nuclei and nuclear reactions. It also became part of later histories of nuclear energy and weapons, developments that required many additional discoveries and engineering steps. Those consequences should not be treated as if they were already completed or inevitable in 1932. Chadwick received the 1935 Nobel Prize in Physics for the discovery. The milestone’s enduring significance lies in showing how careful analysis of an anomalous effect could reveal a constituent of matter and reorganize the questions that physicists were able to ask."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nature — Possible existence of a neutron",
+        "url": "https://www.nature.com/articles/129312a0"
+      },
+      {
+        "label": "American Physical Society — Discovery history",
+        "url": "https://www.aps.org/apsnews/2007/05/may-1932-chadwick-discovery-neutron"
+      },
+      {
+        "label": "Chadwick — Full 1932 paper",
+        "url": "https://atomfizika.elte.hu/akos/orak/archive/atfsz/atom/chadwick-neutron.html"
+      },
+      {
+        "label": "Science Museum Group — Neutron detector",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co5504/chadwicks-neutron-detector"
+      },
+      {
+        "label": "Cambridge Cavendish Laboratory — Historical chronology",
+        "url": "https://www.phy.cam.ac.uk/about/our-history/"
+      },
+      {
+        "label": "Nobel Prize — Chadwick lecture",
+        "url": "https://www.nobelprize.org/uploads/2018/06/chadwick-lecture.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ตีความรังสีที่ทะลุผ่านวัสดุได้ดี",
+        "paragraphs": [
+          "ในปี ค.ศ. 1932 เจมส์ แชดวิกรายงานหลักฐานทดลองของนิวตรอน อนุภาคไม่มีประจุไฟฟ้าสุทธิและมีมวลใกล้โปรตอน บทความสั้นใน Nature เดือนกุมภาพันธ์ใช้ชื่อว่า Possible Existence of a Neutron แล้วมีรายงานละเอียดกว่าในปีเดียวกัน ภาษาระมัดระวังสะท้อนข้อโต้แย้งทางวิทยาศาสตร์ที่กำลังก่อตัว ไม่ใช่ความไม่แน่ใจว่าการทดลองมีผลอะไรเกิดขึ้นหรือไม่",
+          "ปัญหามาจากรังสีที่เกี่ยวข้องกับเบริลเลียม นักวิจัยอื่นศึกษาการทะลุผ่านที่ผิดปกติแล้ว อีแรนและเฟรเดริก โฌลิโยต์-กูรีสังเกตว่ารังสีผลักโปรตอนออกจากวัสดุที่มีไฮโดรเจนได้ และตีความว่าเป็นรังสีแกมมาพลังงานสูง แชดวิกพิจารณาว่าการชนด้วยอนุภาคเป็นกลางซึ่งยังไม่ยืนยันมาก่อนอธิบายได้ดีกว่าหรือไม่"
+        ]
+      },
+      {
+        "heading": "เหตุใดอนุภาคเป็นกลางจึงสำคัญ",
+        "paragraphs": [
+          "นักฟิสิกส์แยกนิวเคลียสหนาแน่นออกจากอิเล็กตรอนรอบนอกแล้ว แต่การอธิบายมวลกับประจุนิวเคลียสยังยาก อนุภาคมีมวลมากพอแต่ไม่มีประจุสุทธิเพิ่มมวลนิวเคลียสได้โดยไม่เพิ่มประจุบวก ความเป็นไปได้นี้เปิดวิธีทบทวนว่านิวเคลียสประกอบอย่างไร",
+          "นิวตรอนจึงไม่ใช่เพียงรายการเพิ่มในบัญชีอนุภาคที่เสร็จแล้ว แต่เปลี่ยนกรอบตีความการสังเกตนิวเคลียร์ คำอธิบายไอโซโทปปัจจุบันใช้จำนวนนิวตรอนต่างกันอธิบายอะตอมธาตุเดียวที่มวลต่างกัน ความชัดเจนภายหลังไม่ควรย้อนให้ดูเหมือนสมบัติทุกอย่างของอนุภาคใหม่เข้าใจครบตั้งแต่รายงานแรก"
+        ]
+      },
+      {
+        "heading": "อนุมานจากการชน ไม่ใช่ภาพธรรมดา",
+        "paragraphs": [
+          "แชดวิกไม่ได้ถ่ายภาพนิวตรอนแบบวัตถุทั่วไป เขาตรวจผลเมื่อรังสีปฏิสัมพันธ์กับสสาร และเทียบคำอธิบายที่เป็นไปได้ พลังงานกับการเคลื่อนที่ของอนุภาคที่กระเด็นจำกัดว่าสิ่งใดกระทบมันได้ อนุภาคหนักเป็นกลางอธิบายข้อสังเกตโดยไม่ติดปัญหาเหมือนการตีความรังสีแกมมา",
+          "กรณีนี้แสดงการวัดทางอ้อมที่สนับสนุนการระบุวัตถุมองไม่เห็น สมบัติอนุภาคอนุมานจากผลที่สังเกตและเหตุผลกายภาพ การอนุมานไม่ใช่เพียงคาดเดา เพราะคำอธิบายที่แข่งกันต้องผ่านข้อจำกัดเชิงปริมาณ ความหนักแน่นของข้อโต้แย้งมาจากความสัมพันธ์ระหว่างผลที่วัดกับสมบัติที่สาเหตุจำเป็นต้องมี"
+        ]
+      },
+      {
+        "heading": "การค้นพบในชุมชนวิจัย",
+        "paragraphs": [
+          "แชดวิกทำงานที่ห้องปฏิบัติการคาเวนดิช เคมบริดจ์ ซึ่งมีประวัติฟิสิกส์นิวเคลียร์ทดลองยาวนาน ผลอาศัยคำถาม เครื่องมือ และข้อสังเกตก่อนหน้า รวมถึงงานของผู้ที่เขาโต้แย้งการตีความ การระบุคำอธิบายที่สำเร็จไม่ได้ทำให้ทดลองก่อนหน้าไร้ความหมาย เพราะงานเหล่านั้นให้ปรากฏการณ์ซึ่งต้องอธิบาย",
+          "เครื่องตรวจที่เหลืออยู่กับบทความเก็บหลักฐานต่างชนิด เครื่องมือช่วยเห็นว่าผลต้องมีอุปกรณ์จริงและทักษะทดลอง บทความบันทึกเหตุผลว่าข้อสังเกตสนับสนุนข้อกล่าวอ้างอย่างไร การอ่านร่วมกันหลีกเลี่ยงภาพเรียบง่ายสองแบบ คือการค้นพบเป็นเพียงความคิดฉับพลัน หรืออุปกรณ์สร้างข้อสรุปวิทยาศาสตร์ได้เองโดยไม่ต้องตีความ"
+        ]
+      },
+      {
+        "heading": "ผลต่อคำถามวิจัยในอนาคต",
+        "paragraphs": [
+          "การพบนิวตรอนเปิดโอกาสใหม่ในการศึกษานิวเคลียสและปฏิกิริยานิวเคลียร์ อีกทั้งเป็นส่วนของประวัติพลังงานและอาวุธนิวเคลียร์ภายหลัง ซึ่งต้องมีการค้นพบและขั้นวิศวกรรมเพิ่มอีกมาก ไม่ควรถือผลเหล่านั้นว่าเสร็จหรือหลีกเลี่ยงไม่ได้แล้วในปี 1932 แชดวิกได้รับรางวัลโนเบลฟิสิกส์ปี 1935 จากการค้นพบ ความสำคัญยั่งยืนคือการแสดงว่าการวิเคราะห์ผลผิดปกติอย่างรอบคอบเผยองค์ประกอบสสารได้ และจัดกรอบคำถามที่นักฟิสิกส์สามารถศึกษาขึ้นใหม่ การแยกผลทดลองเดิมออกจากการใช้งานรุ่นหลังยังช่วยให้เข้าใจวิทยาศาสตร์ตามลำดับหลักฐาน แทนการเล่าจากผลปลายทางย้อนกลับอย่างเดียว"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nature — Possible existence of a neutron",
+        "url": "https://www.nature.com/articles/129312a0"
+      },
+      {
+        "label": "American Physical Society — Discovery history",
+        "url": "https://www.aps.org/apsnews/2007/05/may-1932-chadwick-discovery-neutron"
+      },
+      {
+        "label": "Chadwick — Full 1932 paper",
+        "url": "https://atomfizika.elte.hu/akos/orak/archive/atfsz/atom/chadwick-neutron.html"
+      },
+      {
+        "label": "Science Museum Group — Neutron detector",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co5504/chadwicks-neutron-detector"
+      },
+      {
+        "label": "Cambridge Cavendish Laboratory — Historical chronology",
+        "url": "https://www.phy.cam.ac.uk/about/our-history/"
+      },
+      {
+        "label": "Nobel Prize — Chadwick lecture",
+        "url": "https://www.nobelprize.org/uploads/2018/06/chadwick-lecture.pdf"
+      }
+    ]
+  }
+}

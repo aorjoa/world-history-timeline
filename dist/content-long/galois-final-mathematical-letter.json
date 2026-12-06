@@ -1,0 +1,56 @@
+{
+  "en":{"sections":[
+    {"heading":"A letter dated 29 May 1832","paragraphs":[
+      "On 29 May 1832, Évariste Galois wrote to his friend Auguste Chevalier about his mathematical work. The letter was written before the duel that led to his death two days later. This dramatic setting has often dominated retellings, but the document matters because it records ideas, priorities and requests for their preservation. The milestone marks the letter, not the invention of an entire theory in a single final evening.",
+      "Galois had already worked on equations and submitted mathematics before this date. Reading the final letter alongside his other manuscripts prevents a misleading picture of discovery appearing without preparation. Its urgency belongs to the circumstances in which he wrote; the mathematical content belongs to a longer investigation. The distinction allows the human story to remain powerful without replacing the history of the research."
+    ]},
+    {"heading":"From finding an answer to understanding solvability","paragraphs":[
+      "One central question concerned solving polynomial equations by radicals. In elementary algebra, a quadratic formula expresses solutions using arithmetic operations and a square root. Higher-degree equations invite the question of whether comparable expressions can always be found. This is not the same as asking whether an equation has roots, whether they can be approximated numerically, or whether a particular special equation can be solved simply. Specifying the allowed operations changes the problem.",
+      "Galois's approach connected equations with transformations of their roots. In modern language, one studies permutations that preserve the relevant algebraic relations. Such transformations form a group: they can be composed, and their structure carries information about the equation. The conceptual shift is from trying isolated manipulations of a formula to investigating the organization of the possible symmetries. This made structural questions central to the study of equations."
+    ]},
+    {"heading":"Why the distinction matters","paragraphs":[
+      "A statement that a general equation cannot be solved by radicals should not be shortened to a claim that it cannot be solved in any sense. For example, numerical methods may still locate roots with useful accuracy. Nor does the failure of a universal formula mean that every equation of the same degree is equally difficult. These distinctions keep a powerful impossibility result from becoming an exaggerated claim about the limits of mathematics.",
+      "The letter also points beyond a single theorem. Galois referred to multiple lines of investigation, and later mathematical language developed ways to state related ideas with greater systematic precision. A modern textbook is therefore a guide to understanding the mathematics, while the original document is evidence of what Galois communicated at a particular moment. Neither should automatically be substituted for the other when making a historical claim."
+    ]},
+    {"heading":"Preservation required other people","paragraphs":[
+      "Chevalier was more than a name in an address: the surviving collection includes his copies as well as Galois's own writing. Joseph Liouville subsequently played an important role in bringing Galois's mathematics into print. The Institut de France catalogue records manuscripts, copies and proofs associated with the eventual 1846 publication. These material witnesses show that the work's survival and circulation depended on a chain of readers and editors.",
+      "This history also explains why dates need careful labels. The date of a letter, the date a manuscript was revised and the date a printed edition appeared describe different events. A later publication does not mean that the ideas were first conceived then. Conversely, the existence of an early manuscript does not by itself show how widely its results were understood. Preservation, publication and mathematical reception each require their own evidence."
+    ]},
+    {"heading":"Reading beyond the tragic legend","paragraphs":[
+      "Galois's early death is inseparable from the letter's setting, but it should not eclipse the problems he was investigating. The most revealing reading pairs a reliable transcription or manuscript image with a careful explanation of equations and groups. That pairing makes visible both the urgency of the document and the ideas that outlived its author. The milestone illustrates how a brief act of communication can become historically consequential through sustained interpretation, preservation and further mathematical work."
+    ]}
+  ],"sources":[
+    {"label":"Institut de France · Manuscripts of Évariste Galois","url":"https://bibnum.institutdefrance.fr/records/item/25215-manuscrits-d-evariste-galois"},
+    {"label":"University of St Andrews · Galois biography","url":"https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"},
+    {"label":"Peter M. Neumann · The Mathematical Writings of Évariste Galois","url":"https://uberty.org/wp-content/uploads/2015/11/Peter_M._Neumann_The_Mathematical_Writings.pdf"},
+    {"label":"University of Oregon · Richard Koch's Galois Theory","url":"https://pages.uoregon.edu/koch/Galois.pdf"},
+    {"label":"NTNU · Galois's letter, annotated translation","url":"https://wiki.math.ntnu.no/_media/ma3202/2019v/galois-testamentary.pdf"}
+  ]},
+  "th":{"sections":[
+    {"heading":"จดหมายวันที่ 29 พฤษภาคม ค.ศ. 1832","paragraphs":[
+      "วันที่ 29 พฤษภาคม ค.ศ. 1832 เอวาริสต์ กาลัวเขียนจดหมายถึงโอกุสต์ เชอวาลิเยร์ สหายของเขา เพื่อกล่าวถึงผลงานคณิตศาสตร์ จดหมายเกิดขึ้นก่อนการดวลที่นำไปสู่การเสียชีวิตของเขาในอีกสองวันต่อมา ฉากหลังอันสะเทือนใจมักครอบงำเรื่องเล่า แต่คุณค่าของเอกสารอยู่ที่การบันทึกแนวคิด สิ่งที่เขาเห็นว่าสำคัญ และความต้องการให้ผลงานได้รับการรักษา หมุดหมายนี้ระบุการเขียนจดหมาย ไม่ได้หมายความว่าทฤษฎีทั้งหมดถูกคิดขึ้นในค่ำคืนสุดท้ายเพียงคืนเดียว",
+      "กาลัวศึกษาสมการและส่งผลงานก่อนวันที่ระบุในจดหมายแล้ว การอ่านเอกสารชิ้นนี้ร่วมกับต้นฉบับอื่นช่วยหลีกเลี่ยงภาพความรู้ที่ปรากฏขึ้นโดยไม่มีการเตรียมตัว ความเร่งด่วนสัมพันธ์กับสถานการณ์ที่เขาเผชิญ ส่วนเนื้อหาทางคณิตศาสตร์สัมพันธ์กับการค้นคว้าที่ยาวนานกว่า การแยกสองด้านทำให้เรื่องราวชีวิตยังมีพลัง โดยไม่เข้ามาแทนประวัติการทำงานวิจัย"
+    ]},
+    {"heading":"จากการหาคำตอบสู่คำถามว่าแก้ด้วยวิธีใดได้","paragraphs":[
+      "คำถามหลักประการหนึ่งคือการแก้สมการพหุนามด้วยกรณฑ์ ในพีชคณิตเบื้องต้น สูตรสมการกำลังสองเขียนคำตอบด้วยการดำเนินการเลขคณิตและรากที่สอง เมื่อพิจารณาสมการดีกรีสูงขึ้นจึงเกิดคำถามว่าจะมีนิพจน์ลักษณะเทียบเคียงกันเสมอหรือไม่ คำถามนี้ต่างจากการถามว่าสมการมีรากหรือไม่ จะประมาณค่าด้วยตัวเลขได้หรือไม่ หรือสมการพิเศษบางข้อแก้ได้ง่ายหรือไม่ การกำหนดว่าต้องใช้การดำเนินการใดเป็นส่วนหนึ่งของตัวปัญหา",
+      "แนวทางของกาลัวเชื่อมสมการกับการแปลงราก ในภาษาปัจจุบัน เราศึกษาการเรียงสับเปลี่ยนที่รักษาความสัมพันธ์ทางพีชคณิตที่เกี่ยวข้อง การแปลงเหล่านี้มีโครงสร้างเป็นกรุป สามารถประกอบการแปลงเข้าด้วยกัน และโครงสร้างนั้นให้ข้อมูลเกี่ยวกับสมการ การเปลี่ยนมุมมองอยู่ที่การเลิกพึ่งการลองจัดรูปสูตรเป็นครั้ง ๆ แล้วหันมาศึกษาว่าสมมาตรที่เป็นไปได้จัดระเบียบอย่างไร คำถามเชิงโครงสร้างจึงกลายเป็นหัวใจของการศึกษาสมการ"
+    ]},
+    {"heading":"เหตุใดต้องแยกความหมายของการแก้สมการ","paragraphs":[
+      "ข้อความว่าสมการทั่วไปบางประเภทแก้ด้วยกรณฑ์ไม่ได้ ไม่ควรย่อเหลือเพียงว่าแก้ไม่ได้ในทุกความหมาย วิธีเชิงตัวเลขอาจยังหาค่ารากโดยประมาณได้แม่นยำเพียงพอสำหรับการใช้งาน อีกทั้งการไม่มีสูตรสากลไม่ได้หมายความว่าสมการทุกข้อที่มีดีกรีเท่ากันยากเหมือนกัน การแยกความหมายเหล่านี้ป้องกันไม่ให้ทฤษฎีความเป็นไปไม่ได้ที่ทรงพลังกลายเป็นข้อกล่าวอ้างเกินจริงเกี่ยวกับขอบเขตของคณิตศาสตร์",
+      "จดหมายยังกล่าวถึงการค้นคว้ามากกว่าทฤษฎีบทเดียว ภาษาและการจัดระบบคณิตศาสตร์รุ่นหลังพัฒนาวิธีอธิบายแนวคิดที่เกี่ยวข้องอย่างเป็นระเบียบยิ่งขึ้น ตำราปัจจุบันจึงช่วยทำความเข้าใจคณิตศาสตร์ ส่วนต้นฉบับเดิมเป็นหลักฐานว่าในช่วงเวลาหนึ่งกาลัวสื่อสารอะไร ไม่ควรนำสิ่งหนึ่งแทนอีกสิ่งโดยอัตโนมัติเมื่อกล่าวข้อสรุปทางประวัติศาสตร์"
+    ]},
+    {"heading":"การรักษาผลงานต้องอาศัยผู้อื่น","paragraphs":[
+      "เชอวาลิเยร์ไม่ได้เป็นเพียงชื่อผู้รับจดหมาย คอลเลกชันที่เหลืออยู่มีสำเนาที่เขาคัดไว้ร่วมกับลายมือของกาลัวเอง ต่อมาโจเซฟ ลีอูวีลมีบทบาทสำคัญในการนำผลงานเข้าสู่การพิมพ์ รายการของสถาบันแห่งฝรั่งเศสบันทึกทั้งต้นฉบับ สำเนา และปรู๊ฟที่เกี่ยวข้องกับการตีพิมพ์ใน ค.ศ. 1846 วัตถุเหล่านี้แสดงว่าการคงอยู่และการเผยแพร่ความรู้ต้องพึ่งเครือข่ายผู้อ่านและบรรณาธิการ",
+      "ประวัตินี้ยังอธิบายว่าทำไมต้องกำกับความหมายของปีให้รอบคอบ วันที่เขียนจดหมาย วันที่แก้ต้นฉบับ และวันที่ฉบับพิมพ์ออกเผยแพร่เป็นคนละเหตุการณ์ การพิมพ์ภายหลังไม่ได้หมายความว่าเพิ่งคิดแนวคิดในปีนั้น ขณะเดียวกัน การมีต้นฉบับเก่าไม่ได้บอกโดยลำพังว่าผลลัพธ์ได้รับความเข้าใจแพร่หลายเพียงใด การเก็บรักษา การตีพิมพ์ และการยอมรับทางคณิตศาสตร์ต่างต้องมีหลักฐานของตนเอง"
+    ]},
+    {"heading":"อ่านให้พ้นภาพจำของโศกนาฏกรรม","paragraphs":[
+      "การเสียชีวิตตั้งแต่อายุน้อยเป็นส่วนหนึ่งของฉากหลังจดหมาย แต่ไม่ควรบดบังปัญหาที่กาลัวกำลังศึกษา วิธีอ่านที่มีประโยชน์คือดูภาพต้นฉบับหรือคำถอดที่น่าเชื่อถือควบคู่กับคำอธิบายเรื่องสมการและกรุปอย่างรอบคอบ การอ่านเช่นนี้เผยทั้งความเร่งด่วนของเอกสารและแนวคิดที่ดำรงต่อหลังผู้เขียนจากไป หมุดหมายจึงแสดงว่าการสื่อสารในช่วงเวลาสั้น ๆ อาจมีผลทางประวัติศาสตร์ได้ผ่านการตีความ การรักษา และการพัฒนาคณิตศาสตร์อย่างต่อเนื่อง"
+    ]}
+  ],"sources":[
+    {"label":"สถาบันแห่งฝรั่งเศส · ต้นฉบับของเอวาริสต์ กาลัว","url":"https://bibnum.institutdefrance.fr/records/item/25215-manuscrits-d-evariste-galois"},
+    {"label":"มหาวิทยาลัยเซนต์แอนดรูส์ · ประวัติกาลัว","url":"https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"},
+    {"label":"Peter M. Neumann · งานเขียนคณิตศาสตร์ของกาลัว","url":"https://uberty.org/wp-content/uploads/2015/11/Peter_M._Neumann_The_Mathematical_Writings.pdf"},
+    {"label":"มหาวิทยาลัยออริกอน · ตำราทฤษฎีกาลัวของ Richard Koch","url":"https://pages.uoregon.edu/koch/Galois.pdf"},
+    {"label":"NTNU · จดหมายกาลัวฉบับแปลพร้อมคำอธิบาย","url":"https://wiki.math.ntnu.no/_media/ma3202/2019v/galois-testamentary.pdf"}
+  ]}
+}

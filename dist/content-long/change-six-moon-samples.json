@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Returning material from the hidden hemisphere",
+        "paragraphs": [
+          "On 25 June 2024, the return capsule of China’s Chang’e 6 mission landed in Inner Mongolia carrying the first samples collected from the Moon’s far side. The return completed a sequence that involved launch, lunar landing, collection, ascent, orbital rendezvous, and a journey back to Earth. A later preliminary measurement reported 1,935.3 grams of material. The event was a sample-return achievement, distinct from the earlier feat of landing a spacecraft on the far side.",
+          "The far side is the hemisphere that normally faces away from Earth because the Moon’s rotation and orbital periods are synchronized. It is not permanently dark: it experiences sunlight and night like the near side. This geographical distinction matters scientifically because the two hemispheres have different distributions of terrain. Before Chang’e 6, returned samples had come from sites on the near side, leaving an important imbalance in material available for laboratory study."
+        ]
+      },
+      {
+        "heading": "A carefully sequenced robotic journey",
+        "paragraphs": [
+          "The mission launched on 3 May 2024. Its lander and ascent vehicle reached the designated region within the South Pole–Aitken basin in early June. Chinese accounts date the landing to 2 June; in Universal Time it occurred late on 1 June. Both descriptions refer to the same operation in different time zones. Surface work combined collecting loose material with drilling, allowing the mission to obtain material in more than one way.",
+          "The ascent vehicle left the lunar surface on 4 June. On 6 June it rendezvoused and docked with the orbiting return system, transferring the sample container. Each step depended on the previous one: a successful landing alone would not have delivered material to a laboratory on Earth. The return therefore demonstrated coordinated robotic operations across several spacecraft elements, rather than a single uninterrupted flight by one simple vehicle."
+        ]
+      },
+      {
+        "heading": "Communicating beyond direct sight of Earth",
+        "paragraphs": [
+          "The Moon itself blocks a direct radio path between Earth and a lander on the far side. Chang’e 6 relied on the Queqiao 2 relay satellite to maintain the necessary communication link. This arrangement illustrates why far-side exploration poses a distinct engineering problem, even though the target lies on the same Moon that earlier missions had reached.",
+          "Relay communications also place the surface operation within a larger infrastructure. The lander was not an isolated machine acting independently of tracking stations, mission planners, navigation work, and other spacecraft. Such supporting systems are less visible than photographs of a landing site, but they are central to explaining how commands, telemetry, and scientific measurements move between a remote surface and the people studying it."
+        ]
+      },
+      {
+        "heading": "Why bringing samples home matters",
+        "paragraphs": [
+          "A sample can be examined with laboratory equipment that would be difficult or impossible to send on a robotic lander. Researchers can compare mineral composition, chemical signatures, and the histories recorded in individual fragments. Material may also be preserved for future techniques. The scientific value therefore extends beyond the instruments carried on the mission itself.",
+          "Interpretation still requires geological context. Loose lunar material can contain fragments transported by impacts, and a sample from one site does not represent the entire far side. Careful analysis must distinguish what the material directly shows from broader inferences about lunar evolution. Returning an unfamiliar sample does not automatically settle every question about the difference between the Moon’s hemispheres; it creates a stronger basis for testing explanations."
+        ]
+      },
+      {
+        "heading": "A platform for several kinds of science",
+        "paragraphs": [
+          "Chang’e 6 also carried international scientific contributions, including the European NILS instrument for negative ions and the French DORN instrument studying radon. These observations addressed the local environment as well as the material brought home. The milestone thus combines a national engineering programme with specific international research participation. Its enduring significance is the expansion of direct evidence: scientists gained both surface measurements and physical samples from a region previously absent from the returned lunar collection."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "CNSA — Sample mass announcement",
+        "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573149/content.html"
+      },
+      {
+        "label": "Chinese government — Mission timeline",
+        "url": "https://english.www.gov.cn/news/202406/25/content_WS667abca9c6d0868f4e8e88ba.html"
+      },
+      {
+        "label": "Chinese government — Orbital docking and transfer",
+        "url": "https://english.www.gov.cn/news/202406/06/content_WS6661a0c4c6d0868f4e8e7e0d.html"
+      },
+      {
+        "label": "Journal of Geophysical Research — Landing-site context",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024JE008658"
+      },
+      {
+        "label": "ESA — Negative-ion instrument",
+        "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/First_detection_of_negative_ions_on_the_Moon"
+      },
+      {
+        "label": "CNES — DORN instrument",
+        "url": "https://cnes.fr/en/projects/dorn"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "นำวัตถุจากซีกที่หันออกจากโลกกลับมา",
+        "paragraphs": [
+          "วันที่ 25 มิถุนายน ค.ศ. 2024 แคปซูลกลับโลกของภารกิจฉางเอ๋อ 6 ของจีนลงจอดในมองโกเลียใน พร้อมตัวอย่างชุดแรกที่เก็บจากด้านไกลของดวงจันทร์ การกลับมาทำให้ลำดับปฏิบัติการตั้งแต่การปล่อย ลงจอด เก็บตัวอย่าง ขึ้นจากผิวดวงจันทร์ นัดพบในวงโคจร และเดินทางกลับโลกเสร็จสมบูรณ์ การวัดเบื้องต้นภายหลังรายงานมวล 1,935.3 กรัม เหตุการณ์เป็นความสำเร็จในการนำตัวอย่างกลับ ซึ่งต่างจากความสำเร็จของการลงจอดด้านไกลที่เกิดขึ้นก่อนแล้ว",
+          "ด้านไกลคือซีกที่ตามปกติหันออกจากโลก เนื่องจากคาบหมุนของดวงจันทร์สัมพันธ์กับคาบโคจรรอบโลก ด้านนี้ไม่ได้มืดตลอดเวลา แต่มีช่วงรับแสงและกลางคืนเหมือนด้านใกล้ ความแตกต่างทางภูมิศาสตร์มีความหมายต่อวิทยาศาสตร์ เพราะภูมิประเทศสองซีกกระจายไม่เหมือนกัน ก่อนฉางเอ๋อ 6 ตัวอย่างที่นำกลับมาจากจุดเก็บบนด้านใกล้ ทำให้วัสดุสำหรับศึกษาในห้องปฏิบัติการยังมีความไม่สมดุลที่สำคัญ"
+        ]
+      },
+      {
+        "heading": "การเดินทางหุ่นยนต์หลายขั้นตอน",
+        "paragraphs": [
+          "ภารกิจออกเดินทางวันที่ 3 พฤษภาคม 2024 ชุดยานลงจอดและยานขึ้นจากผิวไปถึงพื้นที่เป้าหมายในแอ่งขั้วใต้–เอทเคนเมื่อต้นเดือนมิถุนายน เอกสารจีนระบุวันลงจอดเป็น 2 มิถุนายน ขณะที่เวลาสากลตรงกับช่วงปลายวันที่ 1 มิถุนายน ทั้งสองกล่าวถึงปฏิบัติการเดียวกันในเขตเวลาต่างกัน การทำงานบนพื้นผิวใช้ทั้งการรวบรวมวัสดุร่วนและการเจาะ จึงเก็บตัวอย่างได้มากกว่าวิธีเดียว",
+          "ยานขึ้นจากพื้นผิวออกเดินทางวันที่ 4 มิถุนายน จากนั้นวันที่ 6 มิถุนายนจึงนัดพบและเชื่อมต่อกับระบบกลับโลกในวงโคจร พร้อมถ่ายโอนภาชนะตัวอย่าง แต่ละขั้นต้องอาศัยความสำเร็จของขั้นก่อน การลงจอดสำเร็จเพียงอย่างเดียวไม่ทำให้วัสดุมาถึงห้องปฏิบัติการบนโลกได้ การกลับมาจึงสาธิตการประสานงานหุ่นยนต์หลายส่วน ไม่ใช่เที่ยวบินต่อเนื่องเรียบง่ายของยานชิ้นเดียว"
+        ]
+      },
+      {
+        "heading": "สื่อสารเมื่อดวงจันทร์บังโลก",
+        "paragraphs": [
+          "ตัวดวงจันทร์ปิดกั้นเส้นทางวิทยุตรงระหว่างโลกกับยานลงจอดด้านไกล ฉางเอ๋อ 6 จึงอาศัยดาวเทียมถ่ายทอดสัญญาณเชวี่ยเฉียว 2 เพื่อรักษาการสื่อสาร การจัดระบบนี้แสดงเหตุผลว่าทำไมการสำรวจด้านไกลจึงมีโจทย์วิศวกรรมเฉพาะ แม้เป้าหมายจะอยู่บนดวงจันทร์ดวงเดียวกับที่ภารกิจก่อนหน้าเคยไปถึง",
+          "ระบบถ่ายทอดยังทำให้เห็นว่าปฏิบัติการพื้นผิวเป็นส่วนหนึ่งของโครงสร้างพื้นฐานใหญ่กว่า ยานลงจอดไม่ได้ทำงานโดดเดี่ยวจากสถานีติดตาม ผู้วางแผนภารกิจ งานนำทาง และยานอื่น ระบบสนับสนุนเหล่านี้อาจไม่เด่นเท่าภาพบริเวณลงจอด แต่จำเป็นต่อการอธิบายว่าคำสั่ง ข้อมูลสถานะ และการวัดทางวิทยาศาสตร์เดินทางระหว่างผิวห่างไกลกับผู้ศึกษาบนโลกอย่างไร"
+        ]
+      },
+      {
+        "heading": "เหตุใดการนำตัวอย่างกลับจึงมีค่า",
+        "paragraphs": [
+          "ตัวอย่างสามารถตรวจด้วยอุปกรณ์ห้องปฏิบัติการที่ส่งไปบนยานหุ่นยนต์ได้ยากหรือไม่ได้เลย นักวิจัยเปรียบเทียบองค์ประกอบแร่ ลักษณะทางเคมี และประวัติที่บันทึกอยู่ในชิ้นส่วนแต่ละชิ้นได้ วัสดุบางส่วนยังเก็บไว้ให้เทคนิคในอนาคตศึกษา คุณค่าทางวิทยาศาสตร์จึงยาวไกลกว่าเครื่องมือที่ติดตั้งบนยานในเที่ยวบินนี้",
+          "อย่างไรก็ตาม การตีความต้องมีบริบทธรณีวิทยา วัสดุร่วนบนดวงจันทร์อาจรวมชิ้นส่วนที่แรงชนพัดพามา และตัวอย่างจากจุดเดียวไม่แทนด้านไกลทั้งหมด การวิเคราะห์อย่างรอบคอบต้องแยกสิ่งที่วัสดุแสดงโดยตรงออกจากข้ออนุมานกว้างเกี่ยวกับวิวัฒนาการดวงจันทร์ การได้ตัวอย่างที่ไม่เคยมีไม่ได้ทำให้คำถามเรื่องความต่างของสองซีกจบลงทันที แต่สร้างฐานที่แข็งแรงขึ้นสำหรับทดสอบคำอธิบาย"
+        ]
+      },
+      {
+        "heading": "โอกาสวิทยาศาสตร์หลายรูปแบบ",
+        "paragraphs": [
+          "ฉางเอ๋อ 6 ยังบรรทุกส่วนร่วมทางวิทยาศาสตร์จากต่างประเทศ รวมถึงเครื่องมือ NILS ของยุโรปสำหรับไอออนลบ และ DORN ของฝรั่งเศสที่ศึกษาก๊าซเรดอน การสังเกตเหล่านี้ศึกษาสิ่งแวดล้อมเฉพาะที่ ควบคู่กับวัสดุที่นำกลับโลก หมุดหมายจึงรวมโครงการวิศวกรรมระดับชาติกับการร่วมวิจัยระหว่างประเทศที่มีหน้าที่ชัดเจน ความสำคัญระยะยาวอยู่ที่การขยายหลักฐานโดยตรง นักวิทยาศาสตร์ได้ทั้งการวัดบนพื้นผิวและวัสดุจริงจากบริเวณที่ก่อนหน้านั้นยังไม่มีอยู่ในชุดตัวอย่างดวงจันทร์ที่นำกลับมา"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "CNSA — Sample mass announcement",
+        "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573149/content.html"
+      },
+      {
+        "label": "Chinese government — Mission timeline",
+        "url": "https://english.www.gov.cn/news/202406/25/content_WS667abca9c6d0868f4e8e88ba.html"
+      },
+      {
+        "label": "Chinese government — Orbital docking and transfer",
+        "url": "https://english.www.gov.cn/news/202406/06/content_WS6661a0c4c6d0868f4e8e7e0d.html"
+      },
+      {
+        "label": "Journal of Geophysical Research — Landing-site context",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024JE008658"
+      },
+      {
+        "label": "ESA — Negative-ion instrument",
+        "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/First_detection_of_negative_ions_on_the_Moon"
+      },
+      {
+        "label": "CNES — DORN instrument",
+        "url": "https://cnes.fr/en/projects/dorn"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Fifth-Century Jiankang and the Classical Tradition",
+        "paragraphs": [
+          "Around 480 CE, in Jiankang (modern Nanjing), the southern capital of the Liu Song and Southern Qi dynasties, the polymath Zu Chongzhi (429–500 CE) achieved a landmark breakthrough in geometric computation. Born into a family of hereditary court astronomers whose ancestors had migrated south from northern China, Zu combined public office with deep investigations into calendrics, engineering, and mathematics. Despite the political turbulence of the Southern and Northern Dynasties era, Jiankang fostered a scholarly culture in which precise measurement carried immense prestige for statecraft.",
+          "Zu Chongzhi's investigation of the ratio of a circle's circumference to its diameter built upon centuries of Chinese mathematical tradition. Early canonical works such as the Nine Chapters on the Mathematical Art (Jiuzhang Suanjing) often used the coarse ratio 3 for surveying, while Zhang Heng later proposed the square root of 10. A decisive leap came around 263 CE from Liu Hui of Cao Wei, who pioneered the polygon-cutting method (geyuan shu), bounding the circle with inscribed polygons to determine pi to five significant figures."
+        ]
+      },
+      {
+        "heading": "Extending Polygon Geometry with Counting Rods",
+        "paragraphs": [
+          "To surpass Liu Hui's accuracy, Zu Chongzhi extended the iterative polygon-cutting method to an unprecedented scale. Beginning with a regular hexagon inscribed inside a circle, he doubled the number of sides twelve consecutive times, advancing up to a 24,576-sided polygon. At each step, determining the perimeter and area of the finer polygon required applying the Pythagorean relation—known in Chinese mathematics as the gougu rule—to compute successive chord lengths along the circular arc.",
+          "This computational feat is all the more striking given the tools available in fifth-century China. Working centuries before modern decimal symbols or mechanical calculators, Zu executed his arithmetic using bamboo counting rods (suanchou) on a gridded counting board. Every doubling of the polygon's sides demanded the manual extraction of multi-digit square roots, retaining nine or more decimal places at intermediate stages so rounding errors would not corrupt the twelfth iteration."
+        ]
+      },
+      {
+        "heading": "Tight Bounds and the Milestone Fraction 355/113",
+        "paragraphs": [
+          "Through this rigorous discipline, Zu Chongzhi established that for a circle with a diameter of 100,000,000 units, the circumference lies strictly between 314,159,260 and 314,159,270 units—equivalent to bounding pi between 3.1415926 and 3.1415927. By trapping the constant between explicit lower and upper limits, he determined pi accurately to seven decimal places while providing a verifiable guarantee of his precision.",
+          "Alongside these tight decimal bounds, Zu Chongzhi formulated two rational fractions for practical and astronomical calculation. The coarse ratio (yuelü), 22/7, matched the upper bound derived centuries earlier by Archimedes. His celebrated close ratio (milü), 355/113, evaluates to approximately 3.14159292, remaining accurate to six decimal places with an error smaller than three ten-millionths. No fraction with a denominator under 16,600 approximates pi more closely."
+        ]
+      },
+      {
+        "heading": "The Lost Zhui Shu and Preservation in the Book of Sui",
+        "paragraphs": [
+          "Zu Chongzhi recorded his derivations in a treatise titled Zhui Shu (\"Method of Interpolation\"), which also covered calendrical computations and his collaboration with his son, Zu Gengzhi, on the volume of a sphere. This quantitative rigor reflected his broader scientific career: in 462 CE he had submitted the Daming Calendar, incorporating equinoctial precession, and he engineered water-powered mills and differential-geared south-pointing chariots.",
+          "During the Tang dynasty, Zhui Shu entered the imperial curriculum among the Ten Computational Canons (Suanjing Shishu), though commentators noted that its proofs were so demanding that court scholars struggled to master them. Although the book was lost after the Song dynasty, seventh-century historians preserved its key results in the Book of Sui (Sui Shu), transmitting Zu's bounds for pi alongside yuelü and milü."
+        ]
+      },
+      {
+        "heading": "Global Records and Enduring Mathematical Significance",
+        "paragraphs": [
+          "In the global history of mathematics, Zu Chongzhi's achievement set one of the longest-held precision records ever recorded. His seven-decimal-place bounds remained unsurpassed worldwide for over nine centuries, until the astronomer Jamshid al-Kashi computed pi to sixteen decimal places in Samarkand around 1424. Likewise, the compact fraction 355/113 was not independently rediscovered in Europe until the late sixteenth century, over a millennium later.",
+          "Beyond setting a numerical record, Zu Chongzhi demonstrated the power of disciplined iterative algorithms and explicit error bounding in geometry. Without calculus, infinite series, or modern algebra, fifth-century Chinese mathematics showed that careful rod-calculus could capture the properties of curved figures with extraordinary accuracy. Today, milü is still honored as \"Zu's ratio,\" marking a milestone in ancient circle measurement."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · Zu Chongzhi",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Chongzhi/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Zu Chongzhi",
+        "url": "https://www.britannica.com/biography/Zu-Chongzhi"
+      },
+      {
+        "label": "University of St Andrews · A History of Pi",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Pi",
+        "url": "https://www.britannica.com/science/pi-mathematics"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บริบททางประวัติศาสตร์ในเจี้ยนคังและรากฐานคณิตศาสตร์จีน",
+        "paragraphs": [
+          "ราวปี ค.ศ. 480 ณ เมืองเจี้ยนคัง (หนานจิงในปัจจุบัน) ราชธานีทางใต้ของราชวงศ์หลิวซ่งและฉีใต้ จู่ชงจือ (ค.ศ. 429–500) นักปราชญ์ชาวจีนได้สร้างความก้าวหน้าครั้งสำคัญในการคำนวณเชิงเรขาคณิต เขาเกิดในตระกูลนักดาราศาสตร์ประจำราชสำนักที่อพยพมาจากภาคเหนือ และเติบโตในสภาพแวดล้อมทางวิชาการที่ให้ความสำคัญกับการวัดที่แม่นยำเพื่อใช้ในการปฏิรูปปฏิทินและการปกครอง",
+          "การศึกษาค่าพายของจู่ชงจือต่อยอดจากธรรมเนียมคณิตศาสตร์จีนที่สั่งสมมาหลายศตวรรษ ตำรา จิ่วจางซ่วนซู่ (ตำราเก้าบทว่าด้วยศิลปะการคำนวณ) มักใช้ค่าอย่างหยาบเท่ากับ 3 ส่วนจางเหิงเสนอค่าใกล้เคียงรากที่สองของ 10 จุดเปลี่ยนสำคัญเกิดราวปี ค.ศ. 263 เมื่อหลิวฮุยแห่งรัฐเฉาเว่ยคิดค้นวิธีตัดวงกลม (เกอหยวนซู่) เพื่อหาค่าพายได้แม่นยำถึงห้าหลักและวางรากฐานเชิงทฤษฎีที่ชัดเจน"
+        ]
+      },
+      {
+        "heading": "การขยายวิธีรูปหลายเหลี่ยมด้วยแท่งคำนวณ",
+        "paragraphs": [
+          "เพื่อก้าวข้ามความแม่นยำของหลิวฮุย จู่ชงจือขยายวิธีตัดวงกลมออกไปในระดับที่ไม่เคยมีมาก่อน เขาเริ่มจากรูปหกเหลี่ยมด้านเท่าแนบในวงกลม แล้วเพิ่มจำนวนด้านเป็นสองเท่าต่อเนื่องกันสิบสองครั้ง จนได้รูปหลายเหลี่ยมถึง 24,576 ด้าน ในแต่ละขั้น เขาประยุกต์ใช้ความสัมพันธ์แบบพีทาโกรัส (กฎโกวกู่) เพื่อคำนวณความยาวคอร์ดและพื้นที่ตามส่วนโค้งของวงกลมได้อย่างละเอียด",
+          "ความสำเร็จนี้ยิ่งโดดเด่นเมื่อคำนึงถึงเครื่องมือในคริสต์ศตวรรษที่ 5 จู่ชงจือทำงานก่อนยุคสัญลักษณ์ทศนิยมและเครื่องคิดเลขหลายศตวรรษ โดยใช้แท่งคำนวณไม้ไผ่ (ซ่วนโฉว) บนกระดานตาราง การเพิ่มจำนวนด้านแต่ละครั้งบังคับให้เขาถอดรากที่สองหลายหลักด้วยมือ พร้อมรักษาความละเอียดอย่างน้อยเก้าตำแหน่งเพื่อไม่ให้ความคลาดเคลื่อนสะสมจนบิดเบือนผลลัพธ์ในรอบที่สิบสอง"
+        ]
+      },
+      {
+        "heading": "ขอบเขตที่แม่นยำและเศษส่วนสำคัญ 355/113",
+        "paragraphs": [
+          "จากวินัยการคำนวณอันเคร่งครัด จู่ชงจือพิสูจน์ว่าวงกลมที่มีเส้นผ่านศูนย์กลาง 100,000,000 หน่วย จะมีเส้นรอบวงอยู่ระหว่าง 314,159,260 ถึง 314,159,270 หน่วย ซึ่งเทียบเท่ากับการกำหนดขอบเขตค่าพายไว้ระหว่าง 3.1415926 ถึง 3.1415927 การตีกรอบด้วยขีดจำกัดล่างและบนเช่นนี้ทำให้เขาระบุค่าพายได้ถูกต้องถึงทศนิยมเจ็ดตำแหน่งเป็นคนแรกในประวัติศาสตร์พร้อมหลักประกันความถูกต้องเชิงคณิตศาสตร์",
+          "นอกจากขอบเขตทศนิยม จู่ชงจือยังเสนอเศษส่วนประมาณค่าสองชุดสำหรับงานคำนวณและดาราศาสตร์ ชุดแรกคือค่าประมาณหยาบ (เยว่ลวี่) 22/7 ซึ่งตรงกับขีดจำกัดบนของอาร์คิมีดีส ส่วนชุดที่สองคือค่าประมาณละเอียด (มี่ลวี่) อันเลื่องชื่อ ได้แก่ 355/113 ซึ่งมีค่าประมาณ 3.14159292 แม่นยำถึงหกตำแหน่งทศนิยมด้วยความคลาดเคลื่อนน้อยกว่าสามในสิบล้าน และไม่มีเศษส่วนใดที่ตัวส่วนต่ำกว่า 16,600 จะแม่นยำกว่านี้"
+        ]
+      },
+      {
+        "heading": "ตำราจ้วยซู่ที่สูญหายและการบันทึกในหนังสือสุยซู",
+        "paragraphs": [
+          "จู่ชงจือบันทึกวิธีพิสูจน์ไว้ในตำรา จ้วยซู่ (วิธีประมาณค่าแทรก) ซึ่งรวมถึงงานวิจัยร่วมกับบุตรชายนามว่าจู่เกิ่งจือในการพิสูจน์สูตรปริมาตรทรงกลม ความแม่นยำเชิงปริมาณเช่นนี้สอดคล้องกับผลงานอื่นของเขา ทั้งการจัดทำปฏิทินต้าหมิงในปี ค.ศ. 462 ที่คำนึงถึงการเคลื่อนถอยของวิษุวัต ตลอดจนการประดิษฐ์โรงสีพลังน้ำและรถชี้ทิศใต้ระบบเฟืองต่างระดับได้อย่างน่าทึ่ง",
+          "ในสมัยราชวงศ์ถัง ตำราจ้วยซู่ได้รับยกย่องเป็นหนึ่งในคัมภีร์คำนวณสิบเล่ม (ซ่วนจิงสือซู) สำหรับฝึกอบรมนักคณิตศาสตร์หลวง ทว่าผู้ร่วมสมัยบันทึกว่าเนื้อหาซับซ้อนจนแม้แต่อาจารย์ในสำนักหลวงยังเข้าใจได้ยาก ครั้นหลังยุคราชวงศ์ซ่ง ตำราต้นฉบับก็สูญหายไป แต่หนังสือ สุยซู ในคริสต์ศตวรรษที่ 7 ได้บันทึกขอบเขตค่าพายและเศษส่วนทั้งสองชุดไว้ได้ทันท่วงทีและสืบทอดมาจนถึงปัจจุบัน"
+        ]
+      },
+      {
+        "heading": "สถิติโลกและความสำคัญทางคณิตศาสตร์อันยั่งยืน",
+        "paragraphs": [
+          "ในประวัติศาสตร์คณิตศาสตร์โลก ผลงานของจู่ชงจือครองสถิติความแม่นยำยาวนานที่สุดครั้งหนึ่ง ขอบเขตทศนิยมเจ็ดตำแหน่งของเขายืนหยัดโดยไม่มีใครทำลายได้นานกว่า 900 ปี กระทั่งญัมชีด อัลคาชี แห่งซามาร์คันด์คำนวณค่าพายได้ถึงสิบหกตำแหน่งราวปี ค.ศ. 1424 ส่วนเศษส่วน 355/113 ก็ไม่ปรากฏในยุโรปจนกระทั่งปลายคริสต์ศตวรรษที่ 16 ในอีกกว่าหนึ่งพันปีต่อมาหลังจากยุคของจู่ชงจือ",
+          "ยิ่งกว่าสถิติตัวเลข ความสำเร็จของจู่ชงจือได้แสดงให้เห็นพลังของขั้นตอนวิธีเชิงจำนวนและการคุมขอบเขตความคลาดเคลื่อนในเรขาคณิต แม้ปราศจากแคลคูลัส อนุกรมอนันต์ หรือพีชคณิตสัญลักษณ์ คณิตศาสตร์จีนในคริสต์ศตวรรษที่ 5 ก็พิสูจน์ว่าแท่งคำนวณสามารถวัดรูปทรงโค้งได้แม่นยำยิ่ง ปัจจุบัน มี่ลวี่ ยังคงได้รับยกย่องว่าเป็น \"อัตราส่วนของจู่\" แห่งการวัดวงกลมในประวัติศาสตร์วิทยาศาสตร์โลก"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · Zu Chongzhi",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Chongzhi/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Zu Chongzhi",
+        "url": "https://www.britannica.com/biography/Zu-Chongzhi"
+      },
+      {
+        "label": "University of St Andrews · A History of Pi",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Pi",
+        "url": "https://www.britannica.com/science/pi-mathematics"
+      }
+    ]
+  }
+}

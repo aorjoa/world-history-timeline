@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "From Island Universes to Redshifted Spectra",
+        "paragraphs": [
+          "In the early twentieth century, astronomers were deeply divided over whether faint spiral nebulae lay inside the Milky Way or constituted independent \"island universes\" scattered across vast cosmic distances. That debate was transformed after Henrietta Swan Leavitt discovered the period-luminosity relation of Cepheid variable stars between 1908 and 1912, providing a reliable cosmic yardstick. Using Mount Wilson Observatory's 100-inch Hooker Telescope in California, Edwin Hubble identified Cepheids in Andromeda and Triangulum by 1924, proving these nebulae were separate galaxies far beyond our own.",
+          "While cosmic distance scales were being established, another puzzle emerged from spectroscopy. Beginning in 1912 at Lowell Observatory in Arizona, Vesto Slipher measured Doppler shifts in the light of spiral nebulae and found that nearly all exhibited strong redshifts, indicating rapid recession away from Earth. Meanwhile, Albert Einstein's 1917 static relativistic cosmology faced theoretical challenges from Alexander Friedmann in 1922 and Georges Lemaître in 1927, whose expanding-universe models remained largely overlooked by observational astronomers."
+        ]
+      },
+      {
+        "heading": "The 1929 Paper and Mount Wilson Data",
+        "paragraphs": [
+          "On March 15, 1929, Edwin Hubble published \"A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae\" in the Proceedings of the National Academy of Sciences, after communicating the manuscript in January. Working from Mount Wilson Observatory under the Carnegie Institution of Washington, Hubble noted that radial velocities were available for forty-six galaxies, yet reliable individual distance estimates existed for only twenty-four systems extending out to roughly two megaparsecs, or about six and a half million light-years.",
+          "To assemble his landmark dataset, Hubble combined his own Cepheid and brightest-star distance calibrations with radial velocities largely measured by Slipher, alongside crucial new Mount Wilson spectrograms obtained by master observer Milton Humason. After correcting for the Sun's motion, Hubble plotted velocity against distance and uncovered a roughly linear correlation: farther galaxies receded proportionally faster, yielding an initial expansion slope near 500 kilometers per second per megaparsec."
+        ]
+      },
+      {
+        "heading": "Cautious Interpretation and Immediate Reception",
+        "paragraphs": [
+          "Remarkably, Hubble was measured and conservative in interpreting his 1929 graph. Rather than declaring outright that space itself was stretching, he presented the linear relation primarily as an empirical finding, briefly noting that it might reflect the relativistic effect proposed by Dutch astronomer Willem de Sitter. Despite considerable scatter among the twenty-four nearby galaxies, the correlation was striking enough to prompt immediate attention across European and American theoretical circles.",
+          "Within two years, observational data and relativistic theory converged decisively. Between 1930 and 1931, Arthur Eddington and Willem de Sitter spotlighted Georges Lemaître's overlooked 1927 expanding-universe paper, leading to its English translation in 1931, while Albert Einstein visited Mount Wilson and abandoned his static cosmological constant. That same year, Hubble and Humason published a sweeping follow-up study extending the distance-velocity relation roughly eighteen times farther into space, cementing empirical confidence in cosmic expansion."
+        ]
+      },
+      {
+        "heading": "Recalibrating the Cosmic Distance Scale",
+        "paragraphs": [
+          "Although the 1929 paper established the linear trend, Hubble's initial slope of roughly 500 kilometers per second per megaparsec created a glaring chronological paradox. Extrapolating that expansion rate backward implied a universe only about two billion years old—younger than radiometric ages of Earth's oldest rocks. Astronomers suspected hidden systematic errors lurked in the fragile chain of cosmic distance indicators used to calibrate nearby galaxies.",
+          "Resolution arrived in 1952, when Walter Baade used Mount Palomar's 200-inch Hale Telescope to show that Hubble had conflated two distinct populations of Cepheid variables, immediately doubling estimated extragalactic distances. Subsequent decades of refinement by Allan Sandage, ground-based surveys, and the Hubble Space Telescope gradually lowered the Hubble constant toward roughly 70 kilometers per second per megaparsec, reconciling cosmic expansion with an age near 13.8 billion years."
+        ]
+      },
+      {
+        "heading": "Foundations of Modern Quantitative Cosmology",
+        "paragraphs": [
+          "Hubble's 1929 publication fundamentally reshaped humanity's place in the cosmos, converting cosmology from philosophical speculation into a quantitative observational science. By demonstrating that galactic redshifts scaled systematically with distance, it provided essential empirical footing for Lemaître's primeval-atom hypothesis and the modern Big Bang model, which achieved broad scientific consensus after the 1965 discovery of the cosmic microwave background radiation.",
+          "Nearly a century later, the milestone's legacy remains at the forefront of astrophysics. In 2018, the International Astronomical Union recommended renaming the relationship the Hubble-Lemaître law to honor both theoretical prediction and observational confirmation. Today, precise measurements of the expansion rate continue to drive discovery—from revealing dark energy's accelerating expansion in 1998 to investigating the modern \"Hubble tension\" between local and early-universe observations."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Carnegie Science · 1929: Hubble and cosmic expansion",
+        "url": "https://cosmology.carnegiescience.edu/timeline/1929.html"
+      },
+      {
+        "label": "PNAS · Edwin Hubble, \"A relation between distance and radial velocity among extra-galactic nebulae\" (1929)",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.15.3.168"
+      },
+      {
+        "label": "NASA Science · Hubble's Law and Cosmological Redshift",
+        "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-law/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Hubble's law",
+        "url": "https://www.britannica.com/science/Hubbles-law"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จากปริศนาจักรวาลเกาะสู่สเปกตรัมเลื่อนทางแดง",
+        "paragraphs": [
+          "ในช่วงต้นคริสต์ศตวรรษที่ 20 นักดาราศาสตร์ยังถกเถียงกันว่าเนบิวลารูปก้นหอยเป็นกลุ่มแก๊สในทางช้างเผือกหรือเป็นกาแล็กซีอิสระที่อยู่ห่างไกล จุดเปลี่ยนเกิดเมื่อเฮนเรียตตา สวอน ลีวิตต์ ค้นพบความสัมพันธ์ระหว่างคาบกับความสว่างของดาวแปรแสงเซเฟอิดในปี 1908–1912 ต่อมาเอ็ดวิน ฮับเบิล ใช้กล้องฮุกเกอร์ 100 นิ้ว ณ เมาต์วิลสัน พิสูจน์ในปี 1924 ว่าแอนโดรเมดาอยู่นอกทางช้างเผือก",
+          "ด้านสเปกตรัมแสงก็เผยปริศนาใหม่เช่นกัน ตั้งแต่ปี 1912 เวสโต สไลเฟอร์ แห่งหอดูดาวโลเวลล์ พบว่าเนบิวลารูปก้นหอยส่วนใหญ่มีการเลื่อนทางแดง บ่งชี้ว่าพวกมันกำลังเคลื่อนที่ถอยห่างด้วยความเร็วสูง ส่วนในทางทฤษฎี แบบจำลองเอกภพสถิตของอัลเบิร์ต ไอน์สไตน์ ในปี 1917 ถูกท้าทายด้วยสมการของอเล็กซานเดอร์ ฟรีดมันน์ ในปี 1922 และจอร์จส์ เลอแมตร์ ในปี 1927 ซึ่งเสนอว่าเอกภพกำลังขยายตัว"
+        ]
+      },
+      {
+        "heading": "บทความปี 1929 และข้อมูลจากหอดูดาวเมาต์วิลสัน",
+        "paragraphs": [
+          "วันที่ 15 มีนาคม 1929 เอ็ดวิน ฮับเบิล ตีพิมพ์บทความความสัมพันธ์ระหว่างระยะทางและความเร็วในแนวเล็งของเนบิวลานอกกาแล็กซีในวารสารสมาคมวิทยาศาสตร์แห่งชาติสหรัฐฯ หลังส่งต้นฉบับในเดือนมกราคม ภายใต้สถาบันคาร์เนกีแห่งวอชิงตัน ณ หอดูดาวเมาต์วิลสัน เขาระบุว่ามีข้อมูลความเร็วของกาแล็กซี 46 แห่ง แต่ประเมินระยะทางเฉพาะตัวได้เพียง 24 แห่ง ครอบคลุมระยะราว 2 เมกะพาร์เซก",
+          "ฮับเบิลจับคู่ระยะทางจากดาวเซเฟอิดและดาวสว่างที่สุดเข้ากับความเร็วถอยห่าง ซึ่งส่วนใหญ่เป็นผลงานของสไลเฟอร์ เสริมด้วยสเปกตรัมใหม่จากกล้อง 100 นิ้วโดยมิลตัน ฮิวเมสัน หลังหักผลจากการเคลื่อนที่ของดวงอาทิตย์ เขานำระยะทางมาพล็อตเทียบกับความเร็วและพบแนวโน้มเชิงเส้น โดยกาแล็กซีที่ไกลกว่าจะถอยห่างเร็วกว่าในอัตราประมาณ 500 กิโลเมตรต่อวินาทีต่อเมกะพาร์เซก"
+        ]
+      },
+      {
+        "heading": "การตีความอย่างระมัดระวังและเสียงตอบรับแรกเริ่ม",
+        "paragraphs": [
+          "แม้กราฟปี 1929 จะเป็นหลักฐานสำคัญของการขยายตัวของเอกภพ แต่ฮับเบิลตีความอย่างระมัดระวังยิ่ง เขานำเสนอความสัมพันธ์เชิงเส้นในฐานะผลเชิงประจักษ์มากกว่าจะสรุปว่าอวกาศขยายตัว โดยตั้งข้อสังเกตสั้น ๆ ว่าอาจเกี่ยวข้องกับผลของเดอ ซิตเตอร์ แม้ข้อมูลของกาแล็กซี 24 แห่งยังกระจายตัวพอสมควร แต่แนวโน้มที่ได้ก็จุดประกายความสนใจแก่นักทฤษฎีทั่วยุโรปและอเมริกา",
+          "ภายในสองปี ข้อมูลเชิงสังเกตและทฤษฎีสัมพัทธภาพได้บรรจบกันอย่างชัดเจน ปี 1930–1931 อาร์เทอร์ เอดดิงตัน และวิลเลม เดอ ซิตเตอร์ หยิบยกงานปี 1927 ของเลอแมตร์มาแปลเป็นภาษาอังกฤษ ขณะที่ไอน์สไตน์เดินทางเยือนเมาต์วิลสันในปี 1931 และละทิ้งแบบจำลองเอกภพสถิต ปีเดียวกันนั้น ฮับเบิลและฮิวเมสันตีพิมพ์งานขยายผลการวัดออกไปไกลกว่าเดิมถึงราว 18 เท่า"
+        ]
+      },
+      {
+        "heading": "การปรับเทียบมาตรวัดระยะทางจักรวาลในเวลาต่อมา",
+        "paragraphs": [
+          "แม้งานปี 1929 จะยืนยันความสัมพันธ์เชิงเส้นได้สำเร็จ แต่อัตราขยายตัวตั้งต้นราว 500 กิโลเมตรต่อวินาทีต่อเมกะพาร์เซกกลับสร้างความขัดแย้งทางเวลา เพราะการคำนวณย้อนกลับให้อายุเอกภพเพียงราว 2 พันล้านปี ซึ่งน้อยกว่าอายุทางธรณีวิทยาของหินบนโลก นักดาราศาสตร์จึงสงสัยว่ามาตรวัดระยะทางยุคแรกอาจมีความคลาดเคลื่อนเชิงระบบแฝงอยู่",
+          "ทางออกเกิดขึ้นในปี 1952 เมื่อวัลเทอร์ บาเดอ ใช้กล้องเฮล 200 นิ้ว ณ หอดูดาวพาโลมาร์ พิสูจน์ว่าฮับเบิลใช้ดาวเซเฟอิดสองกลุ่มปะปนกัน ทำให้ระยะทางจักรวาลเพิ่มขึ้นเป็นสองเท่าทันที ต่อมาอัลลัน แซนเดจ และกล้องโทรทรรศน์อวกาศฮับเบิลปรับแก้ค่าคงที่ฮับเบิลลงมาอยู่ราว 70 กิโลเมตรต่อวินาทีต่อเมกะพาร์เซก สอดคล้องกับอายุเอกภพใกล้เคียง 13.8 พันล้านปี"
+        ]
+      },
+      {
+        "heading": "รากฐานของจักรวาลวิทยาเชิงปริมาณสมัยใหม่",
+        "paragraphs": [
+          "บทความปี 1929 ของฮับเบิลเปลี่ยนจักรวาลวิทยาจากข้อสันนิษฐานเชิงปรัชญาให้เป็นวิทยาศาสตร์เชิงสังเกตที่วัดผลเป็นตัวเลขได้ การแสดงให้เห็นว่าการเลื่อนทางแดงแปรผันตรงกับระยะทางได้วางรากฐานเชิงประจักษ์แก่แนวคิดอะตอมยุคแรกเริ่มของเลอแมตร์และทฤษฎีบิกแบง ซึ่งได้รับการยอมรับอย่างมั่นคงหลังการค้นพบรังสีไมโครเวฟพื้นหลังของเอกภพในปี 1965",
+          "เกือบหนึ่งศตวรรษต่อมา มรดกจากหลักหมุดนี้ยังคงเป็นหัวใจของฟิสิกส์ดาราศาสตร์สมัยใหม่ ปี 2018 สหพันธ์ดาราศาสตร์สากลแนะนำให้เรียกชื่อกฎนี้ว่า \"กฎฮับเบิล–เลอแมตร์\" เพื่อยกย่องทั้งการสังเกตและการทำนายเชิงทฤษฎี ปัจจุบันการวัดอัตราการขยายตัวยังคงนำไปสู่การค้นพบใหม่ ตั้งแต่การพบพลังงานมืดในปี 1998 จนถึงการไขปริศนา \"ความตึงเครียดฮับเบิล\" ในวันนี้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Carnegie Science · ค.ศ. 1929: ฮับเบิลและการขยายตัวของเอกภพ",
+        "url": "https://cosmology.carnegiescience.edu/timeline/1929.html"
+      },
+      {
+        "label": "PNAS · บทความต้นฉบับปี 1929 ของเอ็ดวิน ฮับเบิล",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.15.3.168"
+      },
+      {
+        "label": "NASA Science · กฎของฮับเบิลและการเลื่อนทางแดงเชิงจักรวาลวิทยา",
+        "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-law/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · กฎของฮับเบิล (Hubble's law)",
+        "url": "https://www.britannica.com/science/Hubbles-law"
+      }
+    ]
+  }
+}

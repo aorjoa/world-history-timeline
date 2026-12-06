@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A deliberate collision as a scientific test",
+        "paragraphs": [
+          "On 26 September 2022 NASA’s Double Asteroid Redirection Test spacecraft, known as DART, deliberately struck Dimorphos, the small moon of the asteroid Didymos. The mission tested whether a kinetic impact could measurably change an asteroid’s motion. Neither object threatened Earth, so the experiment was a planned technology demonstration rather than an emergency response.",
+          "The target’s binary arrangement was especially useful. Researchers could measure how long Dimorphos took to circle Didymos before and after the collision. A change in this local orbital period offered a clear way to assess the effect without needing to move an asteroid by an enormous visible distance."
+        ]
+      },
+      {
+        "heading": "Reaching a small target autonomously",
+        "paragraphs": [
+          "DART had to distinguish the smaller target and steer into it during the final approach. Images returned by its camera showed increasing detail until transmission ended at impact. The final phase relied on autonomous navigation, because a distant spacecraft cannot wait for a person on Earth to guide every last-second correction.",
+          "The collision was destructive for the spacecraft by design. Its success therefore differed from a landing mission that tries to preserve an operating vehicle. The engineering goal was to deliver the required momentum to the intended body while documenting the approach well enough to interpret where and how the impact occurred."
+        ]
+      },
+      {
+        "heading": "What the measurements showed",
+        "paragraphs": [
+          "Follow-up observations established that the impact shortened Dimorphos’ orbital period by about thirty-three minutes. Early announced estimates were refined as more data became available. The quantity refers to its orbit around Didymos, not to a thirty-three-minute change in the asteroid system’s year around the Sun.",
+          "That distinction makes the result physically understandable. A relatively small velocity change can produce a measurable shift in orbital timing. In a hypothetical future defense mission, a modest change made sufficiently early could accumulate into a large positional difference, but the required intervention would depend on the particular object and predicted encounter."
+        ]
+      },
+      {
+        "heading": "The escaping debris added an effect",
+        "paragraphs": [
+          "Momentum transfer involved more than the spacecraft’s direct impact. Material ejected from Dimorphos carried momentum away and produced an additional recoil of the target. Analyses showed that this ejecta contribution substantially enhanced the effect beyond the momentum delivered by the spacecraft alone, with estimates depending on properties such as the moonlet’s mass.",
+          "The result also showed why the physical character of an asteroid matters. Structure, strength, surface material, and the response to impact influence what a collision accomplishes. A successful demonstration on one body does not supply an identical numerical answer for every asteroid, making continued observation and modeling essential."
+        ]
+      },
+      {
+        "heading": "A foundation for planetary defense",
+        "paragraphs": [
+          "DART provided the first full-scale demonstration of asteroid deflection by a spacecraft impact. Ground-based and space-based telescopes helped measure the outcome, illustrating that the mission included an observing campaign as well as the vehicle that collided. The impact moment and the proof of its effectiveness were distinct stages.",
+          "The milestone did not eliminate asteroid risk. Detecting objects, determining their orbits early, assessing uncertainty, and coordinating decisions remain necessary. Its importance is more concrete: a proposed mitigation technique was tested against a real target and its effect measured. That evidence gives future planning a stronger experimental foundation, while the remaining questions about different targets and warning times define the work still required."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: DART mission",
+        "url": "https://science.nasa.gov/mission/dart/"
+      },
+      {
+        "label": "NASA: Didymos and Dimorphos",
+        "url": "https://science.nasa.gov/solar-system/asteroids/didymos/"
+      },
+      {
+        "label": "NASA: Kinetic impact validation",
+        "url": "https://www.nasa.gov/science-research/planetary-science/nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method/"
+      },
+      {
+        "label": "NASA: One year of DART science",
+        "url": "https://www.nasa.gov/science-research/planetary-science/from-impact-to-innovation-a-year-of-science-and-triumph-for-historic-dart-mission/"
+      },
+      {
+        "label": "Nature: Momentum transfer",
+        "url": "https://www.nature.com/articles/s41586-023-05878-z"
+      },
+      {
+        "label": "NASA: Final technical report",
+        "url": "https://ntrs.nasa.gov/api/citations/20230015804/downloads/DART%20Final%20Technical%20Report.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การชนโดยตั้งใจเพื่อทดสอบวิธีป้องกัน",
+        "paragraphs": [
+          "วันที่ 26 กันยายน ค.ศ. 2022 ยานดาร์ตของนาซาตั้งใจชนไดมอร์ฟอส ดวงจันทร์เล็กของดาวเคราะห์น้อยดิดิมอส ภารกิจทดสอบว่าการถ่ายโมเมนตัมด้วยการชนเปลี่ยนการเคลื่อนของดาวเคราะห์น้อยจนวัดได้หรือไม่ ทั้งสองวัตถุไม่คุกคามโลก จึงเป็นการสาธิตเทคโนโลยีตามแผน ไม่ใช่การตอบโต้ภาวะฉุกเฉิน",
+          "ระบบคู่เหมาะกับการทดลองเป็นพิเศษ นักวิจัยวัดเวลาที่ไดมอร์ฟอสโคจรรอบดิดิมอสก่อนและหลัง การเปลี่ยนคาบภายในระบบให้ตัวชี้วัดชัดโดยไม่ต้องผลักวัตถุให้เคลื่อนไปเป็นระยะใหญ่ที่มองเห็นตรง ๆ การเลือกเป้าหมายจึงสัมพันธ์กับวิธีพิสูจน์ความสำเร็จตั้งแต่เริ่ม"
+        ]
+      },
+      {
+        "heading": "เข้าหาเป้าหมายเล็กด้วยระบบอัตโนมัติ",
+        "paragraphs": [
+          "ช่วงท้ายดาร์ตต้องแยกเป้าหมายเล็กออกจากวัตถุหลักและนำวิถีเข้าไปชน ภาพจากกล้องเผยรายละเอียดมากขึ้นจนสัญญาณจบขณะชน ระยะสุดท้ายพึ่งการนำทางอัตโนมัติ เพราะยานที่อยู่ไกลไม่อาจรอคนบนโลกสั่งแก้ทุกเสี้ยววินาทีได้",
+          "การทำลายยานเป็นส่วนหนึ่งของการออกแบบ ความสำเร็จจึงต่างจากการลงจอดที่ต้องรักษายานให้ทำงานต่อ เป้าหมายวิศวกรรมคือส่งโมเมนตัมไปยังวัตถุที่เลือก พร้อมเก็บภาพเข้าใกล้เพียงพอให้ตีความจุดและลักษณะการชนได้ สิ่งที่ดูเหมือนยานพังจึงเป็นเหตุการณ์ปลายทางที่ต้องการ"
+        ]
+      },
+      {
+        "heading": "ผลที่วัดหลังเหตุการณ์",
+        "paragraphs": [
+          "การสังเกตตามหลังยืนยันว่าคาบไดมอร์ฟอสรอบดิดิมอสสั้นลงประมาณสามสิบสามนาที ค่าที่ประกาศระยะแรกได้รับการปรับละเอียดเมื่อข้อมูลเพิ่ม ตัวเลขหมายถึงวงโคจรรอบดิดิมอส ไม่ใช่ปีของระบบดาวเคราะห์น้อยรอบดวงอาทิตย์สั้นลงสามสิบสามนาที การแยกนี้สำคัญต่อการอ่านข่าวอย่างถูกต้อง",
+          "ความเร็วที่เปลี่ยนเล็กน้อยทำให้เวลาวงโคจรต่างจนวัดได้ ในภารกิจป้องกันสมมติอนาคต การเปลี่ยนเล็กที่ทำเร็วพออาจสะสมเป็นความต่างตำแหน่งมาก แต่สิ่งที่ต้องทำขึ้นกับวัตถุและการเข้าใกล้โลกแต่ละกรณี จึงไม่ควรนำตัวเลขของระบบนี้ไปใช้กับทุกสถานการณ์ตรง ๆ"
+        ]
+      },
+      {
+        "heading": "เศษวัสดุช่วยเพิ่มแรงถีบกลับ",
+        "paragraphs": [
+          "การถ่ายโมเมนตัมไม่ได้มีแค่แรงชนตรงจากยาน วัสดุที่พุ่งออกจากไดมอร์ฟอสพาโมเมนตัมออกไป และทำให้เป้าหมายถอยเพิ่ม การวิเคราะห์แสดงว่าส่วนของเศษวัสดุช่วยขยายผลมากกว่าสิ่งที่โมเมนตัมยานเพียงอย่างเดียวให้ โดยค่าประเมินขึ้นกับสมบัติอย่างมวลของดวงจันทร์เล็ก",
+          "ผลทำให้เห็นว่าลักษณะกายภาพดาวเคราะห์น้อยสำคัญ โครงสร้าง ความแข็งแรง วัสดุผิว และการตอบสนองต่อการชนกำหนดประสิทธิภาพ การสาธิตสำเร็จบนวัตถุหนึ่งไม่ได้ให้คำตอบตัวเลขเดียวสำหรับทุกดวง การสังเกตและแบบจำลองต่อเนื่องจึงจำเป็นต่อการแปลงหลักการเป็นความสามารถที่ใช้วางแผนได้"
+        ]
+      },
+      {
+        "heading": "หลักฐานใหม่ของการป้องกันดาวเคราะห์",
+        "paragraphs": [
+          "ดาร์ตเป็นการสาธิตเบี่ยงดาวเคราะห์น้อยด้วยการชนของยานในระดับจริงครั้งแรก กล้องบนโลกและในอวกาศร่วมวัดผล แสดงว่าภารกิจรวมการรณรงค์สังเกตด้วย ไม่ใช่เฉพาะยานที่ชน ช่วงปะทะกับการพิสูจน์ว่ามีผลเป็นคนละขั้นของความสำเร็จ",
+          "หมุดหมายไม่ได้ทำให้ความเสี่ยงหมดไป ยังต้องค้นวัตถุ ระบุวงโคจรล่วงหน้า ประเมินความไม่แน่นอน และประสานการตัดสินใจ ความสำคัญที่ชัดคือวิธีลดภัยที่เสนอถูกทดลองกับเป้าจริงและวัดผลได้ หลักฐานนี้ให้ฐานการวางแผนแน่นขึ้น ขณะที่คำถามเรื่องวัตถุต่างชนิดและเวลาการเตือนกำหนดงานที่ยังต้องทำ การเข้าใจทั้งขอบเขตสำเร็จและเงื่อนไขใช้งานจึงมีคุณค่ากว่าการสรุปว่ามนุษย์ป้องกันภัยจากอวกาศได้ทุกแบบแล้ว"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: DART mission",
+        "url": "https://science.nasa.gov/mission/dart/"
+      },
+      {
+        "label": "NASA: Didymos and Dimorphos",
+        "url": "https://science.nasa.gov/solar-system/asteroids/didymos/"
+      },
+      {
+        "label": "NASA: Kinetic impact validation",
+        "url": "https://www.nasa.gov/science-research/planetary-science/nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method/"
+      },
+      {
+        "label": "NASA: One year of DART science",
+        "url": "https://www.nasa.gov/science-research/planetary-science/from-impact-to-innovation-a-year-of-science-and-triumph-for-historic-dart-mission/"
+      },
+      {
+        "label": "Nature: Momentum transfer",
+        "url": "https://www.nature.com/articles/s41586-023-05878-z"
+      },
+      {
+        "label": "NASA: Final technical report",
+        "url": "https://ntrs.nasa.gov/api/citations/20230015804/downloads/DART%20Final%20Technical%20Report.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "An invitation from Helsinki",
+        "paragraphs": [
+          "On 25 August 1991, Linus Torvalds announced an operating-system project to readers of the comp.os.minix discussion group. He described work intended for personal computers using Intel 386 and 486 processors, and asked other users what features they wanted. The announcement is remembered because it made an individual programming project visible to a networked community. It was an invitation to exchange experience, rather than a launch presentation for a finished commercial product.",
+          "The modest expectations expressed in the message are part of its historical interest. Later importance should not be projected backwards as though success had already been planned in detail. At the moment of announcement, practical questions about hardware, programming tools, and useful features mattered more than claims about transforming global computing. The first public message and the subsequent release of source code were related but distinct stages in the project’s emergence."
+        ]
+      },
+      {
+        "heading": "A kernel within a larger operating system",
+        "paragraphs": [
+          "In precise technical usage, Linux is a kernel: the central software that coordinates resources and provides services to running programs. Applications depend on it to interact with hardware without each application managing every device directly. An operating system that a person can install and use also requires many other components, including libraries, command-line tools, installation arrangements, and often a graphical environment. The kernel’s importance does not make these surrounding contributions disappear.",
+          "The GNU project had already developed important free-software components. Combining such tools with the Linux kernel helped produce complete working systems. Different organizations assembled distributions that selected, packaged, and maintained components together. This explains why one kernel can appear in many systems with different interfaces and purposes. It also explains the use of the term GNU/Linux when emphasizing the relationship between GNU software and the kernel."
+        ]
+      },
+      {
+        "heading": "Source code, permission, and cooperation",
+        "paragraphs": [
+          "Publicly available source code made it possible for programmers to inspect implementation details, investigate failures, and propose changes. Legal permission also mattered. Linux’s adoption of the GNU General Public License in 1992 was a later development, and should not be collapsed into the date of the first announcement. Free software concerns the permissions users receive to study, modify, and share programs; it is not merely a statement that downloading costs no money.",
+          "A collaborative project still requires decisions about which changes to accept. Kernel development eventually involved maintainers, reviews, mailing lists, and coordinated release practices. These processes are evidence that openness and organization can coexist. Making code visible does not automatically produce good design or eliminate bugs. It creates opportunities for participation, while the quality of the result depends on sustained technical work and responsible maintenance."
+        ]
+      },
+      {
+        "heading": "From personal computers to a wider infrastructure",
+        "paragraphs": [
+          "The original hardware setting was the personal computer, but the kernel later supported many processor families. That expansion required engineering rather than a simple change of name. Device support, memory management, networking, and compatibility each demanded continuing development. The official kernel site distinguishes downloading a kernel from obtaining a complete distribution, a distinction that remains useful for understanding what the 1991 project eventually contributed.",
+          "The project’s wider influence also came from the ability of people and organizations to adapt a shared foundation to different needs. An educational experiment, a server installation, and an embedded product may share kernel ancestry while differing substantially in surrounding software. The historical story therefore includes users, distributors, volunteer developers, and companies. Reducing it to one programmer obscures the work that turned an initial proposal into durable infrastructure."
+        ]
+      },
+      {
+        "heading": "What the announcement represents",
+        "paragraphs": [
+          "This milestone marks public communication and the opening of a development conversation. It should be distinguished from later licensing changes, mature releases, and the many applications built around the kernel. Its significance lies in the connection between accessible programming tools, networked discussion, and the possibility of collaborative improvement. Contemporary recollections and preserved technical documentation help explain that connection, while later anniversary celebrations should be read as interpretations of a history whose outcome was not predetermined in August 1991."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Linux Foundation — Anniversary of the announcement",
+        "url": "https://www.linuxfoundation.org/blog/blog/happy-birthday-linux-youve-taught-us-much"
+      },
+      {
+        "label": "Kernel.org — About the kernel",
+        "url": "https://www.kernel.org/linux.html"
+      },
+      {
+        "label": "Kernel documentation — Development process",
+        "url": "https://docs.kernel.org/process/development-process.html"
+      },
+      {
+        "label": "GNU Project — Project history",
+        "url": "https://www.gnu.org/gnu/thegnuproject.html"
+      },
+      {
+        "label": "Linux Journal — Historical timeline",
+        "url": "https://www.linuxjournal.com/article/6000"
+      },
+      {
+        "label": "Loyola University Chicago — History of Linux",
+        "url": "https://pld.cs.luc.edu/courses/412/spr24/mnotes/linux.html"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "คำเชิญชวนจากเฮลซิงกิ",
+        "paragraphs": [
+          "วันที่ 25 สิงหาคม ค.ศ. 1991 ไลนัส ทอร์วัลดส์ประกาศโครงการระบบปฏิบัติการต่อผู้อ่านกลุ่มสนทนา comp.os.minix เขาอธิบายงานที่ตั้งใจให้ใช้กับคอมพิวเตอร์ส่วนบุคคลซึ่งมีหน่วยประมวลผล Intel 386 และ 486 พร้อมถามผู้ใช้คนอื่นว่าต้องการคุณสมบัติใด ข้อความนี้ได้รับการจดจำเพราะทำให้โครงการเขียนโปรแกรมของบุคคลหนึ่งเข้าสู่สายตาของชุมชนที่เชื่อมต่อผ่านเครือข่าย เป็นการชวนแลกเปลี่ยนประสบการณ์ มากกว่าการเปิดตัวผลิตภัณฑ์เชิงพาณิชย์ที่พัฒนาเสร็จแล้ว",
+          "ความคาดหวังที่ไม่ใหญ่โตในข้อความเดิมเป็นส่วนหนึ่งของความน่าสนใจทางประวัติศาสตร์ เราไม่ควรนำความสำเร็จภายหลังย้อนกลับไปตีความราวกับมีแผนทั้งหมดอยู่ก่อนแล้ว ในเวลาประกาศ คำถามเกี่ยวกับฮาร์ดแวร์ เครื่องมือเขียนโปรแกรม และคุณสมบัติที่ใช้งานได้จริง มีความสำคัญกว่าคำกล่าวว่าจะเปลี่ยนโลกคอมพิวเตอร์ ข้อความประกาศครั้งแรกกับการเผยแพร่ซอร์สโค้ดในเวลาต่อมาเกี่ยวข้องกัน แต่เป็นคนละขั้นตอนของการปรากฏตัวของโครงการ"
+        ]
+      },
+      {
+        "heading": "เคอร์เนลเป็นส่วนหนึ่งของระบบทั้งหมด",
+        "paragraphs": [
+          "ในความหมายทางเทคนิค Linux คือเคอร์เนล หรือซอฟต์แวร์ส่วนกลางที่ประสานทรัพยากรและให้บริการแก่โปรแกรมที่กำลังทำงาน แอปพลิเคชันอาศัยเคอร์เนลเพื่อติดต่อฮาร์ดแวร์ โดยไม่ต้องให้ทุกโปรแกรมจัดการอุปกรณ์ทุกชิ้นด้วยตนเอง ระบบปฏิบัติการที่บุคคลนำไปติดตั้งและใช้งานได้ยังต้องมีองค์ประกอบอื่น เช่น ไลบรารี เครื่องมือบรรทัดคำสั่ง วิธีติดตั้ง และในหลายกรณีรวมถึงสภาพแวดล้อมแบบกราฟิกด้วย ความสำคัญของเคอร์เนลไม่ได้ลบผลงานของส่วนประกอบรอบข้างเหล่านี้",
+          "ก่อนหน้านั้นโครงการ GNU ได้พัฒนาส่วนประกอบซอฟต์แวร์เสรีที่สำคัญไว้แล้ว การนำเครื่องมือเหล่านั้นมารวมกับเคอร์เนล Linux ช่วยให้เกิดระบบที่ทำงานได้ครบถ้วน องค์กรต่าง ๆ จัดทำชุดแจกจ่ายโดยคัดเลือก บรรจุ และดูแลส่วนประกอบร่วมกัน จึงอธิบายได้ว่าเหตุใดเคอร์เนลเดียวจึงปรากฏในระบบที่มีหน้าตาและวัตถุประสงค์ต่างกัน และเหตุใดบางฝ่ายจึงใช้ชื่อ GNU/Linux เพื่อเน้นความสัมพันธ์ระหว่างซอฟต์แวร์ของ GNU กับเคอร์เนล"
+        ]
+      },
+      {
+        "heading": "รหัสต้นฉบับ สิทธิ และการร่วมพัฒนา",
+        "paragraphs": [
+          "การเปิดเผยซอร์สโค้ดทำให้โปรแกรมเมอร์ตรวจสอบวิธีสร้างระบบ สืบหาสาเหตุของความขัดข้อง และเสนอการปรับปรุงได้ แต่สิทธิทางกฎหมายก็มีความสำคัญเช่นกัน การเปลี่ยนมาใช้สัญญาอนุญาต GNU General Public License ในปี 1992 เป็นพัฒนาการภายหลัง ไม่ควรรวมให้เป็นเหตุการณ์เดียวกับวันที่ประกาศครั้งแรก ซอฟต์แวร์เสรีเกี่ยวข้องกับสิทธิในการศึกษา แก้ไข และแบ่งปันโปรแกรม ไม่ได้หมายถึงเพียงการดาวน์โหลดโดยไม่เสียเงิน",
+          "โครงการที่เปิดให้ร่วมมือยังต้องตัดสินใจว่าจะรับการเปลี่ยนแปลงใด การพัฒนาเคอร์เนลจึงค่อย ๆ มีผู้ดูแล การตรวจทาน รายชื่อสนทนาทางอีเมล และกระบวนการออกรุ่นที่ประสานกัน กระบวนการเหล่านี้แสดงว่าความเปิดเผยกับการจัดระเบียบอยู่ร่วมกันได้ การมองเห็นโค้ดไม่ได้ทำให้การออกแบบดีขึ้นโดยอัตโนมัติ และไม่ได้กำจัดข้อผิดพลาดทั้งหมด แต่เปิดโอกาสให้เข้าร่วม โดยคุณภาพยังขึ้นอยู่กับงานทางเทคนิคและการดูแลอย่างต่อเนื่อง"
+        ]
+      },
+      {
+        "heading": "จากคอมพิวเตอร์ส่วนบุคคลสู่โครงสร้างพื้นฐาน",
+        "paragraphs": [
+          "บริบทฮาร์ดแวร์เริ่มแรกคือคอมพิวเตอร์ส่วนบุคคล แต่ต่อมาเคอร์เนลรองรับหน่วยประมวลผลหลายตระกูล การขยายขอบเขตเช่นนี้ต้องอาศัยงานวิศวกรรม ไม่ใช่เพียงเปลี่ยนชื่อ การรองรับอุปกรณ์ การจัดการหน่วยความจำ เครือข่าย และความเข้ากันได้ ล้วนต้องพัฒนาอย่างต่อเนื่อง เว็บไซต์ทางการของเคอร์เนลแยกการดาวน์โหลดเคอร์เนลออกจากการได้ชุดแจกจ่ายที่สมบูรณ์ ความแตกต่างนี้ช่วยให้เข้าใจได้ชัดว่าโครงการในปี 1991 มีส่วนสนับสนุนระบบทั้งหมดอย่างไร",
+          "อิทธิพลที่กว้างขึ้นยังมาจากความสามารถของบุคคลและองค์กรในการนำพื้นฐานร่วมกันไปปรับให้ตรงความต้องการ การทดลองเพื่อการศึกษา เครื่องบริการเครือข่าย และผลิตภัณฑ์ที่มีคอมพิวเตอร์ฝังตัว อาจมีเคอร์เนลซึ่งสืบสายเดียวกัน แต่ใช้ซอฟต์แวร์ส่วนอื่นต่างกันมาก เรื่องราวจึงรวมถึงผู้ใช้ ผู้จัดทำชุดแจกจ่าย นักพัฒนาอาสาสมัคร และบริษัทด้วย การเล่าโดยให้โปรแกรมเมอร์เพียงคนเดียวเป็นศูนย์กลางทั้งหมดจะบดบังงานที่ทำให้ข้อเสนอเริ่มแรกกลายเป็นโครงสร้างพื้นฐานที่ดำรงอยู่ได้"
+        ]
+      },
+      {
+        "heading": "ความหมายของวันประกาศ",
+        "paragraphs": [
+          "หมุดหมายนี้บันทึกการสื่อสารสู่สาธารณะและการเปิดบทสนทนาในการพัฒนา ควรแยกจากการเปลี่ยนสัญญาอนุญาต รุ่นที่พัฒนาจนพร้อมใช้งานมากขึ้น และแอปพลิเคชันจำนวนมากที่สร้างรอบเคอร์เนล ความสำคัญอยู่ที่ความเชื่อมโยงระหว่างเครื่องมือเขียนโปรแกรมที่เข้าถึงได้ การอภิปรายผ่านเครือข่าย และโอกาสปรับปรุงร่วมกัน เอกสารทางเทคนิคและความทรงจำร่วมสมัยช่วยอธิบายความสัมพันธ์นี้ ขณะที่งานฉลองครบรอบในภายหลังเป็นการตีความประวัติศาสตร์ซึ่งผลลัพธ์ยังไม่ได้ถูกกำหนดไว้ล่วงหน้าในเดือนสิงหาคม 1991"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Linux Foundation — Anniversary of the announcement",
+        "url": "https://www.linuxfoundation.org/blog/blog/happy-birthday-linux-youve-taught-us-much"
+      },
+      {
+        "label": "Kernel.org — About the kernel",
+        "url": "https://www.kernel.org/linux.html"
+      },
+      {
+        "label": "Kernel documentation — Development process",
+        "url": "https://docs.kernel.org/process/development-process.html"
+      },
+      {
+        "label": "GNU Project — Project history",
+        "url": "https://www.gnu.org/gnu/thegnuproject.html"
+      },
+      {
+        "label": "Linux Journal — Historical timeline",
+        "url": "https://www.linuxjournal.com/article/6000"
+      },
+      {
+        "label": "Loyola University Chicago — History of Linux",
+        "url": "https://pld.cs.luc.edu/courses/412/spr24/mnotes/linux.html"
+      }
+    ]
+  }
+}

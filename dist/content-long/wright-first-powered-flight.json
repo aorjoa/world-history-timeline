@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "From Dayton Workshops to the Carolina Dunes",
+        "paragraphs": [
+          "In the late nineteenth century, powered heavier-than-air flight remained an elusive dream despite decades of glider and steam-engine experiments. Most pioneers focused on brute engine power or inherently stable airframes, assuming steering resembled guiding a ship. Two bicycle makers from Dayton, Ohio, Wilbur and Orville Wright, adopted a different approach. Inspired by German glider pioneer Otto Lilienthal and advised by Octave Chanute, they recognized that mastering aerodynamic control came first.",
+          "Searching for steady winds and forgiving sand slopes, the Wrights selected the dunes near Kitty Hawk and Kill Devil Hills, North Carolina, using United States Weather Bureau records. Beginning in 1900, they tested full-scale gliders each autumn. When their 1901 machine produced disappointingly low lift, they distrusted existing aeronautical tables and constructed a six-foot wind tunnel in Dayton, testing some two hundred miniature wing shapes."
+        ]
+      },
+      {
+        "heading": "Engineering Three-Axis Control and Propulsion",
+        "paragraphs": [
+          "Those wind-tunnel measurements shaped their 1902 glider, which solved the riddle of coordinated flight control. The brothers combined a front horizontal elevator for pitch with helical wing-warping to bank into turns. Because warping alone caused the nose to skid outward, a flaw later called adverse yaw, they replaced the fixed tail with a movable rear rudder linked to the wing-warping controls, achieving balanced three-axis control across hundreds of glides.",
+          "With control mastered, the Wrights built their 1903 powered aircraft, the Wright Flyer. Unable to buy a suitably light engine, they designed a custom four-cylinder, twelve-horsepower motor with a cast-aluminum crankcase, machined in Dayton alongside Charlie Taylor. Treating propellers as rotating wings, they carved two counter-rotating wooden screws driven by bicycle chains. The spruce-and-muslin biplane weighed 605 pounds empty and used skids on a sixty-foot wooden rail."
+        ]
+      },
+      {
+        "heading": "Four Flights on December 17, 1903",
+        "paragraphs": [
+          "After repairing minor damage from Wilbur's stalled first attempt on December 14, the brothers waited for clear weather on the frigid morning of December 17, 1903. Facing a steady twenty-mile-per-hour headwind, Orville lay prone in the lower wing cradle while five local witnesses watched. At 10:35 a.m., the Flyer accelerated down its track, lifted cleanly, and flew 120 feet in twelve seconds as John T. Daniels snapped the famous photograph.",
+          "That opening flight demonstrated true sustained, controlled propulsion rather than a downward glide. Over the next ninety minutes, the brothers alternated turns and extended their distance. Wilbur covered 175 feet on the second trial, and Orville flew 200 feet in fifteen seconds on the third. At noon, Wilbur achieved 852 feet in fifty-nine seconds before a hard landing and a sudden wind gust wrecked the parked aircraft."
+        ]
+      },
+      {
+        "heading": "Refinement, Skepticism, and Public Triumph",
+        "paragraphs": [
+          "The brothers telegraphed their father, Milton Wright, to inform the press, yet early newspaper accounts were brief and frequently inaccurate. Because Smithsonian Secretary Samuel Pierpont Langley's heavily funded Aerodrome had crashed into the Potomac River days earlier, many observers doubted two Ohio bicycle mechanics had succeeded. Determined to refine their invention, the Wrights returned home and spent 1904 and 1905 testing improved Flyers at Huffman Prairie near Dayton.",
+          "At Huffman Prairie, they adopted a weight-driven catapult for calm-air launches and mastered continuous banked turns and circular flights. By October 1905, the Wright Flyer III stayed aloft for thirty-eight minutes over twenty-four miles. Armed with a 1906 United States patent on their control system, the Wrights stunned skeptics in 1908 through public demonstrations at Le Mans, France, and Fort Myer, Virginia, earning military and commercial contracts."
+        ]
+      },
+      {
+        "heading": "The Foundation of Modern Aviation",
+        "paragraphs": [
+          "The breakthrough of December 17, 1903 united aerodynamics, lightweight propulsion, and active piloting into one coherent system. By designing an aircraft meant to be steered continuously rather than passively stabilized, the Wrights established the three-axis control framework—pitch, roll, and yaw—that still underpins fixed-wing aviation. Their disciplined method, pairing wind-tunnel experimentation and quantitative analysis with iterative flight testing, also defined modern aerospace research and engineering practice.",
+          "Within a single lifetime, those brief hops across Carolina sand reshaped global transport, commerce, science, and warfare. Wood-and-fabric biplanes evolved into pressurized airliners, cargo fleets, and jet aircraft capable of crossing oceans in hours instead of weeks by ship. By making the atmosphere navigable, the Wright brothers laid the practical cornerstone for twentieth-century global connectivity and humanity's eventual reach into orbital spaceflight."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "US National Park Service · 1903: The First Flight",
+        "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+      },
+      {
+        "label": "Smithsonian National Air and Space Museum · The Wright Brothers",
+        "url": "https://airandspace.si.edu/explore/stories/wright-brothers"
+      },
+      {
+        "label": "Library of Congress · Wilbur and Orville Wright Papers",
+        "url": "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/about-this-collection/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Wright brothers",
+        "url": "https://www.britannica.com/biography/Wright-brothers"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จากโรงซ่อมจักรยานสู่เนินทรายแคโรไลนา",
+        "paragraphs": [
+          "ในช่วงปลายคริสต์ศตวรรษที่สิบเก้า ความฝันเรื่องการบินด้วยอากาศยานหนักกว่าอากาศยังไม่เป็นจริง แม้จะมีการทดลองเครื่องร่อนและเครื่องจักรไอน้ำมานาน นักประดิษฐ์ส่วนใหญ่เน้นกำลังเครื่องยนต์และความเสถียรในตัวเครื่อง แต่วิลเบอร์และออร์วิลล์ ไรต์ ช่างจักรยานจากเมืองเดย์ตัน รัฐโอไฮโอ เลือกเส้นทางต่างออกไป โดยศึกษาจากผลงานของอ็อทโท ลีเลียนทาล และอ็อกตาฟ ชานูต จนเห็นว่าการควบคุมการบินต้องมาก่อนกำลังขับ",
+          "เพื่อหาพื้นที่ที่มีลมสม่ำเสมอและเนินทรายนุ่มรองรับการลงจอด พี่น้องไรต์จึงเลือกชายฝั่งแถบคิตตีฮอว์กและคิลล์เดวิลฮิลส์ รัฐนอร์ทแคโรไลนา ตามข้อมูลจากสำนักงานอุตุนิยมวิทยาสหรัฐ พวกเขาเดินทางมาทดสอบเครื่องร่อนขนาดจริงทุกฤดูใบไม้ร่วงตั้งแต่ปี 1900 เมื่อเครื่องร่อนปี 1901 สร้างแรงยกได้น้อยกว่าที่คาด ทั้งคู่ไม่เชื่อตารางข้อมูลเดิมอีกต่อไป แต่สร้างอุโมงค์ลมยาวหกฟุตในร้านที่เดย์ตันเพื่อทดสอบรูปทรงปีกจำลองกว่าสองร้อยแบบ"
+        ]
+      },
+      {
+        "heading": "การออกแบบระบบควบคุมสามแกนและเครื่องยนต์",
+        "paragraphs": [
+          "ข้อมูลจากอุโมงค์ลมนำไปสู่เครื่องร่อนปี 1902 ซึ่งไขปริศนาการควบคุมการบินได้อย่างสมบูรณ์ พี่น้องไรต์ผสานปีกยกระดับด้านหน้าสำหรับควบคุมการเชิดหัวเข้ากับการบิดปลายปีกแบบเกลียวเพื่อเอียงตัวเลี้ยว เมื่อพบว่าการบิดปีกเพียงอย่างเดียวทำให้หัวเครื่องส่ายออกนอกโค้ง พวกเขาจึงเปลี่ยนหางเสือด้านท้ายจากแบบตายตัวให้ขยับได้และเชื่อมโยงกับกลไกบิดปีก จนควบคุมทั้งสามแกนได้อย่างสมดุลในการร่อนหลายร้อยครั้ง",
+          "เมื่อระบบควบคุมลงตัว พี่น้องไรต์จึงสร้างเครื่องบินติดเครื่องยนต์ปี 1903 ชื่อว่า ไรต์ฟลายเออร์ เนื่องจากหาซื้อเครื่องยนต์น้ำหนักเบาไม่ได้ ทั้งคู่จึงออกแบบเครื่องยนต์สี่สูบสิบสองแรงม้าเสื้ออะลูมิเนียมหล่อร่วมกับช่างกล ชาร์ลี เทย์เลอร์ พร้อมแกะสลักใบพัดไม้หมุนสวนทางสองชุดตามหลักปีกหมุน ขับเคลื่อนด้วยโซ่จักรยาน ตัวเครื่องไม้สปรูซหุ้มผ้ามัสลินหนัก 605 ปอนด์ ติดขาไถลบนรางปล่อยยาวหกสิบฟุต"
+        ]
+      },
+      {
+        "heading": "การบินสี่เที่ยวในวันที่ 17 ธันวาคม 1903",
+        "paragraphs": [
+          "หลังซ่อมแซมความเสียหายจากการลองบินที่ชะงักของวิลเบอร์เมื่อวันที่ 14 ธันวาคม พี่น้องไรต์รอจังหวะเหมาะสมในเช้าอันหนาวเหน็บของวันที่ 17 ธันวาคม 1903 ท่ามกลางลมสวนกว่ายี่สิบไมล์ต่อชั่วโมง ออร์วิลล์นอนคว่ำบนปีกล่างต่อหน้าพยานท้องถิ่นห้าคน เวลา 10.35 น. ฟลายเออร์แล่นตามราง ลอยตัวขึ้นเอง และบินไกล 120 ฟุตในเวลา 12 วินาที โดยมีจอห์น ที. แดเนียลส์ บันทึกภาพประวัติศาสตร์ไว้ได้",
+          "เที่ยวบินแรกพิสูจน์ว่าอากาศยานยกตัวด้วยกำลังเครื่องยนต์ รักษาระดับ และลงจอดได้อย่างปลอดภัย ตลอดเก้าสิบนาทีถัดมา ทั้งสองผลัดกันขับเพื่อขยายระยะทาง วิลเบอร์บินได้ 175 ฟุตในเที่ยวที่สอง ส่วนออร์วิลล์ทำระยะ 200 ฟุตในเวลา 15 วินาทีในเที่ยวที่สาม กระทั่งเที่ยงวัน วิลเบอร์บินได้ไกล 852 ฟุตในเวลา 59 วินาที ก่อนที่การลงจอดกระแทกและลมกระโชกแรงจะซัดเครื่องเสียหายจนต้องยุติการทดสอบ"
+        ]
+      },
+      {
+        "heading": "การพัฒนาต่อยอดและชัยชนะเหนือความกังขา",
+        "paragraphs": [
+          "พี่น้องไรต์ส่งโทรเลขแจ้งข่าวแก่มิลตัน ไรต์ ผู้เป็นบิดาเพื่อเผยแพร่ต่อสื่อ แต่รายงานข่าวช่วงแรกกลับสั้นและคลาดเคลื่อนหลายจุด เนื่องจากเครื่องบินของซามูเอล เพียร์พอนต์ แลงลีย์ แห่งสถาบันสมิธโซเนียนเพิ่งตกในแม่น้ำโปโตแมค ผู้คนจึงกังขาว่าช่างจักรยานจากโอไฮโอจะทำสำเร็จจริงหรือไม่ ทั้งสองจึงกลับไปพัฒนาเครื่องบินรุ่นใหม่ที่ทุ่งฮัฟฟ์แมนแพรรีใกล้เดย์ตันในปี 1904 และ 1905",
+          "ที่ทุ่งฮัฟฟ์แมนแพรรี ทั้งคู่ใช้หอถ่วงน้ำหนักช่วยส่งตัวในวันลมสงบและฝึกบินเลี้ยวเป็นวงกลม เดือนตุลาคม 1905 ไรต์ฟลายเออร์รุ่นที่สามบินต่อเนื่องได้นาน 38 นาทีเป็นระยะทาง 24 ไมล์ หลังจดสิทธิบัตรระบบควบคุมในสหรัฐเมื่อปี 1906 ทั้งคู่จึงออกแสดงการบินในปี 1908 ที่เมืองเลอม็อง ประเทศฝรั่งเศส และค่ายฟอร์ตไมเออร์ รัฐเวอร์จิเนีย ความสำเร็จดังกล่าวขจัดข้อสงสัยและนำไปสู่สัญญาจัดซื้อของกองทัพ"
+        ]
+      },
+      {
+        "heading": "รากฐานแห่งยุคการบินสมัยใหม่",
+        "paragraphs": [
+          "ความสำคัญของวันที่ 17 ธันวาคม 1903 มิได้อยู่ที่การลอยจากพื้นเพียงอย่างเดียว แต่อยู่ที่การผสานอากาศพลศาสตร์ เครื่องยนต์น้ำหนักเบา และทักษะนักบินเป็นระบบเดียว พี่น้องไรต์ออกแบบอากาศยานให้บังคับได้ต่อเนื่องแทนการพึ่งความเสถียรตายตัว จึงวางรากฐานระบบควบคุมสามแกน ได้แก่ การเชิดหัว การเอียงปีก และการหันเลี้ยว ซึ่งยังคงเป็นหัวใจของเครื่องบินปีกตรึงเกือบทุกแบบจนถึงปัจจุบัน",
+          "ภายในชั่วอายุคนเดียว การบินระยะสั้นเหนือเนินทรายแคโรไลนาได้พลิกโฉมการคมนาคม เศรษฐกิจ วิทยาศาสตร์ และการสงครามทั่วโลก เครื่องบินไม้และผ้าวิวัฒนาการสู่เครื่องบินโดยสารปรับความดันและเครื่องบินไอพ่นที่เชื่อมทวีปในไม่กี่ชั่วโมง แทนการเดินเรือข้ามมหาสมุทรที่เคยใช้เวลานานหลายสัปดาห์ การเปิดเส้นทางสัญจรทางอากาศที่ควบคุมได้จึงเป็นรากฐานสำคัญของโลกยุคโลกาภิวัตน์และการก้าวสู่อวกาศในเวลาต่อมา"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "สำนักงานอุทยานแห่งชาติสหรัฐ · 1903: เที่ยวบินแรก (US National Park Service)",
+        "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+      },
+      {
+        "label": "พิพิธภัณฑ์การบินและอวกาศแห่งชาติสมิธโซเนียน · พี่น้องไรต์",
+        "url": "https://airandspace.si.edu/explore/stories/wright-brothers"
+      },
+      {
+        "label": "หอสมุดรัฐสภาสหรัฐ · เอกสารวิลเบอร์และออร์วิลล์ ไรต์",
+        "url": "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/about-this-collection/"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา · พี่น้องไรต์ (Britannica)",
+        "url": "https://www.britannica.com/biography/Wright-brothers"
+      }
+    ]
+  }
+}

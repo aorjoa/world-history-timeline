@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Historical Context: From Command Lines to Graphical Computing",
+        "paragraphs": [
+          "In the early 1980s, personal computers remained largely confined to hobbyists, programmers, and corporate specialists comfortable with text-based operating systems. Following the 1981 debut of the IBM Personal Computer running MS-DOS, command-line prompts became the industry standard. Users had to memorize exact keyboard syntax to manage files or launch programs, creating a steep barrier for ordinary consumers despite the commercial success of the Apple II.",
+          "The conceptual breakthrough came from research laboratories rather than consumer showrooms. Building on Douglas Engelbart's 1960s demonstrations of the mouse, engineers at Xerox PARC developed the Alto workstation in the 1970s, pioneering bitmapped screens, overlapping windows, and graphical icons. After Steve Jobs visited PARC in 1979, Apple built the $9,995 Lisa (1983) while Jef Raskin initiated a parallel 1979 project—named after the McIntosh apple—for an affordable consumer computer."
+        ]
+      },
+      {
+        "heading": "Engineering the Machine: Hardware, Interface, and Key Actors",
+        "paragraphs": [
+          "When Jobs took over the Macintosh division in 1981, he merged Raskin's mass-market vision with the Lisa's graphical breakthroughs. Assembling a dedicated team in Cupertino, California, Jobs paired Burrell Smith's compact logic-board engineering with Bill Atkinson's QuickDraw graphics engine, which rendered windows rapidly without specialized graphics chips. Meanwhile, Andy Hertzfeld wrote core system software, and designer Susan Kare crafted the bitmap icons and proportional typefaces that gave the screen clarity and warmth.",
+          "Priced at $2,495, the original Macintosh—later dubbed the Macintosh 128K—embodied tight all-in-one integration. Styled by industrial designer Jerry Manock, its upright beige case housed a 9-inch monochrome display (512 by 342 pixels), an 8-megahertz Motorola 68000 processor, 128 kilobytes of RAM, and a 3.5-inch 400-kilobyte floppy drive. Shipped with a single-button mouse, its desktop metaphor let users click icons, drag files into folders or the trash, and open pull-down menus."
+        ]
+      },
+      {
+        "heading": "The January 1984 Unveiling and Marketing Spectacle",
+        "paragraphs": [
+          "Apple paired its hardware debut with one of the most famous commercials in advertising history. On January 22, 1984, during Super Bowl XVIII, Apple aired the Ridley Scott-directed spot \"1984,\" created by Chiat/Day. Invoking George Orwell's dystopian novel, an athlete shattered a towering \"Big Brother\" screen with a sledgehammer, casting IBM's dominance as conformity and promising that the Macintosh would keep 1984 from becoming Nineteen Eighty-Four.",
+          "Two days later, on January 24, 1984, Steve Jobs unveiled the computer at Apple's shareholders' meeting at Flint Center in Cupertino, where the Macintosh greeted the audience using synthesized speech. Apple bundled two foundational applications, MacWrite and MacPaint, demonstrating \"What You See Is What You Get\" (WYSIWYG) word processing and freehand illustration so first-time users could combine varied typefaces and drawings directly on screen."
+        ]
+      },
+      {
+        "heading": "Immediate Reception, Limitations, and the Desktop Publishing Pivot",
+        "paragraphs": [
+          "Strong initial curiosity drove roughly 70,000 sales in the first hundred days, yet momentum slowed by late 1984 as hardware limits surfaced. With only 128 kilobytes of RAM, no internal hard drive, and a single floppy drive, owners faced tedious disk swapping and sluggish multitasking. Corporate buyers also balked at scarce business software, prompting Apple to release the expanded Macintosh 512K in September 1984.",
+          "Commercial salvation arrived in 1985 through the desktop publishing revolution. By combining the Macintosh's bitmapped display with Apple's LaserWriter printer, Adobe's PostScript page-description language, and Aldus PageMaker, Apple offered an affordable turnkey publishing studio. Small publishers, designers, newspapers, and universities could compose crisp typography and multi-column layouts visually on screen, establishing a durable stronghold in creative and media industries."
+        ]
+      },
+      {
+        "heading": "Long-Term Global Significance and Legacy in Human-Computer Interaction",
+        "paragraphs": [
+          "Across the following decades, the Macintosh redefined software ergonomics by establishing the WIMP paradigm—windows, icons, menus, and a pointing device—as personal computing's universal grammar. Proving that non-specialists thrived with direct visual manipulation pushed competitors beyond command lines: Microsoft accelerated its graphical Windows environment in 1985 and achieved broad parity by 1995, while Unix workstations and institutional terminals steadily adopted graphical desktops worldwide.",
+          "Culturally and globally, the 1984 Macintosh transformed how societies viewed digital technology. Its emphasis on human-centered industrial design and pixel-based typography lowered barriers for educators, artists, and global writing systems that benefited from flexible bitmap rendering rather than fixed character ROMs. Though its hardware later evolved through PowerPC, Intel, and Apple Silicon, the interaction principles unveiled in Cupertino continue to shape modern desktop and touch-driven computing."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Apple · Original Macintosh press release, Stanford archive",
+        "url": "https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/pr1.html"
+      },
+      {
+        "label": "Encyclopædia Britannica · Macintosh",
+        "url": "https://www.britannica.com/technology/Macintosh"
+      },
+      {
+        "label": "Computer History Museum · 1984 Timeline: Apple Macintosh",
+        "url": "https://www.computerhistory.org/timeline/1984/"
+      },
+      {
+        "label": "Stanford University Libraries · Making the Macintosh: Technology and Culture in Silicon Valley",
+        "url": "https://web.stanford.edu/dept/SUL/sites/mac/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บริบททางประวัติศาสตร์: จากบรรทัดคำสั่งสู่การประมวลผลเชิงกราฟิก",
+        "paragraphs": [
+          "ในช่วงต้นทศวรรษ 1980 คอมพิวเตอร์ส่วนบุคคลยังจำกัดอยู่ในกลุ่มนักพัฒนาและผู้เชี่ยวชาญที่คุ้นเคยกับระบบปฏิบัติการแบบข้อความล้วน หลังไอบีเอ็มพีซีที่ใช้ระบบเอ็มเอสดอสเปิดตัวใน ค.ศ. 1981 การพิมพ์คำสั่งผ่านคีย์บอร์ดก็กลายเป็นมาตรฐานหลัก ทำให้ผู้ใช้ทั่วไปเข้าถึงได้ยาก แม้เครื่องแอปเปิลทูจะขายดีแต่ก็ยังพึ่งพาบรรทัดคำสั่งเป็นสำคัญ",
+          "จุดเปลี่ยนทางแนวคิดเริ่มขึ้นในห้องปฏิบัติการวิจัยมากกว่าตลาดเครื่องใช้ไฟฟ้า จากต้นแบบเมาส์ของดักลาส เองเกลบาร์ต ในทศวรรษ 1960 ทีมวิจัยซีร็อกซ์พาร์กได้พัฒนาเครื่องอัลโตที่มีหน้าต่างซ้อนทับและไอคอนในทศวรรษ 1970 หลังสตีฟ จ็อบส์ เยี่ยมชมซีร็อกซ์พาร์กใน ค.ศ. 1979 แอปเปิลจึงสร้างเครื่องลิซ่าราคาสูงถึง 9,995 ดอลลาร์สหรัฐ ควบคู่กับโครงการแมคอินทอชของเจฟ แรสกิน ที่มุ่งผลิตเครื่องราคาย่อมเยาสำหรับผู้ใช้ทั่วไป"
+        ]
+      },
+      {
+        "heading": "การออกแบบเชิงวิศวกรรม: ฮาร์ดแวร์ ส่วนติดต่อผู้ใช้ และผู้มีบทบาทสำคัญ",
+        "paragraphs": [
+          "เมื่อสตีฟ จ็อบส์ เข้ามาคุมโครงการแมคอินทอชใน ค.ศ. 1981 เขาได้ผสานแนวคิดคอมพิวเตอร์สำหรับมวลชนเข้ากับระบบกราฟิกจากลิซ่า พร้อมรวบรวมทีมงานขนาดกะทัดรัดที่เมืองคูเปอร์ติโน รัฐแคลิฟอร์เนีย เบอร์เรลล์ สมิธ ออกแบบแผงวงจรหลัก บิลล์ แอตกินสัน พัฒนาระบบกราฟิกควิกดรอว์ที่วาดหน้าต่างได้รวดเร็ว ส่วนแอนดี เฮิร์ตซ์เฟลด์ เขียนระบบปฏิบัติการ และซูซาน แคร์ ออกแบบไอคอนกับฟอนต์พิกเซลที่อ่านง่าย",
+          "แมคอินทอชรุ่นแรกซึ่งภายหลังเรียกว่าแมคอินทอช 128 เค เปิดตัวในราคา 2,495 ดอลลาร์สหรัฐ ด้วยตัวเครื่องทรงตั้งสีเบจที่ออกแบบโดยเจอร์รี มาน็อก ภายในรวมจอขาวดำขนาด 9 นิ้ว ความละเอียด 512 คูณ 342 พิกเซล ซีพียูโมโตโรลา 68000 ความเร็ว 8 เมกะเฮิรตซ์ หน่วยความจำ 128 กิโลไบต์ และช่องอ่านฟลอปปีดิสก์ขนาด 3.5 นิ้วไว้ในเครื่องเดียว พร้อมเมาส์ปุ่มเดียวและอุปลักษณ์โต๊ะทำงานที่มีเมนูแบบเลื่อนลง แฟ้มเอกสาร และถังขยะ"
+        ]
+      },
+      {
+        "heading": "การเปิดตัวอย่างยิ่งใหญ่ในเดือนมกราคม ค.ศ. 1984 และกลยุทธ์การสื่อสาร",
+        "paragraphs": [
+          "แอปเปิลสนับสนุนการเปิดตัวด้วยแคมเปญโฆษณาที่โด่งดังที่สุดครั้งหนึ่งในประวัติศาสตร์ธุรกิจ วันที่ 22 มกราคม ค.ศ. 1984 ระหว่างการถ่ายทอดสดซูเปอร์โบวล์ครั้งที่ 18 แอปเปิลออกอากาศโฆษณาชุด \"1984\" กำกับโดยริดลีย์ สก็อตต์ และสร้างสรรค์โดยไชแอต/เดย์ เนื้อหาที่อ้างอิงนวนิยายของจอร์จ ออร์เวลล์ เปรียบเทียบอำนาจผูกขาดของไอบีเอ็มเสมือนระบบควบคุมเบ็ดเสร็จ เพื่อประกาศการปลดปล่อยความคิดสร้างสรรค์ส่วนบุคคล",
+          "สองวันต่อมาในวันที่ 24 มกราคม ค.ศ. 1984 สตีฟ จ็อบส์ ได้ขึ้นเวทีประชุมผู้ถือหุ้นประจำปี ณ ศูนย์ฟลินต์เซ็นเตอร์ เมืองคูเปอร์ติโน เพื่อเปิดตัวแมคอินทอชต่อสาธารณชนอย่างเป็นทางการ โดยตัวเครื่องสามารถสังเคราะห์เสียงพูดแนะนำตัวเองต่อผู้ชมได้อย่างน่าตื่นตา นอกจากฮาร์ดแวร์แล้ว แอปเปิลยังแถมโปรแกรมแมคไรต์และแมคเพนต์มาพร้อมเครื่อง เพื่อสาธิตการพิมพ์เอกสารและการวาดภาพแบบเห็นผลลัพธ์ตรงตามหน้าจอพิมพ์จริงตั้งแต่วันแรก"
+        ]
+      },
+      {
+        "heading": "การตอบรับในระยะแรก ข้อจำกัด และการพลิกโฉมสู่วงการสิ่งพิมพ์ตั้งโต๊ะ",
+        "paragraphs": [
+          "กระแสความสนใจส่งผลให้แมคอินทอชทำยอดขายได้ราว 70,000 เครื่องภายในร้อยวันแรก ทว่ายอดจำหน่ายเริ่มชะลอตัวในช่วงปลาย ค.ศ. 1984 เนื่องจากข้อจำกัดด้านฮาร์ดแวร์ หน่วยความจำเพียง 128 กิโลไบต์ การไม่มีฮาร์ดดิสก์ภายใน และช่องอ่านแผ่นดิสก์เพียงช่องเดียว ทำให้ผู้ใช้ต้องสลับแผ่นดิสก์ไปมาบ่อยครั้ง อีกทั้งองค์กรธุรกิจยังลังเลเพราะซอฟต์แวร์เฉพาะทางยังมีน้อย แอปเปิลจึงออกรุ่นแมคอินทอช 512 เค ในเดือนกันยายน ค.ศ. 1984 เพื่อเพิ่มหน่วยความจำ",
+          "จุดพลิกผันที่สร้างความอยู่รอดเชิงพาณิชย์เกิดขึ้นใน ค.ศ. 1985 จากการปฏิวัติวงการสิ่งพิมพ์ตั้งโต๊ะ เมื่อแอปเปิลจับคู่แมคอินทอชเข้ากับเครื่องพิมพ์เลเซอร์ไรเตอร์ ภาษาโพสต์สคริปต์ของอะโดบี และโปรแกรมเพจเมกเกอร์ของอัลดัส สำนักพิมพ์ขนาดเล็ก หนังสือพิมพ์ มหาวิทยาลัย และนักออกแบบจึงจัดหน้าตัวอักษรและภาพประกอบบนหน้าจอได้อย่างแม่นยำก่อนสั่งพิมพ์ สร้างฐานผู้ใช้ที่มั่นคงในสายงานสื่อสารและศิลปะ"
+        ]
+      },
+      {
+        "heading": "ความสำคัญในระยะยาวระดับโลกและมรดกต่อปฏิสัมพันธ์ระหว่างมนุษย์กับคอมพิวเตอร์",
+        "paragraphs": [
+          "ในระยะยาว แมคอินทอชได้วางรากฐานรูปแบบการใช้งานแบบหน้าต่าง ไอคอน เมนู และอุปกรณ์ชี้ตำแหน่ง ให้กลายเป็นไวยากรณ์สากลของคอมพิวเตอร์ส่วนบุคคล ความสำเร็จในการพิสูจน์ว่าผู้ใช้งานทั่วไปสามารถควบคุมเครื่องผ่านภาพได้โดยตรง กดดันให้คู่แข่งต้องเร่งพัฒนาส่วนติดต่อแบบกราฟิกตามมา โดยไมโครซอฟท์เปิดตัววินโดวส์รุ่นแรกใน ค.ศ. 1985 และก้าวสู่ความทัดเทียมอย่างกว้างขวางในอีกหนึ่งทศวรรษให้หลัง จนระบบกราฟิกกลายเป็นมาตรฐานทั่วโลก",
+          "ในระดับวัฒนธรรมและสังคมโลก แมคอินทอช ค.ศ. 1984 ได้เปลี่ยนมุมมองต่อปฏิสัมพันธ์ระหว่างมนุษย์กับเครื่องจักร การออกแบบที่คำนึงถึงผู้ใช้และการแสดงผลตัวอักษรด้วยพิกเซลช่วยเปิดโอกาสให้ระบบเขียนหลากหลายภาษา นักการศึกษา ศิลปิน และสื่อมวลชนเข้าถึงเทคโนโลยีได้ง่ายขึ้น แม้ฮาร์ดแวร์จะเปลี่ยนผ่านสู่พาวเวอร์พีซี อินเทล และแอปเปิลซิลิคอนในเวลาต่อมา แต่หลักการจากคูเปอร์ติโนยังคงสืบทอดมาถึงยุคปัจจุบัน"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "แอปเปิล · เอกสารข่าวเปิดตัวแมคอินทอชต้นฉบับ หอจดหมายเหตุมหาวิทยาลัยสแตนฟอร์ด",
+        "url": "https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/pr1.html"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา · แมคอินทอช (Macintosh)",
+        "url": "https://www.britannica.com/technology/Macintosh"
+      },
+      {
+        "label": "พิพิธภัณฑ์ประวัติศาสตร์คอมพิวเตอร์ · เส้นเวลา ค.ศ. 1984: แอปเปิล แมคอินทอช",
+        "url": "https://www.computerhistory.org/timeline/1984/"
+      },
+      {
+        "label": "หอสมุดมหาวิทยาลัยสแตนฟอร์ด · การสร้างแมคอินทอช: เทคโนโลยีและวัฒนธรรมในซิลิคอนแวลลีย์",
+        "url": "https://web.stanford.edu/dept/SUL/sites/mac/"
+      }
+    ]
+  }
+}

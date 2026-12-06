@@ -1,0 +1,56 @@
+{
+  "en":{"sections":[
+    {"heading":"Why the timeline uses 1741","paragraphs":[
+      "Leonhard Euler's paper on the bridges of Königsberg appeared in print in 1741, although it belonged to an academy volume bearing the year 1736. His investigation had begun earlier still. These different dates describe different stages of research and publication; they are not necessarily contradictory accounts of when the mathematics happened. The milestone uses the publication date so that the event represented on the timeline is explicit.",
+      "The question concerned seven bridges connecting four land areas around the river at Königsberg. Could a person walk across every bridge exactly once? Trying different routes was an obvious way to approach the puzzle, but repeated failure would not establish impossibility. Perhaps a clever walker had simply not found the right order. Euler's achievement was to replace that uncertainty with an argument about the structure of the connections."
+    ]},
+    {"heading":"Keeping the connections and discarding the distances","paragraphs":[
+      "For this problem, the exact lengths of streets and bridges did not determine the answer. What mattered was which land areas each bridge joined. In modern graph language, a land area becomes a vertex and a bridge becomes an edge. Several distinct bridges may connect the same pair of areas, and those bridges must remain distinct in the model. Simplifying a map is useful only if the simplification preserves the information required by the question.",
+      "This change of viewpoint is the central intellectual move. The problem no longer asks how far someone travels or which geographical direction they face. It asks whether a sequence of connections can use every edge once. A rough diagram can therefore contain all the necessary information, while a beautiful map may include much that the proof does not need. Geometry here becomes a study of relations rather than a calculation of measured lengths."
+    ]},
+    {"heading":"An argument based on entering and leaving","paragraphs":[
+      "Consider a land area visited in the middle of a proposed walk. Every arrival uses a bridge, and every departure uses another. Its used bridges therefore come in pairs. Only the starting and finishing areas can have an unpaired bridge. If the walk ends where it began, even those exceptions disappear. This gives a necessary condition: no more than two vertices can have an odd number of incident edges.",
+      "In the Königsberg arrangement, all four land areas have odd bridge counts. There are too many places requiring an exception for one continuous walk to accommodate. Thus the requested route is impossible, whether or not it must return to the starting point. The proof rules out all possible orders together. It does not depend on exhaustively listing routes, and a longer search cannot overturn its conclusion while the conditions remain unchanged."
+    ]},
+    {"heading":"What the result does and does not say","paragraphs":[
+      "The restriction concerns crossing each bridge exactly once. A walk that repeats bridges is a different problem. So is a route that leaves one bridge unused, or an arrangement in which a bridge is added or removed. Carefully stating the rules prevents an apparent counterexample from answering another question. This is a useful feature of the episode for anyone learning how mathematical models relate to real places.",
+      "In modern treatments, Eulerian trails belong to graph theory. For a connected graph with edges, the familiar criterion is that exactly zero or two vertices have odd degree. The historical Königsberg proof supplies a vivid reason for the parity restriction. It should not be confused with finding the shortest route, visiting each place only once, or solving every possible network problem. Those tasks impose different requirements and may call for other methods."
+    ]},
+    {"heading":"A small puzzle with a lasting method","paragraphs":[
+      "The episode is remembered as a foundational moment in graph theory because a local puzzle became a general way of reasoning about connections. The surviving paper also lets readers distinguish Euler's own presentation from the terminology used in modern textbooks. Examining the publication record alongside a modern graph diagram connects two kinds of historical evidence: the document that circulated in the eighteenth century and the concepts through which later mathematics explains its importance."
+    ]}
+  ],"sources":[
+    {"label":"Euler Archive · Original paper E53 and publication record","url":"https://scholarlycommons.pacific.edu/euler-works/53/"},
+    {"label":"Robin Wilson · Early Graph Theory","url":"https://bpb-us-e2.wpmucdn.com/sites.uci.edu/dist/b/2824/files/2016/11/Wilson-Early-Graph-Theory.pdf"},
+    {"label":"Princeton University · Undirected Graphs lecture","url":"https://algs4.cs.princeton.edu/lectures/keynote/41UndirectedGraphs.pdf"},
+    {"label":"Gresham College · Surfaces and Topology","url":"https://www.gresham.ac.uk/watch-now/surfaces-and-topology"},
+    {"label":"Duke University · Graphs course notes","url":"https://matheverywhere.pages.oit.duke.edu/course/Modules/graphs/notes.html"}
+  ]},
+  "th":{"sections":[
+    {"heading":"เหตุใดไทม์ไลน์จึงใช้ ค.ศ. 1741","paragraphs":[
+      "บทความของเลออนฮาร์ด ออยเลอร์เกี่ยวกับสะพานเมืองเคอนิกส์แบร์กปรากฏเป็นสิ่งพิมพ์ใน ค.ศ. 1741 แม้อยู่ในวารสารสถาบันวิชาการฉบับที่ระบุปี 1736 และการศึกษาของเขาเริ่มก่อนหน้านั้นอีก วันที่เหล่านี้กล่าวถึงขั้นตอนต่างกันของการวิจัยและการเผยแพร่ จึงไม่จำเป็นต้องเป็นข้อมูลขัดแย้งกัน หมุดหมายนี้เลือกใช้ปีพิมพ์เพื่อบอกให้ชัดว่ากำลังแสดงเหตุการณ์ใดบนเส้นเวลา",
+      "โจทย์กล่าวถึงสะพานเจ็ดแห่งซึ่งเชื่อมพื้นที่บกสี่ส่วนบริเวณแม่น้ำในเมืองเคอนิกส์แบร์ก คนคนหนึ่งจะเดินข้ามสะพานทุกแห่งแห่งละหนึ่งครั้งพอดีได้หรือไม่ การทดลองเดินหลายเส้นทางเป็นวิธีที่นึกถึงได้ทันที แต่ความล้มเหลวซ้ำ ๆ ยังไม่พิสูจน์ว่าเป็นไปไม่ได้ เพราะอาจมีลำดับที่ยังไม่มีใครพบ ความสำเร็จของออยเลอร์คือการเปลี่ยนข้อสงสัยนั้นให้เป็นเหตุผลเกี่ยวกับโครงสร้างการเชื่อมต่อ"
+    ]},
+    {"heading":"เก็บความเชื่อมโยง ตัดระยะทางที่ไม่จำเป็น","paragraphs":[
+      "สำหรับโจทย์นี้ ความยาวจริงของถนนและสะพานไม่ได้กำหนดคำตอบ สิ่งสำคัญคือสะพานแต่ละแห่งเชื่อมพื้นที่ใดเข้าด้วยกัน ในภาษาทฤษฎีกราฟปัจจุบัน พื้นที่บกแทนด้วยจุดยอดและสะพานแทนด้วยเส้นเชื่อม สะพานต่างแห่งที่เชื่อมพื้นที่คู่เดียวกันยังต้องนับแยกกัน การทำแผนที่ให้ง่ายลงมีประโยชน์ก็ต่อเมื่อยังรักษาข้อมูลที่จำเป็นต่อคำถามไว้ครบ",
+      "การเปลี่ยนมุมมองนี้เป็นหัวใจทางความคิด โจทย์ไม่ได้ถามว่าเดินไกลเท่าใดหรือหันหน้าไปทิศไหน แต่ถามว่าลำดับการเชื่อมต่อหนึ่งลำดับจะใช้เส้นเชื่อมทุกเส้นเพียงครั้งเดียวได้หรือไม่ ภาพร่างอย่างง่ายจึงอาจมีข้อมูลที่ต้องการครบ ขณะที่แผนที่งดงามอาจมีรายละเอียดจำนวนมากซึ่งข้อพิสูจน์ไม่ใช้ เรขาคณิตในที่นี้กลายเป็นการศึกษาความสัมพันธ์ มากกว่าการคำนวณความยาวที่วัดได้"
+    ]},
+    {"heading":"เหตุผลจากการเข้าและออกเป็นคู่","paragraphs":[
+      "ลองพิจารณาพื้นที่หนึ่งที่ผู้เดินผ่านระหว่างทาง การเดินเข้าต้องใช้สะพานหนึ่งแห่ง และการเดินออกต้องใช้อีกแห่ง สะพานที่ใช้ในพื้นที่นั้นจึงจับคู่กันได้ มีเพียงพื้นที่เริ่มต้นและพื้นที่สิ้นสุดที่อาจเหลือสะพานไม่เข้าคู่ หากกลับมาจบที่จุดเริ่มต้น แม้ข้อยกเว้นสองแห่งนี้ก็หายไป จึงได้เงื่อนไขจำเป็นว่ามีจุดยอดที่มีเส้นเชื่อมจำนวนคี่ได้ไม่เกินสองจุด",
+      "ในการจัดวางสะพานของเคอนิกส์แบร์ก พื้นที่ทั้งสี่มีจำนวนสะพานที่ต่อถึงเป็นจำนวนคี่ทั้งหมด จึงมีพื้นที่ต้องการข้อยกเว้นมากเกินกว่าการเดินต่อเนื่องหนึ่งครั้งจะรองรับได้ เส้นทางตามเงื่อนไขจึงไม่มีอยู่ ไม่ว่าจะกำหนดให้กลับที่เดิมหรือไม่ ข้อพิสูจน์ตัดความเป็นไปได้ของลำดับทั้งหมดพร้อมกัน ไม่ต้องแจกแจงเส้นทางทุกแบบ และการค้นหาให้นานขึ้นไม่เปลี่ยนข้อสรุปตราบใดที่ยังใช้เงื่อนไขเดิม"
+    ]},
+    {"heading":"ขอบเขตของผลลัพธ์","paragraphs":[
+      "ข้อจำกัดคือการข้ามสะพานทุกแห่งแห่งละหนึ่งครั้งพอดี การเดินซ้ำสะพานเป็นโจทย์อีกข้อ เช่นเดียวกับการละสะพานบางแห่ง หรือการเพิ่มและรื้อสะพาน การระบุกติกาให้รอบคอบช่วยป้องกันการนำคำตอบของอีกปัญหามาอ้างเป็นข้อโต้แย้ง เหตุการณ์นี้จึงใช้เรียนรู้ความสัมพันธ์ระหว่างแบบจำลองคณิตศาสตร์กับสถานที่จริงได้อย่างชัดเจน",
+      "ในตำราปัจจุบัน การเดินแบบออยเลอร์เป็นหัวข้อหนึ่งของทฤษฎีกราฟ สำหรับกราฟเชื่อมโยงที่มีเส้นเชื่อม เกณฑ์ที่คุ้นเคยคือมีจุดยอดดีกรีคี่จำนวนศูนย์หรือสองจุด เหตุผลเรื่องสะพานทำให้เข้าใจข้อจำกัดเกี่ยวกับจำนวนคู่และจำนวนคี่ได้ง่าย แต่ไม่ควรสับสนกับการหาเส้นทางสั้นที่สุด การเยี่ยมทุกสถานที่เพียงครั้งเดียว หรือการแก้ปัญหาเครือข่ายทุกชนิด งานเหล่านั้นกำหนดเงื่อนไขต่างกันและอาจต้องใช้วิธีอื่น"
+    ]},
+    {"heading":"ปริศนาเล็กที่เปลี่ยนวิธีคิด","paragraphs":[
+      "เหตุการณ์นี้ได้รับการจดจำว่าเป็นจุดตั้งต้นสำคัญของทฤษฎีกราฟ เพราะปริศนาท้องถิ่นกลายเป็นวิธีให้เหตุผลทั่วไปเกี่ยวกับการเชื่อมต่อ บทความที่เหลืออยู่ยังช่วยแยกการนำเสนอของออยเลอร์เองออกจากศัพท์ที่ตำราสมัยใหม่ใช้ การดูข้อมูลการพิมพ์คู่กับภาพกราฟเชื่อมหลักฐานสองแบบเข้าด้วยกัน ได้แก่เอกสารที่หมุนเวียนในคริสต์ศตวรรษที่สิบแปด และแนวคิดที่คณิตศาสตร์รุ่นหลังใช้ทำความเข้าใจความสำคัญของเอกสารนั้น"
+    ]}
+  ],"sources":[
+    {"label":"Euler Archive · บทความ E53 และข้อมูลปีพิมพ์","url":"https://scholarlycommons.pacific.edu/euler-works/53/"},
+    {"label":"Robin Wilson · ประวัติทฤษฎีกราฟยุคต้น","url":"https://bpb-us-e2.wpmucdn.com/sites.uci.edu/dist/b/2824/files/2016/11/Wilson-Early-Graph-Theory.pdf"},
+    {"label":"มหาวิทยาลัยพรินซ์ตัน · บทเรียนกราฟไม่มีทิศทาง","url":"https://algs4.cs.princeton.edu/lectures/keynote/41UndirectedGraphs.pdf"},
+    {"label":"Gresham College · พื้นผิวและทอพอโลยี","url":"https://www.gresham.ac.uk/watch-now/surfaces-and-topology"},
+    {"label":"มหาวิทยาลัยดุก · บันทึกบทเรียนกราฟ","url":"https://matheverywhere.pages.oit.duke.edu/course/Modules/graphs/notes.html"}
+  ]}
+}

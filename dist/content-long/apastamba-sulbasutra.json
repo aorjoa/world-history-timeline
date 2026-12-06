@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Ritual Origins in Vedic South Asia",
+        "paragraphs": [
+          "Composed in South Asia around 600 BCE within the Krishna Yajurveda's Taittiriya tradition, the Apastamba Sulbasutra grew out of Vedic sacrificial ritual. Its attributed author, Apastamba, was a priest and scholar rather than a specialist mathematician, and his exact homeland remains unknown. Forming the final section of the Apastamba Kalpasutra, the manual takes its name from sulba, the Sanskrit term for a measuring cord used to lay out sacred fire altars (citis) requiring exact proportions.",
+          "Among the major surviving Sulbasutras—alongside those of Baudhayana, Manava, and Katyayana—Apastamba's work is prized for its systematic six-chapter structure and mathematical depth. Expanding upon Baudhayana's earlier three-chapter manual, Apastamba organized his terse Sanskrit aphorisms (sutras) for oral transmission and on-site instruction. Rather than isolating geometry as abstract theory, the treatise embedded spatial reasoning directly into ceremonial architecture, guiding priest-builders as they translated sacred blueprints into leveled earthen foundations."
+        ]
+      },
+      {
+        "heading": "Cord Mechanics and Altar Construction",
+        "paragraphs": [
+          "To survey sacrificial grounds, Apastamba's builders relied on marked cords, wooden stakes, and bamboo measuring rods. They first established an east–west axis (prachi) by tracking solar shadows and then drew perpendicular north–south lines using symmetrical cord arcs. For large rectangular grounds (mahavedi), the text prescribed knotted ropes in integer right-triangle ratios—such as 3-4-5, 5-12-13, 8-15-17, and 12-35-37—enabling craftsmen to lock accurate right angles onto the earth without angle-measuring instruments.",
+          "These surveying methods enabled complex multi-layered brick fire altars (agnicayana) shaped like falcons (shyenacit), tortoises, chariot wheels, and troughs. Each brick course had to interlock cleanly while matching a strictly regulated area measured in purusha units derived from the sponsor's height. Apastamba demonstrated how to partition falcon wings and tails into squares, rectangles, and trapezia so standardized bricks fit seamlessly, turning ritual carpentry into disciplined spatial engineering."
+        ]
+      },
+      {
+        "heading": "Area-Preserving Geometric Transformations",
+        "paragraphs": [
+          "A central challenge in the Apastamba Sulbasutra was altering an altar's shape while preserving its area. Vedic rites often required replacing a square altar with a falcon or circular form of equal area, or scaling its size by a fixed factor. To achieve this, Apastamba stated the diagonal rule of a rectangle—equivalent to the Pythagorean theorem—showing that a cord stretched across the diagonal generates an area equal to the sum of the areas produced by its sides.",
+          "Applying this diagonal rule constructively, Apastamba showed how to merge two unequal squares into one square or find a square equal to their difference. He also detailed how to transform a rectangle into an equal-area square by splitting its excess strip and using diagonal subtraction. It also provides cord-and-peg rules for converting squares into circles and circles into squares of nearly equal area."
+        ]
+      },
+      {
+        "heading": "Numerical Approximations and Measurement",
+        "paragraphs": [
+          "Physical construction forced Apastamba to confront irrational lengths that could not be laid out cleanly in whole units. Doubling a square altar required multiplying its side by the square root of two, the ratio of a square's diagonal to its side. Apastamba recorded a remarkably precise rational approximation: 1 + 1/3 + 1/(3×4) − 1/(3×4×34), equal to 577/408 or roughly 1.414215686, accurate to five decimal places.",
+          "Crucially, Apastamba noted that this rule left a tiny discrepancy, naming the residual excess savishesha (\"with a remainder\"). Similar practical tolerances govern his circle-to-square conversions, implying values of pi near 3.088 and 3.004 depending on conversion direction. Pairing area-preserving geometry with explicit fractional adjustments, the Sulbasutra shows keen awareness of the gap between ideal magnitudes and physical measurement."
+        ]
+      },
+      {
+        "heading": "Historical Context and Mathematical Legacy",
+        "paragraphs": [
+          "Within global mathematical history, the Apastamba Sulbasutra illuminates an independent South Asian geometric tradition predating Euclid's Elements by centuries. Unlike classical Greek geometry, which built deductive proofs from formal axioms, Apastamba's mathematics operated through explicit algorithmic constructions, spatial superposition, and verified right-triangle recipes. His text also tackled early indeterminate linear and area problems, such as calculating how many bricks of varying sizes could fill a fixed altar layer.",
+          "Over subsequent centuries, the cord-geometry corpus of Apastamba, Baudhayana, Manava, and Katyayana helped lay the intellectual groundwork for classical Indian mathematics (ganita). As Sanskrit scholarship matured into astronomical and algebraic treatises during the first millennium CE, techniques for root approximation, right-triangle computation, and geometric transformation endured. Apastamba's work remains a landmark demonstration of how ritual craft and practical construction fostered sophisticated geometric reasoning."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · Indian Sulbasutras",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/"
+      },
+      {
+        "label": "University of St Andrews · Apastamba Biography",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Apastamba/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Shulba-sutras",
+        "url": "https://www.britannica.com/topic/Shulba-sutras"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Indian mathematics",
+        "url": "https://www.britannica.com/science/Indian-mathematics"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "กำเนิดในพิธีกรรมพระเวทแห่งเอเชียใต้",
+        "paragraphs": [
+          "ศุลพสูตรของอาปัสตัมพะถือกำเนิดขึ้นในเอเชียใต้ราว 600 ปีก่อนคริสตกาล ภายใต้สายสกุลไตตติริยะแห่งกฤษณยชุรเวท เพื่อรับใช้พิธีบูชายัญในสมัยพระเวท อาปัสตัมพะเป็นนักบวชและอาจารย์พิธีกรรมที่ไม่ทราบถิ่นกำเนิดแน่ชัด งานชิ้นนี้เป็นภาคสุดท้ายของอาปัสตัมพกัลปสูตร โดยคำว่า \"ศุลพะ\" หมายถึงเชือกวัดสำหรับขึงสร้างแท่นบูชาไฟซึ่งต้องมีสัดส่วนแม่นยำตามคัมภีร์",
+          "ในบรรดาศุลพสูตรสำคัญร่วมกับงานของพุทธายนะ มานวะ และกาตยายนะ คัมภีร์ของอาปัสตัมพะโดดเด่นด้วยการขยายโครงสร้างเป็นหกบทและมีเนื้อหาเชิงคณิตศาสตร์เข้มข้นขึ้น เขาเรียบเรียงสูตรสันสกฤตสั้นกระชับต่อยอดจากตำราสามบทของพุทธายนะเพื่อการท่องจำและใช้สอนหน้างาน แทนที่จะแยกเรขาคณิตเป็นทฤษฎีนามธรรม ตำรานี้ผสานเหตุผลเชิงพื้นที่เข้ากับการวางผังแท่นพิธีบนพื้นดินโดยตรง"
+        ]
+      },
+      {
+        "heading": "กลไกการใช้เชือกและการก่อสร้างแท่นพิธี",
+        "paragraphs": [
+          "การรังวัดลานพิธีอาศัยเชือกวัดที่มีปมแบ่งระยะ หลักไม้ และลำไม้ไผ่ ช่างจะกำหนดแกนตะวันออก-ตะวันตกจากเงาอาทิตย์ก่อนขึงเชือกเป็นส่วนโค้งสมมาตรเพื่อสร้างเส้นตั้งฉากแนวเหนือ-ใต้ สำหรับลานสี่เหลี่ยมผืนผ้าขนาดใหญ่ ตำราแนะให้ใช้เชือกอัตราส่วนสามเหลี่ยมมุมฉากจำนวนเต็ม เช่น 3-4-5, 5-12-13, 8-15-17 และ 12-35-37 เพื่อปักหมุดให้ได้มุมฉากแม่นยำโดยไม่พึ่งเครื่องวัดมุม",
+          "วิธีรังวัดดังกล่าวรองรับการก่อสร้างแท่นไฟอิฐเผาหลายชั้นในพิธีอัคนิจยนะซึ่งปั้นแต่งเป็นรูปเหยี่ยว เต่า ล้อเกวียน หรือรางน้ำ อิฐทุกชั้นต้องเรียงประสานสนิทและมีพื้นที่ตรงตามหน่วยบุรุษซึ่งอิงความสูงของผู้ประกอบพิธี อาปัสตัมพะแสดงวิธีแบ่งส่วนปีกและหางของแท่นรูปเหยี่ยวเป็นรูปสี่เหลี่ยมจัตุรัส สี่เหลี่ยมผืนผ้า และสี่เหลี่ยมคางหมู เพื่อให้อิฐมาตรฐานประกอบเข้ากันได้อย่างแนบเนียน"
+        ]
+      },
+      {
+        "heading": "การแปลงรูปเรขาคณิตแบบรักษาพื้นที่",
+        "paragraphs": [
+          "โจทย์หลักในศุลพสูตรของอาปัสตัมพะคือการแปลงรูปทรงแท่นบูชาโดยรักษาพื้นที่ผิวให้คงเดิม พิธีพระเวทที่ทำต่อเนื่องมักกำหนดให้เปลี่ยนแท่นสี่เหลี่ยมจัตุรัสเป็นรูปเหยี่ยวหรือวงกลมที่มีพื้นที่เท่ากัน หรือขยายขนาดตามสัดส่วน อาปัสตัมพะจึงแถลงกฎเส้นทแยงมุมของสี่เหลี่ยมผืนผ้าอันเทียบเท่าทฤษฎีบทพีทาโกรัส ว่าพื้นที่บนเส้นทแยงมุมเท่ากับผลรวมของพื้นที่บนด้านประกอบทั้งสอง",
+          "อาปัสตัมพะใช้หลักเส้นทแยงมุมนี้รวมสี่เหลี่ยมจัตุรัสสองรูปต่างขนาดเข้าเป็นรูปเดียว หรือสร้างสี่เหลี่ยมจัตุรัสที่มีพื้นที่เท่ากับผลต่างของสองรูปเดิม เขายังอธิบายวิธีแปลงสี่เหลี่ยมผืนผ้าเป็นสี่เหลี่ยมจัตุรัสพื้นที่เท่ากันโดยแบ่งแถบส่วนเกินแล้วหักลบด้วยเส้นทแยงมุม ทั้งยังมีขั้นตอนขึงเชือกเพื่อแปลงสี่เหลี่ยมจัตุรัสเป็นวงกลมและแปลงวงกลมกลับเป็นสี่เหลี่ยมจัตุรัสพื้นที่ใกล้เคียงกัน"
+        ]
+      },
+      {
+        "heading": "ค่าประมาณเชิงจำนวนและการวัดภาคสนาม",
+        "paragraphs": [
+          "งานก่อสร้างจริงทำให้อาปัสตัมพะต้องจัดการกับความยาวอตรรกยะซึ่งวัดด้วยจำนวนเต็มไม่ลงตัว เช่น การเพิ่มพื้นที่สี่เหลี่ยมจัตุรัสเป็นสองเท่าที่ต้องคูณด้านด้วยรากที่สองของสอง เขาจึงให้ค่าประมาณเศษส่วนที่แม่นยำอย่างน่าทึ่งคือ 1 + 1/3 + 1/(3×4) − 1/(3×4×34) เท่ากับ 577/408 หรือราว 1.414215686 ซึ่งคลาดเคลื่อนจากค่าจริงเพียงหลังทศนิยมตำแหน่งที่ห้าเท่านั้น",
+          "อาปัสตัมพะตระหนักว่าค่าประมาณดังกล่าวยังคงมีเศษตกค้างเล็กน้อย จึงนิยามส่วนเกินนี้ว่า \"สวิเศษ\" หรือภาวะมีเศษเหลือ แนวคิดเชิงปฏิบัตินี้ยังปรากฏในการแปลงระหว่างวงกลมกับสี่เหลี่ยมซึ่งแฝงค่าพายประมาณ 3.088 และ 3.004 ตามทิศทางการแปลง การผสานเหตุผลเรขาคณิตเข้ากับค่าประมาณเศษส่วนเช่นนี้สะท้อนความเข้าใจถึงช่องว่างระหว่างค่าสมบูรณ์ทางคณิตศาสตร์กับข้อจำกัดของการวัดเชิงกายภาพ"
+        ]
+      },
+      {
+        "heading": "บริบททางประวัติศาสตร์และมรดกทางคณิตศาสตร์",
+        "paragraphs": [
+          "ในประวัติศาสตร์วิทยาศาสตร์โลก ศุลพสูตรของอาปัสตัมพะเผยจารีตเรขาคณิตอิสระของเอเชียใต้ที่เกิดก่อนตำราเอลิเมนต์สของยุคลิดหลายศตวรรษ ต่างจากเรขาคณิตกรีกที่พิสูจน์ทฤษฎีจากสัจพจน์ คณิตศาสตร์ของอาปัสตัมพะยืนอยู่บนขั้นตอนวิธีเชิงสร้าง การซ้อนทับพื้นที่ และชุดอัตราส่วนสามเหลี่ยมมุมฉากที่ตรวจสอบได้จากการปฏิบัติจริง ทั้งยังรวมถึงโจทย์จัดเรียงอิฐเชิงไม่กำหนดอีกด้วย",
+          "ในระยะยาว เรขาคณิตด้วยเชือกที่อาปัสตัมพะ พุทธายนะ มานวะ และกาตยายนะร่วมกันวางรากฐานไว้ ได้หล่อหลอมวัฒนธรรมคณิตศาสตร์อันยืนยงในเอเชียใต้ เมื่อภูมิปัญญาสันสกฤตพัฒนาสู่ตำราดาราศาสตร์และพีชคณิตคลาสสิกในสหัสวรรษแรกของคริสต์ศักราช เทคนิคการประมาณค่าราก สามเหลี่ยมมุมฉาก และการแปลงพื้นที่ยังคงเป็นแกนหลักของวิชาคณิตะ แสดงให้เห็นว่างานช่างพิธีกรรมสามารถผลักดันความรู้ทางคณิตศาสตร์ได้ลึกซึ้งเพียงใด"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "มหาวิทยาลัยเซนต์แอนดรูวส์ · Indian Sulbasutras",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/"
+      },
+      {
+        "label": "มหาวิทยาลัยเซนต์แอนดรูวส์ · ชีวประวัติอาปัสตัมพะ",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Apastamba/"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา · Shulba-sutras",
+        "url": "https://www.britannica.com/topic/Shulba-sutras"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา · Indian mathematics",
+        "url": "https://www.britannica.com/science/Indian-mathematics"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Computer Vision Before the Deep Learning Turn",
+        "paragraphs": [
+          "Throughout the 1990s and 2000s, computer vision relied primarily on hand-engineered feature extractors paired with shallow statistical classifiers rather than end-to-end neural networks. Although multilayer neural architectures and convolutional models had shown early promise in narrow tasks such as handwritten digit recognition, they struggled to scale to high-resolution natural photographs. Limited training datasets and slow central processors left many researchers skeptical that deep neural networks could rival domain-specific visual descriptors.",
+          "That bottleneck began to shift after computer scientist Fei-Fei Li and her collaborators introduced ImageNet at the 2009 IEEE Conference on Computer Vision and Pattern Recognition. Modeled on the WordNet semantic hierarchy, the project expanded into the annual ImageNet Large Scale Visual Recognition Challenge (ILSVRC). By providing roughly 1.2 million labeled training images across 1,000 distinct object categories, the benchmark exposed the ceiling of hand-crafted pipelines and created the exact data scale deep networks required."
+        ]
+      },
+      {
+        "heading": "The Toronto Team and the AlexNet Architecture",
+        "paragraphs": [
+          "At the University of Toronto, longtime neural-network pioneer Geoffrey Hinton guided doctoral researcher Alex Krizhevsky and fellow graduate researcher Ilya Sutskever toward tackling ImageNet with a deep convolutional architecture. While mainstream computer science still treated deep multilayer models as impractical, Sutskever championed attempting the benchmark at full scale, and Krizhevsky engineered the network design and high-throughput training pipeline that turned decades of connectionist theory into a working system.",
+          "Later dubbed AlexNet, their model spanned eight learned layers: five convolutional layers—several followed by max-pooling layers—and three fully connected layers culminating in a 1,000-way softmax classifier. Altogether, the network contained roughly 650,000 neurons and 60 million trainable parameters. Rather than encoding edges or textures manually, AlexNet learned hierarchical visual representations directly from raw pixel values, progressing from simple oriented filters in early layers to complex object parts near the top."
+        ]
+      },
+      {
+        "heading": "GPU Computing and Algorithmic Innovations",
+        "paragraphs": [
+          "Training a 60-million-parameter vision model in 2012 demanded hardware ingenuity. Because consumer-grade NVIDIA GTX 580 graphics processing units carried only 3 gigabytes of onboard memory each, Krizhevsky wrote custom parallel implementations and partitioned the convolutional network across two GTX 580 cards inside a single workstation. Even with specialized GPU matrix operations accelerating convolution, training the full network on over a million images required five to six continuous days of computation.",
+          "Alongside parallel GPU hardware, the authors combined key algorithmic techniques to make deep optimization practical. Replacing traditional saturating sigmoid or hyperbolic tangent activations with Rectified Linear Units (ReLU) dramatically accelerated gradient convergence. To prevent the massive network from memorizing training examples, they applied dropout regularization in the fully connected layers and expanded effective dataset diversity through label-preserving augmentations, including image translations, horizontal flips, and RGB color intensity variations."
+        ]
+      },
+      {
+        "heading": "The 2012 ImageNet Breakthrough",
+        "paragraphs": [
+          "In the 2012 ImageNet Large Scale Visual Recognition Challenge, AlexNet delivered an unmistakable shock to the computer vision community. Achieving a top-5 test error rate of 15.3 percent, the Toronto entry outperformed the competition's second-best submission, which recorded a 26.2 percent error rate using traditional hand-crafted visual features. In a benchmark where annual accuracy gains had previously been measured in single percentage points, cutting error by nearly eleven points proved decisive.",
+          "Published in Advances in Neural Information Processing Systems 25 (NIPS 2012) as \"ImageNet Classification with Deep Convolutional Neural Networks,\" the achievement rapidly overturned academic skepticism toward neural architectures. Within a single year, competing research groups abandoned carefully tuned hand-designed feature pipelines in favor of GPU-trained convolutional networks. The Toronto paper quickly became one of the most cited works in modern computer science, establishing deep learning as computer vision's dominant paradigm."
+        ]
+      },
+      {
+        "heading": "Immediate Impact and Long-Term Legacy",
+        "paragraphs": [
+          "Commercial and academic transformation followed almost immediately. In early 2013, Krizhevsky, Sutskever, and Hinton incorporated DNNresearch, which Google acquired in March 2013 to accelerate deep neural network deployment across visual search, speech recognition, and translation. Across universities and technology firms worldwide, researchers rapidly scaled up GPU computing clusters and open-source software ecosystems, shifting artificial intelligence from hand-crafted rules toward large-scale representation learning.",
+          "Over the following decade, the 2012 ImageNet milestone came to be viewed as the catalyst of the contemporary artificial intelligence era, paving the way for advances in autonomous perception, medical diagnostics, and large-scale generative models. Recognizing its historical importance, the Computer History Museum later released AlexNet's original 2012 source code and trained parameters, while Geoffrey Hinton received the 2018 ACM A.M. Turing Award and the 2024 Nobel Prize in Physics for foundational neural-network breakthroughs."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Authors' paper · ImageNet Classification with Deep Convolutional Neural Networks",
+        "url": "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf"
+      },
+      {
+        "label": "NeurIPS Proceedings · Advances in Neural Information Processing Systems 25 (2012)",
+        "url": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+      },
+      {
+        "label": "Computer History Museum · CHM Releases AlexNet Source Code",
+        "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/"
+      },
+      {
+        "label": "The Nobel Prize · Geoffrey Hinton: Facts (Nobel Prize in Physics 2024)",
+        "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "คอมพิวเตอร์วิทัศน์ก่อนจุดเปลี่ยนแห่งดีปเลิร์นนิง",
+        "paragraphs": [
+          "ตลอดทศวรรษ 1990 และ 2000 งานวิจัยด้านคอมพิวเตอร์วิทัศน์ส่วนใหญ่พึ่งพาการออกแบบคุณลักษณะของภาพด้วยมือมนุษย์ควบคู่กับตัวจำแนกเชิงสถิติแบบตื้น มากกว่าการใช้โครงข่ายประสาทเทียมแบบเรียนรู้ตลอดสาย แม้โครงข่ายคอนโวลูชันจะเคยแสดงศักยภาพในงานขนาดเล็กอย่างการรู้จำตัวเลขลายมือเขียน แต่ข้อจำกัดด้านขนาดชุดข้อมูลและพลังการคำนวณของหน่วยประมวลผลกลางทำให้นักวิจัยจำนวนมากยังไม่เชื่อมั่นว่าโครงข่ายเชิงลึกจะรับมือกับภาพถ่ายจริงที่ซับซ้อนได้",
+          "จุดเปลี่ยนสำคัญเริ่มก่อตัวเมื่อนักวิทยาการคอมพิวเตอร์ เฟย-เฟย หลี่ และคณะผู้ร่วมวิจัยเปิดตัวฐานข้อมูลอิมเมจเน็ตในงานประชุมวิชาการ CVPR ปี 2009 โดยจัดหมวดหมู่ภาพตามลำดับชั้นความหมายของเวิร์ดเน็ต ก่อนต่อยอดสู่การแข่งขันประจำปี ImageNet Large Scale Visual Recognition Challenge ที่มีภาพฝึกฝนติดป้ายกำกับราว 1.2 ล้านภาพใน 1,000 หมวดหมู่ ซึ่งเปิดเผยขีดจำกัดของวิธีดั้งเดิมและสร้างชุดข้อมูลขนาดใหญ่ที่โครงข่ายประสาทเชิงลึกต้องการ"
+        ]
+      },
+      {
+        "heading": "ทีมวิจัยโทรอนโตและสถาปัตยกรรมอเล็กซ์เน็ต",
+        "paragraphs": [
+          "ณ มหาวิทยาลัยโทรอนโต ประเทศแคนาดา เจฟฟรีย์ ฮินตัน นักบุกเบิกโครงข่ายประสาทเทียมที่ยืนหยัดผลักดันแนวคิดคอนเนกชันนิซึมมาหลายทศวรรษ ได้ชี้แนะนักวิจัยระดับปริญญาเอก อเล็กซ์ คริเชฟสกี และอิลยา ซุตสเคเวอร์ ให้ลองใช้โครงข่ายคอนโวลูชันเชิงลึกเข้าท้าทายการแข่งขันอิมเมจเน็ต ในยุคที่แวดวงวิชาการส่วนใหญ่ยังมองว่าโมเดลหลายชั้นทำงานช้าเกินจริง ซุตสเคเวอร์ได้ผลักดันให้ทดลองบนข้อมูลเต็มรูปแบบ ส่วนคริเชฟสกีเป็นผู้วางสถาปัตยกรรมและระบบฝึกอันทรงประสิทธิภาพ",
+          "แบบจำลองที่ต่อมาถูกเรียกว่าอเล็กซ์เน็ตประกอบด้วยชั้นเรียนรู้ทั้งหมดแปดชั้น ได้แก่ ชั้นคอนโวลูชันห้าชั้นซึ่งบางชั้นตามด้วยชั้นรวมกลุ่มแบบค่าสูงสุด และชั้นเชื่อมต่อแบบสมบูรณ์สามชั้น ปิดท้ายด้วยตัวจำแนกซอฟต์แมกซ์ขนาด 1,000 หมวดหมู่ โครงข่ายนี้มีนิวรอนประมาณ 650,000 หน่วยและพารามิเตอร์ราว 60 ล้านตัว ทำให้สามารถเรียนรู้ลำดับชั้นของคุณลักษณะภาพจากพิกเซลได้โดยตรง ตั้งแต่เส้นขอบและพื้นผิวในชั้นต้นจนถึงองค์ประกอบของวัตถุในชั้นลึก"
+        ]
+      },
+      {
+        "heading": "การคำนวณด้วยจีพียูและนวัตกรรมในการฝึกแบบจำลอง",
+        "paragraphs": [
+          "การฝึกโครงข่ายที่มีพารามิเตอร์ถึง 60 ล้านตัวในปี 2012 ต้องอาศัยความเชี่ยวชาญด้านฮาร์ดแวร์อย่างยิ่ง เนื่องจากหน่วยประมวลผลกราฟิก NVIDIA GTX 580 ระดับผู้บริโภคในเวลานั้นมีหน่วยความจำเพียงการ์ดละ 3 กิกะไบต์ คริเชฟสกีจึงพัฒนาโค้ดคำนวณแบบขนานขึ้นเองและแบ่งสถาปัตยกรรมของโครงข่ายข้ามจีพียูสองใบภายในเครื่องเดียว กระนั้นการฝึกแบบจำลองกับภาพฝึกฝนนับล้านภาพก็ยังต้องใช้เวลาประมวลผลต่อเนื่องนานถึงห้าถึงหกวันเต็ม",
+          "ควบคู่กับการใช้ฮาร์ดแวร์จีพียู ทีมวิจัยได้ผสานเทคนิคเชิงอัลกอริทึมสำคัญเพื่อให้การฝึกโครงข่ายลึกเป็นไปได้จริง การเปลี่ยนฟังก์ชันกระตุ้นจากซิกมอยด์หรือแทนเจนต์ไฮเพอร์โบลิกมาใช้หน่วยเชิงเส้นเรกติไฟด์หรือเรลูช่วยเร่งการลู่เข้าของกระบวนการฝึกอย่างมาก ขณะเดียวกันการใช้ดรอปเอาต์ในชั้นเชื่อมต่อแบบสมบูรณ์และการเพิ่มความหลากหลายของข้อมูลด้วยวิธีคงป้ายกำกับ ได้แก่ การเลื่อนภาพ การพลิกภาพแนวนอน และการปรับความเข้มสีอาร์จีบี ช่วยลดปัญหาโอเวอร์ฟิตติงได้อย่างมีประสิทธิผล"
+        ]
+      },
+      {
+        "heading": "ชัยชนะครั้งประวัติศาสตร์บนเวทีอิมเมจเน็ตปี 2012",
+        "paragraphs": [
+          "ในการแข่งขัน ImageNet Large Scale Visual Recognition Challenge ประจำปี 2012 อเล็กซ์เน็ตสร้างความตื่นตะลึงแก่วงการคอมพิวเตอร์วิทัศน์ด้วยการทำอัตราความผิดพลาดในการทดสอบแบบติดห้าอันดับแรกได้ต่ำถึงร้อยละ 15.3 ทิ้งห่างผลงานอันดับสองซึ่งทำได้ร้อยละ 26.2 ด้วยวิธีการสกัดคุณลักษณะแบบดั้งเดิมอยู่กว่าสิบจุดร้อยละ ในสนามแข่งขันที่ความก้าวหน้าด้านความแม่นยำเคยขยับขึ้นเพียงไม่กี่จุดต่อปี ผลลัพธ์นี้จึงเป็นหลักฐานชัดเจนถึงพลังของโครงข่ายประสาทเชิงลึก",
+          "ผลงานดังกล่าวได้รับการตีพิมพ์ในรายงานการประชุม Advances in Neural Information Processing Systems 25 (NIPS 2012) ภายใต้ชื่อบทความ \"ImageNet Classification with Deep Convolutional Neural Networks\" ความสำเร็จนี้พลิกความกังขาที่มีต่อโครงข่ายประสาทเทียมอย่างรวดเร็ว ภายในปีถัดมาทีมวิจัยทั่วโลกต่างละทิ้งขั้นตอนสกัดคุณลักษณะที่ออกแบบด้วยมือและหันมาใช้โครงข่ายคอนโวลูชันที่ฝึกบนจีพียู บทความจากโทรอนโตฉบับนี้จึงกลายเป็นหนึ่งในเอกสารอ้างอิงที่ทรงอิทธิพลที่สุดของวิทยาการคอมพิวเตอร์สมัยใหม่"
+        ]
+      },
+      {
+        "heading": "ผลกระทบฉับพลันและมรดกทางประวัติศาสตร์ในระยะยาว",
+        "paragraphs": [
+          "แรงสั่นสะเทือนทางวิทยาศาสตร์และอุตสาหกรรมเกิดขึ้นอย่างทันท่วงที ในต้นปี 2013 คริเชฟสกี ซุตสเคเวอร์ และฮินตันร่วมก่อตั้งบริษัท DNNresearch ซึ่งกูเกิลเข้าซื้อกิจการในเดือนมีนาคมปีเดียวกันเพื่อขยายการประยุกต์ใช้โครงข่ายประสาทเชิงลึกสู่การค้นหาภาพ การรู้จำเสียง และการแปลภาษา ขณะเดียวกันมหาวิทยาลัยและบริษัทเทคโนโลยีทั่วโลกต่างเร่งขยายคลัสเตอร์จีพียูและระบบนิเวศซอฟต์แวร์ เพื่อเปลี่ยนทิศทางปัญญาประดิษฐ์จากกฎที่เขียนด้วยมือไปสู่การเรียนรู้ตัวแทนข้อมูลขนาดใหญ่",
+          "ตลอดทศวรรษถัดมา ผลสำเร็จของอเล็กซ์เน็ตในปี 2012 ได้รับการยกย่องว่าเป็นตัวเร่งปฏิกิริยาของยุคปัญญาประดิษฐ์ร่วมสมัย ที่ปูทางสู่ความก้าวหน้าด้านการรับรู้ของยานยนต์อัตโนมัติ การวินิจฉัยทางการแพทย์ และแบบจำลองเชิงกำเนิดขนาดใหญ่ พิพิธภัณฑ์ประวัติศาสตร์คอมพิวเตอร์ได้ร่วมเผยแพร่ซอร์สโค้ดต้นฉบับและค่าพารามิเตอร์ปี 2012 เพื่ออนุรักษ์หลักฐานทางประวัติศาสตร์ ขณะที่ฮินตันได้รับรางวัลทัวริงในปี 2018 และรางวัลโนเบลสาขาฟิสิกส์ในปี 2024 จากรากฐานด้านโครงข่ายประสาทเทียม"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "บทความวิจัยต้นฉบับ · ImageNet Classification with Deep Convolutional Neural Networks",
+        "url": "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf"
+      },
+      {
+        "label": "รายงานการประชุม NeurIPS · Advances in Neural Information Processing Systems 25 (2012)",
+        "url": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+      },
+      {
+        "label": "พิพิธภัณฑ์ประวัติศาสตร์คอมพิวเตอร์ · การเผยแพร่ซอร์สโค้ดต้นฉบับของอเล็กซ์เน็ต",
+        "url": "https://computerhistory.org/blog/chm-releases-alexnet-source-code/"
+      },
+      {
+        "label": "รางวัลโนเบล · ข้อมูลเกียรติประวัติ เจฟฟรีย์ ฮินตัน (รางวัลโนเบลสาขาฟิสิกส์ 2024)",
+        "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/"
+      }
+    ]
+  }
+}

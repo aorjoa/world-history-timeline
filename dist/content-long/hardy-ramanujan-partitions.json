@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A difficult counting problem",
+        "paragraphs": [
+          "In 1918 G. H. Hardy and Srinivasa Ramanujan published Asymptotic Formulae in Combinatory Analysis, a landmark investigation of the number of partitions of an integer. A shorter announcement had appeared in 1917. The full paper supplied detailed arguments and more extensive approximations, making the publication a major event in analytic number theory.",
+          "A partition writes a positive integer as a sum of positive integers without treating different orders as different answers. For example, four has five partitions: four; three plus one; two plus two; two plus one plus one; and four ones. The definition is elementary, but the count grows rapidly and reveals deep mathematical structure."
+        ]
+      },
+      {
+        "heading": "An approximation with a precise meaning",
+        "paragraphs": [
+          "The partition function p(n) records the number of partitions of n. Hardy and Ramanujan established a leading approximation involving an exponential of the square root of n, divided by four times n times the square root of three. More precisely, the exponent is pi multiplied by the square root of two n divided by three.",
+          "An asymptotic statement does not mean that the displayed expression is exactly equal to the integer count for every input. It means that the ratio of the true value to the approximation approaches one as n grows. This distinction separates a rigorous description of growth from a numerical coincidence at a few chosen values."
+        ]
+      },
+      {
+        "heading": "Turning a count into analysis",
+        "paragraphs": [
+          "The bridge was a generating function: an infinite product whose coefficient of the nth power records p(n). Choosing terms from its factors encodes how many copies of each possible part enter a partition. A discrete counting question could therefore be studied through the behavior of a function of a complex variable.",
+          "Cauchy’s theorem provided a way to extract coefficients by integrating around a suitable contour. The difficult task was to analyze the function near the unit circle, where many features contributed to the answer. The eventual approach became associated with the circle method, a powerful example of analysis illuminating an apparently elementary arithmetic problem."
+        ]
+      },
+      {
+        "heading": "More than a single leading term",
+        "paragraphs": [
+          "The paper went beyond a rough growth estimate, developing a structured collection of contributions and controlling errors. Different regions of the contour required careful treatment. The strength of the method lay not merely in guessing an exponential scale but in explaining why the approximation worked and how additional terms improved it.",
+          "A celebrated calculation concerned p(200), a number far too large to obtain by casually listing partitions. Such examples demonstrated the practical precision possible from the analytic approach. They did not replace proof: the general estimates were what justified using the method beyond a collection of checked numerical cases."
+        ]
+      },
+      {
+        "heading": "A method with a continuing future",
+        "paragraphs": [
+          "Hans Rademacher later developed an exact convergent series for the partition function in 1937. That later result should be distinguished from the Hardy–Ramanujan asymptotic development rather than assigned retroactively to the 1918 paper. The relationship illustrates how a major method can be refined while preserving its original central insight.",
+          "Hardy and Littlewood also developed circle-method ideas for other additive problems. The milestone consequently concerns both a particular count and a reusable way of investigating numbers. It shows how generating functions, complex analysis, and careful error estimates can reveal order in a combinatorial explosion, turning the question of how many into a deeper investigation of why the quantities grow as they do."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hardy and Ramanujan: Original 1918 paper",
+        "url": "https://doi.org/10.1112/plms/s2-17.1.75"
+      },
+      {
+        "label": "Ramanujan papers: Full text",
+        "url": "https://ramanujan.sirinudi.org/Volumes/published/ram36.html"
+      },
+      {
+        "label": "University of Seville: Ramanujan and partitions",
+        "url": "https://institucional.us.es/blogimus/en/2020/06/ramanujan-and-partitions-and-ii/"
+      },
+      {
+        "label": "University of Geneva: Partition asymptotics",
+        "url": "https://www.unige.ch/~doussej/thesis.pdf"
+      },
+      {
+        "label": "IISER Kolkata: Partitions and analysis",
+        "url": "https://scicomm.iiserkol.ac.in/issue7/koustav-banerjee-analysis/"
+      },
+      {
+        "label": "Asymptotic expansions for partitions",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11561099/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "โจทย์นับที่นิยามง่ายแต่แก้ยาก",
+        "paragraphs": [
+          "ค.ศ. 1918 จี เอช ฮาร์ดีกับศรีนิวาสะ รามานุชันเผยแพร่งานสูตรเชิงกำกับในการวิเคราะห์เชิงจัดหมู่ ซึ่งศึกษาจำนวนพาร์ทิชันของจำนวนเต็ม ประกาศสั้นกว่าปรากฏใน ค.ศ. 1917 ส่วนบทความเต็มให้เหตุผลละเอียดและการประมาณที่กว้างกว่า จึงเป็นเหตุการณ์สำคัญของทฤษฎีจำนวนเชิงวิเคราะห์",
+          "พาร์ทิชันเขียนจำนวนเต็มบวกเป็นผลบวกของจำนวนเต็มบวก โดยไม่นับลำดับที่สลับกันเป็นคำตอบใหม่ เช่น สี่มีห้าแบบ ได้แก่ สี่ สามบวกหนึ่ง สองบวกสอง สองบวกหนึ่งบวกหนึ่ง และหนึ่งสี่ตัว นิยามไม่ซับซ้อน แต่จำนวนแบบเพิ่มรวดเร็วและเชื่อมกับโครงสร้างทางคณิตศาสตร์ที่ลึกกว่าการแจกแจงด้วยมือ"
+        ]
+      },
+      {
+        "heading": "ค่าประมาณที่มีความหมายเคร่งครัด",
+        "paragraphs": [
+          "ฟังก์ชัน p(n) บอกจำนวนพาร์ทิชันของ n ฮาร์ดีกับรามานุชันให้ค่าประมาณหลักที่มีเอ็กซ์โพเนนเชียลของรากที่สองของ n หารด้วยสี่คูณ n คูณรากที่สองของสาม โดยเลขชี้กำลังอย่างละเอียดคือพายคูณรากที่สองของสอง n หารสาม รูปนี้เปิดเผยอัตราการเติบโตที่การมองตารางค่าเพียงสั้น ๆ อาจไม่เห็น",
+          "ข้อความเชิงกำกับไม่ได้หมายความว่านิพจน์เท่ากับจำนวนเต็มคำตอบทุกครั้ง แต่หมายถึงอัตราส่วนระหว่างค่าจริงกับค่าประมาณเข้าใกล้หนึ่งเมื่อ n ใหญ่ขึ้น ความต่างนี้แยกข้อสรุปเรื่องการเติบโตที่พิสูจน์ได้ออกจากความบังเอิญเชิงตัวเลขในตัวอย่างไม่กี่ค่า และทำให้คำว่าประมาณมีเนื้อหาที่ตรวจสอบได้"
+        ]
+      },
+      {
+        "heading": "เปลี่ยนการนับเป็นการวิเคราะห์ฟังก์ชัน",
+        "paragraphs": [
+          "สะพานสำคัญคือฟังก์ชันก่อกำเนิดในรูปผลคูณอนันต์ ซึ่งสัมประสิทธิ์ของกำลังที่ n บอก p(n) การเลือกพจน์จากตัวประกอบเข้ารหัสจำนวนครั้งที่ใช้ส่วนแต่ละขนาดในพาร์ทิชัน ปัญหานับแบบไม่ต่อเนื่องจึงถูกศึกษาผ่านพฤติกรรมฟังก์ชันของตัวแปรเชิงซ้อนได้",
+          "ทฤษฎีบทของโคชีให้วิธีดึงสัมประสิทธิ์ด้วยการอินทิเกรตรอบเส้นปิดที่เหมาะสม งานยากคือการวิเคราะห์ใกล้วงกลมหนึ่งหน่วยซึ่งมีหลายบริเวณร่วมให้ผล แนวทางนี้สัมพันธ์กับวิธีวงกลมในเวลาต่อมา และเป็นตัวอย่างของการใช้การวิเคราะห์แก้โจทย์เลขคณิตที่ดูพื้นฐานในตอนแรก"
+        ]
+      },
+      {
+        "heading": "ความละเอียดที่มากกว่าพจน์แรก",
+        "paragraphs": [
+          "บทความไม่ได้หยุดที่การคาดขนาดโดยคร่าว แต่พัฒนาผลรวมของส่วนร่วมอย่างมีโครงสร้างพร้อมควบคุมความคลาดเคลื่อน บริเวณต่าง ๆ ของเส้นอินทิเกรตต้องพิจารณาอย่างระมัดระวัง ความเข้มแข็งจึงอยู่ที่การอธิบายว่าทำไมประมาณได้และพจน์เพิ่มเติมช่วยอย่างไร ไม่ใช่เพียงเดาว่าต้องมีเอ็กซ์โพเนนเชียล",
+          "การคำนวณ p(200) เป็นตัวอย่างที่มีชื่อเสียง จำนวนนี้ใหญ่เกินกว่าจะหาด้วยการเขียนพาร์ทิชันตามสบาย ตัวอย่างแสดงความแม่นยำเชิงปฏิบัติของวิธี แต่ไม่ได้แทนบทพิสูจน์ เพราะผลประมาณทั่วไปเป็นสิ่งรองรับการใช้งานกับค่าที่ไม่ได้ตรวจทีละตัว"
+        ]
+      },
+      {
+        "heading": "งานที่เปิดทางให้วิธีเติบโตต่อ",
+        "paragraphs": [
+          "ฮันส์ ราเดมาเคอร์พัฒนาอนุกรมลู่เข้าที่ให้ค่าพาร์ทิชันตรงใน ค.ศ. 1937 ผลภายหลังต้องแยกจากการพัฒนาเชิงกำกับของฮาร์ดีกับรามานุชัน ไม่ควรย้อนมอบทั้งหมดให้บทความ ค.ศ. 1918 ความสัมพันธ์แสดงว่าวิธีใหญ่สามารถถูกปรับปรุงโดยยังรักษาแนวคิดกลางเดิมไว้",
+          "ฮาร์ดีและลิตเติลวูดยังขยายแนวคิดวิธีวงกลมไปยังปัญหาการบวกอื่น หมุดหมายจึงเกี่ยวกับทั้งจำนวนที่ต้องการนับและวิธีค้นคว้าที่นำกลับมาใช้ได้ ฟังก์ชันก่อกำเนิด การวิเคราะห์เชิงซ้อน และการประเมินความคลาดเคลื่อนร่วมเผยระเบียบในจำนวนรูปแบบที่เพิ่มมหาศาล คำถามว่ามีกี่แบบจึงเปิดสู่คำถามลึกกว่าว่าทำไมจำนวนเหล่านั้นเติบโตเช่นนั้น และเหตุใดความรู้ต่างแขนงจึงช่วยกันหาคำตอบได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hardy and Ramanujan: Original 1918 paper",
+        "url": "https://doi.org/10.1112/plms/s2-17.1.75"
+      },
+      {
+        "label": "Ramanujan papers: Full text",
+        "url": "https://ramanujan.sirinudi.org/Volumes/published/ram36.html"
+      },
+      {
+        "label": "University of Seville: Ramanujan and partitions",
+        "url": "https://institucional.us.es/blogimus/en/2020/06/ramanujan-and-partitions-and-ii/"
+      },
+      {
+        "label": "University of Geneva: Partition asymptotics",
+        "url": "https://www.unige.ch/~doussej/thesis.pdf"
+      },
+      {
+        "label": "IISER Kolkata: Partitions and analysis",
+        "url": "https://scicomm.iiserkol.ac.in/issue7/koustav-banerjee-analysis/"
+      },
+      {
+        "label": "Asymptotic expansions for partitions",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11561099/"
+      }
+    ]
+  }
+}

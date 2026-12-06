@@ -1,0 +1,114 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "An extensive inquiry into light and sight",
+        "paragraphs": [
+          "Around the early eleventh century, Ibn al-Haytham developed the Book of Optics, or Kitab al-Manazir, an Arabic work in seven books. The approximate date on the timeline represents a period of composition and investigation, not a securely documented launch on one particular day. The work brought questions about light, the eye and visual perception into a sustained mathematical and physical inquiry.",
+          "Ibn al-Haytham is also known through Latinized names including Alhazen. His scholarly life connected Basra and Egypt, but many colourful biographical stories come from later sources and require caution. The strongest way to explore this milestone is through the optical arguments and their transmission, rather than making a dramatic account of confinement or a failed engineering project carry more certainty than the evidence permits."
+        ]
+      },
+      {
+        "heading": "Understanding vision through incoming light",
+        "paragraphs": [
+          "A central feature of the account is that seeing depends on light reaching the eye from visible objects. This differs from theories in which visual rays issued from the eye. The distinction changes what an explanation must address: why illumination matters, how light travels, and how different points on an object contribute to what is seen. It connects a physical process outside the observer with the structure and activity of vision.",
+          "An everyday comparison makes the question clear. A person with open eyes cannot see the ordinary objects in a completely dark room merely by looking harder. Introducing illumination changes what reaches the eye. That example is explanatory, not a claim that one simple demonstration settled every ancient dispute. A theory of vision also has to account for such matters as direction, apparent position and error, so an account of incoming light is a beginning rather than the whole subject."
+        ]
+      },
+      {
+        "heading": "Experiments and geometrical reasoning together",
+        "paragraphs": [
+          "The optical programme combined controlled investigation with mathematical analysis. An aperture, a screen or an obstruction can help test how light behaves; geometrical lines can then describe proposed paths. These roles complement one another. A diagram organizes a hypothesis, while a deliberately arranged observation can support it, challenge it or expose a missing condition. Neither a beautiful drawing nor an isolated spectacle is automatically a complete explanation.",
+          "Straight-line propagation is especially useful in studying shadows and arrangements involving small openings. Moving a source or blocking a path changes what can be observed, permitting comparisons rather than passive admiration of an effect. Such reasoning must still specify its setting. Light interacting with reflecting surfaces or passing between transparent materials raises further questions, and should not be reduced to the claim that every possible optical phenomenon follows one unqualified straight line."
+        ]
+      },
+      {
+        "heading": "Reflection, refraction and perceptual error",
+        "paragraphs": [
+          "The Book of Optics extends beyond direct sight to reflection and refraction. Reflection concerns light redirected at a surface; refraction concerns its change of direction between media. These processes affect where an image appears to be. Studying them requires distinguishing the physical route of light from the observer's judgement about an object's apparent location. The distinction is a reason optics connects geometry with perception.",
+          "A reflected image can appear behind a mirror even though the observer is receiving light from the mirror's surface. Explaining that appearance involves more than cataloguing a strange visual experience. A model must relate the paths and the judgement made from them. Historical explanations should nevertheless avoid treating every part of Ibn al-Haytham's account as identical to present-day physiological or optical knowledge. His importance lies in a systematic programme, not anachronistic perfection."
+        ]
+      },
+      {
+        "heading": "A work that travelled through languages",
+        "paragraphs": [
+          "Latin translations in the medieval period carried the work into new scholarly settings, where readers studied and developed optical questions. Translation and commentary were part of its historical influence, not merely packaging around an unchanged set of ideas. UNESCO highlights the combination of experiment and mathematical inquiry in assessing this legacy. Calling Ibn al-Haytham a major figure in optics does not require assigning the invention of all experimentation to one person. The milestone reveals a sustained effort to connect observation, physical explanation and geometry across a difficult problem: how light makes a visible world available to an observer."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "UNESCO · Ibn al-Haytham's scientific method",
+        "url": "https://www.unesco.org/en/articles/ibn-al-haythams-scientific-method"
+      },
+      {
+        "label": "Dictionary of Scientific Biography · Ibn al-Haytham",
+        "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf"
+      },
+      {
+        "label": "Ibn Al-Haytham: Father of Modern Optics · Scholarly review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074172/"
+      },
+      {
+        "label": "How Islam changed medicine: Ibn al-Haytham and optics · BMJ",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1326979/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การศึกษาแสงและการมองเห็นอย่างกว้างขวาง",
+        "paragraphs": [
+          "ราวต้นคริสต์ศตวรรษที่สิบเอ็ด อิบนุลฮัยษัมพัฒนา Book of Optics หรือกิตาบ อัลมะนาซิร งานภาษาอาหรับเจ็ดเล่ม วันที่โดยประมาณบนไทม์ไลน์แทนช่วงเรียบเรียงและค้นคว้า ไม่ใช่วันเปิดตัวที่มีบันทึกแน่นอน ผลงานนำคำถามเกี่ยวกับแสง ดวงตา และการรับรู้ภาพเข้ามาอยู่ในการศึกษาทางคณิตศาสตร์และธรรมชาติอย่างต่อเนื่อง",
+          "อิบนุลฮัยษัมยังรู้จักผ่านชื่อในภาษาละติน เช่น อัลฮาเซน ชีวิตวิชาการเชื่อมบัสรากับอียิปต์ แต่เรื่องเล่าชีวิตสีสันหลายเรื่องมาจากเอกสารภายหลังและต้องระวัง วิธีสำรวจหมุดหมายที่เข้มแข็งคืออ่านเหตุผลทางทัศนศาสตร์และประวัติการส่งต่อ แทนการทำให้เรื่องถูกกักบริเวณหรือโครงการวิศวกรรมที่ไม่สำเร็จมีความแน่นอนเกินกว่าหลักฐานรองรับ"
+        ]
+      },
+      {
+        "heading": "อธิบายการเห็นด้วยแสงที่เข้าสู่ตา",
+        "paragraphs": [
+          "ลักษณะสำคัญคือการเห็นขึ้นกับแสงจากวัตถุที่มองได้เดินทางเข้าสู่ดวงตา ต่างจากทฤษฎีที่ให้รังสีการเห็นออกมาจากตา ความแตกต่างเปลี่ยนสิ่งที่คำอธิบายต้องตอบ ได้แก่เหตุใดต้องมีการส่องสว่าง แสงเดินทางอย่างไร และจุดต่าง ๆ บนวัตถุสัมพันธ์กับสิ่งที่เห็นอย่างไร จึงเชื่อมกระบวนการกายภาพภายนอกผู้สังเกตกับโครงสร้างและการทำงานของการมองเห็น",
+          "ตัวอย่างใกล้ตัวช่วยให้เข้าใจคำถาม คนที่ลืมตาไม่สามารถเห็นวัตถุทั่วไปในห้องมืดสนิทได้เพียงเพราะพยายามมองมากขึ้น การให้แสงเปลี่ยนสิ่งที่เข้าสู่ตา ตัวอย่างนี้เป็นคำอธิบาย ไม่ใช่การอ้างว่าการสาธิตง่ายครั้งเดียวตัดสินข้อถกเถียงโบราณทั้งหมด ทฤษฎีการเห็นยังต้องอธิบายทิศ ตำแหน่งปรากฏ และความผิดพลาด การบอกว่าแสงเข้าตาจึงเป็นจุดเริ่มต้น ไม่ใช่ทั้งวิชา"
+        ]
+      },
+      {
+        "heading": "การทดลองกับเรขาคณิตทำงานร่วมกัน",
+        "paragraphs": [
+          "โครงการทัศนศาสตร์ผสมการตรวจอย่างควบคุมกับการวิเคราะห์คณิตศาสตร์ ช่องเปิด ฉาก หรือสิ่งกีดขวางช่วยทดสอบพฤติกรรมแสงได้ ส่วนเส้นเรขาคณิตใช้บรรยายเส้นทางที่เสนอ บทบาทสองด้านเสริมกัน แผนภาพจัดสมมติฐาน ส่วนการสังเกตที่จงใจจัดขึ้นอาจสนับสนุน ท้าทาย หรือเผยเงื่อนไขที่หายไป ทั้งรูปงดงามและปรากฏการณ์น่าตื่นตาเพียงครั้งเดียวไม่ได้เป็นคำอธิบายสมบูรณ์โดยอัตโนมัติ",
+          "การเดินทางเป็นเส้นตรงมีประโยชน์โดยเฉพาะเมื่อศึกษาเงาหรือช่องเปิดเล็ก การย้ายแหล่งแสงหรือบังทางเปลี่ยนสิ่งที่สังเกตได้ จึงเปรียบเทียบอย่างมีเหตุผลแทนเพียงชื่นชมปรากฏการณ์ ถึงกระนั้นต้องระบุบริบท แสงที่พบผิวสะท้อนหรือผ่านระหว่างตัวกลางโปร่งใสทำให้เกิดคำถามเพิ่ม ไม่ควรย่อเหลือข้ออ้างว่าปรากฏการณ์แสงทุกชนิดเดินตามเส้นตรงเดียวโดยไม่มีเงื่อนไข"
+        ]
+      },
+      {
+        "heading": "การสะท้อน การหักเห และความคลาดเคลื่อนของภาพ",
+        "paragraphs": [
+          "หนังสือขยายจากการเห็นโดยตรงไปสู่การสะท้อนและหักเห การสะท้อนกล่าวถึงการเปลี่ยนทิศที่ผิว ส่วนการหักเหกล่าวถึงการเปลี่ยนทิศระหว่างตัวกลาง กระบวนการเหล่านี้มีผลต่อที่ซึ่งภาพดูเหมือนอยู่ การศึกษาต้องแยกเส้นทางกายภาพของแสงออกจากการตัดสินของผู้มองว่าตำแหน่งวัตถุอยู่ที่ไหน นี่เป็นเหตุให้ทัศนศาสตร์เชื่อมเรขาคณิตกับการรับรู้",
+          "ภาพสะท้อนอาจดูอยู่หลังกระจก แม้ผู้สังเกตรับแสงจากผิวกระจก การอธิบายต้องทำมากกว่ารวบรวมประสบการณ์ภาพแปลก แบบจำลองต้องเชื่อมเส้นทางกับการตัดสินจากเส้นทางนั้น อย่างไรก็ดี คำอธิบายประวัติศาสตร์ควรหลีกเลี่ยงการทำให้ทุกส่วนของทฤษฎีอิบนุลฮัยษัมเหมือนความรู้สรีรวิทยาหรือทัศนศาสตร์ปัจจุบัน ความสำคัญอยู่ที่โครงการศึกษาอย่างเป็นระบบ ไม่ใช่ความสมบูรณ์แบบที่ใส่ย้อนยุค"
+        ]
+      },
+      {
+        "heading": "ผลงานที่เดินทางข้ามภาษา",
+        "paragraphs": [
+          "การแปลละตินในยุคกลางนำงานเข้าสู่แวดวงวิชาการใหม่ ซึ่งผู้อ่านศึกษาและพัฒนาคำถามเรื่องแสง การแปลและอรรถาธิบายเป็นส่วนหนึ่งของอิทธิพลทางประวัติศาสตร์ ไม่ใช่เพียงหีบห่อที่ครอบแนวคิดไม่เปลี่ยนแปลง ยูเนสโกเน้นการประสานการทดลองกับคณิตศาสตร์เมื่อประเมินมรดกนี้ การยกอิบนุลฮัยษัมเป็นบุคคลสำคัญไม่จำเป็นต้องให้การคิดค้นการทดลองทั้งหมดเป็นของคนเดียว หมุดหมายเผยความพยายามต่อเนื่องเชื่อมการสังเกต คำอธิบายกายภาพ และเรขาคณิตเข้ากับคำถามยากว่าแสงทำให้ผู้สังเกตรับรู้โลกที่มองเห็นได้อย่างไร"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ยูเนสโก · วิธีวิทยาศาสตร์ของอิบนุลฮัยษัม",
+        "url": "https://www.unesco.org/en/articles/ibn-al-haythams-scientific-method"
+      },
+      {
+        "label": "Dictionary of Scientific Biography · อิบนุลฮัยษัม",
+        "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Haytham.pdf"
+      },
+      {
+        "label": "Ibn Al-Haytham: Father of Modern Optics · บทปริทัศน์วิชาการ",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074172/"
+      },
+      {
+        "label": "BMJ · อิบนุลฮัยษัมและทัศนศาสตร์",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1326979/"
+      }
+    ]
+  }
+}

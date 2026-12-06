@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A launch toward the giant planets",
+        "paragraphs": [
+          "Voyager 1 launched from Cape Canaveral on 5 September 1977 aboard a Titan-Centaur rocket. Its initial task was to investigate Jupiter and Saturn and their surrounding systems through close flybys. The launch began a mission whose later duration and reach greatly exceeded the original planetary encounters, but those future achievements should be distinguished from the objectives and capabilities established in 1977.",
+          "Despite its number, Voyager 1 launched after Voyager 2, which departed in August. Voyager 1 followed a faster route and reached Jupiter first. The naming therefore reflected the planned order of arrival at the giant planets rather than the chronological order of the two launches."
+        ]
+      },
+      {
+        "heading": "A carefully chosen path",
+        "paragraphs": [
+          "The mission used the gravitational influence of planets to redirect and accelerate the spacecraft relative to the Sun. A gravity assist is not an engine creating energy without a source; it is an exchange within the motion of the spacecraft and planet. Trajectory planning made a sequence of distant encounters possible with the available launch capability.",
+          "Voyager 1’s close examination of Titan was an important part of the Saturn plan. The moon’s dense atmosphere made it an especially interesting target. The geometry of that encounter also helped determine the spacecraft’s subsequent path out of the planetary plane, rather than onward to Uranus and Neptune like Voyager 2."
+        ]
+      },
+      {
+        "heading": "A laboratory traveling without sunlight as its main power source",
+        "paragraphs": [
+          "The spacecraft carried cameras and instruments for studying particles, fields, radiation, and other properties of planetary environments. Its large antenna communicated with Earth through the Deep Space Network. Scientific exploration required pointing, command sequences, data storage, and the return of information across enormous distances.",
+          "Radioisotope thermoelectric generators supplied electrical power, allowing operations far from the Sun where solar energy becomes less abundant. The instruments did not work independently of the engineering system: available power, thermal conditions, communication time, and spacecraft orientation constrained what could be measured and returned. The mission was an integrated observatory rather than simply a camera sent outward."
+        ]
+      },
+      {
+        "heading": "Discoveries during the encounters",
+        "paragraphs": [
+          "Voyager 1 encountered Jupiter in March 1979 and Saturn in November 1980. Its observations revealed a faint ring around Jupiter and contributed to the discovery of active volcanism on Io, challenging expectations about small worlds. Images and measurements showed that the satellites and environments of giant planets deserved detailed investigation in their own right.",
+          "At Saturn the spacecraft studied rings, moons, and the planetary environment, including Titan’s atmosphere. A flyby provides intense observation over a limited period rather than the repeated access of an orbiter. Planning therefore had to concentrate measurements into a rapidly changing encounter geometry, with opportunities that could not simply be repeated the next day."
+        ]
+      },
+      {
+        "heading": "A mission extended beyond the planets",
+        "paragraphs": [
+          "After the planetary work, Voyager 1 contributed to the investigation of the outer heliosphere. It crossed the heliopause into interstellar space in 2012, a later milestone established through analysis of measurements. This did not mean that it had passed every object bound gravitationally to the Sun; different boundaries describe different aspects of the solar system.",
+          "The 1977 launch thus became the beginning of a multigenerational investigation. Its lasting significance combines trajectory design, durable engineering, remote operations, and scientific adaptability. The spacecraft’s mission changed as it traveled, showing how an instrument built for specific encounters can become a unique observer of environments that its original designers could never reproduce in a laboratory on Earth."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: Voyager 1 mission",
+        "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+      },
+      {
+        "label": "NASA: Launch history and trajectory",
+        "url": "https://www.nasa.gov/history/45-years-ago-voyager-1-begins-its-epic-journey-to-the-outer-planets-and-beyond/"
+      },
+      {
+        "label": "NASA: Voyager spacecraft systems",
+        "url": "https://science.nasa.gov/mission/voyager/spacecraft/"
+      },
+      {
+        "label": "NASA: Planetary voyage",
+        "url": "https://science.nasa.gov/mission/voyager/planetary-voyage/"
+      },
+      {
+        "label": "JPL: Voyager 1",
+        "url": "https://www.jpl.nasa.gov/missions/voyager-1/"
+      },
+      {
+        "label": "NASA Goddard: Voyager mission timeline",
+        "url": "https://voyager.gsfc.nasa.gov/mission.html"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ปล่อยยานสู่ดาวเคราะห์ยักษ์",
+        "paragraphs": [
+          "วันที่ 5 กันยายน ค.ศ. 1977 วอยเอเจอร์ 1 ออกเดินทางจากแหลมคะแนเวอรัลด้วยจรวดไททัน–เซนทอร์ ภารกิจเริ่มต้นคือสำรวจดาวพฤหัสบดี ดาวเสาร์ และระบบรอบดาวผ่านการบินเฉียด การปล่อยเริ่มงานที่ต่อมามีอายุและระยะทางเกินกว่าการพบดาวตามแผนเดิมมาก แต่ควรแยกความสำเร็จในอนาคตออกจากเป้าหมายและความสามารถที่กำหนดใน ค.ศ. 1977",
+          "แม้ชื่อมีเลขหนึ่ง ยานกลับออกหลังวอยเอเจอร์ 2 ซึ่งปล่อยเดือนสิงหาคม เส้นทางของวอยเอเจอร์ 1 เร็วกว่าและถึงดาวพฤหัสบดีก่อน ชื่อจึงสะท้อนลำดับถึงดาวเคราะห์ที่วางไว้ ไม่ใช่ลำดับวันปล่อย ความต่างนี้ช่วยให้เข้าใจว่าภารกิจคู่มีเส้นทางและหน้าที่สัมพันธ์กันอย่างไร"
+        ]
+      },
+      {
+        "heading": "เส้นทางที่คำนวณอย่างระมัดระวัง",
+        "paragraphs": [
+          "ภารกิจใช้แรงโน้มถ่วงดาวเคราะห์เปลี่ยนทิศและเพิ่มความเร็วของยานเมื่อเทียบกับดวงอาทิตย์ การช่วยด้วยแรงโน้มถ่วงไม่ใช่เครื่องยนต์สร้างพลังงานไร้ที่มา แต่เป็นการแลกเปลี่ยนในระบบการเคลื่อนของยานกับดาว การวางวิถีทำให้ไปพบเป้าหมายห่างไกลตามลำดับได้ด้วยความสามารถจรวดที่มี",
+          "การบินใกล้ไททันเป็นส่วนสำคัญของแผนดาวเสาร์ เพราะดวงจันทร์ที่มีบรรยากาศหนาแน่นน่าสนใจเป็นพิเศษ รูปเรขาคณิตของการพบยังมีผลต่อเส้นทางหลังจากนั้น ซึ่งพายานออกจากระนาบดาวเคราะห์ แทนการไปยูเรนัสกับเนปจูนต่อเหมือนวอยเอเจอร์ 2 การเลือกเป้าหมายหนึ่งจึงเชื่อมกับโอกาสที่ต้องละไว้"
+        ]
+      },
+      {
+        "heading": "ห้องปฏิบัติการที่เดินทางไกลดวงอาทิตย์",
+        "paragraphs": [
+          "ยานมีกล้องและเครื่องมือศึกษาอนุภาค สนาม รังสี และสมบัติอื่นของสภาพรอบดาว เสาอากาศใหญ่ติดต่อโลกผ่านเครือข่ายอวกาศลึก การสำรวจต้องมีการชี้ทิศ ลำดับคำสั่ง การเก็บข้อมูล และการส่งผลข้ามระยะมหาศาล มิใช่เพียงเปิดกล้องแล้วรับภาพได้ทันที",
+          "เครื่องกำเนิดไฟฟ้าเทอร์โมอิเล็กทริกจากไอโซโทปรังสีให้พลังงาน จึงทำงานไกลดวงอาทิตย์ซึ่งแสงอ่อนลงได้ เครื่องมือวิทยาศาสตร์แยกจากระบบวิศวกรรมไม่ได้ เพราะกำลังไฟ อุณหภูมิ เวลาสื่อสาร และทิศยานจำกัดสิ่งที่วัดและส่งกลับ วอยเอเจอร์จึงเป็นหอสังเกตการณ์บูรณาการมากกว่ากล้องถ่ายรูปที่ถูกส่งออกไป"
+        ]
+      },
+      {
+        "heading": "สิ่งที่เห็นระหว่างบินเฉียด",
+        "paragraphs": [
+          "วอยเอเจอร์ 1 พบดาวพฤหัสบดีเดือนมีนาคม ค.ศ. 1979 และดาวเสาร์เดือนพฤศจิกายน ค.ศ. 1980 ผลสำรวจเผยวงแหวนจางของดาวพฤหัสบดี และมีส่วนค้นพบภูเขาไฟกำลังทำงานบนไอโอ ซึ่งท้าทายความคาดหมายเกี่ยวกับโลกขนาดเล็ก ภาพและการวัดแสดงว่าดาวบริวารกับสภาพแวดล้อมมีคุณค่าให้ศึกษารายละเอียดด้วยตนเอง",
+          "ที่ดาวเสาร์ยานศึกษาวงแหวน ดวงจันทร์ และบริเวณรอบดาว รวมถึงบรรยากาศไททัน การบินเฉียดให้ช่วงสังเกตเข้มข้นแต่สั้น ต่างจากยานโคจรที่กลับมาดูได้ซ้ำ จึงต้องบีบการวัดลงในเรขาคณิตที่เปลี่ยนรวดเร็ว โอกาสสำคัญไม่อาจเลื่อนมาทำใหม่ในวันถัดไปได้ง่าย"
+        ]
+      },
+      {
+        "heading": "ภารกิจที่เปลี่ยนเมื่อเดินทางต่อ",
+        "paragraphs": [
+          "หลังงานดาวเคราะห์ วอยเอเจอร์ 1 ช่วยศึกษาขอบเฮลิโอสเฟียร์ และข้ามเฮลิโอพอสสู่อวกาศระหว่างดาวใน ค.ศ. 2012 ซึ่งยืนยันจากการวิเคราะห์ข้อมูลภายหลัง นี่ไม่ได้หมายความว่าผ่านวัตถุทุกชิ้นที่ยังผูกด้วยแรงโน้มถ่วงดวงอาทิตย์ เพราะขอบเขตต่างแบบอธิบายระบบสุริยะคนละด้าน",
+          "การปล่อย ค.ศ. 1977 จึงเป็นต้นทางการค้นคว้าข้ามรุ่นคน ความสำคัญรวมทั้งการออกแบบวิถี วิศวกรรมทนทาน การควบคุมระยะไกล และการปรับคำถามวิทยาศาสตร์ ยานเปลี่ยนภารกิจไปตามทาง แสดงว่าเครื่องมือที่สร้างเพื่อการพบเฉพาะครั้งอาจกลายเป็นผู้สังเกตที่ไม่เหมือนใครในสภาพซึ่งผู้สร้างไม่อาจจำลองในห้องทดลองบนโลกได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: Voyager 1 mission",
+        "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+      },
+      {
+        "label": "NASA: Launch history and trajectory",
+        "url": "https://www.nasa.gov/history/45-years-ago-voyager-1-begins-its-epic-journey-to-the-outer-planets-and-beyond/"
+      },
+      {
+        "label": "NASA: Voyager spacecraft systems",
+        "url": "https://science.nasa.gov/mission/voyager/spacecraft/"
+      },
+      {
+        "label": "NASA: Planetary voyage",
+        "url": "https://science.nasa.gov/mission/voyager/planetary-voyage/"
+      },
+      {
+        "label": "JPL: Voyager 1",
+        "url": "https://www.jpl.nasa.gov/missions/voyager-1/"
+      },
+      {
+        "label": "NASA Goddard: Voyager mission timeline",
+        "url": "https://voyager.gsfc.nasa.gov/mission.html"
+      }
+    ]
+  }
+}

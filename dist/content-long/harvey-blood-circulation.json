@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A book about the moving heart",
+        "paragraphs": [
+          "In 1628, William Harvey published De motu cordis et sanguinis in animalibus, a study of the movement of the heart and blood in animals. Printed in Frankfurt, the short book argued that blood circulates rather than simply travelling outward and being continually consumed. The publication gave an organized account of observations and experiments that Harvey had developed over time. It was not a report of one sudden glimpse of the entire circulatory system.",
+          "Harvey worked within the anatomical and medical traditions of early modern Europe. He examined inherited explanations while using observations of living movement to question them. The heart was not only a structure to describe after death; understanding its action required studying what it did. This attention to function helped make the book important for physiology as well as anatomy."
+        ]
+      },
+      {
+        "heading": "A challenge to older explanations",
+        "paragraphs": [
+          "Traditional accounts associated with Galen treated the production and movement of blood differently from Harvey’s circular account. Harvey’s argument did not merely replace one label with another. It asked whether the quantity passing through the heart could plausibly be made anew and used up as earlier explanations implied. The problem concerned the whole pattern of movement through the body.",
+          "A quantitative estimate was central. Even allowing uncertainty in the amount moved with each heartbeat, the accumulated volume over time appeared too great for continuous replacement from food. Recirculation made sense of how the same blood could pass repeatedly through the system. This reasoning combined measurement and calculation with anatomical observation, demonstrating that a physiological explanation must also account for quantities."
+        ]
+      },
+      {
+        "heading": "Following direction and repeated movement",
+        "paragraphs": [
+          "Harvey examined the relationship between the heart’s action and the movement of blood through vessels. Valves in veins supplied evidence about direction. Their arrangement supported return toward the heart, rather than an unrestricted movement in either direction. Such observations helped connect local structures to a larger account of circulation.",
+          "The famous illustrations of the arm in the book made parts of the argument visible to readers. Images could communicate how a result supported a claim, but they did not replace the reasoning. The reader needed to understand why the observed direction was incompatible with one explanation and consistent with another. The book’s force therefore came from coordinating different observations rather than relying on an impressive illustration alone."
+        ]
+      },
+      {
+        "heading": "What remained beyond Harvey’s view",
+        "paragraphs": [
+          "Harvey inferred that blood had to pass between arterial and venous sides through small connections. He could not directly demonstrate the capillary network with the instruments available to him. Later microscopic work added observations that filled this gap. The limitation is historically revealing: a convincing account can include an inferred connection before every part can be seen directly.",
+          "This does not mean all later cardiovascular knowledge was already present in 1628. The roles of gases, cellular processes, and many details of regulation required further investigation. Harvey’s contribution was a framework for movement driven by the heart, not a completed modern textbook. Recognizing its boundaries makes it easier to identify both the strength of his argument and the work that subsequent researchers still needed to do."
+        ]
+      },
+      {
+        "heading": "Publication, argument, and a changing science",
+        "paragraphs": [
+          "The book provoked debate and became a central reference in the study of the body. Its significance lies in making circulation an argument that readers could examine through experiments, anatomy, and numerical reasoning. Preserved editions and medical collections show how the work travelled beyond its original publication. The 1628 milestone marks an important change in explanation, while the larger history reminds us that scientific understanding grows through testing particular claims, correcting inherited assumptions, and connecting observations that were previously considered separately."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal College of Physicians — Harvey exhibition",
+        "url": "https://history.rcp.ac.uk/exhibitions/past-exhibitions/ceaseless-motion-experimentations-circulation"
+      },
+      {
+        "label": "Gonville and Caius College — 1628 edition",
+        "url": "https://www.cai.cam.ac.uk/discover/library/online-exhibitions/out-cradle-print/de-motu-cordis-1628"
+      },
+      {
+        "label": "Gonville and Caius College — New idea in circulation",
+        "url": "https://www.cai.cam.ac.uk/discover/library/online-exhibitions/under-knife/new-idea-circulation"
+      },
+      {
+        "label": "Circulation Research — Quantitative argument",
+        "url": "https://www.ahajournals.org/doi/pdf/10.1161/01.RES.22.5.604"
+      },
+      {
+        "label": "British Journal for the History of Science — Accounting for blood",
+        "url": "https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/blood-money-harveys-de-motu-cordis-1628-as-an-exercise-in-accounting/5E160F467F6A6A5A195CF882C263AE6E"
+      },
+      {
+        "label": "Wellcome Collection — Historical edition",
+        "url": "https://wellcomecollection.org/works/mdrppfzq"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "หนังสือว่าด้วยหัวใจที่เคลื่อนไหว",
+        "paragraphs": [
+          "ในปี ค.ศ. 1628 วิลเลียม ฮาร์วีย์เผยแพร่ De motu cordis et sanguinis in animalibus ศึกษาการเคลื่อนของหัวใจและเลือดในสัตว์ หนังสือสั้นพิมพ์ที่แฟรงก์เฟิร์ต เสนอว่าเลือดไหลเวียน แทนการเดินออกไปแล้วถูกใช้หมดอย่างต่อเนื่อง สิ่งพิมพ์จัดข้อสังเกตและทดลองที่พัฒนามาระยะหนึ่ง ไม่ใช่รายงานการมองเห็นระบบทั้งหมดฉับพลันครั้งเดียว",
+          "ฮาร์วีย์ทำงานภายในประเพณีกายวิภาคและแพทย์ยุโรปสมัยต้นใหม่ เขาตรวจคำอธิบายที่สืบมา พร้อมใช้การสังเกตการเคลื่อนไหวของสิ่งมีชีวิตตั้งคำถาม หัวใจไม่ใช่เพียงโครงสร้างที่บรรยายหลังตาย การเข้าใจการทำงานต้องดูว่ามันทำอะไร ความสนใจหน้าที่ช่วยให้หนังสือสำคัญต่อสรีรวิทยาควบคู่กายวิภาค"
+        ]
+      },
+      {
+        "heading": "ท้าทายคำอธิบายเก่า",
+        "paragraphs": [
+          "คำอธิบายดั้งเดิมที่ผูกกับกาเลนมองการสร้างและการเดินเลือดต่างจากวงจรของฮาร์วีย์ ข้อโต้แย้งไม่ได้เพียงเปลี่ยนชื่อ แต่ถามว่าปริมาณผ่านหัวใจจะถูกสร้างใหม่และใช้หมดต่อเนื่องตามคำอธิบายเก่าได้จริงหรือไม่ ปัญหาเกี่ยวกับรูปแบบการเคลื่อนทั้งร่างกาย",
+          "การประมาณเชิงปริมาณเป็นหัวใจ แม้ยอมรับความไม่แน่นอนของเลือดต่อจังหวะเต้น ปริมาณรวมตามเวลาดูมากเกินจะทดแทนจากอาหารตลอด การไหลกลับใช้ซ้ำอธิบายว่าเลือดเดิมผ่านระบบหลายครั้งได้ เหตุผลนี้รวมการวัดกับคำนวณและการสังเกตกายวิภาค แสดงว่าคำอธิบายสรีรวิทยาต้องรองรับจำนวนด้วย"
+        ]
+      },
+      {
+        "heading": "ทิศทางและการเคลื่อนซ้ำ",
+        "paragraphs": [
+          "ฮาร์วีย์ศึกษาความสัมพันธ์การทำงานหัวใจกับเลือดในหลอด ลิ้นในหลอดเลือดดำเป็นหลักฐานทิศทาง การจัดวางสนับสนุนการกลับสู่หัวใจ ไม่ใช่ไหลอิสระสองทาง ข้อสังเกตเชื่อมโครงสร้างเฉพาะจุดกับคำอธิบายวงจรใหญ่",
+          "ภาพแขนที่มีชื่อเสียงในหนังสือทำให้เหตุผลบางส่วนเห็นได้ ภาพสื่อว่าผลสนับสนุนข้อกล่าวอ้างอย่างไร แต่ไม่แทนเหตุผล ผู้อ่านต้องเข้าใจว่าเหตุใดทิศทางที่เห็นไม่เข้ากับคำอธิบายหนึ่งและสอดคล้องอีกคำอธิบาย ความหนักแน่นจึงมาจากการประสานข้อสังเกต ไม่ใช่พึ่งภาพน่าประทับใจอย่างเดียว"
+        ]
+      },
+      {
+        "heading": "สิ่งที่ยังเกินขอบเขตการมองเห็น",
+        "paragraphs": [
+          "ฮาร์วีย์อนุมานว่าต้องมีทางเชื่อมเล็กระหว่างด้านหลอดเลือดแดงกับหลอดเลือดดำ แต่ไม่อาจแสดงเครือข่ายหลอดฝอยโดยตรงด้วยเครื่องมือที่มี งานกล้องจุลทรรศน์ภายหลังเพิ่มข้อสังเกตเติมช่องว่าง ข้อจำกัดมีความหมายทางประวัติศาสตร์ เพราะคำอธิบายน่าเชื่อถือมีความเชื่อมโยงที่อนุมานได้ ก่อนจะเห็นทุกส่วนโดยตรง",
+          "ไม่ได้หมายความว่าความรู้หัวใจและหลอดเลือดภายหลังมีครบปี 1628 บทบาทก๊าซ กระบวนการเซลล์ และรายละเอียดควบคุมยังต้องวิจัย ฮาร์วีย์ให้กรอบการเคลื่อนที่หัวใจขับ ไม่ใช่ตำราสมัยใหม่สมบูรณ์ การยอมรับขอบเขตช่วยระบุทั้งจุดแข็งเหตุผลและงานที่นักวิจัยต่อมาต้องทำ"
+        ]
+      },
+      {
+        "heading": "สิ่งพิมพ์และวิทยาศาสตร์ที่เปลี่ยนไป",
+        "paragraphs": [
+          "หนังสือก่อการอภิปรายและเป็นจุดอ้างอิงกลางของการศึกษาร่างกาย ความสำคัญคือทำให้การไหลเวียนเป็นข้อโต้แย้งที่ตรวจได้ผ่านทดลอง กายวิภาค และตัวเลข ฉบับอนุรักษ์กับคลังแพทย์แสดงการเดินทางของงานพ้นการพิมพ์เดิม หมุดหมายปี 1628 บันทึกการเปลี่ยนคำอธิบายสำคัญ ขณะที่ประวัติศาสตร์กว้างเตือนว่าความเข้าใจเติบโตด้วยการทดสอบข้อกล่าวอ้างเฉพาะ แก้สมมติฐานสืบมา และเชื่อมข้อสังเกตที่เคยมองแยกกัน กระบวนการนี้ทำให้ผู้อ่านประเมินความสำเร็จจากหลักฐานและข้อจำกัดร่วมกัน แทนการจดจำเพียงชื่อผู้ค้นพบกับปีที่ตีพิมพ์"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal College of Physicians — Harvey exhibition",
+        "url": "https://history.rcp.ac.uk/exhibitions/past-exhibitions/ceaseless-motion-experimentations-circulation"
+      },
+      {
+        "label": "Gonville and Caius College — 1628 edition",
+        "url": "https://www.cai.cam.ac.uk/discover/library/online-exhibitions/out-cradle-print/de-motu-cordis-1628"
+      },
+      {
+        "label": "Gonville and Caius College — New idea in circulation",
+        "url": "https://www.cai.cam.ac.uk/discover/library/online-exhibitions/under-knife/new-idea-circulation"
+      },
+      {
+        "label": "Circulation Research — Quantitative argument",
+        "url": "https://www.ahajournals.org/doi/pdf/10.1161/01.RES.22.5.604"
+      },
+      {
+        "label": "British Journal for the History of Science — Accounting for blood",
+        "url": "https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/blood-money-harveys-de-motu-cordis-1628-as-an-exercise-in-accounting/5E160F467F6A6A5A195CF882C263AE6E"
+      },
+      {
+        "label": "Wellcome Collection — Historical edition",
+        "url": "https://wellcomecollection.org/works/mdrppfzq"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "From Intermittent Dial-Up to Continuous Connectivity",
+        "paragraphs": [
+          "Before mid-1992, computer networking in Thailand relied on intermittent, store-and-forward links rather than permanent global connections. Beginning in the late 1980s, pioneers at the Asian Institute of Technology (AIT) and Prince of Songkla University (PSU) used Unix-to-Unix Copy (UUCP) over international telephone lines to exchange email with networks in Australia and Japan. Even after AIT registered Thailand’s .th domain in 1988, traffic remained restricted to scheduled dial-up transfers.",
+          "While store-and-forward UUCP enabled asynchronous text messaging, it could not support interactive sessions or real-time data retrieval. As Thai universities expanded computing research in the early 1990s, educators and engineers sought direct access to the global TCP/IP network. Moving beyond costly, batch-based telephone polling became an urgent priority for connecting domestic campuses to international databases, software archives, and scholarly communities."
+        ]
+      },
+      {
+        "heading": "Establishing the July 1992 Leased Circuit",
+        "paragraphs": [
+          "Momentum accelerated in June 1992, when four Thai networking specialists from Chulalongkorn University and the National Electronics and Computer Technology Center (NECTEC) attended the Internet Society’s INET’92 conference in Kobe, Japan. Returning with technical contacts and architectural plans, the team worked to bridge Thailand’s academic infrastructure directly onto the international Internet backbone rather than relying solely on regional dial-up relays.",
+          "In July 1992, Chulalongkorn University’s Academic Resource Center leased a dedicated 9,600-bits-per-second international half-circuit through the Communications Authority of Thailand (CAT) to connect with UUNET Technologies in Virginia, United States. NECTEC’s chronology records the first successful PING from Thailand to the United States over this link on July 16, 1992, followed by round-the-clock operation later that month as Thailand’s first permanent Internet gateway, known locally as THAINET."
+        ]
+      },
+      {
+        "heading": "Mechanics and Constraints of a 9,600-bps Gateway",
+        "paragraphs": [
+          "Unlike UUCP’s periodic dial-up exchanges, the leased circuit carried live TCP/IP packets continuously between Bangkok and Virginia. This technical shift allowed authorized faculty and students to run interactive Telnet logins on distant hosts, retrieve research files via FTP, and route email immediately through SMTP servers. Thailand’s academic community gained direct membership in the global address space rather than sitting behind delayed store-and-forward relays.",
+          "Still, 9,600 bits per second represented a narrow pipeline by modern standards—roughly equivalent to transmitting a single page of plain text per second under ideal conditions. System administrators at Chulalongkorn had to manage routing carefully across shared UNIX workstations and text-based terminals, rationing international traffic before graphical World Wide Web browsers arrived to amplify bandwidth demand across Thai campuses."
+        ]
+      },
+      {
+        "heading": "Rapid Domestic Expansion via ThaiSarn",
+        "paragraphs": [
+          "Chulalongkorn’s gateway did not remain an isolated campus experiment for long. In 1992, NECTEC launched the Thai Social/Scientific, Academic and Research Network (ThaiSarn) to link public universities and state research institutes across a shared domestic backbone. By interconnecting campus networks with leased domestic lines, ThaiSarn distributed international TCP/IP access far beyond Chulalongkorn’s own computing facilities.",
+          "Growth proved swift: by December 1992, six institutions—Chulalongkorn University, Thammasat University, AIT, Prince of Songkla University, Kasetsart University, and NECTEC—were operating full-time online connections. As researchers embraced network news, file transfers, and international collaboration, demand quickly saturated the original 9,600-bps circuit. In 1993, both Chulalongkorn and NECTEC upgraded their international links to UUNET to 64 kbps to relieve severe congestion."
+        ]
+      },
+      {
+        "heading": "Long-Term Regional and National Significance",
+        "paragraphs": [
+          "The July 1992 circuit marked a decisive turning point in Southeast Asian academic networking, demonstrating that a regional university could sustain continuous transpacific TCP/IP operations. Operating the gateway alongside AIT’s stewardship of the .th top-level domain cultivated Thailand’s earliest cohort of Internet engineers, system administrators, and policy advocates who shaped national standards for domain governance and inter-university routing.",
+          "Over the longer term, the experience gained from Chulalongkorn’s leased line and the ThaiSarn backbone laid the institutional groundwork for Thailand’s commercial Internet era. When the country’s first commercial Internet service provider launched in 1995, it drew directly on the technical expertise, user base, and telecommunications precedents forged during that pivotal transition from intermittent dial-up links to continuous connectivity."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NECTEC · Internet in Thailand: Our Milestones",
+        "url": "https://www.nectec.or.th/users/htk/milestones.html"
+      },
+      {
+        "label": "First Monday · Adoption and Utilization of the Internet in Thailand for Educational Purposes",
+        "url": "https://firstmonday.org/ojs/index.php/fm/article/view/1021"
+      },
+      {
+        "label": "Wikipedia · Internet in Thailand",
+        "url": "https://en.wikipedia.org/wiki/Internet_in_Thailand"
+      },
+      {
+        "label": "First Monday · Negotiating the Global and the Local: How Thai Culture Co-opts the Internet",
+        "url": "https://firstmonday.org/ojs/index.php/fm/article/view/782"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จากระบบหมุนโทรศัพท์สู่การเชื่อมต่อถาวร",
+        "paragraphs": [
+          "ก่อนเดือนกรกฎาคม พ.ศ. 2535 การเชื่อมต่อเครือข่ายคอมพิวเตอร์ในประเทศไทยยังอาศัยระบบหมุนโทรศัพท์เป็นครั้งคราวแบบเก็บและส่งต่อข้อมูล ตั้งแต่ปลายทศวรรษ 2520 นักวิจัยที่สถาบันเทคโนโลยีแห่งเอเชีย (AIT) และมหาวิทยาลัยสงขลานครินทร์ได้นำโปรโตคอล UUCP มาใช้แลกเปลี่ยนจดหมายอิเล็กทรอนิกส์กับเครือข่ายในออสเตรเลียและญี่ปุ่น แม้มีการจดทะเบียนโดเมนรหัสประเทศ .th แล้วในปี พ.ศ. 2531 แต่การสื่อสารยังคงล่าช้าและจำกัดตามรอบเวลาการหมุนสาย",
+          "การรับส่งข้อความแบบรวมชุดผ่านสายโทรศัพท์ไม่สามารถรองรับการใช้งานแบบโต้ตอบทันทีหรือการสืบค้นฐานข้อมูลต่างประเทศแบบเรียลไทม์ได้ เมื่อมหาวิทยาลัยไทยขยายการเรียนการสอนและงานวิจัยด้านวิทยาการคอมพิวเตอร์ในช่วงต้นทศวรรษ 2530 คณาจารย์และนักวิชาการจึงมุ่งผลักดันการเชื่อมโยงด้วยชุดโปรโตคอล TCP/IP อย่างต่อเนื่อง เพื่อปลดล็อกข้อจำกัดด้านเวลาและค่าโทรศัพท์ทางไกลระหว่างประเทศที่มีราคาสูง"
+        ]
+      },
+      {
+        "heading": "การจัดหาวงจรเช่าสู่ UUNET ในเดือนกรกฎาคม 1992",
+        "paragraphs": [
+          "จุดเปลี่ยนสำคัญก่อตัวขึ้นในเดือนมิถุนายน พ.ศ. 2535 เมื่อผู้เชี่ยวชาญด้านเครือข่ายชาวไทยสี่คนจากจุฬาลงกรณ์มหาวิทยาลัยและศูนย์เทคโนโลยีอิเล็กทรอนิกส์และคอมพิวเตอร์แห่งชาติ (เนคเทค) เข้าร่วมการประชุม INET'92 ของสมาคมอินเทอร์เน็ตที่เมืองโกเบ ประเทศญี่ปุ่น การแลกเปลี่ยนองค์ความรู้และการประสานงานระดับนานาชาติจากเวทีดังกล่าวช่วยวางรากฐานเชิงเทคนิคสำหรับการเชื่อมประเทศไทยเข้าสู่แกนหลักของอินเทอร์เน็ตโลกโดยตรง",
+          "ในเดือนกรกฎาคม พ.ศ. 2535 สถาบันวิทยบริการ จุฬาลงกรณ์มหาวิทยาลัย ได้จัดหาวงจรเช่าสื่อสารระหว่างประเทศความเร็ว 9,600 บิตต่อวินาที ผ่านการสื่อสารแห่งประเทศไทย (กสท.) เพื่อเชื่อมต่อไปยังศูนย์เครือข่ายของบริษัท UUNET ในรัฐเวอร์จิเนีย สหรัฐอเมริกา ลำดับเหตุการณ์ของเนคเทคบันทึกความสำเร็จในการทดสอบคำสั่ง PING จากไทยไปยังสหรัฐอเมริกาในวันที่ 16 กรกฎาคม ก่อนเปิดบริการถาวรตลอด 24 ชั่วโมงในนามเครือข่าย THAINET"
+        ]
+      },
+      {
+        "heading": "กลไกการทำงานและข้อจำกัดของแบนด์วิดท์ 9,600 บิตต่อวินาที",
+        "paragraphs": [
+          "วงจรเช่าถาวรที่ใช้ชุดโปรโตคอล TCP/IP แตกต่างจากระบบ UUCP โดยพื้นฐาน เพราะเป็นการส่งต่อแพ็กเก็ตข้อมูลอย่างต่อเนื่องตลอดเวลาแทนการหมุนสายเป็นรอบ ทำให้นักวิจัยและนิสิตสามารถใช้งานโปรแกรมโต้ตอบระยะไกลอย่าง Telnet ถ่ายโอนแฟ้มข้อมูลด้วย FTP และรับส่งอีเมลผ่านเซิร์ฟเวอร์ SMTP ได้ทันที สถาบันอุดมศึกษาไทยจึงมีที่อยู่อินเทอร์เน็ตที่ติดต่อสื่อสารกับเครือข่ายวิชาการทั่วโลกได้โดยตรง",
+          "อย่างไรก็ดี อัตราความเร็ว 9,600 บิตต่อวินาที นับว่าคับแคบมากเมื่อเทียบกับมาตรฐานยุคหลัง โดยรองรับการส่งข้อความตัวอักษรได้เพียงราวหนึ่งหน้ากระดาษต่อวินาทีในสภาวะเหมาะสมที่สุด ผู้ดูแลระบบของจุฬาลงกรณ์มหาวิทยาลัยจึงต้องจัดสรรแบนด์วิดท์และควบคุมการจราจรข้อมูลบนเครื่องยูนิกซ์อย่างรัดกุม เพื่อให้บริการแก่คณาจารย์และนักวิจัยทั่ววิทยาเขตได้อย่างทั่วถึงในยุคก่อนเว็บเบราว์เซอร์แบบกราฟิก"
+        ]
+      },
+      {
+        "heading": "การขยายเครือข่ายภายในประเทศผ่านโครงการไทยสาร",
+        "paragraphs": [
+          "ประตูเชื่อมต่ออินเทอร์เน็ตของจุฬาลงกรณ์มหาวิทยาลัยมิได้จำกัดอยู่เพียงภายในสถาบันเดียว ในปี พ.ศ. 2535 เนคเทคได้ริเริ่มโครงการเครือข่ายคอมพิวเตอร์เพื่อการวิจัยและพัฒนาแห่งประเทศไทย หรือไทยสาร (ThaiSarn) เพื่อเชื่อมโยงมหาวิทยาลัยและหน่วยงานวิจัยของรัฐเข้าด้วยกันเป็นเครือข่ายหลักระดับชาติ การลากวงจรเช่าภายในประเทศเข้าสู่จุดเชื่อมต่อนี้จึงช่วยกระจายสิทธิการเข้าถึงอินเทอร์เน็ตสู่สถาบันพันธมิตรอย่างเป็นระบบ",
+          "การขยายตัวเกิดขึ้นอย่างรวดเร็ว ภายในเดือนธันวาคม พ.ศ. 2535 มีสถาบันหลักหกแห่งที่เชื่อมต่อออนไลน์เต็มเวลา ได้แก่ จุฬาลงกรณ์มหาวิทยาลัย มหาวิทยาลัยธรรมศาสตร์ สถาบันเทคโนโลยีแห่งเอเชีย มหาวิทยาลัยสงขลานครินทร์ มหาวิทยาลัยเกษตรศาสตร์ และเนคเทค เมื่อปริมาณการใช้งานเพิ่มขึ้นจนสายความเร็ว 9,600 บิตต่อวินาทีคับคั่ง ทั้งจุฬาลงกรณ์มหาวิทยาลัยและเนคเทคจึงยกระดับวงจรเชื่อมต่อไปยัง UUNET เป็น 64 กิโลบิตต่อวินาทีในปี พ.ศ. 2536"
+        ]
+      },
+      {
+        "heading": "ความสำคัญระยะยาวต่อภูมิภาคและสังคมดิจิทัลไทย",
+        "paragraphs": [
+          "วงจรเช่าในเดือนกรกฎาคม พ.ศ. 2535 เป็นหมุดหมายสำคัญของเอเชียตะวันออกเฉียงใต้ เพราะพิสูจน์ให้เห็นว่ามหาวิทยาลัยในภูมิภาคสามารถดูแลและบริหารจัดการการเชื่อมต่อ TCP/IP ข้ามมหาสมุทรแปซิฟิกได้ตลอด 24 ชั่วโมง การดำเนินงานร่วมกันระหว่างจุฬาลงกรณ์มหาวิทยาลัย เนคเทค และผู้ดูแลโดเมน .th ที่สถาบันเทคโนโลยีแห่งเอเชีย ยังช่วยบ่มเพาะวิศวกรเครือข่ายรุ่นแรกผู้มีบทบาทวางมาตรฐานทางเทคนิคและการบริหารชื่อโดเมนของประเทศ",
+          "ในระยะยาว โครงสร้างพื้นฐานและประสบการณ์จากสายวงจรเช่าแรกและเครือข่ายไทยสารได้ปูทางสู่ยุคอินเทอร์เน็ตเชิงพาณิชย์ของประเทศไทยอย่างมั่นคง เมื่อผู้ให้บริการอินเทอร์เน็ตเชิงพาณิชย์รายแรกเปิดดำเนินงานในปี พ.ศ. 2538 ระบบนิเวศดิจิทัลใหม่ของประเทศได้ต่อยอดโดยตรงจากองค์ความรู้ บุคลากร และแบบแผนความร่วมมือด้านโทรคมนาคมที่ก่อตัวขึ้นจากก้าวสำคัญในการเปลี่ยนผ่านสู่การเชื่อมต่ออย่างต่อเนื่องครั้งนี้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NECTEC · Internet in Thailand: Our Milestones",
+        "url": "https://www.nectec.or.th/users/htk/milestones.html"
+      },
+      {
+        "label": "วิกิพีเดีย · อินเทอร์เน็ตในประเทศไทย",
+        "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%E0%B9%83%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%98%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2"
+      },
+      {
+        "label": "First Monday · Adoption and Utilization of the Internet in Thailand for Educational Purposes",
+        "url": "https://firstmonday.org/ojs/index.php/fm/article/view/1021"
+      },
+      {
+        "label": "Wikipedia · Internet in Thailand",
+        "url": "https://en.wikipedia.org/wiki/Internet_in_Thailand"
+      }
+    ]
+  }
+}

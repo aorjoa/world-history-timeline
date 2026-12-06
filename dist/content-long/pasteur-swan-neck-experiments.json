@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Debate Over Spontaneous Generation",
+        "paragraphs": [
+          "By the mid-nineteenth century, European naturalists and chemists remained divided over whether microorganisms could arise spontaneously from nonliving matter. Earlier investigators, including Francesco Redi in 1668 and Lazzaro Spallanzani in the eighteenth century, had challenged spontaneous generation, yet critics argued that sealing flasks or prolonged boiling destroyed a vital property of air. Even when later researchers filtered air through acid, heated tubes, or cotton wool, opponents claimed those treatments altered the atmosphere.",
+          "The dispute intensified in France when Rouen naturalist Félix-Archimède Pouchet published Hétérogénie in 1859, reporting microbial growth in boiled hay infusions exposed to artificial air. Seeking decisive proof, the French Academy of Sciences established the Alhumbert Prize in 1860 for rigorous experiments on spontaneous generation. Louis Pasteur, director of scientific studies at the École normale supérieure in Paris, entered the contest after his fermentation work convinced him that living microbes drove spoilage rather than emerging from decay."
+        ]
+      },
+      {
+        "heading": "Pasteur’s Swan-Neck Flask Design",
+        "paragraphs": [
+          "To refute claims that sealed vessels prevented life by excluding air, Pasteur fashioned glass flasks whose necks were heated and drawn into long, slender, S-shaped curves resembling a swan’s neck. He filled each vessel with nutrient yeast water, sugar, or broth, then boiled the liquid thoroughly so escaping steam expelled existing air and killed resident microbes. Crucially, the narrow tip remained open, allowing untreated atmospheric air to diffuse back inside as the flask cooled.",
+          "The curved neck acted as a physical trap rather than an airtight seal or chemical barrier. As external air re-entered the cooling vessel, airborne dust particles, fungal spores, and bacteria settled by gravity and adhered to moisture condensed inside the downward bend before reaching the liquid. Under these conditions, the sterilized broth stayed clear and free of visible microbial growth for months and years, showing that unaltered air alone did not generate organisms."
+        ]
+      },
+      {
+        "heading": "Controlled Contamination and Atmospheric Testing",
+        "paragraphs": [
+          "Pasteur paired his intact swan-neck flasks with control manipulations demonstrating that the boiled broth could still support life. When he snapped off a curved neck or tilted the vessel so sterile liquid washed into the dust-laden bend and drained back into the bulb, microbial turbidity appeared rapidly. These paired results proved that the medium remained fertile and that growth depended directly on contaminants introduced from the surrounding environment.",
+          "To test whether contamination varied with airborne particle density, Pasteur exposed sealed, sterilized flasks at contrasting locations in 1860. He observed heavy spoilage in dusty Paris cellars and laboratories, moderate contamination in rural Jura plains, and growth in only one of twenty flasks opened high on the Mer de Glace glacier near Chamonix. Together with microscopic inspection of dust caught on guncotton filters, these trials linked spoilage to particulates suspended in air."
+        ]
+      },
+      {
+        "heading": "1862 Report and Immediate Recognition",
+        "paragraphs": [
+          "In 1862, Pasteur published his landmark treatise, Mémoire sur les corpuscules organisés qui existent dans l'atmosphère : examen de la doctrine des générations spontanées, in the Annales de chimie et de physique. Consolidating his Paris lectures and trials conducted since 1859, the memoir presented reproducible evidence that heat sterilization and dust exclusion prevented fermentation and putrefaction. Later that year, the French Academy of Sciences awarded Pasteur the Alhumbert Prize and elected him a member in December 1862.",
+          "Although Pouchet and later British physician Henry Charlton Bastian continued challenging Pasteur using other substrates, subsequent bacteriology clarified why certain infusions resisted brief boiling. In the 1870s, Ferdinand Cohn and John Tyndall demonstrated that hay infusions harbored heat-resistant bacterial endospores capable of surviving a single boil. Rather than reviving spontaneous generation, this discovery upheld Pasteur’s 1862 conclusions under his tested conditions and established stricter sterilization standards."
+        ]
+      },
+      {
+        "heading": "Foundations of Experimental Microbiology",
+        "paragraphs": [
+          "Pasteur’s 1862 report transformed experimental microbiology by making sterility a verifiable laboratory baseline. Demonstrating that unexpected microbial growth stemmed from external contamination enabled researchers to isolate pure cultures, validate nutrient media, and distinguish genuine biological reactions from accidental spoilage. Across France and Europe, the principle that microbes arise only from preexisting microbes anchored modern bacteriology and redirected research toward identifying specific microbial agents behind fermentation and disease.",
+          "Beyond laboratory theory, proving that environmental microbes caused spoilage yielded major advances in medicine, industry, and public health. Pasteur applied controlled heating to halt wine spoilage—patenting the process later called pasteurization in 1865—while British surgeon Joseph Lister cited Pasteur’s work when developing antiseptic surgery. By showing that contamination could be excluded through disciplined technique, Pasteur’s swan-neck experiments helped establish modern aseptic medicine, food preservation, and laboratory hygiene worldwide."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Institut Pasteur · 1862–1877",
+        "url": "https://www.pasteur.fr/fr/nous-connaitre/deuxieme-epoque-1862-1877"
+      },
+      {
+        "label": "Encyclopædia Britannica · Spontaneous generation",
+        "url": "https://www.britannica.com/science/spontaneous-generation"
+      },
+      {
+        "label": "Encyclopædia Britannica · Louis Pasteur",
+        "url": "https://www.britannica.com/biography/Louis-Pasteur"
+      },
+      {
+        "label": "Science History Institute · Louis Pasteur",
+        "url": "https://www.sciencehistory.org/education/scientific-biographies/louis-pasteur/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การถกเถียงเรื่องการเกิดสิ่งมีชีวิตเอง",
+        "paragraphs": [
+          "จนถึงกลางคริสต์ศตวรรษที่ 19 นักวิทยาศาสตร์ยุโรปยังถกเถียงกันว่าจุลินทรีย์เกิดเองจากสสารไร้ชีวิตได้หรือไม่ แม้ฟรันเชสโก เรดี ในปี 1668 และลัซซาโร สปัลลันซานี ในศตวรรษที่ 18 จะเคยทดลองโต้แย้งแล้ว แต่ฝ่ายสนับสนุนยังอ้างว่าการปิดผนึกขวดหรือต้มนานทำลายพลังชีวิตในอากาศ ส่วนการกรองอากาศผ่านกรดหรือความร้อนก็ถูกมองว่าทำให้อากาศผิดธรรมชาติ",
+          "ความขัดแย้งในฝรั่งเศสทวีความรุนแรงขึ้นเมื่อเฟลิกซ์-อาร์ชีเมด ปูเชต์ นักธรรมชาติวิทยาแห่งเมืองรูอ็อง ตีพิมพ์ผลงานในปี 1859 รายงานการพบจุลินทรีย์ในน้ำต้มฟางที่สัมผัสอากาศสังเคราะห์ สถาบันวิทยาศาสตร์ฝรั่งเศสจึงตั้งรางวัลอัลอุมแบร์ในปี 1860 เพื่อหาคำตอบเชิงทดลอง หลุยส์ ปาสเตอร์ แห่งเอโกลนอร์มาลซูว์เปรีเยอร์ในปารีส จึงเข้าร่วมพิสูจน์หลังงานวิจัยเรื่องการหมักทำให้เขาเชื่อว่าจุลินทรีย์ไม่ได้เกิดจากความเน่าเสียเอง"
+        ]
+      },
+      {
+        "heading": "การออกแบบขวดคอห่านของปาสเตอร์",
+        "paragraphs": [
+          "เพื่อตอบโต้ข้ออ้างที่ว่าขวดปิดผนึกขัดขวางการเกิดชีวิตเพราะขาดอากาศ ปาสเตอร์จึงออกแบบขวดแก้วที่ลนไฟดึงปากขวดให้ยาวเรียวและโค้งเป็นรูปตัวเอสคล้ายคอห่าน เขาเติมน้ำเลี้ยงเชื้อจากสารสกัดยีสต์ น้ำตาล หรือน้ำซุปลงไป แล้วต้มจนเดือดเพื่อไล่อากาศเดิมและทำลายจุลินทรีย์ที่ปนเปื้อนอยู่ โดยปลายท่อโค้งยังคงเปิดรับอากาศภายนอกได้ตลอดเวลาเมื่อขวดเย็นตัวลง",
+          "รูปทรงคอห่านทำหน้าที่เป็นกับดักทางกายภาพโดยไม่ต้องปิดผนึกหรือกรองอากาศด้วยสารเคมี เมื่ออากาศภายนอกไหลกลับเข้าสู่ขวดที่กำลังเย็นลง ฝุ่นละออง สปอร์รา และแบคทีเรียในอากาศจะตกลงด้วยแรงโน้มถ่วงและติดค้างอยู่กับหยดน้ำควบแน่นบริเวณส่วนโค้งด้านล่างก่อนจะถึงของเหลว น้ำเลี้ยงเชื้อที่ผ่านการต้มจึงคงความใสและปราศจากจุลินทรีย์ได้นานหลายเดือนหรือหลายปีโดยไม่เกิดสิ่งมีชีวิตขึ้นเอง"
+        ]
+      },
+      {
+        "heading": "การทดลองควบคุมและการตรวจวัดอากาศ",
+        "paragraphs": [
+          "ปาสเตอร์ทำการทดลองควบคุมควบคู่กันเพื่อยืนยันว่าน้ำเลี้ยงเชื้อที่ต้มแล้วยังคงเหมาะต่อการเจริญของสิ่งมีชีวิต เมื่อเขาหักคอขวดที่ปลอดเชื้อออก หรือเอียงขวดให้น้ำเลี้ยงเชื้อไหลไปสัมผัสฝุ่นละอองในส่วนโค้งแล้วไหลกลับลงก้นขวด น้ำซุปก็จะขุ่นมัวด้วยจุลินทรีย์อย่างรวดเร็ว ผลเปรียบเทียบนี้พิสูจน์ว่าความขุ่นเสียไม่ได้เกิดเองจากน้ำเลี้ยงเชื้อ แต่เกิดจากอนุภาคปนเปื้อนภายนอก",
+          "เพื่อแสดงว่าการปนเปื้อนแปรผันตามปริมาณฝุ่นในสิ่งแวดล้อม ปาสเตอร์ได้นำขวดปลอดเชื้อที่ปิดผนึกไว้ไปเปิดรับอากาศในสถานที่ต่างกันเมื่อปี 1860 เขาพบการเจริญของจุลินทรีย์จำนวนมากในห้องใต้ดินและห้องทดลองที่เต็มไปด้วยฝุ่นในปารีส พบน้อยลงในที่ราบชนบทแคว้นฌูรา และพบเพียงหนึ่งจากยี่สิบขวดบนธารน้ำแข็งแมร์เดอกลาซใกล้มงบล็อง ยืนยันว่าจุลินทรีย์กระจายตัวอยู่ในอากาศ"
+        ]
+      },
+      {
+        "heading": "รายงานปี 1862 และการยอมรับทางวิชาการ",
+        "paragraphs": [
+          "ในปี 1862 ปาสเตอร์ตีพิมพ์บทความวิชาการสำคัญเรื่องอนุภาคมีชีวิตในบรรยากาศและการตรวจสอบทฤษฎีการเกิดสิ่งมีชีวิตเองในวารสารเคมีและฟิสิกส์ของฝรั่งเศส โดยรวบรวมการบรรยายในปารีสและผลการทดลองตั้งแต่ปี 1859 เพื่อแสดงวิธีการทำลายเชื้อด้วยความร้อนและการป้องกันฝุ่นละอองอย่างเป็นระบบ ต่อมาในปีเดียวกัน สถาบันวิทยาศาสตร์ฝรั่งเศสได้มอบรางวัลอัลอุมแบร์และรับเลือกเขาเป็นสมาชิกในเดือนธันวาคม",
+          "แม้ปูเชต์และนักวิทยาศาสตร์บางส่วนอย่างเฮนรี ชาร์ลตัน บาสเตียน ในอังกฤษจะยังโต้แย้งด้วยน้ำต้มชนิดอื่น แต่งานวิจัยรุ่นต่อมาได้อธิบายข้อยกเว้นเหล่านั้นได้อย่างชัดเจน ในทศวรรษ 1870 แฟร์ดีนันด์ โคห์น และจอห์น ทินดอลล์ พบว่าน้ำต้มฟางมีเอนโดสปอร์ของแบคทีเรียที่ทนความร้อนจากการต้มครั้งเดียวได้ การค้นพบนี้ยิ่งสนับสนุนข้อสรุปปี 1862 ของปาสเตอร์ภายใต้เงื่อนไขที่ทดสอบและยกระดับมาตรฐานการฆ่าเชื้อ"
+        ]
+      },
+      {
+        "heading": "รากฐานจุลชีววิทยาเชิงทดลองและผลสืบเนื่อง",
+        "paragraphs": [
+          "รายงานปี 1862 ของปาสเตอร์ได้พลิกโฉมจุลชีววิทยาเชิงทดลองด้วยการทำให้ภาวะปลอดเชื้อเป็นมาตรฐานที่ตรวจสอบได้จริงในห้องปฏิบัติการ การพิสูจน์ว่าการปนเปื้อนมาจากสิ่งแวดล้อมช่วยให้นักวิจัยแยกเพาะเชื้อบริสุทธิ์ ควบคุมอาหารเลี้ยงเชื้อ และแยกแยะกระบวนการทางชีวภาพออกจากการปนเปื้อนโดยบังเอิญ หลักการที่ว่าจุลินทรีย์เกิดจากจุลินทรีย์เดิมจึงกลายเป็นเสาหลักของแบคทีเรียวิทยาสมัยใหม่",
+          "นอกจากคุณค่าทางทฤษฎี การค้นพบสาเหตุของการปนเปื้อนยังนำไปสู่ความก้าวหน้าด้านอุตสาหกรรมและการแพทย์อย่างรวดเร็ว ปาสเตอร์ประยุกต์การให้ความร้อนควบคุมเพื่อแก้ปัญหาไวน์เสียจนนำไปสู่การจดสิทธิบัตรการพาสเจอร์ไรซ์ในปี 1865 ขณะที่โจเซฟ ลิสเตอร์ ศัลยแพทย์ชาวอังกฤษ นำแนวคิดนี้ไปพัฒนาการผ่าตัดปลอดเชื้อ ผลงานขวดคอห่านจึงวางรากฐานสำคัญให้แก่อาหารปลอดภัย สุขอนามัยห้องปฏิบัติการ และการแพทย์ปลอดเชื้อทั่วโลก"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Institut Pasteur · 1862–1877",
+        "url": "https://www.pasteur.fr/fr/nous-connaitre/deuxieme-epoque-1862-1877"
+      },
+      {
+        "label": "Encyclopædia Britannica · Spontaneous generation (การเกิดสิ่งมีชีวิตเอง)",
+        "url": "https://www.britannica.com/science/spontaneous-generation"
+      },
+      {
+        "label": "Encyclopædia Britannica · Louis Pasteur (หลุยส์ ปาสเตอร์)",
+        "url": "https://www.britannica.com/biography/Louis-Pasteur"
+      },
+      {
+        "label": "Science History Institute · Louis Pasteur (หลุยส์ ปาสเตอร์)",
+        "url": "https://www.sciencehistory.org/education/scientific-biographies/louis-pasteur/"
+      }
+    ]
+  }
+}

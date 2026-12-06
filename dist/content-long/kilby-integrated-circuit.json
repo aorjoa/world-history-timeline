@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Putting a circuit into one material",
+        "paragraphs": [
+          "On 12 September 1958, Jack Kilby demonstrated a working integrated circuit at Texas Instruments. The prototype used germanium and combined circuit functions within a small piece of semiconductor material. It was a proof that separate electrical components did not always have to be manufactured as individual objects and then assembled into a circuit. That possibility addressed a growing obstacle in electronics: useful systems needed increasing numbers of components and connections.",
+          "The demonstration should be distinguished from the mature microchips familiar today. Kilby’s experimental assembly still used fine external connecting wires. Its historical importance was the successful integration of functions, not the completion of every manufacturing technique required for modern semiconductor production. Seeing the prototype on its own terms makes the achievement more precise and makes room for the contributions that followed."
+        ]
+      },
+      {
+        "heading": "The problem behind the invention",
+        "paragraphs": [
+          "By the 1950s, transistors offered alternatives to vacuum tubes, but a transistor alone did not make a complete electronic system. Circuits also needed resistors, capacitors, connections, and arrangements that could be produced reliably. As designs became more elaborate, assembling many separate parts created costs and opportunities for failure. Miniaturization was therefore a problem of the entire circuit, rather than simply making each individual transistor smaller.",
+          "Kilby considered whether the semiconductor itself could provide several required electrical functions. A working circuit could then emerge from regions of a shared material. This required a shift in how engineers imagined components: different functions might be produced by the structure and treatment of one substrate, rather than by separate packages placed on a board. The experimental oscillator demonstrated that the idea could become an operating device."
+        ]
+      },
+      {
+        "heading": "A prototype and a manufacturing revolution",
+        "paragraphs": [
+          "The first working device established a principle, but widespread use required a dependable way to connect its elements. Robert Noyce, working at Fairchild Semiconductor, developed a related integrated-circuit concept based on Jean Hoerni’s planar process. Conducting paths could be formed on the surface above an insulating oxide layer. This approach helped make integration compatible with methods suitable for repeated production.",
+          "Kilby’s and Noyce’s contributions are often placed together, but their approaches were not identical. The germanium demonstration and the later planar silicon developments solved connected problems at different stages. Historical accounts that give one date for the invention can conceal this distinction. A clearer view separates conceiving integration, demonstrating a circuit, designing practical interconnections, and developing the processes that manufactured many circuits consistently."
+        ]
+      },
+      {
+        "heading": "Why fabrication matters as much as a diagram",
+        "paragraphs": [
+          "A circuit drawing specifies intended electrical relationships; fabrication must make those relationships real in material. Dimensions, purity, surface conditions, and unwanted interactions can affect whether a device works. Producing many circuits also raises questions about repeatability and yield. The integrated circuit’s later success therefore depended on manufacturing knowledge as well as the initial conceptual breakthrough.",
+          "Combining functions on a common piece of material changed the relationship between complexity and assembly. It created opportunities to reproduce intricate arrangements without hand-wiring each internal connection separately. That did not eliminate all engineering limits, nor did it make complex devices inexpensive immediately. It opened a path along which improved processes, designs, testing, and production volumes could gradually transform what electronic systems were practical."
+        ]
+      },
+      {
+        "heading": "The meaning of the 1958 milestone",
+        "paragraphs": [
+          "Kilby received a share of the 2000 Nobel Prize in Physics for his part in inventing the integrated circuit. Such recognition reflects the importance of an experimental starting point whose consequences spread widely. The 1958 milestone is best understood as a working demonstration within a larger history of semiconductor research. It connects a specific laboratory device to a continuing collaboration among inventors, process engineers, circuit designers, and manufacturers who developed the microchip into a foundation of contemporary electronics."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Texas Instruments — Origin of the integrated circuit",
+        "url": "https://www.ti.com/about-ti/behind-chip/articles/from-idea-to-invention-the-origin-story-of-the-tiny-chip-that-changed-the-world.html"
+      },
+      {
+        "label": "Computer History Museum — Early integrated circuits",
+        "url": "https://www.computerhistory.org/revolution/story/276"
+      },
+      {
+        "label": "MIT Lemelson — Jack Kilby",
+        "url": "https://lemelson.mit.edu/resources/jack-kilby"
+      },
+      {
+        "label": "Computer History Museum — Planar manufacturing",
+        "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+      },
+      {
+        "label": "Computer History Museum — Monolithic concept",
+        "url": "https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/"
+      },
+      {
+        "label": "Computer History Museum — First planar circuit",
+        "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "รวมวงจรไว้ในวัสดุเดียว",
+        "paragraphs": [
+          "วันที่ 12 กันยายน ค.ศ. 1958 แจ็ก คิลบีสาธิตวงจรรวมที่ทำงานได้ที่เท็กซัสอินสตรูเมนต์ ต้นแบบใช้เจอร์เมเนียมและรวมหน้าที่ของวงจรภายในสารกึ่งตัวนำชิ้นเล็ก เป็นหลักฐานว่าชิ้นส่วนไฟฟ้าที่แยกหน้าที่กันไม่จำเป็นต้องผลิตเป็นวัตถุคนละชิ้นแล้วนำมาประกอบเสมอไป ความเป็นไปได้นี้ตอบอุปสรรคที่เพิ่มขึ้นของอิเล็กทรอนิกส์ เพราะระบบที่มีประโยชน์ต้องใช้ชิ้นส่วนและจุดเชื่อมต่อจำนวนมากขึ้นเรื่อย ๆ",
+          "ควรแยกการสาธิตนี้ออกจากไมโครชิปที่พัฒนาสมบูรณ์ในเวลาต่อมา ชุดทดลองของคิลบียังใช้ลวดเส้นเล็กเชื่อมภายนอก ความสำคัญอยู่ที่การรวมหน้าที่ได้สำเร็จ ไม่ใช่การทำให้เทคนิคการผลิตทุกอย่างของอุตสาหกรรมสารกึ่งตัวนำสมัยใหม่เสร็จพร้อมกัน การมองต้นแบบตามสภาพของมันทำให้เข้าใจผลงานแม่นยำ และเห็นพื้นที่ของผลงานเพิ่มเติมที่เกิดภายหลัง"
+        ]
+      },
+      {
+        "heading": "โจทย์เบื้องหลังสิ่งประดิษฐ์",
+        "paragraphs": [
+          "ภายในทศวรรษ 1950 ทรานซิสเตอร์เป็นทางเลือกแทนหลอดสุญญากาศแล้ว แต่ทรานซิสเตอร์ตัวเดียวไม่ใช่ระบบอิเล็กทรอนิกส์ครบถ้วน วงจรยังต้องมีตัวต้านทาน ตัวเก็บประจุ การเชื่อมต่อ และรูปแบบที่ผลิตได้เชื่อถือ เมื่อการออกแบบซับซ้อนขึ้น การประกอบชิ้นส่วนแยกจำนวนมากเพิ่มทั้งต้นทุนและโอกาสเสีย การย่อขนาดจึงเป็นโจทย์ของวงจรทั้งชุด ไม่ใช่เพียงทำให้ทรานซิสเตอร์แต่ละตัวเล็กลง",
+          "คิลบีพิจารณาว่าสารกึ่งตัวนำเองจะให้หน้าที่ทางไฟฟ้าหลายแบบได้หรือไม่ วงจรที่ทำงานจึงอาจเกิดจากบริเวณต่าง ๆ ของวัสดุร่วมกัน แนวคิดต้องเปลี่ยนวิธีมองชิ้นส่วน หน้าที่ต่างกันอาจเกิดจากโครงสร้างและการจัดการฐานรองเดียว แทนการใช้ชิ้นส่วนบรรจุแยกวางบนแผง การสาธิตวงจรกำเนิดสัญญาณแสดงว่าแนวคิดนี้เปลี่ยนเป็นอุปกรณ์ทำงานจริงได้"
+        ]
+      },
+      {
+        "heading": "ต้นแบบกับการเปลี่ยนวิธีผลิต",
+        "paragraphs": [
+          "อุปกรณ์ทำงานตัวแรกยืนยันหลักการ แต่การใช้แพร่หลายต้องมีวิธีเชื่อมองค์ประกอบที่เชื่อถือได้ โรเบิร์ต นอยซ์ที่แฟร์ไชลด์เซมิคอนดักเตอร์พัฒนาแนวคิดวงจรรวมที่เกี่ยวข้อง โดยอาศัยกระบวนการแบบระนาบของฌอง แอร์นี เส้นทางนำไฟฟ้าสามารถสร้างบนผิวเหนือชั้นออกไซด์ที่เป็นฉนวน วิธีนี้ช่วยให้การรวมวงจรสอดคล้องกับกระบวนการผลิตซ้ำ",
+          "ผลงานคิลบีกับนอยซ์มักถูกกล่าวร่วมกัน แต่ไม่ได้เป็นวิธีเดียวกัน การสาธิตด้วยเจอร์เมเนียมและพัฒนาการซิลิคอนแบบระนาบภายหลังแก้ปัญหาที่เชื่อมกันคนละขั้น เรื่องเล่าที่ให้วันประดิษฐ์เพียงวันเดียวอาจซ่อนความต่างนี้ มุมมองชัดเจนกว่าคือแยกการคิดแนวทาง การสาธิตวงจร การออกแบบการเชื่อมต่อที่ใช้ได้จริง และการสร้างกระบวนการผลิตวงจรจำนวนมากอย่างสม่ำเสมอ"
+        ]
+      },
+      {
+        "heading": "ความสำคัญของกระบวนการสร้าง",
+        "paragraphs": [
+          "แบบวงจรระบุความสัมพันธ์ทางไฟฟ้าที่ต้องการ แต่การผลิตต้องทำให้ความสัมพันธ์นั้นเกิดจริงในวัสดุ ขนาด ความบริสุทธิ์ สภาพผิว และผลกระทบที่ไม่ต้องการ มีผลต่อการทำงาน การผลิตหลายชิ้นยังมีโจทย์ความสม่ำเสมอและสัดส่วนชิ้นที่ใช้งานได้ ความสำเร็จภายหลังของวงจรรวมจึงอาศัยความรู้การผลิต ควบคู่กับการค้นพบเชิงแนวคิดเริ่มแรก",
+          "การรวมหน้าที่บนวัสดุร่วมเปลี่ยนความสัมพันธ์ระหว่างความซับซ้อนกับการประกอบ เปิดโอกาสผลิตรูปแบบละเอียดซ้ำได้โดยไม่ต้องต่อสายภายในทุกจุดด้วยมือ แต่นั่นไม่ได้ยกเลิกข้อจำกัดวิศวกรรมทั้งหมด หรือทำให้อุปกรณ์ซับซ้อนมีราคาถูกทันที เป็นการเปิดเส้นทางให้กระบวนการ การออกแบบ การทดสอบ และปริมาณการผลิตที่ปรับปรุงขึ้น ค่อย ๆ เปลี่ยนสิ่งที่ระบบอิเล็กทรอนิกส์ทำได้อย่างเหมาะสมในทางปฏิบัติ"
+        ]
+      },
+      {
+        "heading": "ความหมายของหมุดหมายปี 1958",
+        "paragraphs": [
+          "คิลบีได้รับรางวัลโนเบลฟิสิกส์ร่วมในปี 2000 สำหรับส่วนของเขาในการประดิษฐ์วงจรรวม การยกย่องสะท้อนคุณค่าของจุดเริ่มการทดลองที่ส่งผลกว้าง ควรเข้าใจหมุดหมายปี 1958 ว่าเป็นการสาธิตทำงานจริงภายในประวัติศาสตร์วิจัยสารกึ่งตัวนำที่ใหญ่กว่า เหตุการณ์เชื่อมอุปกรณ์ในห้องทดลองเฉพาะชิ้นกับความร่วมมือต่อเนื่องของนักประดิษฐ์ วิศวกรกระบวนการ ผู้ออกแบบวงจร และผู้ผลิต ซึ่งพัฒนาไมโครชิปจนเป็นพื้นฐานของอิเล็กทรอนิกส์ร่วมสมัย"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Texas Instruments — Origin of the integrated circuit",
+        "url": "https://www.ti.com/about-ti/behind-chip/articles/from-idea-to-invention-the-origin-story-of-the-tiny-chip-that-changed-the-world.html"
+      },
+      {
+        "label": "Computer History Museum — Early integrated circuits",
+        "url": "https://www.computerhistory.org/revolution/story/276"
+      },
+      {
+        "label": "MIT Lemelson — Jack Kilby",
+        "url": "https://lemelson.mit.edu/resources/jack-kilby"
+      },
+      {
+        "label": "Computer History Museum — Planar manufacturing",
+        "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+      },
+      {
+        "label": "Computer History Museum — Monolithic concept",
+        "url": "https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/"
+      },
+      {
+        "label": "Computer History Museum — First planar circuit",
+        "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+      }
+    ]
+  }
+}

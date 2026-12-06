@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "The first human orbital journey",
+        "paragraphs": [
+          "On 12 April 1961 Soviet cosmonaut Yuri Gagarin flew aboard Vostok 1 and became the first human to enter space and orbit Earth. The mission lasted approximately 108 minutes from launch to landing. It transformed an achievement previously demonstrated by machines and animals into a human experience, opening a new phase of spaceflight.",
+          "The spacecraft launched from the Baikonur complex in the Soviet Union, in present-day Kazakhstan. Gagarin’s flight depended on a large program of launch vehicles, spacecraft testing, tracking, and training. His presence made the event intensely personal, but the mission was also the result of collective technical and organizational work."
+        ]
+      },
+      {
+        "heading": "Reaching orbit required more than altitude",
+        "paragraphs": [
+          "A rocket must provide enough sideways speed for a spacecraft to keep falling around Earth rather than returning immediately to the surface. Vostok 1’s achievement was therefore different from merely crossing a chosen boundary of space on a brief upward trajectory. Orbital speed and a survivable return were both essential to the mission.",
+          "The launcher developed from the Soviet R-7 family, linking the space program with earlier rocket development. Stages separated as their work ended, and the spacecraft entered an orbit that carried Gagarin over vast areas beyond direct local radio coverage. Tracking and communication had to operate across the changing geometry of a fast-moving vehicle."
+        ]
+      },
+      {
+        "heading": "A person inside an automated system",
+        "paragraphs": [
+          "The spacecraft’s systems performed much of the flight automatically. Gagarin monitored conditions, reported how he felt, and described what he could see. These reports supplied evidence about a human’s ability to function in the unfamiliar environment of orbital flight, while the mission also tested life-support and control arrangements.",
+          "Calling him simply a passenger would miss his role as a trained cosmonaut, but describing the flight as wholly manual would also be inaccurate. Early human spaceflight balanced automation with the uncertain demands placed on a person experiencing weightlessness, acceleration, confinement, and dependence on an engineered environment."
+        ]
+      },
+      {
+        "heading": "Returning safely was a separate challenge",
+        "paragraphs": [
+          "The spacecraft had to slow sufficiently for atmospheric entry and protect its occupant during the descent. The flight was not entirely free of difficulty; separation problems during reentry illustrated the risks involved even in a mission remembered as a clear success. A launch alone could not fulfill the goal of bringing a human home.",
+          "Gagarin ejected from the descent capsule and landed by parachute separately, as the Vostok system required. That detail is important because popular illustrations can suggest that he remained inside the capsule all the way to touchdown. The human landing and the capsule’s arrival were related but distinct parts of the return."
+        ]
+      },
+      {
+        "heading": "A scientific achievement and a global event",
+        "paragraphs": [
+          "The Soviet Union celebrated the flight as evidence of technological and political capability during the Cold War. International audiences also responded to the unprecedented human accomplishment. The event intensified competition with the United States, while giving space exploration a recognizable human representative whose image traveled widely.",
+          "The mission did not establish everything about long-duration human survival or solve the problems of travel to other worlds. Those questions required subsequent flights and new systems. Its durable significance lies in crossing a demonstrated threshold: a human could be launched into Earth orbit, remain supported there, and return alive. That achievement became a foundation on which later programs built much longer and more complex journeys."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: First human in space",
+        "url": "https://science.nasa.gov/resource/yuri-gagarin-first-human-in-space/"
+      },
+      {
+        "label": "ESA: Flight of Vostok 1",
+        "url": "https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1"
+      },
+      {
+        "label": "NASA: Critical issues in spaceflight history",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4702.pdf"
+      },
+      {
+        "label": "New Mexico Museum: Yuri Gagarin",
+        "url": "https://www.nmspacemuseum.dca.nm.gov/inductee/yuri-a-gagarin/"
+      },
+      {
+        "label": "FAI: Early human spaceflight",
+        "url": "https://old.fai.org/icare-records/history-of-manned-spaceflight"
+      },
+      {
+        "label": "NASA: Mercury astronauts and Soviet flight",
+        "url": "https://www.nasa.gov/history/SP-4219/Chapter7.html"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การเดินทางรอบโลกครั้งแรกของมนุษย์",
+        "paragraphs": [
+          "วันที่ 12 เมษายน ค.ศ. 1961 ยูริ กาการิน นักบินอวกาศโซเวียตเดินทางด้วยยานวอสตอก 1 เป็นมนุษย์คนแรกที่เข้าสู่อวกาศและโคจรรอบโลก ภารกิจใช้เวลาประมาณ 108 นาทีตั้งแต่ปล่อยถึงลงพื้น ทำให้ความสำเร็จที่ก่อนหน้านั้นมีเครื่องจักรและสัตว์แสดงไว้กลายเป็นประสบการณ์ของมนุษย์ และเปิดระยะใหม่ของการบินอวกาศ",
+          "ยานปล่อยจากฐานไบโคนูร์ในสหภาพโซเวียต ซึ่งอยู่ในคาซัคสถานปัจจุบัน การบินพึ่งโครงการใหญ่ด้านจรวด การทดสอบยาน การติดตาม และการฝึก การมีคนอยู่ในยานทำให้เหตุการณ์เป็นเรื่องใกล้ตัวและจดจำง่าย แต่เบื้องหลังยังเป็นแรงงานเทคนิคกับการจัดการของคนจำนวนมาก"
+        ]
+      },
+      {
+        "heading": "วงโคจรไม่ได้เกิดจากขึ้นสูงอย่างเดียว",
+        "paragraphs": [
+          "จรวดต้องให้ความเร็วด้านข้างมากพอที่ยานจะตกวนรอบโลก แทนกลับสู่พื้นทันที ความสำเร็จวอสตอกจึงต่างจากการพุ่งขึ้นข้ามเส้นแบ่งอวกาศชั่วครู่ ความเร็วโคจรและการกลับที่มนุษย์รอดชีวิตได้เป็นเงื่อนไขสำคัญร่วมกัน ไม่ใช่เลือกทำเพียงอย่างใดอย่างหนึ่ง",
+          "จรวดมาจากตระกูลอาร์เจ็ด เชื่อมโครงการอวกาศกับพัฒนาการจรวดก่อนหน้า แต่ละท่อนแยกเมื่อทำหน้าที่จบ ยานเข้าสู่วงโคจรที่พากาการินผ่านบริเวณกว้างไกลเกินการติดต่อวิทยุโดยตรงกับสถานีเดียว ระบบติดตามและสื่อสารจึงต้องทำงานตามตำแหน่งที่เปลี่ยนรวดเร็ว"
+        ]
+      },
+      {
+        "heading": "มนุษย์ภายในระบบอัตโนมัติ",
+        "paragraphs": [
+          "ระบบยานทำงานอัตโนมัติเป็นส่วนใหญ่ กาการินตรวจสภาพ รายงานความรู้สึก และบรรยายสิ่งที่เห็น ข้อมูลให้หลักฐานเกี่ยวกับการทำงานของคนในสภาพโคจรที่ไม่คุ้นเคย พร้อมทดสอบการช่วยชีวิตและการควบคุมซึ่งจำเป็นต่อภารกิจที่มีมนุษย์",
+          "การเรียกเขาเป็นเพียงผู้โดยสารทำให้บทบาทผู้ผ่านการฝึกหายไป แต่การบอกว่าควบคุมด้วยมือทั้งหมดก็ผิดเช่นกัน การบินยุคต้นต้องสร้างสมดุลระหว่างระบบอัตโนมัติกับภาระที่ยังไม่ทราบแน่ต่อคนซึ่งพบภาวะไร้น้ำหนัก ความเร่ง พื้นที่จำกัด และการพึ่งสิ่งแวดล้อมที่เครื่องมือสร้างขึ้น"
+        ]
+      },
+      {
+        "heading": "การกลับลงมาเป็นโจทย์อีกชุด",
+        "paragraphs": [
+          "ยานต้องลดความเร็วเพื่อกลับเข้าสู่บรรยากาศและป้องกันผู้โดยสารระหว่างลง ภารกิจไม่ได้ไร้ปัญหาทั้งหมด ความยากด้านการแยกส่วนในช่วงกลับแสดงความเสี่ยง แม้ภาพรวมถูกจดจำเป็นความสำเร็จชัดเจน การปล่อยขึ้นได้เพียงอย่างเดียวยังไม่บรรลุเป้าหมายนำมนุษย์กลับบ้าน",
+          "กาการินดีดตัวออกจากแคปซูลและลงด้วยร่มชูชีพแยกจากยาน ตามการออกแบบระบบวอสตอก รายละเอียดสำคัญเพราะภาพยอดนิยมอาจทำให้คิดว่าเขาอยู่ภายในจนยานแตะพื้น การลงของมนุษย์กับการลงของแคปซูลเป็นส่วนที่สัมพันธ์กันแต่แยกกันในขั้นตอนกลับ"
+        ]
+      },
+      {
+        "heading": "ความสำเร็จวิทยาศาสตร์กับเหตุการณ์โลก",
+        "paragraphs": [
+          "สหภาพโซเวียตเฉลิมฉลองในฐานะหลักฐานความสามารถเทคโนโลยีและการเมืองช่วงสงครามเย็น ผู้คนต่างประเทศก็ชื่นชมความสำเร็จมนุษย์ที่ไม่เคยเกิด เหตุการณ์เร่งการแข่งขันกับสหรัฐ และให้ใบหน้าที่จดจำได้แก่การสำรวจอวกาศ ภาพของกาการินจึงเดินทางไปไกลกว่าขอบเขตข่าวเทคนิค",
+          "ภารกิจไม่ได้ยืนยันทุกเรื่องเกี่ยวกับการอยู่ยาวหรือแก้ปัญหาการเดินทางสู่โลกอื่น คำถามเหล่านั้นต้องใช้เที่ยวบินและระบบรุ่นต่อมา ความสำคัญที่ยั่งยืนคือการข้ามขีดความสามารถที่แสดงจริง มนุษย์ถูกส่งสู่วงโคจร ได้รับการพยุงชีวิต และกลับมามีชีวิตได้ ความสำเร็จนี้เป็นฐานสำหรับการเดินทางที่นานและซับซ้อนขึ้น จึงควรอ่านพร้อมทั้งความกล้าของผู้บินและโครงสร้างงานร่วมที่ทำให้เขากลับถึงพื้นได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: First human in space",
+        "url": "https://science.nasa.gov/resource/yuri-gagarin-first-human-in-space/"
+      },
+      {
+        "label": "ESA: Flight of Vostok 1",
+        "url": "https://www.esa.int/articles/about-us/who-we-are/history/the-flight-of-vostok-1"
+      },
+      {
+        "label": "NASA: Critical issues in spaceflight history",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4702.pdf"
+      },
+      {
+        "label": "New Mexico Museum: Yuri Gagarin",
+        "url": "https://www.nmspacemuseum.dca.nm.gov/inductee/yuri-a-gagarin/"
+      },
+      {
+        "label": "FAI: Early human spaceflight",
+        "url": "https://old.fai.org/icare-records/history-of-manned-spaceflight"
+      },
+      {
+        "label": "NASA: Mercury astronauts and Soviet flight",
+        "url": "https://www.nasa.gov/history/SP-4219/Chapter7.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "An electronic machine becomes public",
+        "paragraphs": [
+          "ENIAC was publicly unveiled in February 1946 at the University of Pennsylvania’s Moore School of Electrical Engineering. Its name stood for Electronic Numerical Integrator and Computer. The demonstration made large-scale electronic digital computation visible beyond the wartime project that had produced it, showing a striking increase in the speed at which numerical operations could be performed.",
+          "John Mauchly and J. Presper Eckert were central to its design and construction, supported by a much larger team and United States Army funding. The original need included calculating ballistic trajectories. Wartime requirements supplied resources and urgency, while the completed machine could be configured for problems beyond that initial application."
+        ]
+      },
+      {
+        "heading": "Why electronic operation mattered",
+        "paragraphs": [
+          "Earlier calculating systems used a variety of mechanical, electromechanical, and electronic approaches. ENIAC’s electronic arithmetic avoided the repeated physical switching of mechanical parts during each basic calculation. Its scale and programmability made it a major demonstration that a general-purpose electronic machine could perform useful work.",
+          "Claims that it was simply the first computer require qualification because different earlier machines satisfied different definitions. Programmability, electronic operation, digital representation, general-purpose use, and stored programs are separate characteristics. Identifying which combination ENIAC demonstrated is more informative than turning a complex international history into a single unqualified priority claim."
+        ]
+      },
+      {
+        "heading": "Programming through a physical configuration",
+        "paragraphs": [
+          "The original machine was not programmed in the familiar way of loading a stored sequence of instructions into modern memory. Programmers configured cables, switches, and control arrangements to direct operations. Preparing a new problem could therefore take much longer than executing the arithmetic once the configuration worked.",
+          "The task required understanding both the mathematical method and how the machine’s units coordinated. A problem had to be broken into operations, sequenced correctly, and tested for errors. Programming was intellectual engineering, even when its visible activity involved moving cables rather than typing source code. Later modifications changed how ENIAC could be programmed, so its capabilities should be dated carefully."
+        ]
+      },
+      {
+        "heading": "The women who made the demonstration work",
+        "paragraphs": [
+          "Six original programmers played an essential role: Kathleen McNulty, Jean Jennings, Betty Snyder, Marlyn Wescoff, Frances Bilas, and Ruth Lichterman, often known in later accounts by their married surnames. They developed techniques for arranging calculations and making the machine operate reliably. Their work connected numerical expertise with a new form of technical practice.",
+          "Adele Goldstine also contributed important documentation and instruction. Recognizing these roles corrects accounts focused only on the designers of the hardware. A calculating machine could not demonstrate useful capability without people who understood how to express, organize, check, and explain the work it was meant to carry out."
+        ]
+      },
+      {
+        "heading": "A beginning within a longer transition",
+        "paragraphs": [
+          "ENIAC was enormous by later standards, consuming substantial space and electrical power. Its significance was not that it resembled a personal computer, but that it helped establish a practical direction for electronic computation. Subsequent machines developed memory, stored-program organization, reliability, and easier methods of programming.",
+          "The public unveiling thus marks a transition in visibility and confidence rather than the completion of computer history. It brought together military demand, university engineering, electronic components, and the emerging craft of programming. Studying all those contributions makes clear that computing developed through systems of people and machines, with the celebrated hardware only one part of the achievement."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "IEEE Spectrum: ENIAC public demonstration",
+        "url": "https://spectrum.ieee.org/eniac-80-ieee-milestone"
+      },
+      {
+        "label": "US Army: Electronic computers and ENIAC",
+        "url": "https://ftp.arl.mil/mike/comphist/61ordnance/chap2.html"
+      },
+      {
+        "label": "University of Michigan: ENIAC display",
+        "url": "https://cse.engin.umich.edu/about/history/eniac-display/"
+      },
+      {
+        "label": "IEEE Computer Society: Women of ENIAC",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "label": "Smithsonian: Human Computer Project",
+        "url": "https://womenshistory.si.edu/human-computer-project"
+      },
+      {
+        "label": "National Womens History Museum: Women and computing",
+        "url": "https://www.womenshistory.org/articles/women-and-computing"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "เครื่องอิเล็กทรอนิกส์ออกสู่สายตาสาธารณะ",
+        "paragraphs": [
+          "เดือนกุมภาพันธ์ ค.ศ. 1946 อีนิแอกถูกเปิดตัวต่อสาธารณะที่โรงเรียนวิศวกรรมไฟฟ้ามัวร์ มหาวิทยาลัยเพนซิลเวเนีย ชื่อย่อหมายถึงเครื่องอินทิเกรตและคำนวณเชิงตัวเลขอิเล็กทรอนิกส์ การสาธิตพาการคำนวณดิจิทัลขนาดใหญ่ออกไปนอกโครงการช่วงสงคราม และแสดงความเร็วการดำเนินการตัวเลขที่เพิ่มขึ้นอย่างน่าทึ่ง",
+          "จอห์น มอคลีย์กับเจ เพรสเพอร์ เอคเคิร์ตมีบทบาทหลักด้านออกแบบและสร้าง พร้อมทีมกว้างกว่าและทุนกองทัพบกสหรัฐ ความต้องการเดิมรวมการคำนวณวิถีกระสุน สงครามให้ทั้งทรัพยากรและแรงเร่ง แต่เครื่องที่ได้ปรับใช้กับโจทย์นอกเหนือหน้าที่ตั้งต้นได้ด้วย"
+        ]
+      },
+      {
+        "heading": "เหตุใดการใช้วงจรอิเล็กทรอนิกส์จึงสำคัญ",
+        "paragraphs": [
+          "ระบบคำนวณก่อนหน้ามีทั้งกลไก ไฟฟ้ากล และอิเล็กทรอนิกส์ การคำนวณอิเล็กทรอนิกส์ของอีนิแอกหลีกเลี่ยงการเคลื่อนชิ้นกลซ้ำทุกขั้นพื้นฐาน ขนาดกับความสามารถกำหนดงานทำให้เป็นหลักฐานสำคัญว่าเครื่องอิเล็กทรอนิกส์อเนกประสงค์ให้ผลงานจริงได้",
+          "การเรียกเพียงคอมพิวเตอร์เครื่องแรกต้องมีเงื่อนไข เพราะเครื่องก่อนหน้ามีคุณสมบัติต่างกัน การกำหนดโปรแกรม การใช้อิเล็กทรอนิกส์ การแทนค่าแบบดิจิทัล การใช้อเนกประสงค์ และการเก็บโปรแกรมเป็นคนละลักษณะ การระบุชุดที่อีนิแอกแสดงให้ชัดให้ความเข้าใจมากกว่าลดประวัติหลายประเทศเป็นคำอ้างลำดับแรกที่ไร้คำอธิบาย"
+        ]
+      },
+      {
+        "heading": "โปรแกรมที่ต้องจัดรูปทางกายภาพ",
+        "paragraphs": [
+          "เครื่องดั้งเดิมไม่ได้รับโปรแกรมแบบโหลดลำดับคำสั่งเข้าในหน่วยความจำสมัยใหม่ ผู้ทำโปรแกรมจัดสาย สวิตช์ และส่วนควบคุมให้กำหนดการทำงาน การเตรียมโจทย์ใหม่จึงอาจใช้เวลานานกว่าการคำนวณจริงเมื่อจัดถูกแล้ว ความเร็วของวงจรไม่ได้ทำให้การเตรียมหายไป",
+          "งานต้องเข้าใจทั้งวิธีคณิตศาสตร์และการประสานหน่วยเครื่อง ต้องแบ่งโจทย์เป็นการดำเนินการ เรียงให้ถูก และตรวจข้อผิดพลาด การเขียนโปรแกรมเป็นงานวิศวกรรมความคิด แม้สิ่งที่เห็นจะเป็นการย้ายสายแทนการพิมพ์รหัส การปรับปรุงภายหลังเปลี่ยนวิธีกำหนดงาน จึงต้องระบุช่วงเวลาเมื่อต้องกล่าวถึงความสามารถเฉพาะ"
+        ]
+      },
+      {
+        "heading": "ผู้หญิงที่ทำให้เครื่องแสดงผลงาน",
+        "paragraphs": [
+          "ผู้ทำโปรแกรมดั้งเดิมหกคนมีบทบาทจำเป็น ได้แก่ แคทลีน แมกนัลตี จีน เจนนิงส์ เบตตี สไนเดอร์ มาร์ลิน เวสคอฟฟ์ ฟรานเซส บิลัส และรูธ ลิคเตอร์แมน ซึ่งเรื่องเล่ารุ่นหลังมักใช้สกุลหลังแต่งงาน พวกเธอพัฒนาเทคนิคจัดลำดับคำนวณและทำให้เครื่องทำงานเชื่อถือได้ เชื่อมความชำนาญตัวเลขกับวิชาชีพใหม่",
+          "อเดล โกลด์สไตน์ยังมีส่วนสำคัญด้านคู่มือและการสอน การเห็นบทบาทเหล่านี้แก้ประวัติที่เน้นผู้สร้างฮาร์ดแวร์เพียงฝ่ายเดียว เครื่องคำนวณไม่อาจแสดงความสามารถใช้งานได้หากไม่มีผู้แปลงโจทย์ จัดกระบวนการ ตรวจ และอธิบายสิ่งที่เครื่องต้องทำ แรงงานที่ไม่เด่นในภาพเครื่องจึงเป็นส่วนของความสำเร็จโดยตรง"
+        ]
+      },
+      {
+        "heading": "จุดเริ่มภายในความเปลี่ยนแปลงยาวนาน",
+        "paragraphs": [
+          "อีนิแอกใหญ่และใช้พื้นที่กับไฟฟ้ามากเมื่อเทียบยุคหลัง ความสำคัญไม่ใช่การดูเหมือนคอมพิวเตอร์ส่วนบุคคล แต่เป็นการช่วยยืนยันแนวทางปฏิบัติของการคำนวณอิเล็กทรอนิกส์ เครื่องรุ่นต่อมาพัฒนาความจำ การเก็บโปรแกรม ความน่าเชื่อถือ และวิธีกำหนดงานที่สะดวกขึ้น",
+          "การเปิดตัวจึงเป็นจุดเปลี่ยนการมองเห็นและความมั่นใจ ไม่ใช่จุดจบของประวัติคอมพิวเตอร์ งานรวมความต้องการทหาร วิศวกรรมมหาวิทยาลัย ชิ้นส่วนอิเล็กทรอนิกส์ และทักษะโปรแกรมที่กำลังก่อตัว การศึกษาทุกส่วนทำให้เห็นว่าคอมพิวเตอร์เติบโตผ่านระบบคนกับเครื่อง ไม่ใช่ฮาร์ดแวร์ชื่อดังเพียงชิ้นเดียว และช่วยให้จัดสรรการยอมรับแก่ผู้สร้างงานได้ครบกว่าเดิม"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "IEEE Spectrum: ENIAC public demonstration",
+        "url": "https://spectrum.ieee.org/eniac-80-ieee-milestone"
+      },
+      {
+        "label": "US Army: Electronic computers and ENIAC",
+        "url": "https://ftp.arl.mil/mike/comphist/61ordnance/chap2.html"
+      },
+      {
+        "label": "University of Michigan: ENIAC display",
+        "url": "https://cse.engin.umich.edu/about/history/eniac-display/"
+      },
+      {
+        "label": "IEEE Computer Society: Women of ENIAC",
+        "url": "https://www.computer.org/volunteering/awards/pioneer/about-women-of-eniac"
+      },
+      {
+        "label": "Smithsonian: Human Computer Project",
+        "url": "https://womenshistory.si.edu/human-computer-project"
+      },
+      {
+        "label": "National Womens History Museum: Women and computing",
+        "url": "https://www.womenshistory.org/articles/women-and-computing"
+      }
+    ]
+  }
+}

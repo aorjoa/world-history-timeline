@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A long argument published in 1859",
+        "paragraphs": [
+          "Charles Darwin’s On the Origin of Species appeared in London in November 1859. The book argued that species had changed over time and that natural selection could explain important features of adaptation and diversification. Darwin presented it as an abstract of a larger project, but it was substantial enough to connect many kinds of evidence in a sustained argument.",
+          "The publication followed decades of collecting, correspondence, observation, and reflection. Darwin’s voyage on HMS Beagle contributed important experiences, yet the theory did not arrive fully formed during a single island visit. His subsequent work on variation, breeding, distribution, and classification was essential to the book that readers encountered in 1859."
+        ]
+      },
+      {
+        "heading": "Variation and unequal reproduction",
+        "paragraphs": [
+          "The argument began with differences among individuals and the fact that organisms produce more offspring than can all survive and reproduce under limited conditions. If some differences are inherited and affect reproductive success, those differences can become more common over generations. No conscious chooser or foresight is required for this process.",
+          "Darwin used domesticated varieties to make the cumulative effects of selection easier to understand. Breeders could preserve particular differences; in nature, local conditions affected which individuals left descendants. The comparison was an explanatory starting point, rather than a claim that nature literally behaves like a person choosing a planned outcome."
+        ]
+      },
+      {
+        "heading": "An explanation across different kinds of evidence",
+        "paragraphs": [
+          "The book connected its proposal with geographical distribution, affinities among organisms, embryological similarities, and the fossil record. Descent with modification could make sense of nested relationships and of the mixture of resemblance and difference found among living things. Its strength depended on how many observations a common explanation could bring together.",
+          "Darwin also discussed difficulties, including the incompleteness of geological evidence and the challenge of explaining complex structures through gradual change. These discussions are important to the work’s character. The argument did not consist simply of announcing a principle and treating every remaining problem as already solved."
+        ]
+      },
+      {
+        "heading": "Wallace and the circumstances of publication",
+        "paragraphs": [
+          "Alfred Russel Wallace independently developed a closely related explanation of natural selection. His communication to Darwin in 1858 prompted the joint presentation of material by both men at the Linnean Society, arranged through Charles Lyell and Joseph Dalton Hooker. That episode accelerated Darwin’s preparation of the book.",
+          "Acknowledging Wallace corrects the impression that natural selection belonged to an isolated thinker working without contemporary parallels. The publication history also shows the importance of scientific networks: correspondence, editorial decisions, societies, and publishers shaped how an idea reached its audience and how credit was assigned."
+        ]
+      },
+      {
+        "heading": "Influence, revision, and modern understanding",
+        "paragraphs": [
+          "The Origin underwent several English editions during Darwin’s lifetime, with significant revisions. Its reception was neither immediate universal acceptance nor a simple confrontation between all scientists and all religious believers. Readers could accept species change while questioning natural selection’s importance, and their responses depended on varied scientific and philosophical commitments.",
+          "Darwin did not possess the later understanding of genes, DNA, and mutation. Modern evolutionary biology developed through further discoveries and incorporates processes beyond natural selection alone. The book remains a landmark because it made the historical transformation of life a powerful research framework, encouraging investigators to explain patterns of diversity through descent, variation, and testable natural processes rather than treating each species as an unrelated starting point."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Darwin Correspondence Project: Origin",
+        "url": "https://darwinproject.ac.uk/letters/darwins-works-letters/origin"
+      },
+      {
+        "label": "Darwin Correspondence Project: Publication context",
+        "url": "https://www.darwinproject.ac.uk/about-darwin/origin-species"
+      },
+      {
+        "label": "Natural History Museum: Natural selection",
+        "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html"
+      },
+      {
+        "label": "Darwin Online: First edition 1859",
+        "url": "https://darwin-online.org.uk/converted/published/1859_Origin_F373/1859_Origin_F373.html"
+      },
+      {
+        "label": "Linnean Society: Charles Darwin",
+        "url": "https://www.linnean.org/the-society/history-of-science/charles-darwin"
+      },
+      {
+        "label": "Cornell Library: Origin and editions",
+        "url": "https://exhibits-prod.library.cornell.edu/darwin/feature/the-origin-of-species"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ข้อโต้แย้งยาวที่ออกสู่ผู้อ่าน",
+        "paragraphs": [
+          "เดือนพฤศจิกายน ค.ศ. 1859 ชาร์ลส์ ดาร์วินเผยแพร่กำเนิดสปีชีส์ที่ลอนดอน หนังสือเสนอว่าสิ่งมีชีวิตเปลี่ยนแปลงผ่านกาลเวลา และการคัดเลือกโดยธรรมชาติอธิบายลักษณะสำคัญของการปรับตัวและการแตกแขนงได้ แม้ผู้เขียนเรียกงานว่าเป็นบทสรุปจากโครงการใหญ่กว่า แต่เนื้อหาก็เชื่อมหลักฐานหลายชนิดเป็นข้อโต้แย้งอย่างต่อเนื่อง",
+          "เบื้องหลังมีการเก็บตัวอย่าง จดหมาย การสังเกต และการคิดหลายทศวรรษ การเดินทางกับเรือบีเกิลให้ประสบการณ์สำคัญ แต่ทฤษฎีไม่ได้ปรากฏครบถ้วนจากการเยือนเกาะเพียงครั้งเดียว งานต่อมาว่าด้วยความแปรผัน การเพาะพันธุ์ การกระจายทางภูมิศาสตร์ และการจำแนก มีความสำคัญต่อหนังสือที่ผู้อ่านพบใน ค.ศ. 1859"
+        ]
+      },
+      {
+        "heading": "ความแตกต่างกับโอกาสมีลูกหลาน",
+        "paragraphs": [
+          "เหตุผลเริ่มจากความแตกต่างระหว่างสมาชิกของประชากร และการที่สิ่งมีชีวิตให้กำเนิดลูกมากกว่าจำนวนที่อยู่รอดและสืบพันธุ์ได้ทั้งหมดภายใต้ทรัพยากรจำกัด หากความแตกต่างบางอย่างถ่ายทอดได้และส่งผลต่อความสำเร็จในการสืบพันธุ์ ลักษณะนั้นอาจพบมากขึ้นในรุ่นต่อมา กระบวนการไม่ต้องมีผู้เลือกที่มีสติหรือมองเห็นอนาคต",
+          "ดาร์วินใช้พันธุ์สัตว์และพืชเลี้ยงช่วยอธิบายผลสะสมของการคัดเลือก ผู้เพาะพันธุ์รักษาลักษณะที่สนใจ ส่วนในธรรมชาติ เงื่อนไขเฉพาะส่งผลต่อโอกาสทิ้งลูกหลาน การเปรียบเทียบเป็นจุดเริ่มต้นให้เข้าใจ ไม่ได้หมายความว่าธรรมชาติเป็นบุคคลซึ่งวางแผนเลือกผลปลายทางไว้แล้ว"
+        ]
+      },
+      {
+        "heading": "คำอธิบายที่เชื่อมหลักฐานหลายด้าน",
+        "paragraphs": [
+          "หนังสือเชื่อมข้อเสนอกับการกระจายของสิ่งมีชีวิต ความใกล้เคียงระหว่างกลุ่ม ความคล้ายในระยะตัวอ่อน และซากดึกดำบรรพ์ แนวคิดการสืบเชื้อสายพร้อมการเปลี่ยนแปลงอธิบายความสัมพันธ์ที่ซ้อนเป็นกลุ่ม และการมีทั้งความเหมือนกับความต่างได้ พลังของข้อเสนอจึงอยู่ที่จำนวนรูปแบบซึ่งอธิบายร่วมกันได้",
+          "ดาร์วินยังอภิปรายความยาก เช่น บันทึกทางธรณีวิทยาที่ไม่ครบและการอธิบายโครงสร้างซับซ้อนด้วยการเปลี่ยนทีละน้อย เนื้อหาส่วนนี้สำคัญ เพราะแสดงว่างานไม่ได้เพียงประกาศหลักการแล้วถือว่าปัญหาทั้งหมดจบ การยอมรับช่องว่างเปิดทางให้การสังเกตและการให้เหตุผลเพิ่มเติมทำงานต่อได้"
+        ]
+      },
+      {
+        "heading": "วอลเลซกับเงื่อนไขของการตีพิมพ์",
+        "paragraphs": [
+          "อัลเฟรด รัสเซล วอลเลซพัฒนาคำอธิบายการคัดเลือกโดยธรรมชาติที่ใกล้เคียงกันอย่างเป็นอิสระ การติดต่อถึงดาร์วินใน ค.ศ. 1858 นำไปสู่การเสนอเนื้อหาของทั้งสองต่อสมาคมลินเนียน โดยชาร์ลส์ ไลเอลล์และโจเซฟ ดาลตัน ฮุกเกอร์ช่วยจัดการ เหตุการณ์เร่งให้ดาร์วินเตรียมหนังสือฉบับที่ตีพิมพ์ในปีถัดมา",
+          "การยอมรับบทบาทวอลเลซช่วยแก้ภาพที่ว่าความคิดนี้เป็นของนักคิดโดดเดี่ยวซึ่งไม่มีผู้ร่วมยุคมองใกล้เคียงกัน ประวัติการพิมพ์ยังแสดงความสำคัญของเครือข่าย จดหมาย การตัดสินใจของผู้จัดพิมพ์ สมาคม และบรรณาธิการกำหนดทั้งการเข้าถึงผู้อ่านและการจัดสรรชื่อเสียงให้ผู้เกี่ยวข้อง"
+        ]
+      },
+      {
+        "heading": "การรับรู้ที่เปลี่ยนและความรู้รุ่นหลัง",
+        "paragraphs": [
+          "กำเนิดสปีชีส์มีฉบับภาษาอังกฤษหลายครั้งในช่วงชีวิตดาร์วินและแก้เนื้อหาอย่างมีนัยสำคัญ การตอบรับไม่ได้เป็นการยอมรับทันทีทุกคน หรือการเผชิญหน้าระหว่างนักวิทยาศาสตร์ทั้งหมดกับผู้เชื่อศาสนาทั้งหมด ผู้อ่านบางคนยอมรับการเปลี่ยนสปีชีส์แต่สงสัยบทบาทของการคัดเลือก แต่ละฝ่ายมีเงื่อนไขทางวิทยาศาสตร์และปรัชญาต่างกัน",
+          "ดาร์วินยังไม่มีความเข้าใจเรื่องยีน ดีเอ็นเอ และการกลายพันธุ์แบบปัจจุบัน ชีววิทยาวิวัฒนาการพัฒนาจากการค้นพบต่อมาและรวมกระบวนการอื่นนอกเหนือการคัดเลือกด้วย หนังสือยังเป็นหลักหมายเพราะทำให้ประวัติการเปลี่ยนแปลงของชีวิตกลายเป็นกรอบวิจัยที่มีพลัง ชวนให้หาคำอธิบายความหลากหลายผ่านการสืบเชื้อสาย ความแปรผัน และกระบวนการธรรมชาติที่ตรวจสอบได้ แทนการมองแต่ละชนิดเป็นจุดเริ่มต้นที่ไม่สัมพันธ์กัน"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Darwin Correspondence Project: Origin",
+        "url": "https://darwinproject.ac.uk/letters/darwins-works-letters/origin"
+      },
+      {
+        "label": "Darwin Correspondence Project: Publication context",
+        "url": "https://www.darwinproject.ac.uk/about-darwin/origin-species"
+      },
+      {
+        "label": "Natural History Museum: Natural selection",
+        "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html"
+      },
+      {
+        "label": "Darwin Online: First edition 1859",
+        "url": "https://darwin-online.org.uk/converted/published/1859_Origin_F373/1859_Origin_F373.html"
+      },
+      {
+        "label": "Linnean Society: Charles Darwin",
+        "url": "https://www.linnean.org/the-society/history-of-science/charles-darwin"
+      },
+      {
+        "label": "Cornell Library: Origin and editions",
+        "url": "https://exhibits-prod.library.cornell.edu/darwin/feature/the-origin-of-species"
+      }
+    ]
+  }
+}

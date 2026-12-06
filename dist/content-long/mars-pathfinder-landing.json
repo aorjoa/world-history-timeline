@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Post-Viking Hiatus and the Low-Cost Discovery Shift",
+        "paragraphs": [
+          "Following the twin Viking landings of 1976, NASA's exploration of the Martian surface entered a two-decade hiatus marked by escalating spacecraft budgets and the catastrophic loss of the Mars Observer orbiter in 1993. In response, NASA Administrator Daniel Goldin championed a \"faster, better, cheaper\" management ethos, establishing the Discovery Program to prioritize compact, fixed-price missions developed within tight schedules rather than multibillion-dollar flagship spacecraft.",
+          "Selected in 1993 as the second Discovery mission and managed by the Jet Propulsion Laboratory (JPL) in California, Mars Pathfinder was engineered in roughly three years at a total cost of about 265 million dollars, a fraction of Viking's expense. Originally conceived as a technology demonstration for low-cost entry systems, the mission incorporated a small rover named Sojourner after abolitionist and women's rights advocate Sojourner Truth."
+        ]
+      },
+      {
+        "heading": "Airbag Touchdown in Ares Vallis",
+        "paragraphs": [
+          "Launched aboard a Delta II rocket on 4 December 1996, Mars Pathfinder flew directly toward Mars without entering orbit first, plunging into the planet's thin atmosphere on 4 July 1997. A heat shield absorbed peak atmospheric friction before a supersonic parachute slowed the descent; seconds before touchdown, solid-fuel retrorockets fired while four multi-lobed, high-strength Vectran airbags inflated around the tetrahedral lander.",
+          "Severing its tether roughly 100 meters above the surface, the airbag-wrapped spacecraft struck the rocky floodplain of Ares Vallis at around 14 meters per second and bounced at least fifteen times before coming to rest. Once the airbags deflated and retracted, three triangular solar-paneled side petals unfolded to upright the craft, which NASA renamed the Carl Sagan Memorial Station in honor of the late astronomer."
+        ]
+      },
+      {
+        "heading": "Sojourner and Autonomous Rover Engineering",
+        "paragraphs": [
+          "On 6 July 1997, the six-wheeled Sojourner rover—measuring 65 centimeters long and weighing 10.6 kilograms—rolled down a deployment ramp onto Martian regolith, becoming the first wheeled vehicle to operate successfully on another planet. Built around a titanium rocker-bogie suspension that kept all six wheels grounded over jagged terrain, Sojourner ran on a top-mounted solar panel backed by non-rechargeable lithium batteries.",
+          "Because radio signals took over ten minutes each way between Earth and Mars, engineers at JPL could not steer Sojourner in real time. Instead, the rover relied on an onboard radiation-hardened Intel 80C85 microprocessor with 500 kilobytes of memory, paired with five laser-stripe projectors and stereo cameras that detected boulders or steep drops, allowing Sojourner to navigate safely between daily command uploads."
+        ]
+      },
+      {
+        "heading": "Scientific Discoveries and a Global Internet Milestone",
+        "paragraphs": [
+          "Designed for a seven-sol rover mission and a thirty-sol lander baseline, Pathfinder operated for 83 sols in Ares Vallis, an ancient outflow channel chosen for its diverse flood-swept boulders. Using its Alpha Proton X-ray Spectrometer (APXS), Sojourner examined rocks nicknamed \"Barnacle Bill\" and \"Yogi,\" identifying silica-rich volcanic compositions and rounded pebbles consistent with the action of ancient liquid water.",
+          "Meanwhile, the Imager for Mars Pathfinder (IMP) stereo camera and meteorology sensors returned more than 16,500 lander images, 550 rover photographs, and millions of atmospheric pressure, wind, and temperature measurements, revealing passing dust devils and early-morning ice clouds. Equally transformative was public engagement: NASA's mission websites logged over 566 million hits during the first month—47 million on 8 July alone—marking an unprecedented global internet milestone."
+        ]
+      },
+      {
+        "heading": "Mission Conclusion and Enduring Planetary Legacy",
+        "paragraphs": [
+          "Final radio contact with the Carl Sagan Memorial Station occurred on 27 September 1997, likely halted when subzero Martian nights exhausted the lander's battery, and NASA formally ended the mission on 10 March 1998. By then, Sojourner had driven approximately 100 meters, and the mission had transmitted 2.6 gigabits of data, proving that streamlined teams and adapted commercial electronics could deliver rigorous interplanetary science.",
+          "Mars Pathfinder reshaped robotic planetary exploration for decades. Its airbag landing architecture and rocker-bogie chassis directly informed the twin Mars Exploration Rovers Spirit and Opportunity in 2004, enabling multi-year geological surveys across distant craters. Likewise, Sojourner's autonomous hazard-avoidance software and mobile spectrometer approach established the operational foundation for the larger, nuclear-powered Curiosity and Perseverance rovers, anchoring modern astrobiological exploration on Mars."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA · Mars Pathfinder",
+        "url": "https://science.nasa.gov/mission/mars-pathfinder/"
+      },
+      {
+        "label": "NASA Jet Propulsion Laboratory · Mars Pathfinder Mission Overview",
+        "url": "https://www.jpl.nasa.gov/missions/mars-pathfinder"
+      },
+      {
+        "label": "Encyclopædia Britannica · Mars Pathfinder",
+        "url": "https://www.britannica.com/topic/Mars-Pathfinder"
+      },
+      {
+        "label": "Smithsonian National Air and Space Museum · Mars Pathfinder Engineering Model",
+        "url": "https://airandspace.si.edu/collection-objects/engineering-model-lander-mars-pathfinder/nasm_A19990073000"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ช่วงเว้นว่างหลังยุคไวกิงและแนวทางภารกิจดิสคัฟเวอรีต้นทุนต่ำ",
+        "paragraphs": [
+          "หลังภารกิจไวกิงในปี 1976 การสำรวจพื้นผิวดาวอังคารของนาซาเว้นว่างนานกว่าสองทศวรรษ เนื่องจากต้นทุนยานอวกาศที่สูงขึ้นและความล้มเหลวของยานมาร์สออบเซิร์ฟเวอร์ในปี 1993 แดเนียล โกลดิน ผู้อำนวยการนาซาจึงผลักดันแนวคิด \"เร็วกว่า ดีกว่า ประหยัดกว่า\" ผ่านโครงการดิสคัฟเวอรี เพื่อสร้างภารกิจขนาดกะทัดรัดที่ใช้งบประมาณจำกัดแทนยานเรือธงราคาแพง",
+          "มาร์สพาธไฟน์เดอร์ได้รับเลือกเป็นภารกิจลำดับที่สองของโครงการดิสคัฟเวอรีในปี 1993 และพัฒนาโดยห้องปฏิบัติการแรงขับเคลื่อนไอพ่น (เจพีแอล) ในแคลิฟอร์เนีย ยานถูกสร้างเสร็จในเวลาราวสามปีด้วยงบประมาณทั้งหมดประมาณ 265 ล้านดอลลาร์ ซึ่งน้อยกว่าโครงการไวกิงหลายเท่า เดิมทีมุ่งทดสอบเทคโนโลยีการลงจอดราคาประหยัด ก่อนผนวกโซเจอร์เนอร์ รถสำรวจที่ตั้งชื่อตามนักต่อสู้เพื่อสิทธิพลเมืองชาวอเมริกัน"
+        ]
+      },
+      {
+        "heading": "การลงจอดด้วยถุงลมนิรภัยในแอ่งอาเรสแวลลิส",
+        "paragraphs": [
+          "มาร์สพาธไฟน์เดอร์ถูกปล่อยขึ้นสู่อวกาศด้วยจรวดเดลตา 2 เมื่อวันที่ 4 ธันวาคม 1996 และมุ่งหน้าสู่ดาวอังคารโดยตรงโดยไม่เข้าสู่วงโคจรก่อน เมื่อพุ่งเข้าสู่ชั้นบรรยากาศอันเบาบางในวันที่ 4 กรกฎาคม 1997 แผ่นกันความร้อนช่วยลดความเสียดสี ตามด้วยร่มชูชีพความเร็วเหนือเสียง จรวดขับถอยเชื้อเพลิงแข็งจุดระเบิดก่อนถึงพื้นไม่กี่วินาที พร้อมกับการพองตัวของถุงลมนิรภัยผ้าเวกแทรนสี่ชุดรอบตัวยานทรงสี่หน้า",
+          "หลังตัดสายยึดร่มชูชีพที่ระดับความสูงราว 100 เมตร ยานที่ห่อหุ้มด้วยถุงลมนิรภัยได้กระแทกที่ราบน้ำท่วมโบราณอาเรสแวลลิสด้วยความเร็วประมาณ 14 เมตรต่อวินาที และกระดอนไปตามพื้นผิวอย่างน้อยสิบห้าครั้งก่อนหยุดนิ่ง เมื่อถุงลมยุบตัวและถูกดึงเก็บ กลีบแผงโซลาร์เซลล์รูปสามเหลี่ยมทั้งสามด้านก็คลี่ออกเพื่อพลิกยานให้ตั้งตรง โดยนาซาได้ตั้งชื่อสถานีฐานนี้ว่าสถานีอนุสรณ์คาร์ล เซแกน เพื่อรำลึกถึงนักดาราศาสตร์ผู้ล่วงลับ"
+        ]
+      },
+      {
+        "heading": "โซเจอร์เนอร์และวิศวกรรมหุ่นยนต์เคลื่อนที่อัตโนมัติ",
+        "paragraphs": [
+          "เมื่อวันที่ 6 กรกฎาคม 1997 รถสำรวจหกล้อโซเจอร์เนอร์ซึ่งมีความยาว 65 เซนติเมตรและหนัก 10.6 กิโลกรัม ได้เคลื่อนตัวลงทางลาดสู่พื้นดินดาวอังคาร นับเป็นยานพาหนะติดล้อคันแรกที่ปฏิบัติงานสำเร็จบนดาวเคราะห์ดวงอื่น โครงสร้างระบบกันสะเทือนไทเทเนียมแบบร็อกเกอร์-โบกีช่วยให้ทุกล้อสัมผัสพื้นผิวขรุขระได้ตลอดเวลา โดยใช้พลังงานจากแผงโซลาร์เซลล์ด้านบนร่วมกับแบตเตอรี่ลิเทียมแบบใช้แล้วทิ้ง",
+          "เนื่องจากสัญญาณวิทยุระหว่างโลกกับดาวอังคารใช้เวลาเดินทางเที่ยวละกว่าสิบนาที ทีมวิศวกรที่เจพีแอลจึงไม่สามารถบังคับโซเจอร์เนอร์แบบทันทีได้ ตัวรถจึงพึ่งพาหน่วยประมวลผลอินเทล 80C85 ชนิดทนรังสีพร้อมหน่วยความจำ 500 กิโลไบต์ ทำงานร่วมกับเครื่องฉายแถบเลเซอร์ห้าจุดและกล้องสเตอริโอเพื่อตรวจจับก้อนหินหรือลาดชัน ทำให้โซเจอร์เนอร์หลบเลี่ยงอุปสรรคได้เองระหว่างรอชุดคำสั่งประจำวัน"
+        ]
+      },
+      {
+        "heading": "การค้นพบทางวิทยาศาสตร์และปรากฏการณ์อินเทอร์เน็ตระดับโลก",
+        "paragraphs": [
+          "แม้ภารกิจเดิมจะกำหนดอายุงานของรถสำรวจไว้เพียง 7 ซอล และยานแม่ 30 ซอล แต่มาร์สพาธไฟน์เดอร์กลับปฏิบัติงานได้นานถึง 83 ซอลในแอ่งอาเรสแวลลิส ซึ่งเป็นร่องน้ำไหลออกโบราณที่พัดพาก้อนหินหลากชนิดมารวมกัน โซเจอร์เนอร์ใช้เครื่องวัดสเปกตรัมรังสีเอกซ์และอนุภาคแอลฟา-โปรตอน (APXS) วิเคราะห์หินชื่อ \"บาร์นาเคิล บิล\" และ \"โยกี\" จนพบแร่ซิลิกาสูงและก้อนกรวดกลมมนที่สะท้อนร่องรอยของน้ำในอดีต",
+          "ขณะเดียวกัน กล้องสเตอริโอของยานแม่และชุดตรวจวัดอุตุนิยมวิทยาได้ส่งภาพถ่ายกลับโลกกว่า 16,500 ภาพ ภาพจากรถสำรวจอีก 550 ภาพ รวมถึงข้อมูลความกดอากาศ กระแสลม และอุณหภูมิอีกนับล้านชุด เผยให้เห็นพายุหมุนฝุ่นและเมฆน้ำแข็งยามเช้า นอกจากนี้ภารกิจยังสร้างสถิติใหม่ในยุคดิจิทัล โดยเว็บไซต์ของนาซามียอดเข้าชมกว่า 566 ล้านครั้งในเดือนแรก และสูงถึง 47 ล้านครั้งในวันที่ 8 กรกฎาคมเพียงวันเดียว"
+        ]
+      },
+      {
+        "heading": "การสิ้นสุดภารกิจและมรดกต่อการสำรวจดาวเคราะห์",
+        "paragraphs": [
+          "การติดต่อครั้งสุดท้ายกับสถานีอนุสรณ์คาร์ล เซแกนเกิดขึ้นเมื่อวันที่ 27 กันยายน 1997 คาดว่าเกิดจากแบตเตอรี่เสื่อมสภาพในคืนอันหนาวจัดของดาวอังคาร ก่อนที่นาซาจะยุติภารกิจอย่างเป็นทางการในวันที่ 10 มีนาคม 1998 โซเจอร์เนอร์เดินทางรวมราว 100 เมตรและส่งข้อมูล 2.6 กิกะบิต พิสูจน์ว่าทีมขนาดเล็กและอุปกรณ์ดัดแปลงเชิงพาณิชย์สามารถสำรวจอวกาศลึกได้สำเร็จ",
+          "มาร์สพาธไฟน์เดอร์ได้พลิกโฉมการสำรวจระบบสุริยะด้วยหุ่นยนต์ในทศวรรษต่อมา ระบบถุงลมนิรภัยและช่วงล่างร็อกเกอร์-โบกีถูกต่อยอดโดยตรงสู่รถสำรวจสปิริตและออปพอร์ทูนิตีในปี 2004 ส่วนระบบหลบหลีกสิ่งกีดขวางอัตโนมัติและเครื่องวิเคราะห์หินเคลื่อนที่ก็เป็นรากฐานให้ยานคิวริออซิตีและเพอร์เซอเวียแรนซ์ในการศึกษาประวัติศาสตร์น้ำและร่องรอยชีวิตบนดาวอังคาร"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA · Mars Pathfinder",
+        "url": "https://science.nasa.gov/mission/mars-pathfinder/"
+      },
+      {
+        "label": "NASA Jet Propulsion Laboratory · Mars Pathfinder",
+        "url": "https://www.jpl.nasa.gov/missions/mars-pathfinder"
+      },
+      {
+        "label": "Encyclopædia Britannica · Mars Pathfinder",
+        "url": "https://www.britannica.com/topic/Mars-Pathfinder"
+      },
+      {
+        "label": "Smithsonian National Air and Space Museum · Mars Pathfinder Engineering Model",
+        "url": "https://airandspace.si.edu/collection-objects/engineering-model-lander-mars-pathfinder/nasm_A19990073000"
+      }
+    ]
+  }
+}

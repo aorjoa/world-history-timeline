@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Reaching a distant world",
+        "paragraphs": [
+          "On 14 July 2015, NASA’s New Horizons spacecraft flew past Pluto, providing the first close examination of the dwarf planet and its moons. Until then, telescopes had supplied important measurements but only limited surface detail. The encounter transformed a distant point of astronomical interest into a world with identifiable landscapes. It was a flyby rather than an orbital mission, so the spacecraft had a brief opportunity to collect its most detailed observations before continuing outward.",
+          "The journey began with launch on 19 January 2006. A gravity assist at Jupiter in February 2007 helped shape the route to Pluto. More than nine years separated departure from closest approach, requiring long-term planning, spacecraft monitoring, and careful navigation. The milestone records the encounter itself, while its achievement depended on the many decisions and operations that made that encounter possible."
+        ]
+      },
+      {
+        "heading": "Operating across a long communication delay",
+        "paragraphs": [
+          "At Pluto’s distance, signals took hours to cross the space between spacecraft and Earth. Controllers could not steer each observation in real time as though operating a nearby camera. The encounter therefore required a prepared sequence of commands, reliable orientation, and the ability to store data for later transmission. Instruments had to observe at the appropriate moments while the geometry of the flyby changed rapidly.",
+          "A temporary safe-mode interruption on 4 July added urgency shortly before the encounter, but normal scientific operations resumed on 7 July. The later confirmation of success mattered because the spacecraft could not simultaneously point every instrument at Pluto and continuously send all its results home. The public moment of celebration followed engineering evidence that the programmed activities had taken place, rather than an immediate live broadcast of every discovery."
+        ]
+      },
+      {
+        "heading": "A surface with an unexpected variety",
+        "paragraphs": [
+          "The observations revealed mountains, contrasting terrains, and a broad region of nitrogen ice within Pluto’s recognizable heart-shaped feature. Such landscapes made it clear that a small, cold body could have a more complicated geological history than a simple frozen remnant. Ice on Pluto is not a single material: different substances respond differently to temperature and pressure, and that variety is essential to interpreting the surface.",
+          "Relatively smooth regions and differences in crater abundance provided evidence for contrasting surface histories. Scientists used those patterns to investigate renewal and geological activity. These are interpretations built from observations, not direct films of every process operating over millions of years. The distinction helps explain why the images generated new research questions about energy, ice movement, and the persistence of activity far from the Sun."
+        ]
+      },
+      {
+        "heading": "Atmosphere, moons, and information returning home",
+        "paragraphs": [
+          "Pictures taken after the encounter showed sunlight illuminating layers of haze around Pluto. Spectroscopic and occultation observations added information about the atmosphere and surface composition. The mission also studied Charon and Pluto’s smaller moons, making the target a system of interacting bodies rather than a single isolated object. Differences between Pluto and Charon became especially useful for comparing their geological histories.",
+          "The complete encounter dataset took more than fifteen months to reach Earth. That delay reflects the limits of transmitting information across enormous distances, not a lack of scientific interest in the results. Images and measurements arrived over time, allowing investigators to refine early interpretations. The date of closest approach and the period of scientific discovery therefore overlap without being identical."
+        ]
+      },
+      {
+        "heading": "What the flyby changed",
+        "paragraphs": [
+          "New Horizons expanded the empirical study of the outer Solar System. It showed why distant icy bodies deserve investigation as varied physical worlds, while preserving the limits of a single reconnaissance. Not every part of Pluto was seen equally well, and many questions require further analysis or future missions. The encounter’s significance lies in replacing broad assumptions with detailed evidence and in demonstrating the engineering needed to examine a remote destination through a short, carefully planned passage."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — New Horizons mission",
+        "url": "https://science.nasa.gov/mission/new-horizons/"
+      },
+      {
+        "label": "NASA — Haze and flowing ice, July 2015",
+        "url": "https://www.nasa.gov/news-release/nasas-new-horizons-team-finds-haze-flowing-ice-on-pluto/"
+      },
+      {
+        "label": "NASA — Blue haze and water ice",
+        "url": "https://www.nasa.gov/missions/new-horizons-finds-blue-skies-and-water-ice-on-pluto/"
+      },
+      {
+        "label": "NASA — Extended atmosphere",
+        "url": "https://www.nasa.gov/missions/new-horizons-reveals-plutos-extended-atmosphere/"
+      },
+      {
+        "label": "Johns Hopkins APL — Completion of data return",
+        "url": "https://www.jhuapl.edu/news/news-releases/161028-pluto-exploration-complete-new-horizons-returns-last-bits-2015-flyby-data-earth"
+      },
+      {
+        "label": "Annual Review of Astronomy and Astrophysics — Pluto system review",
+        "url": "https://doi.org/10.1146/annurev-astro-081817-051935"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "เดินทางถึงโลกอันห่างไกล",
+        "paragraphs": [
+          "วันที่ 14 กรกฎาคม ค.ศ. 2015 ยานนิวฮอไรซันส์ของนาซาบินผ่านดาวพลูโต และตรวจสอบดาวเคราะห์แคระกับดวงจันทร์จากระยะใกล้เป็นครั้งแรก ก่อนหน้านั้นกล้องโทรทรรศน์ให้การวัดที่สำคัญ แต่แสดงรายละเอียดพื้นผิวได้จำกัด การเผชิญหน้าทำให้วัตถุห่างไกลซึ่งเป็นหัวข้อทางดาราศาสตร์ กลายเป็นโลกที่มองเห็นภูมิประเทศจำแนกได้ ภารกิจเป็นการบินผ่าน ไม่ใช่การเข้าสู่วงโคจร ยานจึงมีช่วงเวลาสั้นสำหรับเก็บข้อมูลที่ละเอียดที่สุดก่อนเดินทางออกไปต่อ",
+          "การเดินทางเริ่มเมื่อปล่อยยานวันที่ 19 มกราคม 2006 การใช้แรงโน้มถ่วงของดาวพฤหัสบดีช่วยปรับการเดินทางในเดือนกุมภาพันธ์ 2007 เป็นส่วนหนึ่งของเส้นทางไปพลูโต เวลากว่าเก้าปีคั่นระหว่างการออกเดินทางกับการเข้าใกล้ที่สุด จึงต้องวางแผนระยะยาว เฝ้าติดตามยาน และนำทางแม่นยำ หมุดหมายบันทึกวันเผชิญหน้า แต่ความสำเร็จอาศัยการตัดสินใจและปฏิบัติการจำนวนมากก่อนหน้านั้น"
+        ]
+      },
+      {
+        "heading": "ทำงานท่ามกลางความล่าช้าของสัญญาณ",
+        "paragraphs": [
+          "ที่ระยะของพลูโต สัญญาณต้องใช้เวลาหลายชั่วโมงเดินทางระหว่างยานกับโลก ผู้ควบคุมจึงสั่งการสังเกตแต่ละขั้นแบบทันทีเหมือนถือกล้องใกล้ตัวไม่ได้ การเผชิญหน้าต้องมีลำดับคำสั่งเตรียมไว้ล่วงหน้า การรักษาทิศทางที่เชื่อถือได้ และความสามารถเก็บข้อมูลไว้ส่งภายหลัง เครื่องมือต้องสังเกตในช่วงเวลาที่เหมาะ ขณะที่ตำแหน่งสัมพันธ์ระหว่างยานกับเป้าหมายเปลี่ยนอย่างรวดเร็ว",
+          "การเข้าสู่โหมดปลอดภัยชั่วคราวเมื่อวันที่ 4 กรกฎาคมเพิ่มความเร่งด่วนก่อนเผชิญหน้าไม่นาน แต่ยานกลับทำงานวิทยาศาสตร์ปกติได้วันที่ 7 กรกฎาคม การได้รับข้อความยืนยันความสำเร็จภายหลังมีความหมายมาก เพราะยานไม่สามารถหันเครื่องมือทุกอย่างไปพลูโตและส่งข้อมูลทั้งหมดกลับตลอดเวลาได้พร้อมกัน ช่วงเวลาฉลองของสาธารณชนจึงตามหลังหลักฐานทางวิศวกรรมว่ากิจกรรมที่ตั้งโปรแกรมไว้ดำเนินสำเร็จ ไม่ใช่การถ่ายทอดสดการค้นพบทุกอย่างในทันที"
+        ]
+      },
+      {
+        "heading": "พื้นผิวที่หลากหลายเกินภาพคาดเดา",
+        "paragraphs": [
+          "การสังเกตเผยภูเขา พื้นที่สีและลักษณะต่างกัน รวมถึงบริเวณน้ำแข็งไนโตรเจนกว้างภายในรูปหัวใจที่เป็นเอกลักษณ์ของพลูโต ภูมิประเทศเหล่านี้แสดงว่าวัตถุขนาดเล็กและเย็นจัดอาจมีประวัติธรณีวิทยาซับซ้อนกว่าการเป็นเศษซากแช่แข็งเรียบง่าย น้ำแข็งบนพลูโตไม่ได้หมายถึงสารชนิดเดียว สารต่างชนิดตอบสนองต่ออุณหภูมิและความดันต่างกัน ความหลากหลายนี้จำเป็นต่อการตีความพื้นผิว",
+          "พื้นที่ค่อนข้างเรียบกับความแตกต่างของจำนวนหลุมอุกกาบาตเป็นหลักฐานว่าพื้นผิวมีประวัติไม่เหมือนกัน นักวิทยาศาสตร์ใช้รูปแบบเหล่านี้ศึกษาการเกิดพื้นผิวใหม่และกิจกรรมธรณีวิทยา ทั้งหมดเป็นการตีความจากการสังเกต ไม่ใช่ภาพยนตร์ที่บันทึกทุกกระบวนการตลอดหลายล้านปี ความแตกต่างนี้ช่วยอธิบายว่าเหตุใดภาพจึงสร้างคำถามวิจัยใหม่เกี่ยวกับพลังงาน การเคลื่อนตัวของน้ำแข็ง และการคงกิจกรรมในโลกที่อยู่ไกลดวงอาทิตย์"
+        ]
+      },
+      {
+        "heading": "บรรยากาศ ดวงจันทร์ และข้อมูลกลับโลก",
+        "paragraphs": [
+          "ภาพหลังการบินผ่านแสดงแสงอาทิตย์ส่องผ่านชั้นหมอกบางรอบพลูโต การวิเคราะห์สเปกตรัมและการสังเกตขณะวัตถุบังแหล่งกำเนิดแสงเพิ่มข้อมูลเกี่ยวกับบรรยากาศและองค์ประกอบพื้นผิว ยานยังศึกษาคารอนและดวงจันทร์เล็กของพลูโต ทำให้เป้าหมายเป็นระบบของวัตถุหลายดวง ไม่ใช่วัตถุโดดเดี่ยวเพียงดวงเดียว ความแตกต่างระหว่างพลูโตกับคารอนมีประโยชน์มากในการเปรียบเทียบประวัติธรณีวิทยา",
+          "ข้อมูลทั้งหมดจากการเผชิญหน้าใช้เวลากว่าสิบห้าเดือนจึงส่งถึงโลกครบ ความล่าช้าสะท้อนข้อจำกัดของการส่งข้อมูลข้ามระยะทางมหาศาล ไม่ใช่การขาดความสนใจต่อผลวิทยาศาสตร์ ภาพและการวัดทยอยมาถึง ทำให้นักวิจัยปรับปรุงความเข้าใจระยะแรกได้ วันเข้าใกล้ที่สุดกับช่วงเวลาการค้นพบทางวิทยาศาสตร์จึงเกี่ยวข้องกัน แต่ไม่ใช่ช่วงเวลาเดียวกันทั้งหมด"
+        ]
+      },
+      {
+        "heading": "การเปลี่ยนฐานความรู้ของระบบสุริยะชั้นนอก",
+        "paragraphs": [
+          "นิวฮอไรซันส์ขยายการศึกษาระบบสุริยะชั้นนอกด้วยหลักฐานจริง แสดงว่าวัตถุน้ำแข็งห่างไกลควรได้รับการศึกษาในฐานะโลกทางกายภาพที่หลากหลาย พร้อมกันนั้นยังมีข้อจำกัดของการลาดตระเวนเพียงครั้งเดียว ไม่ใช่ทุกส่วนของพลูโตที่เห็นชัดเท่ากัน และคำถามจำนวนมากต้องวิเคราะห์ต่อหรือใช้ภารกิจอนาคต ความสำคัญอยู่ที่การแทนสมมติฐานกว้างด้วยข้อมูลละเอียด และการสาธิตงานวิศวกรรมที่ทำให้ตรวจสอบจุดหมายห่างไกลได้ผ่านช่วงบินสั้นซึ่งวางแผนอย่างรอบคอบ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — New Horizons mission",
+        "url": "https://science.nasa.gov/mission/new-horizons/"
+      },
+      {
+        "label": "NASA — Haze and flowing ice, July 2015",
+        "url": "https://www.nasa.gov/news-release/nasas-new-horizons-team-finds-haze-flowing-ice-on-pluto/"
+      },
+      {
+        "label": "NASA — Blue haze and water ice",
+        "url": "https://www.nasa.gov/missions/new-horizons-finds-blue-skies-and-water-ice-on-pluto/"
+      },
+      {
+        "label": "NASA — Extended atmosphere",
+        "url": "https://www.nasa.gov/missions/new-horizons-reveals-plutos-extended-atmosphere/"
+      },
+      {
+        "label": "Johns Hopkins APL — Completion of data return",
+        "url": "https://www.jhuapl.edu/news/news-releases/161028-pluto-exploration-complete-new-horizons-returns-last-bits-2015-flyby-data-earth"
+      },
+      {
+        "label": "Annual Review of Astronomy and Astrophysics — Pluto system review",
+        "url": "https://doi.org/10.1146/annurev-astro-081817-051935"
+      }
+    ]
+  }
+}

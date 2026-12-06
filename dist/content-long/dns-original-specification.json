@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "The naming problem of a growing network",
+        "paragraphs": [
+          "In November 1983, Paul Mockapetris published RFC 882 and RFC 883, the first specifications of the Domain Name System. These documents addressed a practical difficulty created by network growth: people needed stable names for resources, while computers needed usable addressing information. A system that worked for a comparatively small research network could become difficult to maintain as machines and administrative communities multiplied. Naming was therefore part of the infrastructure needed to make interconnected networks manageable.",
+          "Earlier practice relied on a centrally maintained host table. Copies could be distributed, but additions and changes still created coordination work. Mockapetris, working at the University of Southern California’s Information Sciences Institute, proposed a distributed alternative. This was not the invention of the Internet itself. It was a way of organizing shared information so that a growing Internet would not require one office to maintain every individual name-to-address association."
+        ]
+      },
+      {
+        "heading": "Dividing responsibility without abandoning shared rules",
+        "paragraphs": [
+          "DNS arranged names in a hierarchy. Different organizations could take responsibility for different parts of that hierarchy, while agreeing on conventions that allowed software to navigate it. The important innovation was both technical and organizational: authority over a portion of the namespace could be delegated. A network could contain many separately managed systems without demanding that every administrator surrender all local responsibility to a central naming service.",
+          "This structure also separates a name from one particular machine address. A name is a reference that can remain meaningful even when the information associated with it changes. That separation does not make every change instantaneous or automatically correct. Administrators still have to publish accurate records, and software must follow agreed procedures for retrieving them. The milestone therefore concerns a disciplined method of coordination, rather than a magical elimination of network maintenance."
+        ]
+      },
+      {
+        "heading": "Servers, resolvers, and reusable answers",
+        "paragraphs": [
+          "The specifications distinguished the services that hold naming information from the software that asks for it. Name servers answer questions about data they manage or have learned. Resolvers undertake the work of obtaining an answer for an application. Depending on the circumstances, finding an answer may involve consulting more than one server. This division lets applications use a shared naming infrastructure without each application maintaining a complete global directory.",
+          "Caching allows previously obtained information to be reused for a limited period. It reduces repeated communication and distributes the workload, but also means an older answer may remain visible until its permitted lifetime expires. DNS records carry types, so the system can express different kinds of information rather than treating every answer as an undifferentiated string. These details connect the conceptual hierarchy to the practical behavior of cooperating programs."
+        ]
+      },
+      {
+        "heading": "Publication was a stage in continuing development",
+        "paragraphs": [
+          "The two 1983 documents served different purposes. RFC 882 described concepts and facilities; RFC 883 addressed implementation and specification. The latter explicitly warned that some format descriptions were preliminary. This is valuable historical evidence: the first publication should not be mistaken for a timeless, finished version of the protocol. Engineers were documenting an approach that still needed testing, clarification, and operational experience.",
+          "In 1987, RFC 1034 and RFC 1035 superseded the earlier documents. Their existence shows how Internet standards evolved through revision rather than remaining fixed at the moment of invention. Open specifications enabled independently written systems to aim for compatible external behavior. The resulting infrastructure depended on implementers, network operators, and participating institutions as well as the person credited with the original design."
+        ]
+      },
+      {
+        "heading": "Why this milestone matters",
+        "paragraphs": [
+          "DNS made decentralized administration compatible with a commonly understood naming framework. Its historical significance is not simply that names are easier for people to remember than numerical addresses. It also supplied a way for many organizations to cooperate while the network expanded. Reading the original RFCs alongside later replacements helps distinguish the initial proposal from subsequent refinement. That distinction preserves the achievement without attributing every later feature of Internet naming to a single publication in 1983."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "RFC 882 — Concepts and facilities",
+        "url": "https://www.rfc-editor.org/rfc/rfc882"
+      },
+      {
+        "label": "RFC 883 — Implementation specification",
+        "url": "https://www.rfc-editor.org/rfc/rfc883"
+      },
+      {
+        "label": "RFC 1034 — Revised concepts",
+        "url": "https://www.rfc-editor.org/rfc/rfc1034"
+      },
+      {
+        "label": "RFC 1035 — Revised implementation",
+        "url": "https://www.rfc-editor.org/rfc/rfc1035"
+      },
+      {
+        "label": "Internet Society — Internet history",
+        "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+      },
+      {
+        "label": "Internet Hall of Fame — Paul Mockapetris",
+        "url": "https://www.internethalloffame.org/inductee/paul-mockapetris/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ปัญหาชื่อเมื่อเครือข่ายขยายตัว",
+        "paragraphs": [
+          "เดือนพฤศจิกายน ค.ศ. 1983 พอล ม็อกคาเพทริสเผยแพร่ RFC 882 และ RFC 883 ซึ่งเป็นข้อกำหนดชุดแรกของระบบชื่อโดเมน หรือ DNS เอกสารเหล่านี้ตอบปัญหาเชิงปฏิบัติที่เกิดจากการเติบโตของเครือข่าย ผู้ใช้งานต้องการชื่อที่อ้างถึงทรัพยากรได้อย่างต่อเนื่อง ขณะที่คอมพิวเตอร์ต้องมีข้อมูลที่อยู่ซึ่งใช้ติดต่อได้ วิธีที่พอเพียงสำหรับเครือข่ายวิจัยขนาดเล็กอาจดูแลได้ยากเมื่อจำนวนเครื่องและชุมชนผู้ดูแลเพิ่มขึ้น การตั้งชื่อจึงเป็นส่วนหนึ่งของโครงสร้างพื้นฐานที่จำเป็นต่อการเชื่อมเครือข่ายหลายแห่งเข้าด้วยกัน",
+          "แนวปฏิบัติก่อนหน้านั้นอาศัยตารางชื่อเครื่องซึ่งดูแลจากส่วนกลาง แม้จะแจกสำเนาออกไปได้ แต่การเพิ่มและเปลี่ยนข้อมูลยังต้องประสานงาน ม็อกคาเพทริสซึ่งทำงานที่สถาบันสารสนเทศศาสตร์ของมหาวิทยาลัยเซาเทิร์นแคลิฟอร์เนีย เสนอทางเลือกแบบกระจาย การออกแบบนี้ไม่ใช่การสร้างอินเทอร์เน็ตทั้งหมดขึ้นใหม่ แต่เป็นวิธีจัดข้อมูลร่วมกันเพื่อไม่ให้การขยายเครือข่ายบังคับให้หน่วยงานเดียวต้องดูแลความสัมพันธ์ระหว่างชื่อกับที่อยู่ของทุกเครื่อง"
+        ]
+      },
+      {
+        "heading": "แบ่งอำนาจดูแลภายใต้กติกาเดียวกัน",
+        "paragraphs": [
+          "DNS จัดชื่อเป็นลำดับชั้น องค์กรต่าง ๆ รับผิดชอบส่วนต่าง ๆ ของลำดับชั้นได้ ขณะเดียวกันก็ใช้ข้อตกลงที่ทำให้โปรแกรมค้นหาข้อมูลผ่านโครงสร้างนั้นได้ นวัตกรรมสำคัญจึงมีทั้งด้านเทคนิคและด้านการจัดการ เพราะสามารถมอบอำนาจดูแลพื้นที่ชื่อบางส่วนให้ผู้รับผิดชอบรายอื่นได้ เครือข่ายจึงประกอบด้วยระบบที่บริหารแยกกันจำนวนมาก โดยไม่จำเป็นต้องรวมงานดูแลชื่อรายเครื่องทั้งหมดไว้ที่สำนักงานกลางเพียงแห่งเดียว",
+          "โครงสร้างนี้ยังแยกชื่อออกจากที่อยู่ของเครื่องหนึ่งโดยเฉพาะ ชื่อเป็นสิ่งอ้างอิงซึ่งยังคงใช้ได้แม้ข้อมูลที่สัมพันธ์กับชื่อนั้นเปลี่ยนไป อย่างไรก็ตาม การแยกสองอย่างนี้ไม่ได้ทำให้การเปลี่ยนแปลงทุกครั้งเกิดผลทันที หรือรับรองว่าข้อมูลจะถูกต้องเอง ผู้ดูแลยังต้องเผยแพร่ระเบียนอย่างเหมาะสม และโปรแกรมต้องทำตามขั้นตอนที่ตกลงร่วมกัน หมุดหมายนี้จึงแสดงวิธีประสานงานอย่างมีระเบียบ มากกว่าการกำจัดภาระดูแลเครือข่ายทั้งหมด"
+        ]
+      },
+      {
+        "heading": "ผู้ให้คำตอบ ผู้ค้นหา และข้อมูลที่ใช้ซ้ำ",
+        "paragraphs": [
+          "ข้อกำหนดแยกหน้าที่ของบริการที่เก็บข้อมูลชื่อออกจากโปรแกรมที่ขอข้อมูล เนมเซิร์ฟเวอร์ตอบคำถามเกี่ยวกับข้อมูลที่ตนรับผิดชอบหรือได้เรียนรู้มา ส่วนรีโซลเวอร์ทำหน้าที่หาคำตอบให้แอปพลิเคชัน ในบางกรณีการหาคำตอบต้องติดต่อเซิร์ฟเวอร์มากกว่าหนึ่งแห่ง การแบ่งหน้าที่เช่นนี้ทำให้แอปพลิเคชันใช้โครงสร้างพื้นฐานร่วมกันได้ โดยไม่ต้องให้ทุกโปรแกรมเก็บสารบบเครือข่ายทั่วโลกของตนเอง",
+          "การเก็บคำตอบไว้ชั่วคราวหรือแคชช่วยนำข้อมูลที่ค้นมาแล้วกลับมาใช้ภายในระยะเวลาที่กำหนด จึงลดการสื่อสารซ้ำและกระจายภาระงาน แต่ผลอีกด้านคือข้อมูลเดิมอาจยังปรากฏอยู่จนกว่าอายุการใช้จะหมดลง ระเบียนของ DNS มีชนิดกำกับ จึงบอกข้อมูลได้หลายประเภท แทนที่จะมองทุกคำตอบเป็นข้อความแบบเดียวกัน รายละเอียดเหล่านี้ทำให้แนวคิดเรื่องลำดับชั้นเชื่อมกับการทำงานจริงของโปรแกรมที่ต้องร่วมมือกัน"
+        ]
+      },
+      {
+        "heading": "ข้อกำหนดที่ปรับปรุงต่อเนื่อง",
+        "paragraphs": [
+          "เอกสารสองฉบับในปี 1983 มีบทบาทต่างกัน RFC 882 อธิบายแนวคิดและความสามารถ ส่วน RFC 883 กล่าวถึงการนำไปสร้างระบบและข้อกำหนดเชิงรายละเอียด เอกสารฉบับหลังเตือนด้วยว่าคำอธิบายรูปแบบบางส่วนยังเป็นเบื้องต้น ข้อความนี้มีคุณค่าในฐานะหลักฐานทางประวัติศาสตร์ เพราะแสดงว่าการเผยแพร่ครั้งแรกไม่ควรถูกเข้าใจว่าเป็นรูปแบบสมบูรณ์ซึ่งใช้ได้ตลอดไป วิศวกรกำลังบันทึกแนวทางที่ต้องอาศัยการทดสอบ การชี้แจง และประสบการณ์จากการใช้งานจริง",
+          "ต่อมาในปี 1987 RFC 1034 และ RFC 1035 ใช้แทนเอกสารรุ่นก่อน การมีข้อกำหนดฉบับใหม่แสดงให้เห็นว่ามาตรฐานอินเทอร์เน็ตพัฒนาด้วยการแก้ไขเพิ่มเติม ไม่ได้หยุดนิ่งตั้งแต่วันที่คิดค้น ข้อกำหนดที่เปิดเผยช่วยให้ผู้พัฒนาซึ่งเขียนโปรแกรมแยกกันตั้งเป้าให้ระบบติดต่อกันได้ โครงสร้างพื้นฐานที่เกิดขึ้นจึงอาศัยผู้สร้างโปรแกรม ผู้ปฏิบัติงานเครือข่าย และสถาบันที่เข้าร่วม ควบคู่กับผู้ที่ได้รับการยกย่องว่าเป็นผู้ออกแบบดั้งเดิม"
+        ]
+      },
+      {
+        "heading": "ความสำคัญทางประวัติศาสตร์",
+        "paragraphs": [
+          "DNS ทำให้การบริหารแบบกระจายดำรงอยู่ร่วมกับกรอบการตั้งชื่อที่เข้าใจตรงกันได้ ความสำคัญจึงไม่ได้อยู่เพียงที่ชื่อจำง่ายกว่าที่อยู่ตัวเลข แต่ยังอยู่ที่การสร้างวิธีให้องค์กรจำนวนมากร่วมมือกันเมื่อเครือข่ายขยายตัว การอ่านเอกสารต้นฉบับเทียบกับฉบับที่ใช้แทนในภายหลังช่วยแยกข้อเสนอเริ่มแรกออกจากการปรับปรุงต่อเนื่อง การแยกเช่นนี้ทำให้มองเห็นความสำเร็จอย่างแม่นยำ โดยไม่ยกคุณสมบัติทุกอย่างที่เกิดขึ้นภายหลังให้เป็นผลงานของการตีพิมพ์ครั้งเดียวในปี 1983"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "RFC 882 — Concepts and facilities",
+        "url": "https://www.rfc-editor.org/rfc/rfc882"
+      },
+      {
+        "label": "RFC 883 — Implementation specification",
+        "url": "https://www.rfc-editor.org/rfc/rfc883"
+      },
+      {
+        "label": "RFC 1034 — Revised concepts",
+        "url": "https://www.rfc-editor.org/rfc/rfc1034"
+      },
+      {
+        "label": "RFC 1035 — Revised implementation",
+        "url": "https://www.rfc-editor.org/rfc/rfc1035"
+      },
+      {
+        "label": "Internet Society — Internet history",
+        "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+      },
+      {
+        "label": "Internet Hall of Fame — Paul Mockapetris",
+        "url": "https://www.internethalloffame.org/inductee/paul-mockapetris/"
+      }
+    ]
+  }
+}

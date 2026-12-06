@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Origins of an Infrared Successor to Hubble",
+        "paragraphs": [
+          "The James Webb Space Telescope originated in the mid-1990s as the Next Generation Space Telescope, conceived before the Hubble Space Telescope reached mid-life. Although Hubble transformed optical and ultraviolet astronomy after 1990, cosmic expansion stretches light from the earliest galaxies into infrared wavelengths beyond Hubble’s primary reach. In 1996, a committee led by the Association of Universities for Research in Astronomy recommended building a large, cryogenic space observatory to probe cosmic dawn.",
+          "In 2002, NASA renamed the project after Apollo-era administrator James E. Webb and formalized an international partnership with the European Space Agency (ESA) and the Canadian Space Agency (CSA). Managed by NASA’s Goddard Space Flight Center with Northrop Grumman as prime contractor and the Space Telescope Science Institute leading science operations, the program overcame complex engineering hurdles and cost growth to roughly ten billion dollars before achieving flight readiness in 2021."
+        ]
+      },
+      {
+        "heading": "Engineering Folded Origami for Deep Space",
+        "paragraphs": [
+          "Because no rocket fairing could hold an unfolded 6.5-meter mirror, engineers designed Webb as precision mechanical origami. Its primary mirror consists of eighteen hexagonal beryllium segments coated with thin gold layers for maximum infrared reflectivity, providing over six times Hubble’s light-collecting area. To fit inside the launch fairing, the mirror wings, secondary mirror tripod, and deployment booms folded compactly around the spacecraft bus.",
+          "Infrared sensitivity also demanded extreme thermal isolation from the Sun, Earth, and Moon. Engineers built a five-layer sunshield of aluminum- and silicon-coated Kapton membranes roughly the size of a tennis court. Its sun-facing side exceeds 100 degrees Celsius while the shadowed telescope cools passively below 50 kelvins. Four instruments—NIRCam, NIRSpec, MIRI, and FGS/NIRISS—cover 0.6 to 28.5 micrometers, with MIRI actively cooled to near 6 kelvins."
+        ]
+      },
+      {
+        "heading": "Liftoff from Kourou on Christmas Day",
+        "paragraphs": [
+          "After sailing from California through the Panama Canal to French Guiana, the observatory was mounted atop an Ariane 5 ECA rocket at the Guiana Space Centre in Kourou. Lying near the equator, the European spaceport offered Earth’s rotational boost and safe eastward ocean trajectories. On 25 December 2021 at 12:20 UTC, Flight VA256 lifted off beneath tropical clouds, fulfilling ESA’s crucial launch commitment.",
+          "About twenty-seven minutes after liftoff, the Ariane 5 upper stage released the 6.2-metric-ton spacecraft onto a direct deep-space trajectory, followed by solar array deployment. The orbital injection proved extraordinarily accurate, sparing hydrazine propellant needed for course corrections. Because fuel reserves govern mission longevity, that precision immediately doubled expectations beyond the five-year baseline, promising roughly two decades of science operations."
+        ]
+      },
+      {
+        "heading": "High-Stakes Deployment and Arrival at L2",
+        "paragraphs": [
+          "Unlike Hubble, which orbits near 540 kilometers and received five astronaut servicing missions, Webb operates far beyond crewed repair. During a month-long outbound voyage, controllers in Baltimore executed over three hundred single-point-of-failure deployment steps. Tensioning the delicate five-layer sunshield, extending the secondary mirror, and latching both side mirror wings unfolded smoothly, converting the stowed payload into an operational space telescope.",
+          "On 24 January 2022, thrusters guided Webb into a halo orbit around the Sun–Earth second Lagrange point (L2), roughly 1.5 million kilometers beyond Earth. At L2, gravitational and orbital forces balance so the observatory circles the Sun alongside Earth while its sunshield blocks solar, terrestrial, and lunar heat simultaneously. Over the next five months, engineers aligned all eighteen mirror segments to nanometer precision and calibrated every detector."
+        ]
+      },
+      {
+        "heading": "Transforming Cosmology and Exoplanet Science",
+        "paragraphs": [
+          "NASA, ESA, and CSA unveiled Webb’s first full-color images and spectra on 12 July 2022, highlighting galaxy cluster SMACS 0723, the Carina Nebula, and water signatures on exoplanet WASP-96b. Subsequent spectroscopic surveys confirmed galaxies shining within four hundred million years of the Big Bang, prompting astrophysicists to reassess how rapidly early stars and supermassive black holes formed.",
+          "Beyond cosmology, Webb transformed planetary and galactic science worldwide. Its infrared vision penetrates dense interstellar dust to reveal planet-forming disks, while transmission spectroscopy measures carbon dioxide, methane, and water vapor in distant exoplanet atmospheres. Closer to home, detailed observations of Jupiter, Uranus, comets, and Kuiper Belt objects illuminated Solar System evolution, marking the Kourou launch as a watershed moment in modern astronomy."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Science · Webb launch",
+        "url": "https://science.nasa.gov/mission/webb/launch/"
+      },
+      {
+        "label": "European Space Agency · James Webb Space Telescope",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb"
+      },
+      {
+        "label": "Encyclopaedia Britannica · James Webb Space Telescope",
+        "url": "https://www.britannica.com/topic/James-Webb-Space-Telescope"
+      },
+      {
+        "label": "Canadian Space Agency · James Webb Space Telescope",
+        "url": "https://www.asc-csa.gc.ca/eng/satellites/jwst/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จุดกำเนิดผู้สืบทอดกล้องฮับเบิลในย่านอินฟราเรด",
+        "paragraphs": [
+          "โครงการกล้องโทรทรรศน์อวกาศเจมส์ เวบบ์ เริ่มต้นในกลางทศวรรษ 1990 ภายใต้ชื่อ “กล้องโทรทรรศน์อวกาศรุ่นถัดไป” เพื่อสืบสานภารกิจของกล้องฮับเบิล แม้ฮับเบิลจะปฏิวัติดาราศาสตร์แสงที่ตามองเห็นหลังปี ค.ศ. 1990 แต่การขยายตัวของเอกภพได้ยืดแสงจากกาแล็กซียุคแรกสู่ช่วงคลื่นอินฟราเรด รายงานปี ค.ศ. 1996 จึงเสนอให้สร้างหอสังเกตการณ์อวกาศขนาดใหญ่ที่เย็นจัดเพื่อศึกษารุ่งอรุณของเอกภพ",
+          "ในปี ค.ศ. 2002 นาซาเปลี่ยนชื่อโครงการตาม เจมส์ อี. เวบบ์ อดีตผู้อำนวยการยุคอะพอลโล และร่วมมือกับองค์การอวกาศยุโรป (ESA) และแคนาดา (CSA) โดยมีศูนย์กอดดาร์ดบริหารโครงการ นอร์ทรอป กรัมแมน เป็นผู้รับเหมาหลัก และสถาบันวิทยาศาสตร์กล้องโทรทรรศน์อวกาศดูแลงานวิจัย โครงการฝ่าฟันปัญหาทางวิศวกรรมและงบประมาณราวหนึ่งหมื่นล้านดอลลาร์สหรัฐ จนพร้อมปล่อยในปี ค.ศ. 2021"
+        ]
+      },
+      {
+        "heading": "วิศวกรรมพับประกอบดุจโอริกามิสู่ห้วงอวกาศ",
+        "paragraphs": [
+          "เนื่องจากไม่มีส่วนครอบหัวจรวดใดบรรจุกระจกขนาด 6.5 เมตรแบบกางเต็มที่ได้ วิศวกรจึงออกแบบกล้องเวบบ์ให้พับเก็บได้อย่างแม่นยำ กระจกปฐมภูมิประกอบด้วยแผ่นเบริลเลียมหกเหลี่ยม 18 ชิ้นเคลือบทองคำบางเฉียบเพื่อสะท้อนรังสีอินฟราเรดได้สูงสุด ให้พื้นที่รับแสงมากกว่าฮับเบิลกว่าหกเท่า ปีกกระจกด้านข้างและเสากระจกทุติยภูมิจึงพับแนบตัวถังยานอย่างประณีตเพื่อบรรจุในจรวด",
+          "การตรวจวัดรังสีอินฟราเรดต้องป้องกันความร้อนจากดวงอาทิตย์ โลก และดวงจันทร์ วิศวกรจึงสร้างแผงกันความร้อนห้าชั้นจากแผ่นแคปตันเคลือบอะลูมิเนียมและซิลิคอนขนาดเท่าสนามเทนนิส ด้านรับแสงอาทิตย์ร้อนกว่า 100 องศาเซลเซียส ขณะที่ด้านเงามืดเย็นต่ำกว่า 50 เคลวิน เครื่องมือหลักสี่ชุด ได้แก่ NIRCam, NIRSpec, MIRI และ FGS/NIRISS ครอบคลุมช่วงคลื่น 0.6–28.5 ไมโครเมตร โดย MIRI มีระบบทำความเย็นเสริมใกล้ 6 เคลวิน"
+        ]
+      },
+      {
+        "heading": "การทะยานขึ้นจากฐานปล่อยคูรูในวันคริสต์มาส",
+        "paragraphs": [
+          "หลังขนส่งทางเรือจากแคลิฟอร์เนียผ่านคลองปานามาสู่เฟรนช์เกียนา กล้องเวบบ์ถูกติดตั้งบนจรวดอาเรียน 5 อีซีเอ ณ ศูนย์อวกาศเกียนา เมืองคูรู ทำเลใกล้เส้นศูนย์สูตรช่วยเพิ่มแรงเหวี่ยงจากการหมุนของโลกและมีเส้นทางบินสู่มหาสมุทรทางทิศตะวันออกอย่างปลอดภัย วันที่ 25 ธันวาคม ค.ศ. 2021 เวลา 12:20 น. ตามเวลาสากล เที่ยวบิน VA256 ทะยานขึ้นสู่ท้องฟ้าเขตร้อนอย่างงดงามตามพันธกิจของ ESA",
+          "ราว 27 นาทีหลังปล่อยตัว จรวดท่อนบนอาเรียน 5 ได้ปลดปล่อยยานอวกาศหนัก 6.2 เมตริกตันเข้าสู่เส้นทางตรงสู่ห้วงอวกาศลึก ก่อนที่แผงโซลาร์เซลล์จะกางออกตามลำดับ การส่งเข้าสู่วิถีมีความแม่นยำสูงมากจนแทบไม่ต้องเผาผลาญเชื้อเพลิงแก้ไขเส้นทาง ความแม่นยำดังกล่าวช่วยประหยัดเชื้อเพลิงรักษาวงโคจร ทำให้คาดการณ์อายุปฏิบัติการเพิ่มขึ้นจากเกณฑ์ขั้นต่ำ 5 ปีเป็นราว 20 ปี"
+        ]
+      },
+      {
+        "heading": "การกางระบบอันซับซ้อนและการเข้าสู่วงโคจร L2",
+        "paragraphs": [
+          "ต่างจากกล้องฮับเบิลที่โคจรสูงราว 540 กิโลเมตรและเคยมีนักบินอวกาศขึ้นไปซ่อมบำรุงถึงห้าครั้ง กล้องเวบบ์ปฏิบัติการไกลเกินกว่ามนุษย์จะเดินทางไปซ่อมได้ ระหว่างการเดินทางนานหนึ่งเดือน ศูนย์ควบคุมในบัลติมอร์ต้องสั่งการขั้นตอนกางระบบที่มีจุดเสี่ยงต่อความล้มเหลวกว่า 300 จุด การขึงแผงกันความร้อนห้าชั้น การยืดกระจกทุติยภูมิ และการล็อกปีกกระจกทั้งสองข้างสำเร็จลุล่วงอย่างราบรื่น",
+          "วันที่ 24 มกราคม ค.ศ. 2022 กล้องเวบบ์เข้าสู่วงโคจรฮาโลรอบจุดลากร็องจ์ L2 ของระบบดวงอาทิตย์–โลก ห่างจากโลกราว 1.5 ล้านกิโลเมตร ณ จุดสมดุลแรงโน้มถ่วงนี้ กล้องโคจรรอบดวงอาทิตย์เคียงคู่โลก ทำให้แผงกันความร้อนบังแสงจากดวงอาทิตย์ โลก และดวงจันทร์ได้พร้อมกัน ตลอดห้าเดือนถัดมา วิศวกรปรับตั้งกระจกทั้ง 18 ชิ้นระดับนาโนเมตรและสอบเทียบเครื่องมือจนพร้อม"
+        ]
+      },
+      {
+        "heading": "การพลิกโฉมจักรวาลวิทยาและดาราศาสตร์ดาวเคราะห์นอกระบบ",
+        "paragraphs": [
+          "วันที่ 12 กรกฎาคม ค.ศ. 2022 นาซา อีเอสเอ และซีเอสเอ เผยแพร่ภาพชุดแรกของกล้องเวบบ์ ทั้งกระจุกกาแล็กซี SMACS 0723 เนบิวลากระดูกงูเรือ และสเปกตรัมไอน้ำบนดาวเคราะห์นอกระบบ WASP-96b ต่อมาการสำรวจยืนยันกาแล็กซีที่ก่อตัวภายในไม่ถึง 400 ล้านปีหลังบิกแบง ทำให้นักดาราศาสตร์ฟิสิกส์ต้องทบทวนแบบจำลองการกำเนิดดาวฤกษ์และหลุมดำมวลยิ่งยวดในเอกภพยุคแรก",
+          "นอกจากต้นกำเนิดเอกภพ กล้องเวบบ์ยังพลิกโฉมดาราศาสตร์ดาวเคราะห์ทั่วโลก แสงอินฟราเรดส่องทะลุฝุ่นระหว่างดาวเพื่อเผยจานกำเนิดดาวเคราะห์ และตรวจวัดคาร์บอนไดออกไซด์ มีเทน และไอน้ำในบรรยากาศดาวเคราะห์นอกระบบได้อย่างแม่นยำ ทั้งยังศึกษาวัตถุในแถบไคเปอร์ ดาวพฤหัสบดี และดาวยูเรนัส ส่งผลให้การปล่อยกล้องจากคูรูเป็นหมุดหมายสำคัญของวิทยาศาสตร์ศตวรรษที่ 21"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Science · การปล่อยกล้องเจมส์ เวบบ์",
+        "url": "https://science.nasa.gov/mission/webb/launch/"
+      },
+      {
+        "label": "องค์การอวกาศยุโรป (ESA) · กล้องโทรทรรศน์อวกาศเจมส์ เวบบ์",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb"
+      },
+      {
+        "label": "Encyclopaedia Britannica · James Webb Space Telescope",
+        "url": "https://www.britannica.com/topic/James-Webb-Space-Telescope"
+      },
+      {
+        "label": "องค์การอวกาศแคนาดา (CSA) · James Webb Space Telescope",
+        "url": "https://www.asc-csa.gc.ca/eng/satellites/jwst/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Chemistry Before the Periodic Law",
+        "paragraphs": [
+          "By the mid-nineteenth century, chemists had identified roughly sixty-three elements, yet the discipline lacked a coherent system explaining why unrelated substances shared recurring chemical behaviors. Earlier attempts—including Johann Wolfgang Döbereiner's triads, Alexandre-Émile Béguyer de Chancourtois's telluric screw, and John Newlands's law of octaves—revealed intriguing numerical patterns. However, inconsistent atomic weight measurements and numerous exceptions prevented any of these schemes from gaining broad acceptance among working chemists.",
+          "A critical turning point arrived at the 1860 Karlsruhe Congress, the first international chemistry conference, where Stanislao Cannizzaro championed Amedeo Avogadro's hypothesis to establish consistent atomic weights. Dmitri Ivanovich Mendeleev attended the congress as a young scholar from Russia and immediately grasped the significance of standardized data. Returning to Saint Petersburg, he possessed the quantitative foundation required to compare every known element on an equal footing."
+        ]
+      },
+      {
+        "heading": "Formulating the Periodic System in Saint Petersburg",
+        "paragraphs": [
+          "While teaching general chemistry at Saint Petersburg University and writing his landmark textbook Principles of Chemistry, Mendeleev searched for a pedagogical principle that would unite descriptive inorganic chemistry. In early 1869, he arranged the sixty-three known elements by ascending atomic weight and noticed that characteristic properties, especially valence and oxide composition, repeated at regular intervals. On March 1, 1869—February 17 in the Russian Julian calendar—he completed his first tabular draft.",
+          "Later in March 1869, Mendeleev's paper correlating atomic weights with chemical properties was presented to the Russian Chemical Society in Saint Petersburg by his colleague Nikolai Menshutkin. Over the next two years, Mendeleev refined the arrangement, rotating his earlier rows into the vertical columns of his 1871 table. He articulated this pattern as the periodic law, asserting that the properties of elements are a periodic function of their atomic weights."
+        ]
+      },
+      {
+        "heading": "Gaps, Revisions, and Bold Predictions",
+        "paragraphs": [
+          "What distinguished Mendeleev's table from earlier classifications was his willingness to prioritize chemical similarity over imperfect experimental numbers. When an element's accepted atomic weight clashed with its family traits, he argued that the measurement or assumed valence was flawed, famously proposing revised weights for beryllium, indium, and uranium. He also placed tellurium ahead of iodine despite tellurium's higher reported atomic weight, insisting that their chemical behavior demanded those positions.",
+          "Even more remarkably, Mendeleev left blank spaces wherever no known element matched an expected family position, treating the gaps as undiscovered members of nature's system. Drawing on patterns among neighboring elements, he issued detailed quantitative forecasts for three missing substances—eka-boron, eka-aluminum, and eka-silicon—specifying their approximate atomic weights, densities, melting characteristics, and oxide formulas years before any laboratory isolated them."
+        ]
+      },
+      {
+        "heading": "Independent Work and Experimental Confirmation",
+        "paragraphs": [
+          "Mendeleev was not alone in recognizing periodicity; the German chemist Julius Lothar Meyer independently constructed a comparable table and atomic-volume curve, publishing his findings in 1870. Yet Meyer hesitated to challenge established atomic weights or predict unknown elements. Mendeleev's audacious forecasts initially drew skepticism from European peers, who doubted that mathematical patterns on paper could dictate chemical reality before empirical discovery.",
+          "That skepticism collapsed within two decades as new elements emerged directly from mineral analyses across Europe. Paul-Émile Lecoq de Boisbaudran isolated gallium in 1875, Lars Fredrik Nilson discovered scandium in 1879, and Clemens Winkler identified germanium in 1886. Each element exhibited atomic weights, densities, and compound behaviors strikingly close to Mendeleev's predictions for eka-aluminum, eka-boron, and eka-silicon, establishing his periodic system as a premier predictive triumph."
+        ]
+      },
+      {
+        "heading": "From Atomic Weight to Modern Atomic Theory",
+        "paragraphs": [
+          "At the turn of the twentieth century, the unexpected discovery of chemically inert noble gases—including argon, helium, and neon—tested the periodic framework, which accommodated them through the addition of a new zero-valence group. In 1913, the British physicist Henry Moseley used X-ray spectroscopy to show that elements are fundamentally ordered by atomic number, or nuclear charge, rather than atomic weight, resolving anomalies such as tellurium and iodine.",
+          "Subsequent advances in quantum mechanics explained periodicity through repeating electron shell configurations, anchoring Mendeleev's empirical insights in atomic physics. Today, the periodic table serves as the universal visual language of chemistry, guiding materials science, pharmacology, and the synthesis of superheavy elements. Honored through the naming of element 101, mendelevium, and UNESCO's 2019 International Year of the Periodic Table, Mendeleev's 1869 breakthrough remains foundational to modern science."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Society of Chemistry · Development of the periodic table",
+        "url": "https://periodic-table.rsc.org/history/about"
+      },
+      {
+        "label": "Encyclopædia Britannica · Dmitri Mendeleev",
+        "url": "https://www.britannica.com/biography/Dmitri-Mendeleev"
+      },
+      {
+        "label": "Encyclopædia Britannica · Periodic table",
+        "url": "https://www.britannica.com/science/periodic-table"
+      },
+      {
+        "label": "International Union of Pure and Applied Chemistry (IUPAC) · Periodic Table of Elements",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "เคมีก่อนกำเนิดกฎพิริออดิก",
+        "paragraphs": [
+          "ในช่วงกลางคริสต์ศตวรรษที่ 19 นักเคมีค้นพบธาตุแล้วราว 63 ชนิด แต่ยังขาดระบบที่เป็นเอกภาพเพื่ออธิบายว่าเหตุใดธาตุต่างชนิดจึงมีสมบัติคล้ายคลึงกันเป็นระยะ แนวคิดยุคแรกอย่างชุดสามธาตุของเดอเบอไรเนอร์ เกลียวเทลลูริกของช็องกูร์ตัว และกฎออกเทฟของนิวแลนดส์แม้เผยให้เห็นแบบแผนเชิงตัวเลข แต่ความไม่สอดคล้องของน้ำหนักอะตอมและข้อยกเว้นจำนวนมากทำให้ยังไม่เป็นที่ยอมรับ",
+          "จุดเปลี่ยนสำคัญเกิดขึ้นในการประชุมใหญ่เคมีนานาชาติที่เมืองคาร์ลสรูเออเมื่อปี 1860 เมื่อสตานิสลาโอ กันนิซซาโร ฟื้นฟูสมมติฐานของอาโวกาโดรเพื่อแยกน้ำหนักอะตอมออกจากน้ำหนักสมมูลอย่างชัดเจน ดมีตรี เมนเดเลเยฟ นักเคมีหนุ่มชาวรัสเซียที่เข้าร่วมประชุมด้วย ได้นำค่าน้ำหนักอะตอมมาตรฐานกลับไปยังเซนต์ปีเตอร์สเบิร์กเพื่อใช้เปรียบเทียบธาตุอย่างเป็นระบบ"
+        ]
+      },
+      {
+        "heading": "การจัดระบบธาตุในเซนต์ปีเตอร์สเบิร์ก",
+        "paragraphs": [
+          "ขณะสอนวิชาเคมีทั่วไปที่มหาวิทยาลัยเซนต์ปีเตอร์สเบิร์กและเขียนตำราหลักการเคมี เมนเดเลเยฟมองหาหลักการที่จะเชื่อมโยงเคมีอนินทรีย์เข้าด้วยกัน ต้นปี 1869 เขาจัดเรียงธาตุทั้ง 63 ชนิดตามลำดับน้ำหนักอะตอมจากน้อยไปมาก และพบว่าวาเลนซีกับสูตรออกไซด์เวียนซ้ำเป็นคาบ จึงร่างตารางธาตุฉบับแรกขึ้นเมื่อวันที่ 1 มีนาคม ค.ศ. 1869 ตามปฏิทินสากล",
+          "ต่อมาในเดือนมีนาคม 1869 นิโคไล เมนชุตคิน ได้นำเสนอบทความของเมนเดเลเยฟต่อสมาคมเคมีรัสเซีย ณ กรุงเซนต์ปีเตอร์สเบิร์ก ว่าด้วยความสัมพันธ์ระหว่างสมบัติของธาตุกับน้ำหนักอะตอม ภายในสองปีถัดมา เมนเดเลเยฟปรับปรุงโครงสร้างตารางใหม่ในปี 1871 โดยจัดธาตุที่คล้ายกันเป็นหมู่ในแนวตั้ง และสรุปเป็นกฎพิริออดิกของธาตุ"
+        ]
+      },
+      {
+        "heading": "การเว้นช่องว่าง การแก้ไขค่า และการพยากรณ์ธาตุใหม่",
+        "paragraphs": [
+          "ความโดดเด่นของเมนเดเลเยฟอยู่ที่ความกล้าให้ความสำคัญกับสมบัติทางเคมีเหนือกว่าตัวเลขทดลองที่ยังไม่สมบูรณ์ เมื่อน้ำหนักอะตอมของธาตุใดขัดแย้งกับลักษณะประจำหมู่ เขาเสนอว่าค่าเดิมหรือวาเลนซีที่ใช้นั้นคลาดเคลื่อน ดังกรณีการปรับแก้น้ำหนักอะตอมของเบริลเลียม อินเดียม และยูเรเนียม รวมถึงการจัดวางเทลลูเรียมไว้หน้าไอโอดีนแม้เทลลูเรียมจะมีน้ำหนักอะตอมสูงกว่าเล็กน้อย",
+          "ยิ่งไปกว่านั้น เมนเดเลเยฟยังกล้าเว้นช่องว่างไว้ในตำแหน่งที่ยังไม่มีธาตุใดสอดคล้อง โดยถือว่าเป็นธาตุที่รอการค้นพบ และอาศัยแนวโน้มของธาตุข้างเคียงเพื่อพยากรณ์สมบัติของธาตุปริศนาสามชนิด ได้แก่ เอคา-โบรอน เอคา-อะลูมิเนียม และเอคา-ซิลิคอน พร้อมระบุค่าน้ำหนักอะตอมโดยประมาณ ความหนาแน่น ลักษณะการหลอมเหลว และสูตรของออกไซด์ไว้อย่างละเอียดล่วงหน้า"
+        ]
+      },
+      {
+        "heading": "งานคู่ขนานและการพิสูจน์ยืนยันด้วยการทดลอง",
+        "paragraphs": [
+          "เมนเดเลเยฟไม่ได้เป็นผู้เดียวที่สังเกตเห็นความเป็นคาบของธาตุ ยูลีอุส โลทาร์ ไมเออร์ นักเคมีชาวเยอรมัน ได้สร้างตารางและกราฟปริมาตรอะตอมที่คล้ายคลึงกันอย่างอิสระและตีพิมพ์ในปี 1870 ทว่าไมเออร์ลังเลที่จะแก้ไขค่าน้ำหนักอะตอมเดิมหรือทำนายธาตุใหม่ ในระยะแรก นักวิทยาศาสตร์ยุโรปจำนวนมากจึงยังกังขาว่าการคำนวณบนกระดาษจะสามารถชี้นำการค้นพบธาตุในธรรมชาติได้จริง",
+          "ข้อกังขาดังกล่าวหมดสิ้นไปภายในสองทศวรรษเมื่อการวิเคราะห์แร่ในยุโรปค้นพบธาตุใหม่ตามคำทำนาย ปอล-เอมีล เลอก็อก เดอ บัวส์โบดร็อง แยกธาตุแกลเลียมได้ในปี 1875 ลาร์ส เฟรดริก นิลสัน พบสแกนเดียมในปี 1879 และเคลเมนส์ วิงเคลอร์ ค้นพบเจอร์เมเนียมในปี 1886 ธาตุทั้งสามมีสมบัติตรงกับเอคา-อะลูมิเนียม เอคา-โบรอน และเอคา-ซิลิคอนอย่างน่าทึ่ง จนระบบของเมนเดเลเยฟได้รับการยอมรับทั่วโลก"
+        ]
+      },
+      {
+        "heading": "จากน้ำหนักอะตอมสู่ทฤษฎีอะตอมสมัยใหม่",
+        "paragraphs": [
+          "เมื่อเข้าสู่ต้นคริสต์ศตวรรษที่ 20 การค้นพบแก๊สมีสกุลอย่างฮีเลียม นีออน และอาร์กอน ได้ท้าทายโครงสร้างตารางเดิม แต่ระบบก็รองรับได้ด้วยการเพิ่มหมู่ใหม่ที่มีวาเลนซีเป็นศูนย์ ต่อมาในปี 1913 เฮนรี โมสลีย์ นักฟิสิกส์ชาวอังกฤษ ใช้สเปกโทรสโกปีรังสีเอกซ์พิสูจน์ว่าลำดับที่แท้จริงของธาตุขึ้นอยู่กับเลขอะตอมหรือประจุนิวเคลียส ซึ่งช่วยไขปริศนาลำดับของเทลลูเรียมและไอโอดีนได้อย่างสมบูรณ์",
+          "กลศาสตร์ควอนตัมในเวลาต่อมาได้อธิบายความเป็นคาบด้วยการจัดเรียงอิเล็กตรอน ทำให้งานของเมนเดเลเยฟหยั่งรากลึกในฟิสิกส์อะตอม ปัจจุบันตารางธาตุเป็นภาษาสากลของเคมี วัสดุศาสตร์ และการสังเคราะห์ธาตุหนักยิ่งยวด ทั้งยังมีการตั้งชื่อธาตุลำดับที่ 101 ว่าเมนเดลีเวียม และยูเนสโกประกาศให้ปี 2019 เป็นปีสากลแห่งตารางธาตุ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ราชสมาคมเคมีแห่งสหราชอาณาจักร (Royal Society of Chemistry) · พัฒนาการของตารางธาตุ",
+        "url": "https://periodic-table.rsc.org/history/about"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา (Encyclopædia Britannica) · ดมีตรี เมนเดเลเยฟ",
+        "url": "https://www.britannica.com/biography/Dmitri-Mendeleev"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา (Encyclopædia Britannica) · ตารางธาตุ",
+        "url": "https://www.britannica.com/science/periodic-table"
+      },
+      {
+        "label": "สหภาพเคมีบริสุทธิ์และเคมีประยุกต์ระหว่างประเทศ (IUPAC) · ตารางธาตุ",
+        "url": "https://iupac.org/what-we-do/periodic-table-of-elements/"
+      }
+    ]
+  }
+}

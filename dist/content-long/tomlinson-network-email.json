@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Sending a message beyond one computer",
+        "paragraphs": [
+          "In 1971, Ray Tomlinson developed a way to send electronic messages between computers on the ARPANET. Working at Bolt Beranek and Newman, he combined capabilities associated with local messaging and network file transfer. The milestone is best described as network email: people had already exchanged messages through shared computer systems, but communicating across machines introduced a different addressing and delivery problem.",
+          "The first experiments were tests, not ceremonial messages written for preservation. The exact wording of the first successful message is not securely known. A row of keyboard characters is often presented as the original text, but it is more careful to describe such wording as a recollection or illustrative example. The historically important result was successful delivery to a mailbox on another system, rather than the literary content of the test."
+        ]
+      },
+      {
+        "heading": "Joining existing tools in a useful way",
+        "paragraphs": [
+          "Tomlinson worked with SNDMSG, which allowed users to leave messages on the same computer, and CPYNET, a facility for copying files across the network. Extending messaging through network transfer connected two kinds of activity that had previously been handled differently. A mailbox could be treated as a place where incoming text was appended, making communication possible even when sender and recipient were not participating simultaneously.",
+          "This asynchronous quality was central to the service. Unlike a conversation that requires both people to be present at once, a stored message can wait for its reader. The computer network transported information, while the mailbox preserved it for later use. Those complementary functions made the system useful for people collaborating across locations and schedules, without requiring the network to imitate a live telephone call."
+        ]
+      },
+      {
+        "heading": "An address for a person at a host",
+        "paragraphs": [
+          "A network message needed to identify both a recipient and the computer where the recipient’s mailbox could be found. Tomlinson’s use of the @ symbol supplied a compact separator between those two parts. The character became an enduring feature of email addressing, although later naming systems and standards developed beyond the early ARPANET setting.",
+          "The addressing decision illustrates how a small convention can become important through shared adoption. The symbol itself was not newly invented, and choosing it did not create the entire communications network. It gave a practical notation to a specific relationship: a named user associated with a destination machine. Its later familiarity should not obscure the surrounding software that actually stored, transported, and displayed messages."
+        ]
+      },
+      {
+        "heading": "A service becomes a set of shared standards",
+        "paragraphs": [
+          "Early network mail required more than one working program. Different institutions had different systems, and useful communication depended on common expectations. RFC 196, published in July 1971 by Richard Watson, documents contemporary discussion of mailbox delivery for documents and messages. It helps place Tomlinson’s experiment within a broader community trying to make remote exchange practical.",
+          "In September 1973, Tomlinson joined Abhay Bhushan, Ken Pogran, and Jim White as authors of RFC 561. That document addressed inconsistent mail headers and proposed a shared format for information such as author, date, and subject. It shows that transporting text and enabling programs to interpret a message’s structure were related but distinct problems. Standardization developed through subsequent work rather than appearing fully formed in the first test."
+        ]
+      },
+      {
+        "heading": "The historical meaning of network email",
+        "paragraphs": [
+          "The 1971 milestone connected human correspondence with an expanding computer network. Its significance lies in practical interoperability and a durable pattern of communication: addressed messages delivered to stored mailboxes. Later email systems added protocols, interfaces, attachments, and safeguards through further collective development. Recognizing those additions does not diminish Tomlinson’s contribution. It situates a specific innovation within the larger history of people turning research networks into tools for everyday cooperation, and distinguishes the remembered first experiment from the long process that made email widely usable."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Internet Hall of Fame — Raymond Tomlinson",
+        "url": "https://www.internethalloffame.org/inductee/raymond-tomlinson/"
+      },
+      {
+        "label": "Centre for Computing History — First network message",
+        "url": "https://www.computinghistory.org.uk/det/6116/first-e-mail-sent-by-ray-tomlinson"
+      },
+      {
+        "label": "Computer History Museum — Email innovation timeline",
+        "url": "https://archive.computerhistory.org/resources/access/text/2022/08/102806104-05-01-acc.pdf"
+      },
+      {
+        "label": "RFC 196 — Mail Box Protocol",
+        "url": "https://www.rfc-editor.org/rfc/rfc196"
+      },
+      {
+        "label": "RFC 561 — Standardizing Network Mail Headers",
+        "url": "https://www.rfc-editor.org/rfc/rfc561"
+      },
+      {
+        "label": "IEEE Communications Society — First email",
+        "url": "https://www.comsoc.org/node/19516"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ส่งข้อความออกจากคอมพิวเตอร์เครื่องเดียว",
+        "paragraphs": [
+          "ในปี ค.ศ. 1971 เรย์ ทอมลินสันพัฒนาวิธีส่งข้อความอิเล็กทรอนิกส์ระหว่างคอมพิวเตอร์บนอาร์พาเน็ต ระหว่างทำงานที่บริษัทโบลต์ เบอราเน็ก แอนด์ นิวแมน เขารวมความสามารถของการส่งข้อความภายในเครื่องกับการถ่ายโอนไฟล์ผ่านเครือข่าย ควรเรียกหมุดหมายนี้ว่าอีเมลข้ามเครือข่าย เพราะผู้คนเคยแลกข้อความผ่านคอมพิวเตอร์ที่ใช้ร่วมกันมาก่อน แต่การสื่อสารข้ามเครื่องสร้างโจทย์การระบุที่อยู่และการส่งต่ออีกแบบ",
+          "การทดลองแรกเป็นการทดสอบ ไม่ใช่ข้อความพิธีการที่เขียนไว้เพื่ออนุรักษ์ ถ้อยคำที่แน่นอนของข้อความซึ่งส่งสำเร็จครั้งแรกไม่ได้เป็นที่ทราบอย่างมั่นคง มักมีการยกแถวตัวอักษรบนแป้นพิมพ์ว่าเป็นข้อความเดิม แต่ควรกล่าวอย่างระมัดระวังว่าเป็นความทรงจำหรือตัวอย่างประกอบ ผลทางประวัติศาสตร์สำคัญคือการส่งถึงกล่องข้อความบนอีกระบบได้ ไม่ใช่เนื้อหาทางภาษาในข้อความทดสอบ"
+        ]
+      },
+      {
+        "heading": "เชื่อมเครื่องมือเดิมให้มีประโยชน์ใหม่",
+        "paragraphs": [
+          "ทอมลินสันทำงานกับ SNDMSG ซึ่งให้ผู้ใช้ฝากข้อความถึงกันในคอมพิวเตอร์เดียว และ CPYNET ซึ่งใช้คัดลอกไฟล์ข้ามเครือข่าย การขยายงานส่งข้อความผ่านการถ่ายโอนข้อมูลเชื่อมกิจกรรมสองประเภทที่เดิมจัดการต่างกัน กล่องข้อความอาจเป็นที่ซึ่งข้อความขาเข้าถูกเพิ่มต่อท้าย ทำให้สื่อสารได้แม้ผู้ส่งและผู้รับไม่ได้ใช้งานพร้อมกัน",
+          "ลักษณะที่ไม่ต้องพร้อมกันเป็นหัวใจของบริการ ต่างจากบทสนทนาที่ต้องมีทั้งสองคนอยู่ในเวลาเดียว ข้อความที่เก็บไว้รอผู้อ่านได้ เครือข่ายคอมพิวเตอร์ขนส่งข้อมูล ขณะที่กล่องข้อความรักษาข้อมูลไว้ให้ใช้งานภายหลัง หน้าที่เสริมกันทำให้ระบบมีประโยชน์กับผู้ร่วมงานที่อยู่คนละสถานที่และตารางเวลา โดยไม่ต้องทำให้เครือข่ายเลียนแบบการโทรศัพท์สด"
+        ]
+      },
+      {
+        "heading": "ที่อยู่ของบุคคลบนเครื่องปลายทาง",
+        "paragraphs": [
+          "ข้อความผ่านเครือข่ายต้องระบุทั้งผู้รับและคอมพิวเตอร์ที่มีกล่องของผู้รับ ทอมลินสันใช้เครื่องหมาย @ เป็นตัวคั่นกะทัดรัดระหว่างสองส่วน เครื่องหมายนี้กลายเป็นลักษณะคงทนของที่อยู่อีเมล แม้ระบบตั้งชื่อและมาตรฐานภายหลังพัฒนาไปไกลจากบริบทอาร์พาเน็ตแรกเริ่มแล้ว",
+          "การเลือกวิธีเขียนที่อยู่แสดงว่าข้อตกลงเล็กอาจสำคัญเมื่อมีการใช้ร่วมกัน ตัวเครื่องหมายไม่ได้ประดิษฐ์ใหม่ และการเลือกมันไม่ได้สร้างเครือข่ายสื่อสารทั้งหมด แต่ให้รูปแบบเขียนที่สะดวกต่อความสัมพันธ์เฉพาะ คือผู้ใช้ชื่อหนึ่งซึ่งผูกกับเครื่องปลายทาง ความคุ้นเคยในภายหลังไม่ควรบดบังซอฟต์แวร์รอบข้างที่ทำหน้าที่เก็บ ขนส่ง และแสดงข้อความจริง"
+        ]
+      },
+      {
+        "heading": "จากบริการสู่มาตรฐานร่วม",
+        "paragraphs": [
+          "เมลเครือข่ายยุคแรกต้องมีมากกว่าโปรแกรมที่ทำงานได้หนึ่งตัว สถาบันต่าง ๆ ใช้ระบบต่างกัน การสื่อสารที่มีประโยชน์จึงต้องมีความคาดหวังร่วม RFC 196 ซึ่งริชาร์ด วัตสันเผยแพร่เดือนกรกฎาคม 1971 บันทึกการอภิปรายร่วมสมัยเรื่องการส่งเอกสารและข้อความไปกล่องปลายทาง เอกสารช่วยวางการทดลองของทอมลินสันไว้ในชุมชนที่กว้างกว่า ซึ่งพยายามทำให้การแลกเปลี่ยนระยะไกลใช้งานจริงได้",
+          "เดือนกันยายน 1973 ทอมลินสันร่วมกับอภัย ภูษัณ เคน พอแกรน และจิม ไวต์ เขียน RFC 561 เอกสารแก้ปัญหาส่วนหัวเมลที่ไม่สอดคล้องกัน และเสนอรูปแบบร่วมสำหรับข้อมูล เช่น ผู้เขียน วันเวลา และหัวเรื่อง แสดงว่าการขนส่งข้อความกับการทำให้โปรแกรมตีความโครงสร้างเป็นปัญหาที่เกี่ยวข้องแต่ต่างกัน การสร้างมาตรฐานจึงเกิดจากงานต่อเนื่อง ไม่ได้ครบถ้วนตั้งแต่การทดสอบแรก"
+        ]
+      },
+      {
+        "heading": "ความหมายทางประวัติศาสตร์ของอีเมลเครือข่าย",
+        "paragraphs": [
+          "หมุดหมายปี 1971 เชื่อมจดหมายของมนุษย์เข้ากับเครือข่ายคอมพิวเตอร์ที่กำลังขยาย ความสำคัญอยู่ที่การทำงานข้ามระบบได้จริงและรูปแบบสื่อสารที่คงอยู่ คือข้อความมีที่อยู่ส่งถึงกล่องที่เก็บรอ ระบบอีเมลภายหลังเพิ่มโพรโทคอล หน้าจอใช้งาน แฟ้มแนบ และการป้องกัน ด้วยการพัฒนาร่วมกันเพิ่มเติม การยอมรับส่วนต่อยอดเหล่านี้ไม่ได้ลดคุณค่าทอมลินสัน แต่ช่วยวางนวัตกรรมเฉพาะไว้ในประวัติศาสตร์ที่ใหญ่กว่า ซึ่งผู้คนเปลี่ยนเครือข่ายวิจัยให้เป็นเครื่องมือร่วมงานในชีวิตประจำวัน และแยกการทดลองแรกที่จดจำออกจากกระบวนการยาวนานที่ทำให้อีเมลใช้งานแพร่หลาย"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Internet Hall of Fame — Raymond Tomlinson",
+        "url": "https://www.internethalloffame.org/inductee/raymond-tomlinson/"
+      },
+      {
+        "label": "Centre for Computing History — First network message",
+        "url": "https://www.computinghistory.org.uk/det/6116/first-e-mail-sent-by-ray-tomlinson"
+      },
+      {
+        "label": "Computer History Museum — Email innovation timeline",
+        "url": "https://archive.computerhistory.org/resources/access/text/2022/08/102806104-05-01-acc.pdf"
+      },
+      {
+        "label": "RFC 196 — Mail Box Protocol",
+        "url": "https://www.rfc-editor.org/rfc/rfc196"
+      },
+      {
+        "label": "RFC 561 — Standardizing Network Mail Headers",
+        "url": "https://www.rfc-editor.org/rfc/rfc561"
+      },
+      {
+        "label": "IEEE Communications Society — First email",
+        "url": "https://www.comsoc.org/node/19516"
+      }
+    ]
+  }
+}

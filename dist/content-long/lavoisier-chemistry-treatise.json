@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A textbook for a reorganized chemistry",
+        "paragraphs": [
+          "Antoine-Laurent Lavoisier’s Traité élémentaire de chimie appeared in Paris in 1789. The book presented chemistry in a new systematic order, combining an account of substances and reactions with the vocabulary and methods associated with the chemical revolution. Its importance lies partly in making a research program teachable: readers encountered a connected framework rather than a collection of isolated laboratory results.",
+          "Calling it a foundational work of modern chemistry should not imply that chemistry had no earlier experimental traditions. Lavoisier worked with discoveries, instruments, and problems developed by many others. The milestone concerns a major reorganization of explanations and standards of evidence, whose acceptance involved argument, collaboration, and changes in teaching."
+        ]
+      },
+      {
+        "heading": "The balance and the boundary of an experiment",
+        "paragraphs": [
+          "Careful weighing was central to Lavoisier’s approach. To understand a reaction, it was necessary to account for the substances entering and leaving the apparatus, including gases that could otherwise escape unnoticed. A change in the weight of one visible object did not mean that matter had simply appeared or vanished.",
+          "This emphasis helped establish conservation of mass as a guiding principle of chemical analysis. The experimental boundary mattered: an open vessel could exchange material with the surrounding air. Comparing the whole system before and after a process was therefore more informative than considering only the solid residue left at the end."
+        ]
+      },
+      {
+        "heading": "Combustion reconsidered",
+        "paragraphs": [
+          "The oxygen account of combustion challenged explanations based on phlogiston. Burning and the calcination of metals could be interpreted through combination with a constituent of air, rather than through the release of a hypothetical principle. Air itself had to be studied as something with distinguishable components and roles.",
+          "Lavoisier’s interpretation depended on a wider field of pneumatic chemistry. Researchers including Joseph Priestley and Carl Wilhelm Scheele had investigated gases, and agreement about an experimental result did not automatically mean agreement about its explanation. The chemical revolution was therefore a transformation in interpretation as well as a sequence of laboratory discoveries."
+        ]
+      },
+      {
+        "heading": "Names, elements, and unresolved ideas",
+        "paragraphs": [
+          "A reformed chemical vocabulary helped communicate the new framework. Names could indicate composition or relationships among substances, making language part of the work of reasoning. The textbook also treated elements operationally as substances not yet decomposed by chemical analysis, tying classification to experimental capability rather than claiming final knowledge of nature’s ultimate building blocks.",
+          "The historical list did not coincide with the modern periodic table. Ideas such as caloric and the proposed universal connection between oxygen and acidity later required revision. These limitations are informative: a system can transform scientific practice without every component remaining correct. Reading the book carefully means recognizing both the productive methods and the assumptions later chemistry abandoned."
+        ]
+      },
+      {
+        "heading": "Collaboration and the printed legacy",
+        "paragraphs": [
+          "Marie-Anne Pierrette Paulze Lavoisier contributed to the laboratory’s intellectual and visual work, including the illustrations associated with the treatise. Depictions of apparatus made experimental arrangements available to readers, helping connect written instructions with the material conditions of investigation. The publication should consequently be understood within a collaborative setting.",
+          "The book’s influence extended through translations, teaching, and further experimentation. It did not end debate in 1789, but it offered a coherent platform from which a new generation could work. This milestone shows how measurement, conceptual change, terminology, and educational organization can reinforce one another, turning a contested interpretation into a durable basis for an expanding science."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Chemical Society: Lavoisier chemical revolution",
+        "url": "https://www.acs.org/education/whatischemistry/landmarks/lavoisier.html"
+      },
+      {
+        "label": "Smithsonian Libraries: Treatise volume one",
+        "url": "https://library.si.edu/digital-library/book/traiteyeyleyment1lavo"
+      },
+      {
+        "label": "Smithsonian Libraries: New chemistry",
+        "url": "https://library.si.edu/digital-library/book/traite-elementaire-de-chimie-lavoisier-antoine-laurent"
+      },
+      {
+        "label": "Science History Institute: Treatise 1789",
+        "url": "https://digital.sciencehistory.org/works/v979v4270"
+      },
+      {
+        "label": "Biodiversity Heritage Library: Treatise contributors",
+        "url": "https://www.biodiversitylibrary.org/bibliography/67783"
+      },
+      {
+        "label": "University of Zurich: Lavoisier and chemical revolution",
+        "url": "https://www.chem.uzh.ch/dam/jcr%3Affffffff-e65b-5674-ffff-ffffe8c04c0d/5Lavoisier.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ตำราสำหรับเคมีที่จัดระเบียบใหม่",
+        "paragraphs": [
+          "ค.ศ. 1789 อองตวน โลรอง ลาวัวซิเยร์เผยแพร่ตำราเคมีเบื้องต้นที่กรุงปารีส งานนำเสนอสารและปฏิกิริยาในลำดับใหม่ พร้อมภาษาและวิธีทำงานที่สัมพันธ์กับการปฏิวัติเคมี ความสำคัญส่วนหนึ่งอยู่ที่การทำให้โครงการวิจัยกลายเป็นความรู้ที่สอนได้ ผู้อ่านพบกรอบที่เชื่อมโยงกัน ไม่ใช่เพียงผลทดลองแยกเป็นเรื่อง ๆ",
+          "การเรียกหนังสือว่าเป็นรากฐานของเคมีสมัยใหม่ไม่ได้หมายความว่าก่อนหน้านั้นไม่มีประเพณีทดลอง ลาวัวซิเยร์ทำงานกับเครื่องมือ ปัญหา และการค้นพบที่ผู้อื่นพัฒนามาแล้ว หมุดหมายนี้จึงเกี่ยวกับการจัดคำอธิบายและมาตรฐานหลักฐานใหม่อย่างสำคัญ ซึ่งได้รับการยอมรับผ่านการถกเถียง ความร่วมมือ และการเปลี่ยนวิธีสอน"
+        ]
+      },
+      {
+        "heading": "เครื่องชั่งกับขอบเขตของระบบทดลอง",
+        "paragraphs": [
+          "การชั่งอย่างละเอียดเป็นหัวใจของแนวทางนี้ การเข้าใจปฏิกิริยาต้องติดตามสารที่เข้าและออกจากอุปกรณ์ รวมถึงแก๊สที่อาจหลุดไปโดยไม่สังเกตเห็น การที่วัตถุชิ้นหนึ่งหนักขึ้นหรือเบาลงไม่ได้หมายความว่าสสารถูกสร้างหรือหายไปเอง แต่ต้องถามว่ามันแลกเปลี่ยนอะไรกับสิ่งรอบตัว",
+          "ความใส่ใจเช่นนี้ช่วยให้หลักอนุรักษ์มวลเป็นแนวทางสำคัญของการวิเคราะห์เคมี ขอบเขตการทดลองมีความหมาย เพราะภาชนะเปิดรับหรือปล่อยสารสู่อากาศได้ การเปรียบเทียบทั้งระบบก่อนและหลังจึงให้ความเข้าใจมากกว่าดูเฉพาะของแข็งที่เหลืออยู่ตอนจบ วิธีคิดนี้ทำให้เครื่องชั่งเป็นเครื่องมือสำหรับตรวจคำอธิบาย ไม่ใช่เพียงบอกน้ำหนัก"
+        ]
+      },
+      {
+        "heading": "การเผาไหม้ที่ถูกตีความต่างออกไป",
+        "paragraphs": [
+          "คำอธิบายการเผาไหม้ด้วยออกซิเจนท้าทายทฤษฎีโฟลจิสตัน การเผาและการทำโลหะให้เกิดแคลซ์สามารถเข้าใจผ่านการรวมตัวกับองค์ประกอบหนึ่งของอากาศ แทนการปล่อยหลักการสมมติออกจากสาร อากาศจึงต้องถูกศึกษาว่ามีส่วนประกอบแตกต่างกันและมีบทบาทเฉพาะในการเปลี่ยนแปลง",
+          "การตีความของลาวัวซิเยร์พึ่งพางานเคมีของแก๊สในวงกว้าง นักวิจัยอย่างโจเซฟ พรีสต์ลีย์และคาร์ล วิลเฮล์ม เชเลอศึกษาสารเหล่านี้มาก่อนหรือร่วมช่วงกัน การเห็นผลทดลองเหมือนกันไม่ได้ทำให้ทุกคนยอมรับคำอธิบายเดียวกันโดยอัตโนมัติ การปฏิวัติเคมีจึงเป็นความเปลี่ยนแปลงด้านการตีความควบคู่กับการค้นพบในห้องทดลอง"
+        ]
+      },
+      {
+        "heading": "ภาษา ธาตุ และข้อเสนอที่ภายหลังต้องแก้",
+        "paragraphs": [
+          "ศัพท์เคมีที่ปรับใหม่ช่วยสื่อสารกรอบความคิด ชื่อสารสามารถชี้องค์ประกอบหรือความสัมพันธ์ ทำให้ภาษาเป็นส่วนหนึ่งของการให้เหตุผล ตำรายังมองธาตุผ่านความสามารถในการวิเคราะห์ คือสารที่ยังไม่สามารถแยกให้เป็นสิ่งที่ง่ายกว่าด้วยวิธีเคมี การจัดประเภทจึงสัมพันธ์กับข้อจำกัดของการทดลอง มิใช่คำยืนยันว่ารู้หน่วยสุดท้ายของธรรมชาติแล้ว",
+          "รายการในอดีตไม่ตรงกับตารางธาตุปัจจุบัน แนวคิดอย่างแคลอริกและข้อเสนอว่าออกซิเจนเกี่ยวข้องกับกรดทุกชนิดต้องได้รับการปรับแก้ภายหลัง ข้อจำกัดเหล่านี้มีคุณค่า เพราะแสดงว่าระบบหนึ่งเปลี่ยนการทำวิทยาศาสตร์ได้แม้ส่วนประกอบบางอย่างไม่ถูกต้องถาวร การอ่านจึงควรเห็นทั้งวิธีที่ให้ผลและสมมติฐานที่เคมีรุ่นหลังละทิ้ง"
+        ]
+      },
+      {
+        "heading": "ความร่วมมือและมรดกของการพิมพ์",
+        "paragraphs": [
+          "มารี อาน ปีแยแร็ต พอลซ์ ลาวัวซิเยร์มีส่วนในงานความคิดและงานภาพของห้องทดลอง รวมถึงภาพประกอบที่สัมพันธ์กับตำรา ภาพอุปกรณ์ช่วยให้ผู้อ่านเข้าใจการจัดเครื่องมือและเชื่อมคำสั่งกับเงื่อนไขจริงของการทดลอง จึงควรมองหนังสือในสภาพแวดล้อมของการทำงานร่วมกัน",
+          "อิทธิพลแพร่ผ่านการแปล การสอน และการทดลองต่อ งานไม่ได้ยุติข้อถกเถียงทั้งหมดใน ค.ศ. 1789 แต่เสนอฐานที่เป็นระบบให้คนรุ่นใหม่ใช้พัฒนา หมุดหมายนี้ทำให้เห็นว่าการวัด การเปลี่ยนแนวคิด การตั้งชื่อ และการจัดการเรียนรู้เสริมพลังกันอย่างไร จนคำอธิบายที่เคยเป็นข้อเสนอท่ามกลางการโต้แย้งกลายเป็นพื้นฐานที่ใช้ต่อได้ในศาสตร์ซึ่งยังขยายตัวและแก้ไขตนเอง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Chemical Society: Lavoisier chemical revolution",
+        "url": "https://www.acs.org/education/whatischemistry/landmarks/lavoisier.html"
+      },
+      {
+        "label": "Smithsonian Libraries: Treatise volume one",
+        "url": "https://library.si.edu/digital-library/book/traiteyeyleyment1lavo"
+      },
+      {
+        "label": "Smithsonian Libraries: New chemistry",
+        "url": "https://library.si.edu/digital-library/book/traite-elementaire-de-chimie-lavoisier-antoine-laurent"
+      },
+      {
+        "label": "Science History Institute: Treatise 1789",
+        "url": "https://digital.sciencehistory.org/works/v979v4270"
+      },
+      {
+        "label": "Biodiversity Heritage Library: Treatise contributors",
+        "url": "https://www.biodiversitylibrary.org/bibliography/67783"
+      },
+      {
+        "label": "University of Zurich: Lavoisier and chemical revolution",
+        "url": "https://www.chem.uzh.ch/dam/jcr%3Affffffff-e65b-5674-ffff-ffffe8c04c0d/5Lavoisier.pdf"
+      }
+    ]
+  }
+}

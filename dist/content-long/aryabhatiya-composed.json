@@ -1,0 +1,124 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A concise system of mathematical astronomy",
+        "paragraphs": [
+          "The Āryabhaṭīya is conventionally dated to 499 CE from the chronological information supplied in the work itself. Its author, Āryabhaṭa, was then twenty-three according to the standard interpretation. Although important details of his birthplace and career remain debated, the surviving text provides a firmer foundation for understanding his contribution than later biographical traditions do.",
+          "Written in Sanskrit verse, the work combines mathematical techniques with time reckoning and the description of the celestial sphere. Its compact form was suitable for preservation and teaching within a scholarly tradition, but brevity also made explanation essential. Understanding a verse could require considerable mathematical knowledge rather than simply reading its words."
+        ]
+      },
+      {
+        "heading": "Mathematics serving astronomical questions",
+        "paragraphs": [
+          "The mathematical material includes arithmetic, extraction of roots, geometrical rules, progressions, and techniques relevant to problems involving whole numbers. These topics were connected with the demands of astronomical computation. Predicting celestial positions required a working collection of methods, not just a qualitative account of what the sky looked like.",
+          "One well-known rule gives a circumference of 62,832 for a circle whose diameter is 20,000, corresponding to the approximation 3.1416 for the ratio now called pi. The value illustrates the precision available to the author. It should not be turned into an unsupported claim that he alone discovered the circle’s ratio or supplied a modern proof of all its properties."
+        ]
+      },
+      {
+        "heading": "Angles expressed through a table",
+        "paragraphs": [
+          "A table related to sines is another important feature. In its historical setting, the quantities are related to half-chords of a circle with a specified radius, rather than being dimensionless functions written in modern notation. Tables made geometrical relationships available for repeated numerical use in astronomical calculations.",
+          "The relationship between verse and number is particularly striking. Sanskrit numerical encoding allowed technical quantities to be expressed through syllables. This was not decorative poetry added after the mathematics: the verbal organization helped carry numerical information. Modern notation can clarify the calculations, but it can also hide the textual techniques that made the original work usable."
+        ]
+      },
+      {
+        "heading": "The moving observer and the sky",
+        "paragraphs": [
+          "The text explains the apparent daily motion of the stars through the rotation of the Earth, using a comparison with an observer in a moving boat who sees stationary objects appear to move backward. This is an important insight about relative motion. It does not imply that the entire astronomical system was identical to modern heliocentric astronomy.",
+          "Eclipses were treated through the geometrical relationships of the Sun, Moon, and shadows. Such explanations offered computational questions about positions and visibility. They belonged to a sophisticated mathematical astronomy whose assumptions, parameters, and models must be examined individually, rather than evaluated through the simple choice of being either wholly modern or wholly mistaken."
+        ]
+      },
+      {
+        "heading": "A work interpreted across generations",
+        "paragraphs": [
+          "Later commentators, including Bhāskara I, helped explain and transmit the Āryabhaṭīya. Other astronomers criticized particular claims and offered different parameters or interpretations. Disagreement was part of the text’s influence: a compact system could become a reference point against which later work defined its own methods.",
+          "The milestone therefore marks both an authored work and the beginning of a long history of reading it. Its importance lies in the integration of procedures, numerical tables, geometrical reasoning, and astronomical models. Studying those components together reveals how mathematical knowledge was organized for calculation and instruction in early medieval India, while leaving room for uncertainty wherever the historical evidence remains incomplete."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Aryabhata",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      },
+      {
+        "label": "Kim Plofker: Mathematics in India",
+        "url": "https://sanskrit.uohyd.ac.in/Algorithms_in_Ancient_India/Material/Kim_Plofkar_Maths_in_India.pdf"
+      },
+      {
+        "label": "Indian Institute of Astrophysics: Aryabhata I",
+        "url": "https://prints.iiap.res.in/bitstream/handle/2248/502/Aryabhata%20I%2C%20His%20Life%20and%20His%20Contributions?isAllowed=y&sequence=1"
+      },
+      {
+        "label": "Aryabhatiya: Walter Eugene Clark translation",
+        "url": "https://en.wikisource.org/wiki/The_Aryabhatiya_of_Aryabhata"
+      },
+      {
+        "label": "CBSE: Indian knowledge traditions mathematics",
+        "url": "https://cbseacademic.nic.in/web_material/Circulars/2012/68_KTPI/Module_7.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ระบบความรู้ที่ย่อไว้ในร้อยกรอง",
+        "paragraphs": [
+          "อารยภฏียะมักกำหนดอายุไว้ที่ ค.ศ. 499 จากข้อความเกี่ยวกับเวลาภายในงานเอง ตามการตีความที่ใช้กันทั่วไป อารยภฏะมีอายุยี่สิบสามปีในขณะนั้น รายละเอียดบางอย่างเกี่ยวกับถิ่นกำเนิดและชีวิตยังเป็นข้อถกเถียง แต่ตำราที่หลงเหลือให้ฐานที่มั่นคงกว่าประเพณีชีวประวัติรุ่นหลังสำหรับทำความเข้าใจผลงานของเขา",
+          "งานเขียนเป็นภาษาสันสกฤตแบบร้อยกรอง ผสานวิธีคณิตศาสตร์ การนับเวลา และเรื่องทรงกลมท้องฟ้า ความกระชับเหมาะกับการรักษาและสอนความรู้ในชุมชนนักปราชญ์ แต่ก็ทำให้ต้องมีคำอธิบาย การเข้าใจบทหนึ่งอาจต้องใช้พื้นฐานคำนวณมากกว่าการอ่านถ้อยคำตามตัวอักษร"
+        ]
+      },
+      {
+        "heading": "เครื่องมือสำหรับคำนวณปรากฏการณ์",
+        "paragraphs": [
+          "เนื้อหาคณิตศาสตร์มีเลขคณิต การหาราก กฎเรขาคณิต อนุกรม และวิธีแก้ปัญหาที่เกี่ยวกับจำนวนเต็ม หัวข้อเหล่านี้เชื่อมกับภารกิจของดาราศาสตร์เชิงคำนวณ การหาตำแหน่งวัตถุบนท้องฟ้าต้องอาศัยชุดวิธีที่นำมาใช้งานได้ ไม่ใช่เพียงคำบรรยายว่าดาวปรากฏให้เห็นอย่างไร",
+          "กฎที่มีชื่อเสียงข้อหนึ่งให้เส้นรอบวง 62,832 เมื่อเส้นผ่านศูนย์กลางเท่ากับ 20,000 ซึ่งสอดคล้องกับค่าประมาณ 3.1416 ของอัตราส่วนที่ปัจจุบันเรียกพาย ตัวอย่างนี้แสดงความละเอียดของการคำนวณ แต่ไม่ควรขยายเป็นข้ออ้างว่าเขาค้นพบอัตราส่วนของวงกลมเป็นคนแรกเพียงผู้เดียว หรือพิสูจน์คุณสมบัติทั้งหมดด้วยแนวคิดสมัยใหม่แล้ว"
+        ]
+      },
+      {
+        "heading": "ตารางมุมกับภาษาที่เก็บตัวเลข",
+        "paragraphs": [
+          "ตารางที่สัมพันธ์กับไซน์เป็นองค์ประกอบสำคัญอีกอย่างหนึ่ง ในบริบทเดิม ปริมาณเหล่านี้เกี่ยวกับครึ่งคอร์ดของวงกลมที่กำหนดรัศมี ไม่ใช่ฟังก์ชันไร้มิติที่เขียนด้วยสัญลักษณ์อย่างปัจจุบัน ตารางช่วยให้ความสัมพันธ์เรขาคณิตกลายเป็นค่าที่นำกลับมาใช้ซ้ำในงานดาราศาสตร์ได้",
+          "การเชื่อมคำประพันธ์กับตัวเลขมีความน่าสนใจเป็นพิเศษ ระบบแทนจำนวนด้วยพยางค์ทำให้เก็บปริมาณทางเทคนิคในภาษาสันสกฤตได้ ร้อยกรองจึงไม่ใช่เพียงเครื่องประดับที่เติมภายหลัง แต่เป็นส่วนหนึ่งของการส่งต่อข้อมูล การแปลงเป็นสัญลักษณ์ปัจจุบันช่วยให้เห็นวิธีคำนวณง่ายขึ้น แต่ก็อาจปิดบังเทคนิคทางข้อความที่ทำให้ตำราเดิมใช้งานได้"
+        ]
+      },
+      {
+        "heading": "ผู้สังเกตที่เคลื่อนกับดวงดาว",
+        "paragraphs": [
+          "ตำราอธิบายการเคลื่อนที่รายวันซึ่งดูเหมือนเกิดกับดาวด้วยการหมุนของโลก และเปรียบกับคนในเรือที่กำลังเคลื่อนซึ่งมองเห็นสิ่งอยู่นิ่งเหมือนถอยหลัง นี่เป็นความเข้าใจสำคัญเรื่องการเคลื่อนที่สัมพัทธ์ อย่างไรก็ตาม ไม่ได้หมายความว่าระบบดาราศาสตร์ทั้งหมดเหมือนแบบดวงอาทิตย์เป็นศูนย์กลางในปัจจุบัน",
+          "ปรากฏการณ์อุปราคาถูกพิจารณาผ่านความสัมพันธ์ทางเรขาคณิตของดวงอาทิตย์ ดวงจันทร์ และเงา ทำให้เกิดโจทย์คำนวณเรื่องตำแหน่งและการมองเห็น ความสำเร็จนี้ควรศึกษาโดยแยกสมมติฐาน ค่าที่ใช้ และแบบจำลองแต่ละส่วน ไม่ใช่ตัดสินด้วยทางเลือกง่าย ๆ ว่าเนื้อหาทั้งหมดทันสมัยสมบูรณ์หรือผิดพลาดทั้งหมด"
+        ]
+      },
+      {
+        "heading": "อิทธิพลผ่านการอธิบายและโต้แย้ง",
+        "paragraphs": [
+          "ผู้เขียนอรรถกถารุ่นหลัง รวมทั้งภาสกรที่หนึ่ง ช่วยอธิบายและถ่ายทอดอารยภฏียะ นักดาราศาสตร์คนอื่นวิจารณ์ข้อเสนอหรือใช้ค่าคำนวณและการตีความต่างออกไป ความไม่เห็นพ้องเป็นส่วนหนึ่งของอิทธิพล เพราะระบบที่เขียนอย่างกระชับกลายเป็นจุดอ้างอิงให้ผู้อื่นกำหนดวิธีของตน",
+          "หมุดหมายนี้จึงแสดงทั้งตำราของผู้แต่งคนหนึ่งและประวัติการอ่านที่ดำเนินต่อเนื่อง ความสำคัญอยู่ที่การนำกระบวนวิธี ตารางตัวเลข เหตุผลเรขาคณิต และแบบจำลองท้องฟ้ามาทำงานร่วมกัน การมององค์ประกอบเหล่านี้พร้อมกันช่วยให้เข้าใจการจัดความรู้เพื่อคำนวณและสอนในอินเดียยุคต้นของสมัยกลาง อีกทั้งเตือนให้คงพื้นที่สำหรับความไม่แน่นอนในเรื่องที่หลักฐานยังไม่ครบ การชื่นชมผลงานจึงอยู่ร่วมกับการตรวจสอบแหล่งข้อมูลได้โดยไม่ต้องสร้างเรื่องราวเกินกว่าที่ตำราบอกไว้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Aryabhata",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      },
+      {
+        "label": "Kim Plofker: Mathematics in India",
+        "url": "https://sanskrit.uohyd.ac.in/Algorithms_in_Ancient_India/Material/Kim_Plofkar_Maths_in_India.pdf"
+      },
+      {
+        "label": "Indian Institute of Astrophysics: Aryabhata I",
+        "url": "https://prints.iiap.res.in/bitstream/handle/2248/502/Aryabhata%20I%2C%20His%20Life%20and%20His%20Contributions?isAllowed=y&sequence=1"
+      },
+      {
+        "label": "Aryabhatiya: Walter Eugene Clark translation",
+        "url": "https://en.wikisource.org/wiki/The_Aryabhatiya_of_Aryabhata"
+      },
+      {
+        "label": "CBSE: Indian knowledge traditions mathematics",
+        "url": "https://cbseacademic.nic.in/web_material/Circulars/2012/68_KTPI/Module_7.pdf"
+      }
+    ]
+  }
+}

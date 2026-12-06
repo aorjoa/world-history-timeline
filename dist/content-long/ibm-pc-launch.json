@@ -1,0 +1,108 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Corporate Context and Project Chess",
+        "paragraphs": [
+          "By the late 1970s, microcomputers such as the Apple II, TRS-80, and CP/M systems were rapidly capturing hobbyist and small-business users. IBM, dominant in mainframes and enterprise minicomputers, risked missing the desktop revolution after earlier specialized machines like the 1975 IBM 5100 proved too costly for mass adoption. In July 1980, executive William C. Lowe proposed bypassing IBM's slow bureaucracy to build a competitive desktop computer within one year.",
+          "IBM's Corporate Management Committee approved the proposal, establishing an independent team in Boca Raton, Florida, under the codename Project Chess and led by Philip \"Don\" Estridge. Breaking with IBM's tradition of developing proprietary chips and software in-house, Estridge's group used off-the-shelf components and outside partnerships to meet its twelve-month deadline. Operating with startup-like autonomy far from New York headquarters, the team brought a production machine to market in August 1981."
+        ]
+      },
+      {
+        "heading": "Architecture, Components, and Open Design",
+        "paragraphs": [
+          "Introduced on August 12, 1981, in New York City, the IBM 5150 Personal Computer used Intel's 8088 microprocessor at 4.77 megahertz, pairing a 16-bit internal architecture with an economical 8-bit data bus. The base unit offered 16 kilobytes of memory—expandable to 256 kilobytes—five expansion slots, a keyboard, and optional 5.25-inch floppy drives. Priced at USD 1,565 base and roughly USD 3,000 for business configurations, the 5150 delivered credible computing power at an accessible price.",
+          "Just as important was IBM's open architecture. By publishing hardware schematics and the Basic Input/Output System (BIOS) source listing in its Technical Reference manual, IBM enabled third-party firms to build expansion cards, monitors, and peripherals. For software, IBM turned to Microsoft, led by Bill Gates and Paul Allen, to supply ROM BASIC and an operating system. Microsoft licensed 86-DOS from Seattle Computer Products, adapted it as PC-DOS, and retained rights to license MS-DOS elsewhere."
+        ]
+      },
+      {
+        "heading": "Market Launch and Rapid Business Adoption",
+        "paragraphs": [
+          "IBM also broke precedent in distribution and marketing. Alongside its own corporate sales force, the company partnered with retail chains Sears, Roebuck and Co. and ComputerLand to reach small offices and home buyers nationwide. An iconic advertising campaign featuring a Charlie Chaplin \"Little Tramp\" figure humanized the computer for non-technical audiences. Early demand quickly outpaced forecasts, prompting Boca Raton factories to expand production sharply through 1982.",
+          "In corporate offices, the IBM name conferred instant institutional legitimacy, reassuring managers hesitant to buy microcomputers from startups. Third-party developers soon focused on the 5150, creating a self-reinforcing software ecosystem. While VisiCalc quickly arrived on the platform, the 1983 debut of Lotus 1-2-3—tailored to the 8088's larger memory capacity—became the decisive business application. Together, corporate credibility, retail reach, and spreadsheet software transformed personal computers into standard office equipment."
+        ]
+      },
+      {
+        "heading": "The Compatible Clone Ecosystem",
+        "paragraphs": [
+          "Because the IBM PC relied on commercially available Intel processors and Microsoft's non-exclusive operating system, only IBM's copyrighted BIOS firmware separated it from potential imitators. In 1982, Compaq Computer Corporation used clean-room reverse engineering to build a legally independent BIOS that replicated IBM's hardware behavior without copying its code. Released in early 1983, the Compaq Portable ran IBM PC software seamlessly, proving that full compatibility could be achieved outside IBM.",
+          "Soon, firms like Phoenix Technologies licensed clean-room BIOS software to dozens of manufacturers across North America, Europe, and East Asia. Fierce competition among \"IBM-compatible\" clone makers drove prices down and accelerated hardware innovation throughout the 1980s. When IBM tried reasserting proprietary control in 1987 with its PS/2 line and Micro Channel Architecture, the market overwhelmingly stayed with the open expansion standard and the MS-DOS ecosystem established by the 5150."
+        ]
+      },
+      {
+        "heading": "Global Impact and Long-Term Legacy",
+        "paragraphs": [
+          "The architectural standard launched with the IBM 5150 catalyzed the global spread of personal computing. Standardization around Intel's x86 instruction set and compatible PC hardware allowed component suppliers, peripheral makers, and software publishers worldwide to innovate independently while preserving interoperability. As manufacturing scaled across global supply chains and prices fell, IBM-compatible computers proliferated through schools, governments, businesses, and households worldwide, broadening access to digital productivity and early networking.",
+          "Historically, the IBM 5150 did not invent the personal computer—machines like the Altair 8800 and Apple II preceded it—but it standardized and legitimized the category. By favoring speed, third-party partnerships, and documented openness over closed corporate control, IBM's Boca Raton engineers defined the technical foundation of modern x86 computing. Their design shaped an enduring global hardware and software ecosystem that anchored the late twentieth-century information revolution."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "IBM · The IBM PC",
+        "url": "https://www.ibm.com/history/personal-computer"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Personal Computer",
+        "url": "https://www.britannica.com/technology/personal-computer"
+      },
+      {
+        "label": "Computer History Museum · 1981 Timeline",
+        "url": "https://www.computerhistory.org/timeline/1981/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บริบททางอุตสาหกรรมและโครงการเชส",
+        "paragraphs": [
+          "ในช่วงปลายทศวรรษ 1970 ตลาดไมโครคอมพิวเตอร์เติบโตอย่างรวดเร็วจากเครื่องสำหรับผู้สนใจเทคโนโลยีและธุรกิจขนาดเล็ก เช่น Apple II, TRS-80 และระบบ CP/M ไอบีเอ็มซึ่งครองตลาดเมนเฟรมและมินิคอมพิวเตอร์ระดับองค์กรตระหนักว่าอาจพลาดยุคคอมพิวเตอร์ตั้งโต๊ะ หลังเครื่องรุ่นก่อนหน้าอย่าง IBM 5100 ในปี 1975 มีราคาสูงเกินไป เดือนกรกฎาคม 1980 วิลเลียม ซี. โลว์ จึงเสนอตั้งทีมอิสระเพื่อเร่งสร้างเครื่องตั้งโต๊ะภายในหนึ่งปี",
+          "คณะกรรมการบริหารไอบีเอ็มอนุมัติแผนและตั้งหน่วยพัฒนาในเมืองโบการาตอน รัฐฟลอริดา ภายใต้รหัสโครงการเชส (Project Chess) นำโดยฟิลิป \"ดอน\" เอสทริดจ์ แทนที่จะพัฒนาชิปและซอฟต์แวร์เองทั้งหมดตามธรรมเนียมบริษัท ทีมงานเลือกใช้ชิ้นส่วนที่มีจำหน่ายทั่วไปและร่วมมือกับพันธมิตรภายนอก การทำงานอย่างอิสระห่างจากสำนักงานใหญ่ทำให้นักพัฒนาสร้างเครื่องพร้อมผลิตจริงได้ภายในสิบสองเดือน"
+        ]
+      },
+      {
+        "heading": "สถาปัตยกรรม ชิ้นส่วนมาตรฐาน และการออกแบบเปิด",
+        "paragraphs": [
+          "ไอบีเอ็มเปิดตัว Personal Computer รุ่น 5150 เมื่อวันที่ 12 สิงหาคม 1981 ที่นครนิวยอร์ก ใช้หน่วยประมวลผลกลาง Intel 8088 ความเร็ว 4.77 เมกะเฮิรตซ์ ผสานโครงสร้างภายใน 16 บิตกับบัสภายนอก 8 บิต รุ่นพื้นฐานมีหน่วยความจำ 16 กิโลไบต์ ขยายได้ถึง 256 กิโลไบต์ พร้อมช่องเสียบขยาย 5 ช่อง และตัวเลือกไดรฟ์ฟลอปปีดิสก์ขนาด 5.25 นิ้ว ราคาเริ่มต้นอยู่ที่ 1,565 ดอลลาร์สหรัฐ และราว 3,000 ดอลลาร์สหรัฐสำหรับชุดสำนักงาน",
+          "จุดเด่นสำคัญอีกประการคือสถาปัตยกรรมแบบเปิด ไอบีเอ็มตีพิมพ์ผังวงจรและซอร์สโค้ดระบบไบออส (BIOS) ในคู่มืออ้างอิงทางเทคนิค ทำให้บริษัทอื่นสร้างการ์ดขยายและอุปกรณ์ต่อพ่วงที่ใช้งานร่วมกันได้ง่าย ด้านซอฟต์แวร์ ไอบีเอ็มร่วมมือกับไมโครซอฟท์ของบิล เกตส์ และพอล อัลเลน เพื่อจัดหาภาษาเบสิกและระบบปฏิบัติการ โดยไมโครซอฟท์ซื้อสิทธิ์ 86-DOS มาปรับเป็น PC-DOS และสงวนสิทธิ์ขาย MS-DOS ให้ผู้ผลิตรายอื่นด้วย"
+        ]
+      },
+      {
+        "heading": "การวางจำหน่ายและการยอมรับในภาคธุรกิจ",
+        "paragraphs": [
+          "ไอบีเอ็มยังปรับเปลี่ยนช่องทางจำหน่ายจากการขายตรงสู่องค์กรเพียงอย่างเดียว มาจับมือกับร้านค้าปลีกอย่าง Sears, Roebuck and Co. และ ComputerLand เพื่อเข้าถึงธุรกิจขนาดย่อมและครัวเรือนทั่วประเทศ แคมเปญโฆษณาที่ใช้ตัวละคร \"คนจรจัดตัวน้อย\" สไตล์ชาร์ลี แชปลิน ช่วยให้คอมพิวเตอร์ดูเป็นมิตรและเข้าถึงง่าย ความต้องการซื้อพุ่งสูงเกินคาดจนโรงงานในโบการาตอนต้องเร่งกำลังการผลิตอย่างหนักตลอดปี 1982",
+          "ชื่อเสียงของไอบีเอ็มสร้างความเชื่อมั่นให้ผู้บริหารองค์กรหันมายอมรับคอมพิวเตอร์ตั้งโต๊ะเป็นมาตรฐานสำนักงาน เมื่อฐานผู้ใช้ขยายตัว นักพัฒนาอิสระจึงเร่งผลิตซอฟต์แวร์ป้อนตลาดอย่างต่อเนื่อง นอกจาก VisiCalc แล้ว การเปิดตัว Lotus 1-2-3 ในปี 1983 ซึ่งออกแบบให้ใช้หน่วยความจำขนาดใหญ่ของ 8088 ได้อย่างเต็มที่ ยิ่งผลักดันให้พีซีเป็นเครื่องมือหลักด้านการเงินและการบริหารงานธุรกิจ"
+        ]
+      },
+      {
+        "heading": "ระบบนิเวศเครื่องโคลนและมาตรฐานร่วม",
+        "paragraphs": [
+          "เนื่องจากรุ่น 5150 ใช้ชิปอินเทลและระบบปฏิบัติการที่ไม่ผูกขาด สิ่งเดียวที่ไอบีเอ็มถือลิขสิทธิ์คุ้มครองไว้คือเฟิร์มแวร์ไบออส ในปี 1982 บริษัท Compaq จึงใช้วิธีวิศวกรรมย้อนกลับแบบห้องสะอาด (clean-room reverse engineering) สร้างไบออสขึ้นใหม่โดยไม่คัดลอกโค้ดเดิม เครื่อง Compaq Portable ในต้นปี 1983 จึงรันซอฟต์แวร์ไอบีเอ็มได้สมบูรณ์ ก่อนที่ Phoenix Technologies จะนำไบออสลักษณะเดียวกันออกจำหน่ายสิทธิ์ให้ผู้ผลิตรายอื่น",
+          "ช่วงกลางทศวรรษ 1980 ผู้ผลิตเครื่อง \"พีซีโคลน\" ในสหรัฐอเมริกา ยุโรป และเอเชียตะวันออกเติบโตอย่างรวดเร็ว การแข่งขันที่รุนแรงทำให้ราคาคอมพิวเตอร์ลดลงและมีประสิทธิภาพสูงขึ้นอย่างต่อเนื่อง แม้ไอบีเอ็มจะพยายามกลับไปใช้ระบบปิดในตระกูล PS/2 เมื่อปี 1987 แต่ตลาดยังคงยึดติดกับสถาปัตยกรรมเปิดและระบบ MS-DOS จากรุ่น 5150 จนกลายเป็นมาตรฐานอุตสาหกรรมที่ผู้ผลิตรายเดียวไม่อาจควบคุมได้"
+        ]
+      },
+      {
+        "heading": "ผลกระทบระดับโลกและมรดกทางประวัติศาสตร์",
+        "paragraphs": [
+          "สถาปัตยกรรมของไอบีเอ็ม 5150 วางรากฐานให้แก่การปฏิวัติคอมพิวเตอร์ส่วนบุคคลทั่วโลก การกำหนดมาตรฐานร่วมบนชุดคำสั่ง x86 และฮาร์ดแวร์ที่เข้ากันได้ช่วยให้ผู้ผลิตชิ้นส่วนและนักพัฒนาซอฟต์แวร์ทั่วโลกต่อยอดนวัตกรรมได้อย่างอิสระโดยยังทำงานร่วมกันได้ เมื่อต้นทุนถูกลง คอมพิวเตอร์ตั้งโต๊ะจึงแพร่หลายสู่โรงเรียน หน่วยงานรัฐ ธุรกิจขนาดย่อม และครัวเรือนในหลายภูมิภาคทั่วโลก",
+          "ไอบีเอ็ม 5150 ไม่ใช่คอมพิวเตอร์ส่วนบุคคลเครื่องแรกของโลก เพราะมีรุ่นบุกเบิกอย่าง Altair 8800 และ Apple II มาก่อนแล้ว ทว่าความสำคัญทางประวัติศาสตร์อยู่ที่การสร้างความชอบธรรมและกำหนดมาตรฐานอุตสาหกรรมให้แก่พีซี การเลือกความเปิดกว้างและพันธมิตรภายนอกของทีมโบการาตอนในปี 1981 ได้ก่อกำเนิดสายธารคอมพิวเตอร์ x86 และระบบนิเวศซอฟต์แวร์ขนาดใหญ่ที่ขับเคลื่อนยุคสารสนเทศสืบเนื่องมาจนถึงปัจจุบัน"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "IBM · The IBM PC",
+        "url": "https://www.ibm.com/history/personal-computer"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Personal Computer",
+        "url": "https://www.britannica.com/technology/personal-computer"
+      },
+      {
+        "label": "Computer History Museum · 1981 Timeline",
+        "url": "https://www.computerhistory.org/timeline/1981/"
+      }
+    ]
+  }
+}

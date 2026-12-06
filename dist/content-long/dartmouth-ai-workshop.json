@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A research field receives a shared name",
+        "paragraphs": [
+          "In the summer of 1956 Dartmouth College hosted the Summer Research Project on Artificial Intelligence. The meeting is commonly treated as a founding event for AI as an organized field. Its importance was not the creation of a machine that solved intelligence in a few weeks, but the formation of a research agenda and a community around a newly explicit name.",
+          "John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon had prepared the proposal in 1955. The document imagined a concentrated investigation of how learning and other aspects of intelligence might be described precisely enough for machines to simulate them. That ambition supplied a common direction even though the participants did not share one complete method."
+        ]
+      },
+      {
+        "heading": "Earlier ideas came together",
+        "paragraphs": [
+          "The project drew on work in logic, computation, neural networks, automata, and the study of information. Questions about machine intelligence had already been explored by researchers including Alan Turing. Calling Dartmouth a beginning should therefore identify the institutional and disciplinary milestone, rather than imply that nobody had considered intelligent machines beforehand.",
+          "The gathering brought together people with different technical interests and backgrounds. Attendance varied across the summer, so the familiar image of one fixed group conducting a single tightly scheduled conference can be misleading. Discussion and exchange were central, with different projects contributing examples of what a machine might be able to do."
+        ]
+      },
+      {
+        "heading": "Reasoning as symbolic activity",
+        "paragraphs": [
+          "Allen Newell and Herbert Simon discussed their work on the Logic Theorist, developed with programmer Cliff Shaw. The program investigated theorem proving through symbol manipulation and selective search. It provided a concrete example of computation directed toward a task associated with reasoning rather than only numerical calculation.",
+          "The example did not demonstrate unrestricted human understanding. Its achievements depended on a defined representation, rules, and a bounded class of problems. That limitation is historically useful: early researchers could show a meaningful capability while still facing the much harder question of how such techniques might extend to ordinary language, perception, or flexible action."
+        ]
+      },
+      {
+        "heading": "A broad and optimistic proposal",
+        "paragraphs": [
+          "The proposal ranged over subjects including language, abstraction, neural networks, and improvement through experience. Its scope helps explain the lasting appeal of the name artificial intelligence. It could bring different approaches under a shared ambition without requiring every investigator to study an identical physical mechanism.",
+          "The organizers were optimistic about what a summer effort might accomplish. The meeting did not fulfill that larger ambition, and later decades revealed substantial difficulties. Recognizing the gap avoids treating the founding document as either a successful prediction of immediate general intelligence or an empty mistake. It was a programmatic statement that helped organize sustained investigation."
+        ]
+      },
+      {
+        "heading": "Why the gathering remained a milestone",
+        "paragraphs": [
+          "A research field needs more than ideas in isolation. Names, meetings, funding proposals, shared problems, and institutions make it possible for researchers to identify collaborators and explain the relevance of their work. Dartmouth supplied an influential point of reference in that process, even as AI later divided into competing and complementary traditions.",
+          "The milestone’s legacy therefore includes a way of asking questions: which aspects of intelligent behavior can be formalized, implemented, and evaluated? Subsequent systems changed the available answers, but the basic research ambition endured. Understanding the summer of 1956 as an agenda-setting encounter makes room for both the earlier intellectual roots and the long, uneven development that followed."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Original Dartmouth proposal 1955",
+        "url": "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html"
+      },
+      {
+        "label": "Dartmouth: Founding story",
+        "url": "https://ai.dartmouth.edu/our-story"
+      },
+      {
+        "label": "Dartmouth: Early computing timeline",
+        "url": "https://www.dartmouth.edu/its-tools/archive/history/timeline/early.html"
+      },
+      {
+        "label": "Dartmouth Alumni Magazine: Birth of AI",
+        "url": "https://dartmouthalumnimagazine.com/articles/birth-artificial-intelligence"
+      },
+      {
+        "label": "Russell and Norvig: AI history chapter",
+        "url": "https://aima.eecs.berkeley.edu/newchap01.pdf"
+      },
+      {
+        "label": "IEEE Spectrum: Meeting of minds",
+        "url": "https://spectrum.ieee.org/dartmouth-ai-workshop"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "สาขาวิจัยได้รับชื่อร่วม",
+        "paragraphs": [
+          "ฤดูร้อน ค.ศ. 1956 วิทยาลัยดาร์ตมัทจัดโครงการวิจัยปัญญาประดิษฐ์ช่วงฤดูร้อน เหตุการณ์มักถือเป็นจุดก่อตั้งเอไอในฐานะสาขาที่จัดองค์กร ความสำคัญไม่ใช่การสร้างเครื่องที่แก้ปัญหาสติปัญญาครบในไม่กี่สัปดาห์ แต่เป็นการตั้งวาระและชุมชนรอบชื่อที่ประกาศชัด",
+          "จอห์น แมกคาร์ธี มาร์วิน มินสกี นาธาเนียล โรเชสเตอร์ และโคลด แชนนอนเตรียมข้อเสนอใน ค.ศ. 1955 เอกสารมุ่งศึกษาว่าการเรียนรู้กับด้านอื่นของสติปัญญาจะอธิบายละเอียดพอให้เครื่องจำลองได้อย่างไร ความทะเยอทะยานให้ทิศร่วม แม้ผู้เข้าร่วมไม่ได้มีวิธีสำเร็จรูปหนึ่งเดียวที่ทุกคนยอมรับ"
+        ]
+      },
+      {
+        "heading": "แนวคิดก่อนหน้ามาพบกัน",
+        "paragraphs": [
+          "โครงการอาศัยงานตรรกศาสตร์ การคำนวณ โครงข่ายประสาท ออโตมาตา และข้อมูล คำถามเครื่องจักรฉลาดมีผู้ศึกษาแล้ว รวมถึงแอลัน ทัวริง การเรียกดาร์ตมัทเป็นจุดเริ่มจึงควรหมายถึงหมุดหมายด้านสถาบันและการกำหนดสาขา ไม่ใช่ก่อนหน้านั้นไม่มีใครคิดเรื่องเครื่องฉลาดเลย",
+          "การรวมคนที่มีพื้นฐานและความสนใจต่างกันเปิดการแลกเปลี่ยน ผู้เข้าร่วมอยู่ไม่พร้อมกันตลอดฤดูร้อน ภาพว่ามีกลุ่มคงที่ทำประชุมตามตารางเดียวจึงอาจชวนเข้าใจผิด การสนทนาระหว่างโครงการเป็นส่วนหลัก และผลงานแต่ละแบบเป็นตัวอย่างของสิ่งที่เครื่องอาจทำได้ มากกว่าผลจากแผนทดลองร่วมชุดเดียว"
+        ]
+      },
+      {
+        "heading": "การให้เหตุผลผ่านสัญลักษณ์",
+        "paragraphs": [
+          "แอลเลน นิวเวลล์กับเฮอร์เบิร์ต ไซมอนนำเสนอโลจิกธีออริสต์ ซึ่งพัฒนาร่วมกับผู้ทำโปรแกรมคลิฟฟ์ ชอว์ ระบบศึกษาการพิสูจน์ทฤษฎีบทผ่านการจัดสัญลักษณ์และค้นหาอย่างเลือกทาง เป็นตัวอย่างจริงของการคำนวณที่มุ่งงานเกี่ยวกับเหตุผล ไม่จำกัดเพียงเลขคณิต",
+          "ตัวอย่างไม่ได้แสดงความเข้าใจมนุษย์ไร้ขอบเขต ผลขึ้นกับการแทนข้อมูล กฎ และกลุ่มปัญหาที่กำหนด ข้อจำกัดมีคุณค่าประวัติศาสตร์ เพราะนักวิจัยแสดงความสามารถที่มีความหมายได้ ขณะที่ยังต้องตอบโจทย์ยากกว่าว่าจะขยายไปภาษาปกติ การรับรู้ และการกระทำยืดหยุ่นอย่างไร การแยกความสามารถเฉพาะกับทั่วไปช่วยอ่านผลอย่างเหมาะสม"
+        ]
+      },
+      {
+        "heading": "ข้อเสนอที่กว้างและมั่นใจสูง",
+        "paragraphs": [
+          "เอกสารครอบคลุมภาษา นามธรรม โครงข่ายประสาท และการปรับปรุงผ่านประสบการณ์ ขอบเขตกว้างช่วยอธิบายว่าทำไมชื่อปัญญาประดิษฐ์ดึงหลายแนวทางมาอยู่ร่วมได้ ทุกคนไม่จำเป็นต้องศึกษากลไกกายภาพเดียวกัน แต่ร่วมคำถามเรื่องความสามารถที่ต้องการสร้างและเข้าใจ",
+          "ผู้จัดมองสิ่งที่อาจทำได้ในฤดูร้อนอย่างมองบวก โครงการไม่ได้บรรลุความหวังใหญ่ และหลายทศวรรษต่อมาเผยความยากมากขึ้น การเห็นช่องว่างป้องกันทั้งการอ่านว่าเอกสารทำนายปัญญาทั่วไปที่สำเร็จทันที และการตัดสินว่าเป็นเพียงความผิดพลาดไร้ค่า มันเป็นคำประกาศแนวทางที่ช่วยจัดการค้นคว้าระยะยาว"
+        ]
+      },
+      {
+        "heading": "เหตุใดการพบกันยังถูกจดจำ",
+        "paragraphs": [
+          "สาขาวิจัยต้องมีมากกว่าแนวคิดแยกส่วน ชื่อ การประชุม ข้อเสนอทุน ปัญหาร่วม และสถาบันช่วยให้คนพบผู้ร่วมงานและอธิบายคุณค่างานตน ดาร์ตมัทให้จุดอ้างอิงทรงอิทธิพลในกระบวนการนี้ แม้เอไอต่อมาแตกเป็นประเพณีที่ทั้งแข่งขันและเสริมกัน",
+          "มรดกหมุดหมายจึงรวมวิธีถามว่า พฤติกรรมฉลาดส่วนใดทำให้เป็นรูปนัย สร้างเป็นระบบ และประเมินได้ ระบบรุ่นต่อมาเปลี่ยนคำตอบที่มี แต่ความมุ่งหมายวิจัยยังอยู่ การมองฤดูร้อน ค.ศ. 1956 เป็นการตั้งวาระทำให้เห็นรากก่อนหน้าและพัฒนาการยาวที่ไม่ราบเรียบตามมา โดยไม่ต้องคิดว่าทุกสิ่งที่ปัจจุบันเรียกเอไอเกิดครบในห้องประชุมครั้งนั้น"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Original Dartmouth proposal 1955",
+        "url": "https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html"
+      },
+      {
+        "label": "Dartmouth: Founding story",
+        "url": "https://ai.dartmouth.edu/our-story"
+      },
+      {
+        "label": "Dartmouth: Early computing timeline",
+        "url": "https://www.dartmouth.edu/its-tools/archive/history/timeline/early.html"
+      },
+      {
+        "label": "Dartmouth Alumni Magazine: Birth of AI",
+        "url": "https://dartmouthalumnimagazine.com/articles/birth-artificial-intelligence"
+      },
+      {
+        "label": "Russell and Norvig: AI history chapter",
+        "url": "https://aima.eecs.berkeley.edu/newchap01.pdf"
+      },
+      {
+        "label": "IEEE Spectrum: Meeting of minds",
+        "url": "https://spectrum.ieee.org/dartmouth-ai-workshop"
+      }
+    ]
+  }
+}

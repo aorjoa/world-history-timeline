@@ -1,0 +1,94 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A surviving Old Babylonian calculation",
+        "paragraphs": [
+          "Plimpton 322 is a broken clay tablet written in cuneiform during the Old Babylonian period, broadly within the early second millennium BCE. The surviving piece contains a carefully organized table of numbers. It is now held at Columbia University and takes its modern name from the collection of George Arthur Plimpton. Its original findspot is uncertain because it was obtained through the antiquities market, so the label should not be treated as an ancient title or a precise archaeological address. A date around 1800 BCE is a useful approximation within the wider dating range, not a year inscribed on the object.",
+          "The tablet belonged to a literate mathematical culture in which scribes learned to calculate with a base-sixty place-value system. That system may feel unfamiliar, but traces of sexagesimal counting remain in modern divisions of hours and angles. A clay surface could preserve results, exercises or reference numbers without telling us every step by which they were produced. The physical object therefore offers unusually strong evidence for sophisticated calculation, while leaving open questions about its author, classroom setting and intended practical use."
+        ]
+      },
+      {
+        "heading": "Numbers related to right triangles",
+        "paragraphs": [
+          "The visible columns include fifteen rows of numbers that modern scholars can connect with what are now called Pythagorean triples. In such a triple, the squares of two numbers add to the square of a third, as in three, four and five. The ancient scribe did not need the later name Pythagoras to manipulate these relationships. Nor does identifying a mathematical pattern prove that the tablet was used to teach the theorem in the form familiar from a modern geometry textbook.",
+          "Researchers have reconstructed possible methods for generating the rows using reciprocals and sexagesimal arithmetic. A reciprocal is a number that multiplies by another to give one; suitable pairs can make calculations particularly convenient in base sixty. The ordering of the rows and their relatively demanding values suggest deliberate selection rather than a random list. Yet the tablet is damaged and does not preserve a full instruction manual. Reconstructing a procedure is an argument from surviving numbers and comparisons with other cuneiform mathematics, not a direct reading of the scribe's spoken lesson."
+        ]
+      },
+      {
+        "heading": "Why interpretation remains debated",
+        "paragraphs": [
+          "Some scholars have proposed that Plimpton 322 functioned as a table for studying rectangles or right triangles; others have described a form of exact trigonometry. These interpretations draw attention to genuine mathematical structure, but the label trigonometry can carry assumptions from much later angle-based traditions. A table of side relationships is not automatically evidence for the same concepts, purposes or teaching methods used in Greek, medieval or modern trigonometry. Historians ask what the column headings, number choices and contemporary texts support before assigning a broad modern category.",
+          "Eleanor Robson's study emphasized reading the artifact as a Mesopotamian scribal document rather than an isolated mathematical curiosity. The uncertain archaeological provenance also limits claims that it was certainly used in one named city or profession. Different reconstructions may explain the numerical pattern while making different assumptions about why a scribe wrote it down. Those limits do not diminish the achievement; they make the historical question more precise. We can admire the calculation and still distinguish demonstrable arithmetic from speculative stories about surveying, building or secret knowledge."
+        ]
+      },
+      {
+        "heading": "How the tablet entered modern scholarship",
+        "paragraphs": [
+          "George Arthur Plimpton acquired the tablet in the twentieth century, and it later became part of Columbia's collection. Scholars including Otto Neugebauer and Abraham Sachs helped reveal the significance of its numerical relationships. Because the piece was separated from its archaeological context before systematic documentation, present-day researchers rely especially on its script, physical form and comparison with other tablets when dating and interpreting it. The history of collection is thus part of the history of knowledge about the object, not merely a footnote after the mathematics.",
+          "The rows have attracted mathematicians as well as historians because they invite calculation, checking and alternative explanations. Recomputing them in decimal notation can help learners recognize the pattern, but it can also hide the conveniences and constraints of the Babylonian base-sixty system. A responsible classroom exercise therefore shows both views: translate enough to see the numerical relationships and then return to the signs and methods of the ancient scribal tradition. Treating the artifact as a source also means noticing what its damaged edges and missing context cannot settle."
+        ]
+      },
+      {
+        "heading": "A milestone in the history of mathematics",
+        "paragraphs": [
+          "Plimpton 322 demonstrates that complex numerical relationships were being organized long before the classical Greek writers whose names dominate many familiar mathematical histories. It is one piece of a larger Old Babylonian record of computation, problems and scribal education. Its significance does not depend on declaring a single civilization the first to discover a modern school subject. The more useful comparison asks which operations were available, how results were represented and what kinds of questions a particular written table could answer.",
+          "The tablet also illustrates the discipline required to read ancient science. Mathematical patterns can be checked with high confidence, while historical motives often remain uncertain. A timeline entry should preserve that difference instead of turning a provocative hypothesis into a settled fact. Seen this way, the artifact is both evidence of powerful ancient arithmetic and an invitation to investigate how mathematical knowledge is transmitted, classified and reinterpreted across cultures and centuries."
+        ]
+      }
+    ],
+    "sources": [
+      {"label": "Cuneiform Digital Library Initiative · Pythagorean Triples", "url": "https://cdli.earth/postings/214"},
+      {"label": "Mathematical Association of America · Historical background of Plimpton 322", "url": "https://old.maa.org/press/periodicals/convergence/converting-the-old-babylonian-tablet-plimpton-322-into-the-decimal-system-as-a-classroom-exercise-1"},
+      {"label": "Open University · Babylonian mathematics", "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1976&printable=1"},
+      {"label": "Columbia Magazine · Babylon Revisited", "url": "https://www.magazine.columbia.edu/article/babylon-revisited"},
+      {"label": "University of British Columbia · The Babylonian tablet Plimpton 322", "url": "https://personal.math.ubc.ca/~cass/courses/m446-03/pl322/pl322.html"}
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "แผ่นดินเหนียวคำนวณจากยุคบาบิโลนเก่า",
+        "paragraphs": [
+          "พลิมป์ตัน 322 เป็นแผ่นดินเหนียวแตกหักที่เขียนด้วยอักษรรูปลิ่มในยุคบาบิโลนเก่า ซึ่งอยู่โดยกว้างในช่วงต้นสหัสวรรษที่สองก่อนคริสตกาล ส่วนที่เหลือแสดงตารางตัวเลขจัดอย่างพิถีพิถัน ปัจจุบันเก็บที่มหาวิทยาลัยโคลัมเบียและได้ชื่อสมัยใหม่จากชุดสะสมของจอร์จ อาร์เธอร์ พลิมป์ตัน ไม่ทราบจุดขุดพบเดิมอย่างแน่นอน เพราะวัตถุผ่านตลาดโบราณวัตถุ ชื่อนี้จึงไม่ใช่ชื่อที่ผู้เขียนโบราณตั้งไว้หรือที่อยู่ทางโบราณคดีที่ระบุได้แม่นยำ การบอกว่าอยู่ราว 1800 ปีก่อนคริสตกาลเป็นการประมาณภายในช่วงอายุที่กว้างกว่า มิใช่ปีซึ่งสลักอยู่บนวัตถุ",
+          "แผ่นดินเหนียวนี้อยู่ในวัฒนธรรมคณิตศาสตร์ของเสมียนที่รู้หนังสือและคำนวณด้วยระบบค่าประจำหลักฐานหกสิบ ระบบอาจดูไม่คุ้นตา แต่ร่องรอยยังอยู่ในวิธีแบ่งชั่วโมงและมุมของยุคปัจจุบัน พื้นผิวดินสามารถรักษาผลลัพธ์ แบบฝึก หรือค่าที่ใช้เปิดอ้างอิง โดยไม่บอกทุกขั้นตอนที่นำไปสู่ตัวเลขนั้น ตัววัตถุจึงเป็นหลักฐานหนักแน่นของการคำนวณที่ซับซ้อน ขณะเดียวกันยังเปิดคำถามว่าใครเป็นผู้เขียน เรียนหรือทำงานในบริบทใด และตั้งใจใช้ประโยชน์อย่างไร"
+        ]
+      },
+      {
+        "heading": "ตัวเลขที่สัมพันธ์กับสามเหลี่ยมมุมฉาก",
+        "paragraphs": [
+          "คอลัมน์ที่เห็นมีตัวเลขสิบห้าแถวซึ่งนักวิชาการปัจจุบันเชื่อมกับสิ่งที่เรียกว่าชุดจำนวนพีทาโกรัส ในชุดเช่นนี้ กำลังสองของจำนวนสองตัวรวมกันเท่ากับกำลังสองของตัวที่สาม ตัวอย่างง่ายคือสาม สี่ และห้า เสมียนโบราณไม่จำเป็นต้องรู้ชื่อพีทาโกรัสซึ่งเกิดภายหลังเพื่อจัดการความสัมพันธ์นี้ และการมองเห็นแบบแผนทางคณิตศาสตร์ก็ยังไม่พิสูจน์ว่าแผ่นนี้ใช้สอนทฤษฎีบทในรูปเดียวกับตำราเรขาคณิตสมัยใหม่",
+          "นักวิจัยเสนอวิธีสร้างแต่ละแถวโดยอาศัยจำนวนผกผันและเลขฐานหกสิบ จำนวนผกผันเป็นจำนวนที่นำมาคูณกันแล้วได้หนึ่ง คู่จำนวนบางแบบทำให้การคำนวณในฐานหกสิบสะดวกเป็นพิเศษ ลำดับแถวและค่าที่ไม่ธรรมดาชี้ว่ามีการคัดเลือกอย่างตั้งใจ ไม่ใช่รายการสุ่ม แต่แผ่นดินเหนียวเสียหายและไม่มีคู่มืออธิบายครบ การย้อนสร้างวิธีทำจึงเป็นข้อเสนอจากตัวเลขที่เหลือและการเทียบกับข้อความรูปลิ่มอื่น มิใช่การอ่านคำสอนที่เสมียนกล่าวออกมาจริง"
+        ]
+      },
+      {
+        "heading": "เหตุใดความหมายยังเป็นข้อถกเถียง",
+        "paragraphs": [
+          "นักวิชาการบางคนเสนอว่าพลิมป์ตัน 322 เป็นตารางศึกษาสี่เหลี่ยมผืนผ้าหรือสามเหลี่ยมมุมฉาก ขณะที่บางคนอธิบายเป็นตรีโกณมิติแบบค่าที่แน่นอน ข้อเสนอเหล่านี้ชี้ให้เห็นโครงสร้างคณิตศาสตร์จริง แต่คำว่าตรีโกณมิติอาจพาความเข้าใจจากธรรมเนียมวัดมุมยุคหลังติดมาด้วย ตารางความสัมพันธ์ของด้านไม่ได้แปลโดยอัตโนมัติว่าผู้เขียนมีแนวคิด เป้าหมาย หรือวิธีสอนแบบกรีก ยุคกลาง หรือยุคปัจจุบัน นักประวัติศาสตร์จึงตรวจหัวคอลัมน์ การเลือกตัวเลข และเอกสารร่วมสมัยก่อนใช้หมวดวิชาสมัยใหม่ครอบทับ",
+          "งานศึกษาของเอลินอร์ ร็อบสันเน้นอ่านวัตถุนี้เป็นเอกสารของเสมียนเมโสโปเตเมีย มิใช่ปริศนาคณิตศาสตร์ลอยตัว การไม่ทราบที่ขุดพบยังจำกัดข้อกล่าวอ้างว่าใช้ในเมืองหรืออาชีพที่ระบุชื่อได้แน่ชัด วิธีตีความหลายแบบอาจอธิบายรูปแบบตัวเลขได้ แต่ตั้งสมมติฐานต่างกันว่าทำไมเสมียนจึงบันทึกมัน ข้อจำกัดนี้ไม่ได้ลดทอนความสำเร็จ กลับช่วยให้คำถามทางประวัติศาสตร์แม่นยำขึ้น เราชื่นชมการคำนวณได้พร้อมกับแยกเลขคณิตที่พิสูจน์ได้ออกจากเรื่องคาดเดาเกี่ยวกับงานสำรวจ ก่อสร้าง หรือความรู้ลับ"
+        ]
+      },
+      {
+        "heading": "เส้นทางของวัตถุเข้าสู่งานวิชาการ",
+        "paragraphs": [
+          "จอร์จ อาร์เธอร์ พลิมป์ตันได้แผ่นดินเหนียวนี้มาในคริสต์ศตวรรษที่ยี่สิบ และภายหลังเข้าสู่ชุดสะสมของมหาวิทยาลัยโคลัมเบีย นักวิชาการรวมถึงอ็อตโต นอยเกเบาเออร์กับอับราฮัม ซัคส์ช่วยเผยความสำคัญของความสัมพันธ์ระหว่างตัวเลข เนื่องจากแผ่นนี้แยกจากบริบทโบราณคดีก่อนมีเอกสารการขุดอย่างเป็นระบบ นักวิจัยปัจจุบันจึงต้องพึ่งอักษร รูปทรงวัตถุ และการเทียบแผ่นอื่นอย่างมากในการกำหนดอายุและตีความ ประวัติการสะสมจึงเป็นส่วนหนึ่งของประวัติความรู้เกี่ยวกับวัตถุ ไม่ใช่เพียงเชิงอรรถหลังเรื่องคณิตศาสตร์",
+          "แต่ละแถวดึงดูดทั้งนักคณิตศาสตร์และนักประวัติศาสตร์ เพราะเปิดทางให้คำนวณ ตรวจสอบ และเสนอคำอธิบายหลายแบบ การแปลงเป็นเลขฐานสิบช่วยผู้เรียนเห็นรูปแบบ แต่ก็อาจบังความสะดวกและข้อจำกัดของระบบฐานหกสิบแบบบาบิโลน แบบฝึกที่รับผิดชอบจึงควรให้เห็นทั้งสองมุม แปลงพอให้ตรวจความสัมพันธ์ แล้วกลับไปพิจารณาสัญลักษณ์และวิธีในธรรมเนียมเสมียนโบราณ การปฏิบัติต่อวัตถุเป็นหลักฐานยังหมายถึงการสังเกตว่าขอบที่แตกและบริบทที่สูญหายไม่อาจตอบคำถามใด"
+        ]
+      },
+      {
+        "heading": "หมุดหมายในประวัติศาสตร์คณิตศาสตร์",
+        "paragraphs": [
+          "พลิมป์ตัน 322 แสดงว่ามีการจัดความสัมพันธ์ตัวเลขที่ซับซ้อนนานก่อนนักเขียนกรีกคลาสสิกซึ่งชื่อครองเรื่องเล่าคณิตศาสตร์ที่คุ้นเคย แผ่นนี้เป็นเพียงชิ้นหนึ่งของหลักฐานบาบิโลนเก่าที่กว้างกว่า ทั้งการคำนวณ โจทย์ และการศึกษาเสมียน ความสำคัญไม่จำเป็นต้องอาศัยการประกาศว่าอารยธรรมหนึ่งเป็นผู้ค้นพบวิชาเรียนสมัยใหม่ก่อนใคร การเปรียบเทียบที่มีประโยชน์กว่าถามว่ามีปฏิบัติการแบบใด แสดงผลลัพธ์อย่างไร และตารางเขียนหนึ่งชิ้นตอบปัญหาประเภทไหนได้",
+          "แผ่นดินเหนียวนี้ยังสอนเรื่องวินัยในการอ่านวิทยาศาสตร์โบราณ แบบแผนคณิตศาสตร์ตรวจสอบได้ด้วยความมั่นใจสูง ขณะที่แรงจูงใจทางประวัติศาสตร์มักไม่แน่นอน รายการในไทม์ไลน์ควรรักษาความต่างนี้ไว้ แทนที่จะเปลี่ยนสมมติฐานที่ชวนสนใจเป็นข้อเท็จจริงที่ตกลงกันแล้ว เมื่อมองเช่นนี้ วัตถุเป็นทั้งหลักฐานเลขคณิตโบราณที่ทรงพลัง และคำเชิญให้ศึกษาว่าความรู้คณิตศาสตร์ถูกส่งต่อ จัดหมวด และตีความใหม่ข้ามวัฒนธรรมกับหลายศตวรรษอย่างไร"
+        ]
+      }
+    ],
+    "sources": [
+      {"label": "โครงการห้องสมุดอักษรรูปลิ่มดิจิทัล · ชุดจำนวนพีทาโกรัส", "url": "https://cdli.earth/postings/214"},
+      {"label": "สมาคมคณิตศาสตร์อเมริกา · ประวัติพลิมป์ตัน 322", "url": "https://old.maa.org/press/periodicals/convergence/converting-the-old-babylonian-tablet-plimpton-322-into-the-decimal-system-as-a-classroom-exercise-1"},
+      {"label": "มหาวิทยาลัยเปิด · คณิตศาสตร์บาบิโลน", "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1976&printable=1"},
+      {"label": "Columbia Magazine · Babylon Revisited", "url": "https://www.magazine.columbia.edu/article/babylon-revisited"},
+      {"label": "มหาวิทยาลัยบริติชโคลัมเบีย · แผ่นดินเหนียวพลิมป์ตัน 322", "url": "https://personal.math.ubc.ca/~cass/courses/m446-03/pl322/pl322.html"}
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "The Göttingen Crisis in General Relativity",
+        "paragraphs": [
+          "In November 1915, Albert Einstein completed the field equations of general relativity, redefining gravity as spacetime curvature. Examining Einstein's variational principle at the University of Göttingen, David Hilbert and Felix Klein uncovered a puzzling anomaly: under general coordinate transformations, standard local energy conservation laws seemed to collapse into formal identities rather than genuine physical constraints on moving matter and fields.",
+          "To resolve the issue, Hilbert and Klein invited Emmy Noether to Göttingen in 1915. Trained at Erlangen under Paul Gordan with a 1907 doctorate in algebraic invariants, Noether possessed unmatched expertise in invariant theory. Because Prussian regulations barred women from formal faculty positions, Hilbert protested to the senate that a university was not a bathhouse, allowing Noether to lecture unpaid under his name."
+        ]
+      },
+      {
+        "heading": "Presentation and Publication of Invariante Variationsprobleme",
+        "paragraphs": [
+          "Between 1917 and 1918, Noether generalized the relativity problem by combining variational calculus with Sophus Lie's theory of continuous transformation groups. Her landmark memoir, Invariante Variationsprobleme, was communicated to the Royal Society of Sciences in Göttingen on July 26, 1918, marking Klein's fiftieth doctoral anniversary. Because women were excluded from membership, Klein read the paper aloud before its publication in the society's Nachrichten.",
+          "Rather than studying Einstein's equations alone, Noether analyzed any action integral formed from a Lagrangian of independent coordinates, dependent fields, and finite-order derivatives. She asked what exact consequences follow when that integral remains invariant under continuous transformations. By distinguishing finite-parameter groups from infinite-dimensional groups defined by arbitrary functions, she transformed a local physics dilemma into a universal structural framework for mathematical physics."
+        ]
+      },
+      {
+        "heading": "Global Symmetries, Conservation Laws, and Local Identities",
+        "paragraphs": [
+          "Noether's first theorem addressed finite-dimensional Lie groups—known today as global symmetries—whose transformation parameters remain constant across space and time. She proved that every continuous symmetry of an action yields a corresponding divergence-free current, or conserved quantity, whenever the Euler–Lagrange equations hold. Consequently, time-translation invariance entails energy conservation, spatial translation yields linear momentum, and rotational invariance produces angular momentum, unifying classic mechanical conservation laws under one rigorous principle.",
+          "Noether's second theorem examined infinite-dimensional groups depending on arbitrary functions and their derivatives, now called local or gauge symmetries. She proved that such invariance forces differential identities linking the Euler–Lagrange equations themselves, meaning those equations are not independent. This directly resolved the Göttingen relativity paradox: under general coordinate invariance, energy conservation appears as a mathematical identity rather than an ordinary localized conservation law."
+        ]
+      },
+      {
+        "heading": "Immediate Reception and Academic Breakthroughs in Weimar Germany",
+        "paragraphs": [
+          "Leading mathematicians and physicists immediately appreciated Noether's insight. Klein incorporated her results into his 1918 relativity studies, and Einstein wrote to Hilbert admiring her \"penetrating mathematical thinking,\" noting that her general formulation clarified issues obscured by older coordinate calculations. Shortly thereafter, Hermann Weyl advanced early gauge-invariant field theories, launching a geometric approach to physics deeply intertwined with Noether's second theorem.",
+          "Political change after World War I also improved Noether's academic status. Following the Weimar Republic's abolition of Prussia's ban on female habilitation, she qualified as a Privatdozent at Göttingen in June 1919 and became an unsalaried extraordinary professor in 1922. By then, her own research had shifted decisively toward axiomatic ring and ideal theory, laying the foundations of modern abstract algebra."
+        ]
+      },
+      {
+        "heading": "Enduring Legacy from Abstract Algebra to Particle Physics",
+        "paragraphs": [
+          "Although Noether viewed her 1918 paper as a temporary excursion before transforming abstract algebra—work cut short in Göttingen when the Nazi regime dismissed her in 1933, prompting her emigration to Bryn Mawr College—its influence on physics grew steadily. As quantum mechanics and quantum field theory developed across the mid-twentieth century, symmetries came to be seen as fundamental generators of physical laws.",
+          "Today, Noether's two theorems underpin the Standard Model of particle physics, condensed-matter theory, and modern cosmology. Local gauge symmetries govern electromagnetic, weak, and strong interactions through Noether-type identities, while conserved charges classify elementary particles. By proving that conservation laws arise directly from continuous invariance under clear variational conditions, Noether forged an enduring bridge between abstract mathematics and theoretical physics."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · Emmy Noether",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Noether's theorem",
+        "url": "https://www.britannica.com/science/Noethers-theorem"
+      },
+      {
+        "label": "Encyclopædia Britannica · Emmy Noether",
+        "url": "https://www.britannica.com/biography/Emmy-Noether"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Symmetry and Symmetry Breaking",
+        "url": "https://plato.stanford.edu/entries/symmetry-breaking/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "วิกฤตการณ์ทฤษฎีสัมพัทธภาพทั่วไปที่เกิททิงเงิน",
+        "paragraphs": [
+          "ในเดือนพฤศจิกายน ค.ศ. 1915 อัลเบิร์ต ไอน์สไตน์ ได้สรุปสมการสนามของทฤษฎีสัมพัทธภาพทั่วไปซึ่งนิยามแรงโน้มถ่วงใหม่ในฐานะความโค้งของกาลอวกาศ เมื่อ ดาวิด ฮิลเบิร์ต และ เฟลิกซ์ ไคลน์ แห่งมหาวิทยาลัยเกิททิงเงิน ตรวจสอบหลักการแปรผันของทฤษฎีดังกล่าว ก็พบปัญหาชวนฉงนว่าภายใต้การแปลงพิกัดแบบทั่วไป กฎอนุรักษ์พลังงานเฉพาะจุดแบบดั้งเดิมกลับกลายสภาพเป็นเอกลักษณ์ทางคณิตศาสตร์มากกว่าข้อจำกัดทางฟิสิกส์ของสสารและสนาม",
+          "เพื่อคลี่คลายปมปัญหานี้ ฮิลเบิร์ตและไคลน์จึงเชิญ เอมมี เนอเทอร์ มายังเกิททิงเงินในปี ค.ศ. 1915 เนอเทอร์สำเร็จการศึกษาระดับปริญญาเอกจากแอร์ลังเงินในปี ค.ศ. 1907 ด้านทฤษฎีตัวยืนยงเชิงพีชคณิตภายใต้การดูแลของเพาล์ กอร์ดาน จึงเชี่ยวชาญเรื่องตัวยืนยงอย่างหาตัวจับยาก แม้กฎระเบียบของปรัสเซียจะห้ามสตรีดำรงตำแหน่งอาจารย์ประจำ ฮิลเบิร์ตได้โต้แย้งต่อสภามหาวิทยาลัยว่าสถาบันอุดมศึกษาไม่ใช่โรงอาบน้ำ จนเปิดทางให้เธอบรรยายโดยไม่รับค่าตอบแทนภายใต้ชื่อของเขา"
+        ]
+      },
+      {
+        "heading": "การนำเสนอและตีพิมพ์ผลงาน Invariante Variationsprobleme",
+        "paragraphs": [
+          "ระหว่างปี ค.ศ. 1917 ถึง 1918 เนอเทอร์ได้ขยายโจทย์จากทฤษฎีสัมพัทธภาพไปสู่การศึกษาเชิงลึกที่ผสานแคลคูลัสของการแปรผันเข้ากับทฤษฎีกรุ๊ปต่อเนื่องของโซฟุส ลี ผลงานสำคัญชื่อ Invariante Variationsprobleme ได้รับการนำเสนอต่อราชสมาคมวิทยาศาสตร์แห่งเกิททิงเงินเมื่อวันที่ 26 กรกฎาคม ค.ศ. 1918 เพื่อเฉลิมฉลองวาระครบห้าสิบปีปริญญาเอกของไคลน์ เนื่องจากสตรียังถูกกีดกันไม่ให้เป็นสมาชิก ไคลน์จึงเป็นผู้บรรยายแทนก่อนที่บทความจะตีพิมพ์ในวารสารของสมาคมในปีเดียวกัน",
+          "แทนที่จะพิจารณาเฉพาะสมการแรงโน้มถ่วงของไอน์สไตน์ เนอเทอร์วิเคราะห์ปริพันธ์การกระทำใด ๆ ที่สร้างจากลากรางเจียนของพิกัดอิสระ ฟังก์ชันสนาม และอนุพันธ์อันดับจำกัด เธอตั้งคำถามถึงผลสืบเนื่องเชิงอนุพันธ์และพีชคณิตเมื่อปริพันธ์นั้นคงรูปภายใต้กลุ่มการแปลงต่อเนื่อง โดยแยกแยะระหว่างกลุ่มที่มีพารามิเตอร์จำกัดกับกลุ่มอนันต์มิติที่ขึ้นอยู่กับฟังก์ชันอิสระ จึงเปลี่ยนปัญหาเฉพาะหน้าทางฟิสิกส์ให้กลายเป็นโครงสร้างคณิตศาสตร์สากล"
+        ]
+      },
+      {
+        "heading": "ทฤษฎีบททั้งสอง: สมมาตรสากล กฎอนุรักษ์ และเอกลักษณ์เฉพาะจุด",
+        "paragraphs": [
+          "ทฤษฎีบทแรกของเนอเทอร์ว่าด้วยกลุ่มลีมิติจำกัดหรือที่ปัจจุบันเรียกว่าสมมาตรสากล ซึ่งมีพารามิเตอร์คงตัวตลอดกาลอวกาศ เธอพิสูจน์ว่าทุกสมมาตรต่อเนื่องของการกระทำจะก่อให้เกิดกระแสอนุรักษ์หรือปริมาณอนุรักษ์ ตราบเท่าที่สมการการเคลื่อนที่แบบออยเลอร์-ลากรางจ์เป็นจริง ภายใต้เงื่อนไขนี้ ความไม่แปรเปลี่ยนต่อการเลื่อนเวลาจึงนำไปสู่กฎอนุรักษ์พลังงาน การเลื่อนตำแหน่งนำไปสู่กฎอนุรักษ์โมเมนตัมเชิงเส้น และการหมุนนำไปสู่กฎอนุรักษ์โมเมนตัมเชิงมุม",
+          "ส่วนทฤษฎีบทที่สองพิจารณากลุ่มอนันต์มิติที่อาศัยฟังก์ชันอิสระและอนุพันธ์ของฟังก์ชันเหล่านั้น ซึ่งปัจจุบันรู้จักกันในชื่อสมมาตรเฉพาะจุดหรือสมมาตรเกจ เนอเทอร์พิสูจน์ว่าความไม่แปรเปลี่ยนลักษณะนี้บังคับให้เกิดเอกลักษณ์เชิงอนุพันธ์ที่เชื่อมโยงสมการออยเลอร์-ลากรางจ์เข้าด้วยกัน ทำให้สมการเหล่านั้นไม่อิสระต่อกัน ผลลัพธ์นี้ตอบโจทย์ของฮิลเบิร์ตและไคลน์ได้โดยตรง เพราะความไม่แปรเปลี่ยนภายใต้การแปลงพิกัดทั่วไปทำให้กฎอนุรักษ์พลังงานปรากฏในรูปเอกลักษณ์"
+        ]
+      },
+      {
+        "heading": "เสียงตอบรับและจุดเปลี่ยนทางวิชาการในสาธารณรัฐไวมาร์",
+        "paragraphs": [
+          "นักคณิตศาสตร์และนักฟิสิกส์ชั้นนำตระหนักถึงความกระจ่างในผลงานของเนอเทอร์อย่างรวดเร็ว ไคลน์นำผลลัพธ์ของเธอไปอ้างอิงในบทความว่าด้วยสัมพัทธภาพช่วงปลายปี ค.ศ. 1918 ขณะที่ไอน์สไตน์เขียนจดหมายถึงฮิลเบิร์ตเพื่อชื่นชมวิธีคิดทางคณิตศาสตร์อันเฉียบคมของเนอเทอร์ และยอมรับว่าวิธีการทั่วไปของเธอช่วยไขความกระจ่างในประเด็นที่การคำนวณแบบเดิมยังคลุมเครือ ในช่วงเวลาเดียวกัน แฮร์มันน์ ไวล์ ได้ริเริ่มแนวคิดทฤษฎีเกจยุคแรกซึ่งเชื่อมโยงกับทฤษฎีบทที่สองโดยตรง",
+          "ความเปลี่ยนแปลงทางการเมืองหลังสงครามโลกครั้งที่หนึ่งยังพลิกสถานภาพทางวิชาการของเนอเทอร์ เมื่อสาธารณรัฐไวมาร์ยกเลิกข้อห้ามมิให้สตรีสอบรับสิทธิสอนระดับอุดมศึกษาในปรัสเซีย เธอจึงผ่านการรับรองวิทยฐานะที่เกิททิงเงินในเดือนมิถุนายน ค.ศ. 1919 และได้รับตำแหน่งศาสตราจารย์วิสามัญโดยไม่มีเงินเดือนประจำในปี ค.ศ. 1922 ทว่าในระยะนั้นความสนใจของเธอได้เบนเข็มไปสู่ทฤษฎีวงแหวนและไอดีลเชิงสัจพจน์ซึ่งปูทางแก่พีชคณิตนามธรรมสมัยใหม่แล้ว"
+        ]
+      },
+      {
+        "heading": "มรดกทางวิทยาศาสตร์: จากพีชคณิตนามธรรมสู่ฟิสิกส์อนุภาคสมัยใหม่",
+        "paragraphs": [
+          "แม้เนอเทอร์จะมองว่างานวิจัยปี ค.ศ. 1918 เป็นเพียงช่วงคั่นเวลาก่อนที่เธอจะปฏิวัติวงการพีชคณิตนามธรรม ซึ่งยุติลงในเกิททิงเงินเมื่อระบอบนาซีปลดเธอออกจากตำแหน่งในปี ค.ศ. 1933 จนต้องลี้ภัยไปสอนที่วิทยาลัยบรินมอร์ในสหรัฐอเมริกา แต่อิทธิพลของทฤษฎีบทต่อฟิสิกส์กลับทวีความสำคัญขึ้นเรื่อยมา เมื่อกลศาสตร์ควอนตัมและทฤษฎีสนามควอนตัมพัฒนาในกลางคริสต์ศตวรรษที่ยี่สิบ นักฟิสิกส์ต่างหันมาใช้หลักสมมาตรเป็นแกนหลักในการสร้างกฎธรรมชาติ",
+          "ปัจจุบัน ทฤษฎีบททั้งสองของเนอเทอร์เป็นเสาหลักของแบบจำลองมาตรฐานทางฟิสิกส์อนุภาค ทฤษฎีสสารควบแน่น และจักรวาลวิทยาสมัยใหม่ สมมาตรเกจเฉพาะจุดกำหนดอันตรกิริยาแม่เหล็กไฟฟ้า อันตรกิริยาอย่างอ่อน และอันตรกิริยาอย่างเข้มผ่านเอกลักษณ์แบบเนอเทอร์ ส่วนประจุอนุรักษ์ช่วยจำแนกอนุภาคมูลฐาน การพิสูจน์ว่ากฎอนุรักษ์ถือกำเนิดจากความไม่แปรเปลี่ยนต่อเนื่องภายใต้เงื่อนไขการแปรผันที่ชัดเจน จึงนับเป็นสะพานรากฐานระหว่างคณิตศาสตร์นามธรรมกับฟิสิกส์ทฤษฎี"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · Emmy Noether",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Noether's theorem",
+        "url": "https://www.britannica.com/science/Noethers-theorem"
+      },
+      {
+        "label": "Encyclopædia Britannica · Emmy Noether",
+        "url": "https://www.britannica.com/biography/Emmy-Noether"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Symmetry and Symmetry Breaking",
+        "url": "https://plato.stanford.edu/entries/symmetry-breaking/"
+      }
+    ]
+  }
+}

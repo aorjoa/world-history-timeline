@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A new way to construct mathematical universes",
+        "paragraphs": [
+          "In 1963 Paul Cohen introduced forcing and used it to establish major independence results in set theory. His work showed, under the appropriate consistency assumption, that the continuum hypothesis could fail while the usual Zermelo–Fraenkel axioms with choice still held. The result completed a foundational independence picture begun by Kurt Gödel decades earlier.",
+          "Cohen communicated the work through lectures and papers, with the first Proceedings of the National Academy of Sciences announcement appearing in December 1963 and a sequel in 1964. The milestone concerns both a solution to a famous question about axioms and a method that would transform subsequent research."
+        ]
+      },
+      {
+        "heading": "The question about intermediate infinities",
+        "paragraphs": [
+          "The natural numbers form a countable infinity, whereas the real numbers have a larger cardinality. The continuum hypothesis asks whether there is any set with size strictly between those two. In its standard formulation, it says there is no such intermediate cardinality: the continuum is the next infinite size after the countable one.",
+          "The problem is about cardinality, defined through one-to-one correspondences, not about physical distance or how densely points appear on a line. Rational numbers are dense but countable, so visual impressions are unreliable guides. The question requires precise assumptions about sets and the relationships among their possible sizes."
+        ]
+      },
+      {
+        "heading": "What independence establishes",
+        "paragraphs": [
+          "Gödel had shown that the continuum hypothesis could not be disproved from the standard axioms if those axioms were consistent. Cohen supplied the complementary direction: it could not be proved from them either. Together these results show independence from ZFC, subject to the consistency qualification.",
+          "This is not a proof that the hypothesis is simultaneously true and false in one fixed interpretation. Rather, the axioms permit models with different answers. Nor is it merely a report that mathematicians have failed to find a proof so far. Independence is itself a rigorous conclusion about what those axioms can establish."
+        ]
+      },
+      {
+        "heading": "How forcing changes the model",
+        "paragraphs": [
+          "In broad outline, forcing starts from a model of set theory and builds an extension by adjoining a suitably generic object. Finite or partial pieces of information, called conditions, organize the construction. A forcing relation connects statements about the eventual extension with information available from those conditions.",
+          "The method is delicate because an arbitrary addition could destroy the desired axioms or change cardinalities in uncontrolled ways. The construction must show that the extension has the required properties and preserves what the argument needs. This overview conveys the strategy, while a complete proof requires substantial logical machinery and careful attention to the assumptions about models."
+        ]
+      },
+      {
+        "heading": "A method larger than its first application",
+        "paragraphs": [
+          "Cohen also established an independence result concerning the axiom of choice from Zermelo–Fraenkel set theory without choice. That is a distinct statement from the continuum hypothesis being independent of ZFC. Keeping the background axioms explicit prevents different results from being compressed into one ambiguous claim about what set theory can prove.",
+          "Forcing rapidly became a general tool for exploring alternative set-theoretic possibilities. Later work investigated new axioms, models, and relationships among mathematical statements. The milestone did not make foundational questions meaningless; it made the choice and consequences of axioms more visible. Its lasting achievement was to turn a boundary of proof into a productive method for studying the range of coherent mathematical structures."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Continuum hypothesis",
+        "url": "https://plato.stanford.edu/entries/continuum-hypothesis/"
+      },
+      {
+        "label": "MacTutor: Paul Cohen",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cohen/"
+      },
+      {
+        "label": "Internet Encyclopedia: Set theory",
+        "url": "https://iep.utm.edu/set-theo/"
+      },
+      {
+        "label": "University of Chicago: Forcing and continuum hypothesis",
+        "url": "https://math.uchicago.edu/~may/REU2018/REUPapers/Dembner.pdf"
+      },
+      {
+        "label": "University of Chicago: Independence proofs",
+        "url": "https://math.uchicago.edu/~may/REU2024/REUPapers/Yagupsky.pdf"
+      },
+      {
+        "label": "Stanford: Basic independence phenomena",
+        "url": "https://cs.stanford.edu/people/slingamn/philosophy/continuum_hypothesis/continuum_hypothesis.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "วิธีสร้างจักรวาลคณิตศาสตร์แบบใหม่",
+        "paragraphs": [
+          "ค.ศ. 1963 พอล โคเฮนเสนอวิธีฟอร์ซิงและใช้พิสูจน์ผลความเป็นอิสระสำคัญในทฤษฎีเซต ภายใต้สมมติฐานความสอดคล้องที่เหมาะสม เขาแสดงว่าสมมติฐานคอนทินิวอัมอาจไม่จริง ขณะที่สัจพจน์แซร์เมโล–เฟรนเคิลพร้อมสัจพจน์การเลือกยังเป็นจริงได้ งานเติมอีกด้านของผลด้านรากฐานที่เคิร์ท เกอเดิลเริ่มไว้ก่อนหลายทศวรรษ",
+          "โคเฮนสื่อสารผ่านการบรรยายและบทความ ประกาศแรกในวารสารสถาบันวิทยาศาสตร์แห่งชาติสหรัฐปรากฏเดือนธันวาคม ค.ศ. 1963 และมีภาคต่อใน ค.ศ. 1964 หมุดหมายจึงเกี่ยวกับทั้งคำตอบต่อคำถามดังเรื่องสัจพจน์และกระบวนวิธีที่เปลี่ยนการวิจัยต่อมา"
+        ]
+      },
+      {
+        "heading": "คำถามเรื่องขนาดอนันต์ที่อยู่ระหว่างกลาง",
+        "paragraphs": [
+          "จำนวนธรรมชาติมีขนาดอนันต์นับได้ ส่วนจำนวนจริงมีขนาดใหญ่กว่า สมมติฐานคอนทินิวอัมถามว่ามีเซตที่ขนาดอยู่ระหว่างสองชนิดนี้หรือไม่ ข้อความมาตรฐานยืนยันว่าไม่มีขนาดคั่นกลาง กล่าวคือคอนทินิวอัมเป็นขนาดอนันต์ถัดจากอนันต์นับได้",
+          "โจทย์เป็นเรื่องคาร์ดินัลหรือขนาดที่นิยามด้วยการจับคู่หนึ่งต่อหนึ่ง ไม่ใช่ระยะทางกายภาพหรือความหนาแน่นที่มองเห็นบนเส้น จำนวนตรรกยะหนาแน่นแต่นับได้ จึงแสดงว่าภาพในใจไม่เพียงพอ คำถามต้องใช้สมมติฐานแม่นยำเรื่องเซตและความสัมพันธ์ระหว่างขนาดที่อาจมี"
+        ]
+      },
+      {
+        "heading": "ความเป็นอิสระบอกอะไรแน่",
+        "paragraphs": [
+          "เกอเดิลแสดงว่าสมมติฐานคอนทินิวอัมไม่อาจถูกหักล้างจากสัจพจน์มาตรฐานหากสัจพจน์เหล่านั้นสอดคล้อง โคเฮนเติมทิศทางตรงข้ามว่าไม่อาจพิสูจน์ได้จากสัจพจน์นั้นเช่นกัน เมื่อรวมกันจึงเป็นความเป็นอิสระจาก ZFC โดยต้องรักษาเงื่อนไขความสอดคล้องไว้",
+          "ผลไม่ใช่การบอกว่าข้อความจริงและเท็จพร้อมกันในการตีความเดียว แต่บอกว่าสัจพจน์อนุญาตให้มีแบบจำลองที่ตอบต่างกัน และไม่ใช่เพียงรายงานว่ายังหาบทพิสูจน์ไม่เจอ ความเป็นอิสระเป็นข้อสรุปที่พิสูจน์อย่างเคร่งครัดเกี่ยวกับอำนาจของสัจพจน์ จึงให้ความรู้มากกว่าความไม่สำเร็จชั่วคราวของผู้ค้นคว้า"
+        ]
+      },
+      {
+        "heading": "ฟอร์ซิงเปลี่ยนแบบจำลองอย่างไร",
+        "paragraphs": [
+          "ในภาพกว้าง วิธีเริ่มจากแบบจำลองทฤษฎีเซตแล้วสร้างส่วนขยายด้วยการเติมวัตถุเจเนอริกที่เหมาะสม ข้อมูลบางส่วนหรือชิ้นจำกัดซึ่งเรียกเงื่อนไขช่วยจัดกระบวนการ ความสัมพันธ์ฟอร์ซิงเชื่อมข้อความเกี่ยวกับส่วนขยายปลายทางกับข้อมูลที่เงื่อนไขให้ได้",
+          "วิธีละเอียดอ่อนเพราะการเติมสิ่งใดตามใจอาจทำลายสัจพจน์ที่ต้องการหรือเปลี่ยนขนาดเซตโดยควบคุมไม่ได้ การสร้างต้องแสดงว่าผลลัพธ์มีคุณสมบัติตามเป้าและรักษาสิ่งที่เหตุผลต้องใช้ ภาพรวมช่วยบอกกลยุทธ์ แต่บทพิสูจน์เต็มต้องใช้เครื่องมือตรรกศาสตร์มากและระวังสมมติฐานเรื่องแบบจำลองอย่างจริงจัง"
+        ]
+      },
+      {
+        "heading": "เครื่องมือที่ใหญ่กว่าปัญหาแรก",
+        "paragraphs": [
+          "โคเฮนยังให้ผลความเป็นอิสระของสัจพจน์การเลือกจากแซร์เมโล–เฟรนเคิลที่ยังไม่รวมการเลือก ข้อนี้ต่างจากความเป็นอิสระของสมมติฐานคอนทินิวอัมจาก ZFC การระบุสัจพจน์พื้นหลังให้ชัดป้องกันไม่ให้ผลต่างชนิดถูกรวมเป็นประโยคกำกวมว่าทฤษฎีเซตพิสูจน์อะไรได้หรือไม่ได้",
+          "ฟอร์ซิงกลายเป็นเครื่องมือทั่วไปในการสำรวจความเป็นไปได้ของจักรวาลเซต งานรุ่นหลังศึกษาสัจพจน์ใหม่ แบบจำลอง และความสัมพันธ์ระหว่างข้อความคณิตศาสตร์ หมุดหมายไม่ได้ทำให้คำถามรากฐานไร้ความหมาย แต่ทำให้เห็นการเลือกสัจพจน์และผลของทางเลือกชัดขึ้น ความสำเร็จยั่งยืนคือการเปลี่ยนขอบเขตของบทพิสูจน์ให้เป็นวิธีสร้างความรู้เกี่ยวกับโครงสร้างที่สอดคล้องกันหลายแบบ การเข้าใจทั้งผลเฉพาะและวิธีทั่วไปจึงช่วยเห็นว่าข้อจำกัดสามารถเปิดพื้นที่วิจัยได้อย่างไร"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Continuum hypothesis",
+        "url": "https://plato.stanford.edu/entries/continuum-hypothesis/"
+      },
+      {
+        "label": "MacTutor: Paul Cohen",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cohen/"
+      },
+      {
+        "label": "Internet Encyclopedia: Set theory",
+        "url": "https://iep.utm.edu/set-theo/"
+      },
+      {
+        "label": "University of Chicago: Forcing and continuum hypothesis",
+        "url": "https://math.uchicago.edu/~may/REU2018/REUPapers/Dembner.pdf"
+      },
+      {
+        "label": "University of Chicago: Independence proofs",
+        "url": "https://math.uchicago.edu/~may/REU2024/REUPapers/Yagupsky.pdf"
+      },
+      {
+        "label": "Stanford: Basic independence phenomena",
+        "url": "https://cs.stanford.edu/people/slingamn/philosophy/continuum_hypothesis/continuum_hypothesis.pdf"
+      }
+    ]
+  }
+}

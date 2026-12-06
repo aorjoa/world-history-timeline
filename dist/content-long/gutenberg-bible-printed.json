@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Manuscript Culture and the Demand for Books",
+        "paragraphs": [
+          "In mid-fifteenth-century Europe, book production depended on skilled scribes working in monastic scriptoria, cathedral schools, and urban commercial workshops. Copying a complete Latin Vulgate Bible by hand required months of labor and costly parchment or rag paper, placing bound volumes beyond the reach of most scholars and parish clergy. Growing merchant literacy, expanding university enrollments, and ecclesiastical administration intensified demand for reliable, uniform texts.",
+          "Alongside manuscripts, European artisans already produced single-sheet woodcuts and short block-books by carving an entire page in relief onto wooden planks. Although useful for devotional images and brief grammars, woodblock printing was ill-suited to lengthy books because each page required separate carving and wore down rapidly. In Mainz, a prosperous Rhine port and influential archbishopric, goldsmith Johannes Gutenberg saw an opportunity to mechanize bookmaking."
+        ]
+      },
+      {
+        "heading": "Gutenberg's Integrated Printing System",
+        "paragraphs": [
+          "After experimenting with metalworking and mechanical crafts in Strasbourg during the 1430s and 1440s, Gutenberg returned to Mainz around 1448 to build a complete movable-type printing system. While ceramic and metal movable type had emerged centuries earlier in East Asia, Gutenberg's breakthrough in Europe lay in integrating several interdependent techniques into a unified workflow capable of reproducing alphabetic texts rapidly and consistently.",
+          "At the center of his workshop was the adjustable hand mold, allowing founders to cast metal letters rapidly to uniform height and varying widths from an alloy of lead, tin, and antimony. Gutenberg paired this durable type with a viscous, oil-based ink made from linseed oil and soot that adhered evenly to metal. A modified wooden screw press, adapted from Rhineland wine presses, pressed dampened sheets evenly."
+        ]
+      },
+      {
+        "heading": "Producing the Forty-Two-Line Bible in Mainz",
+        "paragraphs": [
+          "To finance this ambitious venture, Gutenberg secured major loans from Mainz financier Johannes Fust beginning around 1450 and collaborated with Peter Schöffer, a former university scribe skilled in calligraphy and engraving. By 1454 or 1455, the workshop completed its flagship publication: a monumental two-volume folio edition of Jerome's Latin Vulgate Bible, known as the 42-line Bible because most columns carry forty-two lines of text.",
+          "Rather than abandoning manuscript aesthetics, Gutenberg modeled his Gothic textura typeface on the finest Rhineland liturgical codices. Compositors used roughly 290 distinct characters, including ligatures, abbreviations, and alternate glyphs, to produce straight, balanced margins. A March 1455 letter by the future Pope Pius II, describing printed biblical quires displayed in Frankfurt, indicates that an edition of roughly 158 to 180 paper and vellum copies sold swiftly."
+        ]
+      },
+      {
+        "heading": "Workshop Rivalry and Rapid European Spread",
+        "paragraphs": [
+          "Despite strong reception for the Bible, heavy debt fractured the Mainz partnership. In late 1455, Fust sued Gutenberg for unpaid loans and interest, winning legal control over much of the workshop's equipment and type stock. Fust then partnered with Schöffer, who published the acclaimed 1457 Mainz Psalter featuring pioneering multi-color printed initials, while Gutenberg continued smaller printing endeavors in the Mainz area.",
+          "Printing initially remained a closely guarded trade secret in Mainz, yet political turmoil soon accelerated its spread across Europe. During the Mainz Diocesan Feud of 1462, rival claimants to the archbishopric sacked the city, scattering trained compositors and pressmen along major trade routes. Within two decades, former Mainz apprentices and their successors established presses in Cologne, Basel, Rome, Venice, Paris, and London, creating a continental industry."
+        ]
+      },
+      {
+        "heading": "Historical Legacy and the Print Revolution",
+        "paragraphs": [
+          "Printing the Gutenberg Bible marked a decisive threshold in information technology and scholarship. Although early printed volumes still relied on rubricators and illuminators to add colored headings and decorative initials by hand, mechanical reproduction sharply reduced the cost and time needed to produce accurate books. Scholars across distant cities could now cite uniform page layouts, compare corrected editions, and preserve classical and legal texts.",
+          "Over the ensuing century, the printing infrastructure pioneered in Mainz transformed European religion, politics, and science. Standardized vernacular Bibles, broadsheets, and polemical pamphlets fueled both the sixteenth-century Protestant Reformation and the Catholic Counter-Reformation, while astronomers and anatomists circulated precise diagrams and empirical tables at unprecedented speed. By turning books into reproducible commodities, Gutenberg's 1455 workshop helped lay the material foundation for modern print culture."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Library of Congress · Gutenberg Bible",
+        "url": "https://guides.loc.gov/gutenberg"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Gutenberg Bible",
+        "url": "https://www.britannica.com/topic/Gutenberg-Bible"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Johannes Gutenberg",
+        "url": "https://www.britannica.com/biography/Johannes-Gutenberg"
+      },
+      {
+        "label": "World History Encyclopedia · Johannes Gutenberg",
+        "url": "https://www.worldhistory.org/Johannes_Gutenberg/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "วัฒนธรรมต้นฉบับลายมือและความต้องการหนังสือในยุโรป",
+        "paragraphs": [
+          "ในช่วงกลางคริสต์ศตวรรษที่ 15 การผลิตหนังสือในยุโรปยังพึ่งพาอาลักษณ์ตามอารามและโรงงานคัดลอกในเมืองใหญ่ การคัดลอกพระคัมภีร์ไบเบิลภาษาละตินฉบับวัลเกตด้วยลายมือต้องใช้เวลานานหลายเดือนและใช้หนังสัตว์หรือกระดาษราคาแพง ทำให้หนังสือเป็นของหายาก ขณะเดียวกันการขยายตัวของมหาวิทยาลัย พ่อค้าในเมือง และระบบบริหารของศาสนจักรทำให้ความต้องการตำราที่ถูกต้องและเป็นมาตรฐานเพิ่มสูงขึ้น",
+          "นอกเหนือจากต้นฉบับลายมือ ช่างฝีมือยุโรปยังรู้จักการพิมพ์ภาพแกะไม้และหนังสือบล็อกไม้ด้วยการแกะสลักตัวอักษรนูนทั้งหน้าลงบนแผ่นไม้ แม้จะเหมาะกับภาพทางศาสนาหรือตำราไวยากรณ์ขนาดสั้น แต่วิธีดังกล่าวไม่เหมาะกับหนังสือขนาดยาวเพราะแกะสลักยากและสึกหรอเร็ว ณ เมืองไมนทซ์ เมืองท่าการค้าสำคัญริมแม่น้ำไรน์ โยฮันเนิส กูเทนแบร์ก ช่างทองและผู้ประกอบการ จึงเห็นโอกาสพัฒนาระบบการพิมพ์แบบใหม่"
+        ]
+      },
+      {
+        "heading": "ระบบการพิมพ์แบบบูรณาการของกูเทนแบร์ก",
+        "paragraphs": [
+          "หลังจากทดลองงานโลหะและกลไกในเมืองสทราซบูร์ระหว่างทศวรรษ 1430 ถึง 1440 กูเทนแบร์กเดินทางกลับสู่ไมนทซ์ราวปี 1448 เพื่อรวบรวมองค์ประกอบของโรงพิมพ์ตัวพิมพ์โลหะเคลื่อนย้ายได้ แม้ตัวพิมพ์ดินเผาและตัวพิมพ์โลหะจะถือกำเนิดในเอเชียตะวันออกมาก่อนหลายศตวรรษ แต่ความสำเร็จของกูเทนแบร์กในยุโรปอยู่ที่การผสานเทคโนโลยีหลายด้านเข้าด้วยกันเพื่อเรียงพิมพ์ตัวอักษรอัลฟาเบตได้อย่างรวดเร็ว",
+          "หัวใจสำคัญของโรงพิมพ์คือแม่พิมพ์มือแบบปรับขนาดได้ ซึ่งช่วยให้หล่อตัวอักษรโลหะผสมตะกั่ว ดีบุก และพลวงที่มีความสูงเท่ากันแต่ความกว้างต่างกันได้อย่างแม่นยำ กูเทนแบร์กใช้คู่กับหมึกพิมพ์ฐานน้ำมันที่ข้นหนืดจากน้ำมันลินสีดและเขม่าเพื่อให้ยึดเกาะผิวโลหะได้เรียบเนียน พร้อมดัดแปลงแท่นอัดเกลียวไม้จากเครื่องคั้นไวน์ในลุ่มน้ำไรน์มาใช้กดพิมพ์ลงบนแผ่นกระดาษชื้นอย่างสม่ำเสมอ"
+        ]
+      },
+      {
+        "heading": "การจัดพิมพ์พระคัมภีร์ไบเบิล 42 บรรทัดที่ไมนทซ์",
+        "paragraphs": [
+          "โครงการขนาดใหญ่นี้ต้องใช้เงินทุนสูง กูเทนแบร์กจึงกู้ยืมเงินจากโยฮันเนิส ฟุสต์ นายทุนผู้มั่งคั่งในไมนทซ์ตั้งแต่ราวปี 1450 และร่วมงานกับเพเทอร์ เชิฟเฟอร์ อดีตอาลักษณ์ผู้เชี่ยวชาญการคัดลายมือและการแกะแม่พิมพ์โลหะ ภายในปี 1454 ถึง 1455 โรงพิมพ์ได้ผลิตผลงานชิ้นเอกคือพระคัมภีร์ไบเบิลภาษาละตินฉบับวัลเกตสองเล่มจบ หรือที่รู้จักในชื่อไบเบิล 42 บรรทัดตามจำนวนบรรทัดในแต่ละคอลัมน์",
+          "แทนที่จะละทิ้งสุนทรียศาสตร์ของหนังสือลายมือ กูเทนแบร์กออกแบบตัวพิมพ์แบบโกธิกเท็กซ์ทูราให้ทัดเทียมคัมภีร์พิธีกรรมชั้นยอดของลุ่มน้ำไรน์ โดยใช้แบบอักษรเกือบ 290 รูป ทั้งอักษรเชื่อม ตัวย่อ และรูปแปรเพื่อจัดขอบคอลัมน์ให้ตรงเสมอกัน หลักฐานจากจดหมายในเดือนมีนาคม 1455 ของว่าที่สมเด็จพระสันตะปาปาปิอุสที่ 2 ระบุว่าไบเบิลชุดนี้พิมพ์ราว 158 ถึง 180 เล่มบนกระดาษและหนังลูกวัวและมีผู้จองซื้ออย่างรวดเร็ว"
+        ]
+      },
+      {
+        "heading": "ความขัดแย้งในโรงพิมพ์และการแพร่กระจายทั่วยุโรป",
+        "paragraphs": [
+          "แม้ผลงานจะได้รับการตอบรับอย่างดี แต่ภาระหนี้สินกลับนำไปสู่ความแตกหักภายในหุ้นส่วน ปลายปี 1455 ฟุสต์ฟ้องร้องกูเทนแบร์กเพื่อเรียกคืนเงินกู้พร้อมดอกเบี้ย จนได้ครอบครองอุปกรณ์และตัวพิมพ์ส่วนใหญ่ของโรงพิมพ์ จากนั้นฟุสต์ร่วมมือกับเชิฟเฟอร์จัดพิมพ์หนังสือเพลงสดุดีแห่งไมนทซ์ในปี 1457 ซึ่งโดดเด่นด้วยอักษรประดิษฐ์หลากสี ส่วนกูเทนแบร์กยังคงดำเนินงานพิมพ์ขนาดย่อมในเมืองไมนทซ์ต่อไป",
+          "ในช่วงแรกเทคนิคการพิมพ์ถูกเก็บรักษาเป็นความลับทางการค้าในไมนทซ์ ทว่าความขัดแย้งชิงตำแหน่งอาร์ชบิชอปแห่งไมนทซ์ในปี 1462 ส่งผลให้เมืองถูกบุกปล้นและบังคับให้ช่างเรียงพิมพ์และช่างแท่นพิมพ์ต้องอพยพไปตามเส้นทางการค้าทั่วยุโรป ภายในเวลาสองทศวรรษ ศิษย์และช่างพิมพ์จากไมนทซ์ได้ตั้งโรงพิมพ์ขึ้นในโคโลญ บาเซิล โรม เวนิส ปารีส และลอนดอน เปลี่ยนความลับของช่างฝีมือให้กลายเป็นอุตสาหกรรมระดับทวีป"
+        ]
+      },
+      {
+        "heading": "มรดกทางประวัติศาสตร์และการปฏิวัติการพิมพ์",
+        "paragraphs": [
+          "การพิมพ์คัมภีร์ไบเบิลกูเทนแบร์กเป็นจุดเปลี่ยนสำคัญของโลกวิชาการ แม้หนังสือพิมพ์ยุคแรกยังต้องอาศัยช่างเขียนสีแดงและช่างวาดภาพประกอบมาตกแต่งหัวข้อและอักษรนำด้วยมือ แต่การผลิตซ้ำด้วยเครื่องจักรช่วยลดต้นทุนและเวลาในการจัดทำตำราที่แม่นยำลงอย่างมหาศาล นักวิชาการในเมืองต่าง ๆ จึงสามารถอ้างอิงเลขหน้าเดียวกัน ตรวจสอบเนื้อหาที่ชำระแล้ว และอนุรักษ์ตำราคลาสสิกและกฎหมายได้มั่นคงขึ้น",
+          "ตลอดศตวรรษถัดมา โครงสร้างโรงพิมพ์ที่ริเริ่มจากไมนทซ์ได้พลิกโฉมศาสนา การเมือง และการเรียนรู้ของยุโรป คัมภีร์ฉบับแปลภาษาท้องถิ่น ใบปลิว และจุลสารโต้แย้งช่วยขับเคลื่อนทั้งการปฏิรูปศาสนาฝ่ายโปรเตสแตนต์และคาทอลิกในคริสต์ศตวรรษที่ 16 ขณะที่นักดาราศาสตร์ นักกายวิภาคศาสตร์ และนักคณิตศาสตร์สามารถเผยแพร่แผนภาพและตารางข้อมูลได้อย่างรวดเร็ว โรงพิมพ์ในปี 1455 จึงวางรากฐานสำคัญให้แก่วัฒนธรรมการพิมพ์สมัยใหม่"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Library of Congress · Gutenberg Bible",
+        "url": "https://guides.loc.gov/gutenberg"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Gutenberg Bible",
+        "url": "https://www.britannica.com/topic/Gutenberg-Bible"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Johannes Gutenberg",
+        "url": "https://www.britannica.com/biography/Johannes-Gutenberg"
+      },
+      {
+        "label": "World History Encyclopedia · Johannes Gutenberg",
+        "url": "https://www.worldhistory.org/Johannes_Gutenberg/"
+      }
+    ]
+  }
+}

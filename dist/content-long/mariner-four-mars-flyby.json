@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A first encounter with Mars",
+        "paragraphs": [
+          "Mariner 4 flew past Mars in July 1965 and returned the first close-range pictures of the planet. Closest approach occurred on 14 July in the United States, or 15 July in Universal Time. Distinguishing those dates avoids an apparent contradiction in historical accounts. The spacecraft did not land and did not enter a permanent Martian orbit. It followed a carefully calculated trajectory past its target, recording information during a limited encounter before continuing into space.",
+          "NASA had launched the probe on 28 November 1964. Months of travel separated launch from the scientific opportunity, so success required more than a powerful rocket. Navigation, spacecraft orientation, communications, and instruments all had to function far from Earth. The mission turned Mars from a distant object observed through telescopes into a place that a robotic instrument could examine at comparatively close range."
+        ]
+      },
+      {
+        "heading": "Replacing expectation with observations",
+        "paragraphs": [
+          "Before the flyby, telescopic observations provided only limited surface detail. Mars had long attracted speculation about canals, vegetation, and inhabitants, but imagined possibilities were not equivalent to measured evidence. Mariner 4’s pictures showed impact-cratered terrain. They challenged popular expectations of a world resembling an inhabited Earth and gave scientists a new basis for discussing surface history.",
+          "The photographs were also a sample, not a complete survey. The spacecraft viewed a narrow portion of the planet during one passage. A cratered landscape in those frames could not establish that every region had the same geological history. This distinction is central to the mission’s scientific meaning: observations can overturn an assumption while remaining incomplete. Later missions were necessary to reveal landscapes and processes absent from the first small collection of views."
+        ]
+      },
+      {
+        "heading": "Pictures made from transmitted numbers",
+        "paragraphs": [
+          "The camera recorded 21 complete pictures and part of another. These images had to be stored and sent home through a radio link across interplanetary distances. The familiar photograph was therefore the outcome of a chain of measurements, encoding, transmission, and reconstruction. Ground antennas and data-processing teams were as necessary to public understanding of the encounter as the camera carried by the spacecraft.",
+          "While waiting for a processed image, members of the ground team assembled a numerical printout in strips and coloured the values by hand. The resulting display is an important historical artifact, but its colours were a visualization of brightness values, not a natural-colour photograph of Mars. Comparing it with the reconstructed image helps explain how digital observations become something the human eye can inspect."
+        ]
+      },
+      {
+        "heading": "An atmosphere studied through a radio signal",
+        "paragraphs": [
+          "Mariner 4 also passed behind Mars as seen from Earth. During this occultation, its radio signal travelled through the Martian atmosphere. Changes in that signal provided information about atmospheric conditions. The findings indicated a much thinner atmosphere than many earlier expectations had assumed, with direct consequences for planning future landings.",
+          "A thin atmosphere offers less aerodynamic braking than a dense one. Engineers therefore needed to think carefully about combinations of parachutes and powered descent, rather than assuming that equipment suitable for Earth could simply be reused. The flyby linked scientific measurement to practical design decisions. It also demonstrated the value of using a communications system as a scientific instrument, extracting knowledge from how a signal changed along its path."
+        ]
+      },
+      {
+        "heading": "A beginning rather than a final verdict",
+        "paragraphs": [
+          "The mission opened a new phase of planetary exploration. Its pictures and radio measurements replaced some speculation with evidence, while generating questions that required orbiters and landers. They did not establish whether microbial life had ever existed on Mars, a question demanding different and much more extensive evidence. Mariner 4 is best understood as a successful first reconnaissance: technically demanding, scientifically transformative, and necessarily limited. Its legacy includes both what it revealed and the recognition that a whole planet cannot be understood from a brief passage over a small part of its surface."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Science — Mariner 4",
+        "url": "https://science.nasa.gov/mission/mariner-4/"
+      },
+      {
+        "label": "JPL — Mission overview",
+        "url": "https://www.jpl.nasa.gov/missions/mariner-4/"
+      },
+      {
+        "label": "NASA — Five ways the mission changed exploration",
+        "url": "https://science.nasa.gov/resource/five-ways-mariner-4-changed-mars-exploration/"
+      },
+      {
+        "label": "NASA — Image locations",
+        "url": "https://science.nasa.gov/resource/mariner-4s-image-locations-on-mars/"
+      },
+      {
+        "label": "NASA — First digital image from space",
+        "url": "https://science.nasa.gov/resource/first-digital-image-from-space-mariner-4-mars/"
+      },
+      {
+        "label": "Caltech — Mariner 4 fifty years later",
+        "url": "https://www.caltech.edu/about/news/alone-darkness-mariner-4-mars-50-years-later-47324"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การเผชิญหน้ากับดาวอังคารครั้งแรก",
+        "paragraphs": [
+          "ยานมาริเนอร์ 4 บินผ่านดาวอังคารในเดือนกรกฎาคม ค.ศ. 1965 และส่งภาพระยะใกล้ของดาวเคราะห์ดวงนี้กลับมาเป็นครั้งแรก จุดเข้าใกล้ที่สุดตรงกับวันที่ 14 กรกฎาคมตามเวลาสหรัฐอเมริกา หรือวันที่ 15 กรกฎาคมตามเวลาสากล การระบุระบบเวลาช่วยอธิบายเหตุใดเอกสารประวัติศาสตร์จึงอาจใช้วันที่ต่างกัน ยานไม่ได้ลงจอดและไม่ได้เข้าสู่วงโคจรถาวรรอบดาวอังคาร แต่เดินทางตามเส้นทางที่คำนวณไว้อย่างรอบคอบ เก็บข้อมูลในช่วงเผชิญหน้าที่จำกัด แล้วเดินทางต่อออกไปในอวกาศ",
+          "นาซาปล่อยยานเมื่อวันที่ 28 พฤศจิกายน 1964 การเดินทางหลายเดือนคั่นระหว่างการปล่อยกับโอกาสเก็บข้อมูลวิทยาศาสตร์ ความสำเร็จจึงต้องอาศัยมากกว่าจรวดกำลังสูง ทั้งการนำทาง การควบคุมทิศทางยาน การสื่อสาร และเครื่องมือ ต้องทำงานได้เมื่ออยู่ไกลจากโลก ภารกิจเปลี่ยนดาวอังคารจากวัตถุห่างไกลที่มองผ่านกล้องโทรทรรศน์ ให้เป็นสถานที่ซึ่งเครื่องมือหุ่นยนต์เข้าไปตรวจสอบจากระยะใกล้ได้"
+        ]
+      },
+      {
+        "heading": "จากความคาดหวังสู่หลักฐานสังเกต",
+        "paragraphs": [
+          "ก่อนการบินผ่าน กล้องโทรทรรศน์บนโลกให้รายละเอียดพื้นผิวได้จำกัด ดาวอังคารดึงดูดการคาดเดาเกี่ยวกับคลอง พืช และผู้อาศัยมาเป็นเวลานาน แต่ความเป็นไปได้ที่จินตนาการขึ้นไม่เท่ากับหลักฐานที่ตรวจวัด ภาพของมาริเนอร์ 4 แสดงภูมิประเทศซึ่งมีหลุมอุกกาบาต จึงท้าทายความคาดหวังแพร่หลายเรื่องโลกอีกใบที่มีผู้คนอาศัย และให้ฐานข้อมูลใหม่สำหรับอภิปรายประวัติพื้นผิว",
+          "อย่างไรก็ตาม ภาพเหล่านั้นเป็นเพียงตัวอย่าง ไม่ใช่การสำรวจครบทั้งดาว ยานมองเห็นพื้นที่แคบส่วนหนึ่งระหว่างการผ่านเพียงครั้งเดียว ภูมิประเทศที่มีหลุมอุกกาบาตในภาพไม่ได้ยืนยันว่าทุกภูมิภาคมีประวัติธรณีวิทยาเหมือนกัน ความแตกต่างนี้เป็นหัวใจของความหมายทางวิทยาศาสตร์ การสังเกตอาจหักล้างสมมติฐานบางอย่างได้ พร้อมกับยังไม่ครอบคลุมทั้งหมด ภารกิจภายหลังจึงจำเป็นต่อการเปิดเผยภูมิประเทศและกระบวนการที่ไม่ปรากฏในชุดภาพแรก"
+        ]
+      },
+      {
+        "heading": "ภาพที่เกิดจากตัวเลขส่งผ่านอวกาศ",
+        "paragraphs": [
+          "กล้องบันทึกภาพสมบูรณ์ 21 ภาพ และบางส่วนของอีกภาพ ข้อมูลต้องเก็บไว้แล้วส่งกลับผ่านสัญญาณวิทยุข้ามระยะทางระหว่างดาวเคราะห์ ภาพถ่ายที่คนคุ้นเคยจึงเป็นผลปลายทางของการวัด การเข้ารหัส การส่งสัญญาณ และการประกอบภาพขึ้นใหม่ สายอากาศรับข้อมูลและทีมประมวลผลบนโลกมีความจำเป็นต่อการทำให้สาธารณชนเข้าใจการเผชิญหน้าครั้งนี้ ไม่แพ้กล้องบนยาน",
+          "ระหว่างรอภาพที่ประมวลผลด้วยคอมพิวเตอร์ สมาชิกทีมภาคพื้นดินนำกระดาษพิมพ์ตัวเลขมาต่อเป็นแถบและระบายสีตามค่า ภาพที่ได้เป็นวัตถุทางประวัติศาสตร์สำคัญ แต่สีเหล่านั้นใช้แสดงระดับความสว่าง ไม่ใช่ภาพสีธรรมชาติของดาวอังคาร การเปรียบเทียบงานระบายสีกับภาพประกอบจากข้อมูลช่วยอธิบายได้ว่า ข้อมูลดิจิทัลกลายเป็นสิ่งที่ดวงตามนุษย์ตรวจดูได้อย่างไร"
+        ]
+      },
+      {
+        "heading": "ศึกษาบรรยากาศผ่านสัญญาณวิทยุ",
+        "paragraphs": [
+          "มาริเนอร์ 4 ยังผ่านไปด้านหลังดาวอังคารเมื่อมองจากโลก ระหว่างการบังนี้ สัญญาณวิทยุเดินทางผ่านบรรยากาศดาวอังคาร ความเปลี่ยนแปลงของสัญญาณให้ข้อมูลเกี่ยวกับสภาพบรรยากาศ ผลบ่งชี้ว่าบรรยากาศเบาบางกว่าความคาดหมายก่อนหน้าหลายอย่าง และมีผลโดยตรงต่อการวางแผนลงจอดในอนาคต",
+          "บรรยากาศบางให้แรงต้านเพื่อชะลอความเร็วน้อยกว่าบรรยากาศหนา วิศวกรจึงต้องพิจารณาการใช้ร่มชูชีพร่วมกับระบบขับดันอย่างรอบคอบ แทนการคิดว่าอุปกรณ์ที่เหมาะกับโลกจะนำไปใช้ได้ทันที การบินผ่านจึงเชื่อมการวัดทางวิทยาศาสตร์เข้ากับการตัดสินใจออกแบบที่เป็นรูปธรรม อีกทั้งแสดงคุณค่าของการใช้ระบบสื่อสารเป็นเครื่องมือวิทยาศาสตร์ โดยสกัดความรู้จากการที่สัญญาณเปลี่ยนไปตามเส้นทางเดิน"
+        ]
+      },
+      {
+        "heading": "จุดเริ่มต้นของการสำรวจอย่างต่อเนื่อง",
+        "paragraphs": [
+          "ภารกิจเปิดช่วงใหม่ของการสำรวจดาวเคราะห์ ภาพและการวัดสัญญาณวิทยุแทนที่การคาดเดาบางส่วนด้วยหลักฐาน ขณะเดียวกันก็ก่อคำถามที่ต้องใช้ยานโคจรและยานลงจอดติดตาม ข้อมูลนี้ไม่ได้ตัดสินว่าดาวอังคารเคยมีชีวิตระดับจุลินทรีย์หรือไม่ เพราะคำถามดังกล่าวต้องใช้หลักฐานอีกชนิดและครอบคลุมกว่ามาก ควรเข้าใจมาริเนอร์ 4 ว่าเป็นการลาดตระเวนครั้งแรกที่สำเร็จ มีความยากทางเทคนิค เปลี่ยนมุมมองทางวิทยาศาสตร์ และมีข้อจำกัดโดยธรรมชาติ มรดกของยานรวมทั้งสิ่งที่ค้นพบ และความตระหนักว่าการผ่านพื้นที่เล็กเพียงช่วงสั้นไม่อาจทำให้เข้าใจดาวเคราะห์ทั้งดวง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Science — Mariner 4",
+        "url": "https://science.nasa.gov/mission/mariner-4/"
+      },
+      {
+        "label": "JPL — Mission overview",
+        "url": "https://www.jpl.nasa.gov/missions/mariner-4/"
+      },
+      {
+        "label": "NASA — Five ways the mission changed exploration",
+        "url": "https://science.nasa.gov/resource/five-ways-mariner-4-changed-mars-exploration/"
+      },
+      {
+        "label": "NASA — Image locations",
+        "url": "https://science.nasa.gov/resource/mariner-4s-image-locations-on-mars/"
+      },
+      {
+        "label": "NASA — First digital image from space",
+        "url": "https://science.nasa.gov/resource/first-digital-image-from-space-mariner-4-mars/"
+      },
+      {
+        "label": "Caltech — Mariner 4 fifty years later",
+        "url": "https://www.caltech.edu/about/news/alone-darkness-mariner-4-mars-50-years-later-47324"
+      }
+    ]
+  }
+}

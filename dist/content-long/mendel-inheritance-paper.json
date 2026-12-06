@@ -1,0 +1,130 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Publishing a quantitative study of inheritance",
+        "paragraphs": [
+          "In 1866, Gregor Mendel published his experiments on plant hybrids in the proceedings of the natural-history society at Brno, then known as Brünn. He had presented the results at meetings in 1865. The distinction explains why histories sometimes associate the work with either year. The paper described carefully organized breeding experiments and numerical patterns in the appearance of selected traits across generations.",
+          "Mendel was an Augustinian friar with interests in science and teaching. The monastery provided a setting for investigation, while his education and contact with scientific communities helped shape the work. He did not begin with the modern concepts of DNA sequence or molecular genes. His achievement was to identify regularities in inheritance through experimental design and counting, at a time when the physical mechanisms remained unknown."
+        ]
+      },
+      {
+        "heading": "Why the choice of peas mattered",
+        "paragraphs": [
+          "Garden peas offered useful conditions for controlled breeding. Mendel selected forms with distinguishable characteristics and investigated whether those characteristics remained stable. He could control crosses and follow offspring through generations. This preparation mattered because ambiguous traits or uncertain parentage would have made numerical results difficult to interpret.",
+          "The research narrowed a large question into manageable comparisons. Rather than treating the entire appearance of a plant as one blended outcome, Mendel tracked particular contrasting traits. Counting many offspring allowed him to compare observed frequencies with a proposed explanatory scheme. The method linked practical work with plants to a mathematical approach, demonstrating why an experimental question needs both suitable material and clearly defined observations."
+        ]
+      },
+      {
+        "heading": "Traits disappear and return",
+        "paragraphs": [
+          "For selected crosses, one form appeared in the first hybrid generation while another was not visibly expressed. In later offspring, the hidden form reappeared. Mendel used such results to distinguish the visible character of a plant from the hereditary contributions it carried. The apparent disappearance of a trait therefore did not necessarily mean its underlying contribution had been destroyed.",
+          "In modern terminology, these observations help illustrate dominant and recessive relationships and the segregation of hereditary variants. The familiar ratios describe expectations under particular conditions, not exact requirements for every small sample. Chance affects the counts in any finite experiment. Moreover, a dominant trait is not inherently stronger, better, or more common in nature; dominance concerns how variants relate to a measured phenotype in a specified setting."
+        ]
+      },
+      {
+        "heading": "A powerful framework with boundaries",
+        "paragraphs": [
+          "Mendel also considered combinations of traits, laying foundations for studying how hereditary contributions are distributed together. Later genetics connected such patterns with chromosomes and eventually molecular mechanisms. Those connections were not available as complete explanations in the original paper. Using present-day language can clarify the result, but it should not erase the historical difference between a pattern inferred from crosses and its later physical interpretation.",
+          "Not all inheritance follows the simplest textbook examples. Traits may involve multiple genes, environmental influences, linkage, or relationships other than simple dominance. These complexities do not make the pea experiments worthless. They establish why a useful model must be applied within its conditions and extended when additional observations demand a richer account. The lasting contribution includes the experimental strategy as well as particular ratios."
+        ]
+      },
+      {
+        "heading": "Recognition beyond the original publication",
+        "paragraphs": [
+          "Mendel’s paper did not immediately reorganize biological research. Its influence grew later, especially around 1900, when researchers revisited the patterns it described. That delay is an important part of the history of scientific communication: publication and broad recognition need not occur together. The 1866 milestone marks a surviving, detailed argument built from experiments. Its significance lies in making inheritance open to quantitative investigation, while reminding readers to distinguish the original evidence from the more elaborate genetics developed in the following century."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mendel Museum — Biography",
+        "url": "https://mendelmuseum.muni.cz/en/about-the-museum/gregor-johann-mendel"
+      },
+      {
+        "label": "Masaryk University — Experimental approach",
+        "url": "https://www.sci.muni.cz/en/current-news/a-scientific-approach-to-solving-the-question-of-what-is-inherited-and-how-experiments-with-peas"
+      },
+      {
+        "label": "Nature Education — Principles of inheritance",
+        "url": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/"
+      },
+      {
+        "label": "Mendelianum — Original paper in translation",
+        "url": "https://www.mendelianum.cz/images/files/Mendel-paper-1866-english.pdf"
+      },
+      {
+        "label": "Heredity — Demystifying Mendel",
+        "url": "https://www.nature.com/articles/s41437-022-00526-0"
+      },
+      {
+        "label": "NHGRI — Mendel’s peas",
+        "url": "https://www.genome.gov/25520230/online-education-kit-1865-mendels-peas"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "เผยแพร่การศึกษาการถ่ายทอดลักษณะด้วยตัวเลข",
+        "paragraphs": [
+          "ในปี ค.ศ. 1866 เกรเกอร์ เมนเดลเผยแพร่งานทดลองลูกผสมพืชในวารสารสมาคมประวัติศาสตร์ธรรมชาติที่เบอร์โน ซึ่งเวลานั้นเรียกบรึนน์ เขานำเสนอผลในการประชุมปี 1865 แล้ว ความต่างนี้อธิบายว่าเหตุใดประวัติศาสตร์จึงอ้างงานกับปีใดปีหนึ่ง บทความอธิบายการผสมพันธุ์ที่จัดอย่างรอบคอบ และรูปแบบจำนวนของลักษณะที่เลือกติดตามข้ามรุ่น",
+          "เมนเดลเป็นนักบวชคณะออกัสติเนียน สนใจวิทยาศาสตร์และการสอน อารามให้พื้นที่ศึกษา ขณะที่การศึกษาและการติดต่อชุมชนวิทยาศาสตร์มีส่วนกำหนดงาน เขาไม่ได้เริ่มจากแนวคิดลำดับดีเอ็นเอหรือยีนระดับโมเลกุลแบบปัจจุบัน ความสำเร็จคือการระบุความสม่ำเสมอของการถ่ายทอดผ่านการออกแบบทดลองและนับจำนวน ในเวลาที่กลไกกายภาพยังไม่ทราบ"
+        ]
+      },
+      {
+        "heading": "เหตุใดการเลือกถั่วจึงสำคัญ",
+        "paragraphs": [
+          "ถั่วลันเตามีเงื่อนไขเหมาะกับการผสมพันธุ์ที่ควบคุม เมนเดลเลือกแบบที่แยกลักษณะได้และตรวจว่าลักษณะคงที่หรือไม่ เขาควบคุมการผสมและติดตามลูกหลานหลายรุ่นได้ การเตรียมนี้สำคัญ เพราะลักษณะคลุมเครือหรือพ่อแม่ไม่แน่ชัดทำให้ตีความจำนวนยาก",
+          "งานจำกัดคำถามใหญ่ให้เป็นการเปรียบเทียบจัดการได้ แทนถือรูปลักษณ์พืชทั้งต้นเป็นผลผสมกลมกลืนเดียว เมนเดลติดตามลักษณะตรงข้ามเฉพาะ การนับลูกจำนวนมากทำให้เทียบความถี่สังเกตกับคำอธิบายที่เสนอ วิธีเชื่อมงานปลูกพืชกับแนวทางคณิตศาสตร์ แสดงเหตุผลว่าการตั้งคำถามทดลองต้องมีทั้งวัสดุเหมาะสมและข้อสังเกตที่นิยามชัด"
+        ]
+      },
+      {
+        "heading": "ลักษณะหายไปแล้วกลับมา",
+        "paragraphs": [
+          "ในการผสมที่เลือก แบบหนึ่งปรากฏในลูกรุ่นแรก ขณะที่อีกแบบไม่แสดงให้เห็น ในรุ่นถัดมาแบบที่ซ่อนกลับปรากฏ เมนเดลใช้ผลเหล่านี้แยกลักษณะที่มองเห็นออกจากส่วนถ่ายทอดซึ่งพืชมีอยู่ การดูเหมือนหายไปจึงไม่ได้แปลว่าส่วนที่รองรับลักษณะถูกทำลาย",
+          "คำศัพท์สมัยใหม่ใช้ผลนี้อธิบายความสัมพันธ์เด่นและด้อย รวมถึงการแยกของแบบแปรทางพันธุกรรม อัตราส่วนที่คุ้นเคยเป็นความคาดหมายภายใต้เงื่อนไข ไม่ใช่ข้อบังคับว่าทุกตัวอย่างเล็กต้องตรงเป๊ะ ความบังเอิญมีผลต่อจำนวนนับในทดลองที่จำกัด อีกทั้งลักษณะเด่นไม่ได้แปลว่าแข็งแรง ดีกว่า หรือพบมากกว่าในธรรมชาติเสมอ ความเด่นเกี่ยวกับความสัมพันธ์ของแบบแปรกับลักษณะที่วัดในบริบทหนึ่ง"
+        ]
+      },
+      {
+        "heading": "กรอบที่ทรงพลังแต่มีขอบเขต",
+        "paragraphs": [
+          "เมนเดลศึกษาการรวมลักษณะด้วย วางฐานให้ตรวจว่าส่วนถ่ายทอดกระจายร่วมกันอย่างไร พันธุศาสตร์ภายหลังเชื่อมรูปแบบกับโครโมโซมและกลไกโมเลกุล ความเชื่อมเหล่านี้ยังไม่เป็นคำอธิบายครบในบทความต้นฉบับ ภาษาปัจจุบันช่วยให้เข้าใจผล แต่ไม่ควรลบความต่างระหว่างรูปแบบที่อนุมานจากการผสมกับคำอธิบายกายภาพภายหลัง",
+          "การถ่ายทอดไม่ได้เป็นเหมือนตัวอย่างง่ายในตำราทั้งหมด ลักษณะอาจเกี่ยวกับหลายยีน สิ่งแวดล้อม การเชื่อมโยง หรือความสัมพันธ์ที่ไม่ใช่ความเด่นแบบง่าย ความซับซ้อนไม่ทำให้การทดลองถั่วไร้ค่า แต่ชี้ว่าต้องใช้แบบจำลองในเงื่อนไขของมัน และขยายเมื่อข้อมูลใหม่ต้องการคำอธิบายละเอียดกว่า ผลงานที่คงอยู่จึงรวมกลยุทธ์ทดลอง ไม่ใช่เพียงอัตราส่วนเฉพาะ"
+        ]
+      },
+      {
+        "heading": "การยอมรับที่ตามหลังสิ่งพิมพ์",
+        "paragraphs": [
+          "บทความเมนเดลไม่ได้จัดระเบียบชีววิทยาใหม่ทันที อิทธิพลเติบโตภายหลัง โดยเฉพาะราวปี 1900 เมื่อนักวิจัยกลับมาพิจารณารูปแบบที่อธิบาย ความล่าช้าเป็นส่วนสำคัญของประวัติศาสตร์การสื่อสารวิทยาศาสตร์ เพราะการเผยแพร่กับการยอมรับกว้างไม่จำเป็นต้องพร้อมกัน หมุดหมายปี 1866 บันทึกข้อโต้แย้งละเอียดจากการทดลองที่ยังเหลือให้อ่าน ความสำคัญอยู่ที่เปิดการถ่ายทอดลักษณะให้ศึกษาด้วยตัวเลข พร้อมเตือนให้แยกหลักฐานเดิมออกจากพันธุศาสตร์ซับซ้อนที่พัฒนาในศตวรรษถัดมา"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mendel Museum — Biography",
+        "url": "https://mendelmuseum.muni.cz/en/about-the-museum/gregor-johann-mendel"
+      },
+      {
+        "label": "Masaryk University — Experimental approach",
+        "url": "https://www.sci.muni.cz/en/current-news/a-scientific-approach-to-solving-the-question-of-what-is-inherited-and-how-experiments-with-peas"
+      },
+      {
+        "label": "Nature Education — Principles of inheritance",
+        "url": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/"
+      },
+      {
+        "label": "Mendelianum — Original paper in translation",
+        "url": "https://www.mendelianum.cz/images/files/Mendel-paper-1866-english.pdf"
+      },
+      {
+        "label": "Heredity — Demystifying Mendel",
+        "url": "https://www.nature.com/articles/s41437-022-00526-0"
+      },
+      {
+        "label": "NHGRI — Mendel’s peas",
+        "url": "https://www.genome.gov/25520230/online-education-kit-1865-mendels-peas"
+      }
+    ]
+  }
+}

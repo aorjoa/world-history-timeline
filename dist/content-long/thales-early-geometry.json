@@ -1,0 +1,124 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A milestone with an approximate date",
+        "paragraphs": [
+          "Around 550 BCE is a convenient marker for Thales’ association with early Greek geometry, not the known date of a surviving publication or classroom demonstration. Thales lived in Miletus, an Ionian city on the coast of present-day Turkey. None of his mathematical writings survives. Our picture comes from later authors, sometimes separated from him by many centuries, who connected his name with propositions about circles, angles, and triangles.",
+          "This uncertainty matters because an account of mathematical origins can easily turn accumulated knowledge into the achievement of a single celebrated founder. Thales belongs in the timeline as an influential figure in Greek intellectual memory, while the attribution of particular proofs requires greater caution."
+        ]
+      },
+      {
+        "heading": "Geometry across the eastern Mediterranean",
+        "paragraphs": [
+          "Later tradition connected Thales with travel to Egypt and with bringing geometrical knowledge to Greece. Egyptian and Mesopotamian societies already possessed sophisticated practices of measurement and calculation. Greek geometry therefore developed within an interconnected Mediterranean world rather than emerging without predecessors. Stories about measuring pyramids through their shadows express this setting, although they do not supply contemporary documentation of Thales’ method.",
+          "The mathematical principle involved in shadow measurement is powerful: objects illuminated under the same conditions can produce comparable relationships between height and shadow. Such reasoning makes an inaccessible length accessible through a measurable one. Explaining that principle is different from claiming we know exactly how Thales performed an experiment."
+        ]
+      },
+      {
+        "heading": "The propositions attached to his name",
+        "paragraphs": [
+          "The surviving tradition attributes to Thales such results as the equality of the base angles of an isosceles triangle and the equality of vertically opposite angles. A circle being bisected by its diameter also appears among the claims. These statements concern relationships that hold across whole classes of figures, extending beyond the measurement of one field or building.",
+          "Proclus, writing in the fifth century CE, is an important witness. He sometimes drew on the lost history of geometry by Eudemus, a pupil of Aristotle. That chain preserves valuable earlier material, but it is still a chain of transmission rather than an original notebook. The right angle in a semicircle, often called Thales’ theorem today, has its own complicated attribution history."
+        ]
+      },
+      {
+        "heading": "Reasoning, observation, and reputation",
+        "paragraphs": [
+          "Thales was remembered as more than a mathematician. Aristotle associated him with the claim that water was fundamental to nature, while other traditions credited him with astronomical prediction and engineering skill. These accounts place geometry alongside broader attempts to explain the world through intelligible causes. They should not be combined into a single securely documented scientific career.",
+          "The famous prediction of a solar eclipse is particularly difficult to assess. Ancient testimony records the reputation, but the technical means and precision of any prediction remain disputed. A timeline can mention the story while avoiding the stronger assertion that Thales possessed a modern method for calculating a total eclipse at a specific location."
+        ]
+      },
+      {
+        "heading": "Why the association endured",
+        "paragraphs": [
+          "Thales’ lasting importance lies partly in the questions attached to his memory: how can a claim be established, what remains constant across different figures, and how can reasoning extend observation? Later Greek mathematics made systematic demonstration central, but the surviving evidence does not allow us to reconstruct a complete Thalean proof system.",
+          "Reading this milestone responsibly therefore combines appreciation with source criticism. The geometrical relationships are independently demonstrable; the historical attribution is a separate question. Keeping those two kinds of certainty distinct makes the story more informative and reveals how mathematical traditions preserve, organize, and sometimes simplify their own past."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Thales",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/"
+      },
+      {
+        "label": "MAA: Other contributions to geometry",
+        "url": "https://old.maa.org/press/periodicals/convergence/some-original-sources-for-modern-tales-of-thales-other-contributions-to-geometry"
+      },
+      {
+        "label": "MacTutor: Proclus on geometry",
+        "url": "https://mathshistory.st-andrews.ac.uk/Extras/Proclus_history_geometry/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Presocratic philosophy",
+        "url": "https://plato.stanford.edu/entries/presocratics/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Thales",
+        "url": "https://iep.utm.edu/thales/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "หมุดหมายที่ต้องอ่านวันที่อย่างระมัดระวัง",
+        "paragraphs": [
+          "ประมาณ 550 ปีก่อนคริสตกาล เป็นจุดอ้างอิงสำหรับความเกี่ยวข้องของธาเลสกับเรขาคณิตกรีกยุคแรก ไม่ใช่วันที่ทราบแน่นอนว่าเขาเผยแพร่หนังสือหรือแสดงบทพิสูจน์ ธาเลสอาศัยอยู่ที่มิเลตุส เมืองไอโอเนียบริเวณชายฝั่งประเทศตุรกีในปัจจุบัน งานเขียนคณิตศาสตร์ของเขาไม่หลงเหลืออยู่ ความรู้เกี่ยวกับผลงานจึงมาจากผู้เขียนรุ่นหลังซึ่งเชื่อมชื่อของเขากับวงกลม มุม และสามเหลี่ยม",
+          "ระยะเวลาระหว่างบุคคลกับหลักฐานมีความสำคัญ เรื่องเล่าต้นกำเนิดคณิตศาสตร์อาจรวบความรู้ที่สะสมจากหลายชุมชนให้กลายเป็นความสำเร็จของผู้ก่อตั้งเพียงคนเดียว การนำธาเลสมาไว้ในไทม์ไลน์จึงควรอธิบายทั้งชื่อเสียงที่มีอิทธิพลและข้อจำกัดของการยืนยันว่าเขาพิสูจน์ข้อความแต่ละข้อจริงอย่างไร"
+        ]
+      },
+      {
+        "heading": "ความรู้ที่เดินทางข้ามทะเล",
+        "paragraphs": [
+          "ประเพณีที่บันทึกภายหลังกล่าวว่าธาเลสเดินทางไปอียิปต์และนำความรู้เรขาคณิตกลับสู่กรีก อียิปต์และเมโสโปเตเมียมีการคำนวณและการวัดที่พัฒนามาก่อนแล้ว เรขาคณิตกรีกจึงเติบโตท่ามกลางการติดต่อแลกเปลี่ยนในโลกเมดิเตอร์เรเนียน เรื่องการวัดความสูงพีระมิดด้วยเงาสะท้อนบรรยากาศนี้ แต่ไม่ได้เป็นเอกสารร่วมสมัยที่บอกขั้นตอนการทำงานของเขา",
+          "หลักการเปรียบเทียบเงาช่วยอธิบายว่าความยาวที่วัดตรงไม่ได้อาจอนุมานจากสิ่งที่วัดได้ เมื่อแสงตกกระทบในเงื่อนไขเดียวกัน ความสูงและความยาวเงามีความสัมพันธ์ที่นำมาเปรียบเทียบกันได้ อย่างไรก็ตาม การอธิบายเหตุผลทางคณิตศาสตร์ของวิธีนี้ไม่เท่ากับการยืนยันว่าเราทราบรายละเอียดการทดลองของธาเลส"
+        ]
+      },
+      {
+        "heading": "ข้อความทางเรขาคณิตและสายการถ่ายทอด",
+        "paragraphs": [
+          "ข้อความที่ประเพณีผูกกับชื่อธาเลสมีทั้งมุมฐานของสามเหลี่ยมหน้าจั่วเท่ากัน มุมตรงข้ามที่เกิดจากเส้นตัดกันเท่ากัน และเส้นผ่านศูนย์กลางแบ่งวงกลมออกเป็นสองส่วนเท่ากัน ข้อความเหล่านี้กล่าวถึงความสัมพันธ์ทั่วไปของรูป มิใช่เพียงขนาดของพื้นที่หรืออาคารเฉพาะแห่ง จึงช่วยให้เห็นความต่างระหว่างการวัดตัวอย่างกับการตั้งข้อสรุปที่ใช้ได้กว้างกว่า",
+          "โพรคลัส ผู้เขียนในคริสต์ศตวรรษที่ห้า เป็นพยานสำคัญ และบางครั้งอาศัยประวัติเรขาคณิตของยูเดมัส ศิษย์ของอริสโตเติล ซึ่งต้นฉบับสูญหายแล้ว สายการอ้างอิงนี้เก็บความทรงจำเก่าแก่ไว้ แต่ยังไม่ใช่สมุดบันทึกของธาเลสเอง ส่วนข้อความว่ามุมในครึ่งวงกลมเป็นมุมฉาก ซึ่งปัจจุบันมักเรียกทฤษฎีบทของธาเลส ก็มีประวัติการระบุผู้ค้นพบที่ซับซ้อน"
+        ]
+      },
+      {
+        "heading": "นักคิดในความทรงจำของคนรุ่นหลัง",
+        "paragraphs": [
+          "ธาเลสยังถูกจดจำในฐานะผู้พยายามอธิบายธรรมชาติ อริสโตเติลเชื่อมเขากับแนวคิดว่าน้ำเป็นพื้นฐานของสิ่งต่าง ๆ ขณะที่ประเพณีอื่นเล่าถึงดาราศาสตร์และงานวิศวกรรม ภาพเหล่านี้วางเรขาคณิตไว้ใกล้กับการแสวงหาเหตุผลเกี่ยวกับโลก แต่ไม่ควรรวมทุกเรื่องเป็นประวัติอาชีพทางวิทยาศาสตร์ที่มีเอกสารยืนยันครบถ้วน",
+          "เรื่องการทำนายสุริยุปราคาเป็นตัวอย่างชัดเจน หลักฐานโบราณบันทึกชื่อเสียงด้านนี้ แต่ยังมีข้อถกเถียงเรื่องเทคนิค ความแม่นยำ และรายละเอียดที่เขาอาจทราบ การกล่าวถึงเรื่องเล่าจึงควรแยกออกจากการอ้างว่าเขาคำนวณสุริยุปราคาเต็มดวง ณ ตำแหน่งเฉพาะได้ด้วยวิธีแบบสมัยใหม่"
+        ]
+      },
+      {
+        "heading": "คุณค่าของการอ่านอย่างมีหลักฐาน",
+        "paragraphs": [
+          "ความสำคัญที่ยั่งยืนของธาเลสอยู่ในคำถามเรื่องการให้เหตุผล เราจะยืนยันข้อความอย่างไร สิ่งใดคงเดิมเมื่อรูปเปลี่ยนขนาด และการคิดช่วยขยายการสังเกตได้เพียงใด คณิตศาสตร์กรีกรุ่นหลังให้ความสำคัญกับการพิสูจน์อย่างเป็นระบบ แต่หลักฐานที่เหลือไม่เพียงพอให้สร้างระบบบทพิสูจน์ของธาเลสขึ้นมาใหม่ทั้งหมด",
+          "ผู้อ่านจึงควรแยกความแน่นอนสองชนิด ความสัมพันธ์ทางเรขาคณิตตรวจสอบและพิสูจน์ได้โดยตรง ส่วนคำถามว่าใครพิสูจน์ก่อนเป็นคำถามทางประวัติศาสตร์ที่ขึ้นกับเอกสาร การแยกเช่นนี้ไม่ได้ลดคุณค่าของหมุดหมาย แต่ช่วยให้เข้าใจว่าชุมชนคณิตศาสตร์ถ่ายทอด จัดระเบียบ และบางครั้งทำอดีตของตนให้เรียบง่ายขึ้นอย่างไร อีกทั้งเปิดพื้นที่ให้เห็นความรู้จากอารยธรรมอื่นที่อยู่เบื้องหลังเรื่องเล่าของบุคคลสำคัญ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "MacTutor: Thales",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/"
+      },
+      {
+        "label": "MAA: Other contributions to geometry",
+        "url": "https://old.maa.org/press/periodicals/convergence/some-original-sources-for-modern-tales-of-thales-other-contributions-to-geometry"
+      },
+      {
+        "label": "MacTutor: Proclus on geometry",
+        "url": "https://mathshistory.st-andrews.ac.uk/Extras/Proclus_history_geometry/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Presocratic philosophy",
+        "url": "https://plato.stanford.edu/entries/presocratics/"
+      },
+      {
+        "label": "Internet Encyclopedia of Philosophy: Thales",
+        "url": "https://iep.utm.edu/thales/"
+      }
+    ]
+  }
+}

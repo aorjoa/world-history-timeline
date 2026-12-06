@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "An information problem at a physics laboratory",
+        "paragraphs": [
+          "In March 1989 Tim Berners-Lee circulated Information Management: A Proposal at CERN. The document addressed a practical difficulty: knowledge about people, software, equipment, and experiments was scattered across changing groups and incompatible systems. Important information could exist but remain difficult to find, especially when people moved on and projects evolved.",
+          "The proposal became a starting point for the World Wide Web, but it was not yet a completed public service. Its immediate audience was laboratory management and colleagues. Understanding that setting explains why a system with global consequences began as an attempt to preserve and connect knowledge within a large scientific organization."
+        ]
+      },
+      {
+        "heading": "Links instead of one rigid hierarchy",
+        "paragraphs": [
+          "A fixed hierarchy could not adequately represent every relationship in an evolving research community. One document might concern several projects, while one device could be used by different groups. Berners-Lee proposed a distributed hypertext approach in which information items could be connected through links rather than forced into only one organizational tree.",
+          "The key idea was not simply that text could appear on a computer screen. A reader should be able to follow a reference directly to related information. Existing documents and systems also needed to remain accessible, so the proposal emphasized connection across diversity rather than requiring everyone to replace their work with one uniform database."
+        ]
+      },
+      {
+        "heading": "Building on earlier ideas and networks",
+        "paragraphs": [
+          "Hypertext had an earlier history, and the Internet already provided communication between computers. Berners-Lee’s contribution was a particular synthesis and implementation direction, combining linked information with distributed network access. His earlier Enquire program had also explored connections among notes, people, and projects.",
+          "The distinction between the Web and Internet remains essential. The Internet provides underlying communication among networks; the Web supplies an information system using that connectivity. The 1989 proposal did not invent packet switching or the TCP/IP protocols. It addressed how people could identify, retrieve, and navigate information across connected computers."
+        ]
+      },
+      {
+        "heading": "From proposal to working software",
+        "paragraphs": [
+          "In 1990 Berners-Lee and Robert Cailliau developed a more formal proposal, while Berners-Lee built the initial server and browser-editor on a NeXT computer. The name WorldWideWeb belonged to this later stage rather than the original document’s finished public identity. The sequence shows how an initial plan became a working system.",
+          "The first website at CERN explained the project itself. Shared addressing, a transfer protocol, and a document format made links between independently maintained resources workable. Later browsers and servers could participate without every page being centrally created or approved, giving the architecture room to grow through contributions from many people."
+        ]
+      },
+      {
+        "heading": "A beginning whose consequences required further choices",
+        "paragraphs": [
+          "The Web’s expansion depended on additional developments, including availability beyond CERN, usable browsers, server software, and open specifications. CERN’s 1993 public-domain release was a separate milestone that helped remove barriers to adoption. None of those later decisions should be treated as already completed in March 1989.",
+          "The proposal’s lasting importance lies in a method for connecting information without requiring a single fixed structure for all knowledge. It turned a local problem of organizational memory into an architecture capable of global participation. The eventual scale was not guaranteed by the first document, but its attention to links, compatibility, and decentralized contribution supplied ideas that later implementation and community effort could turn into the Web."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Berners-Lee: Original information management proposal",
+        "url": "https://www.w3.org/History/1989/proposal.html"
+      },
+      {
+        "label": "CERN: Proposal background",
+        "url": "https://info.cern.ch/Proposal.html"
+      },
+      {
+        "label": "CERN: Short history of the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+      },
+      {
+        "label": "W3C: Little history of the Web",
+        "url": "https://www.w3.org/History.html"
+      },
+      {
+        "label": "CERN: Web at thirty history",
+        "url": "https://web30.web.cern.ch/web-history.html"
+      },
+      {
+        "label": "Computer History Museum: Networking and Web timeline",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ปัญหาข้อมูลในห้องปฏิบัติการฟิสิกส์",
+        "paragraphs": [
+          "เดือนมีนาคม ค.ศ. 1989 ทิม เบอร์เนิร์สลีส่งข้อเสนอการจัดการสารสนเทศที่เซิร์น เอกสารแก้โจทย์ปฏิบัติ ความรู้เรื่องบุคคล ซอฟต์แวร์ เครื่องมือ และการทดลองกระจายในกลุ่มที่เปลี่ยนกับระบบที่เข้ากันไม่ได้ ข้อมูลสำคัญอาจมีอยู่แต่ค้นยาก โดยเฉพาะเมื่อคนย้ายและโครงการพัฒนาต่อ",
+          "ข้อเสนอกลายเป็นต้นทางเวิลด์ไวด์เว็บ แต่ยังไม่ใช่บริการสาธารณะที่สร้างเสร็จ ผู้รับทันทีคือผู้บริหารและเพื่อนร่วมงาน การเข้าใจบริบทช่วยอธิบายว่าระบบซึ่งเปลี่ยนโลกเริ่มจากความพยายามรักษาและเชื่อมความรู้ในองค์กรวิทยาศาสตร์ใหญ่ มิใช่แผนเปิดตลาดบริการทั่วโลกที่พร้อมทุกส่วนแล้ว"
+        ]
+      },
+      {
+        "heading": "ลิงก์แทนการบังคับอยู่ในต้นไม้เดียว",
+        "paragraphs": [
+          "ลำดับชั้นตายตัวแทนความสัมพันธ์ทุกชนิดของชุมชนวิจัยที่เปลี่ยนไม่ได้ เอกสารหนึ่งเกี่ยวกับหลายโครงการ และอุปกรณ์หนึ่งถูกหลายกลุ่มใช้ เบอร์เนิร์สลีเสนอไฮเปอร์เท็กซ์กระจาย ซึ่งเชื่อมรายการข้อมูลด้วยลิงก์ แทนบังคับให้ทุกอย่างมีที่เดียวในโครงสร้างต้นไม้",
+          "หัวใจไม่ใช่เพียงแสดงข้อความบนจอ แต่ให้ผู้อ่านตามการอ้างอิงไปข้อมูลเกี่ยวข้องได้โดยตรง เอกสารกับระบบเดิมยังต้องเข้าถึงได้ ข้อเสนอจึงเน้นเชื่อมความต่าง แทนสั่งทุกคนย้ายงานเข้าฐานเดียว การยอมรับสิ่งที่มีอยู่แล้วทำให้ระบบใหม่มีประโยชน์โดยไม่ต้องเริ่มข้อมูลทั้งหมดจากศูนย์"
+        ]
+      },
+      {
+        "heading": "สังเคราะห์จากแนวคิดและเครือข่ายก่อนหน้า",
+        "paragraphs": [
+          "ไฮเปอร์เท็กซ์มีประวัติก่อนแล้ว และอินเทอร์เน็ตเชื่อมคอมพิวเตอร์อยู่ ผลงานเบอร์เนิร์สลีคือการผสานและแนวทางสร้างเฉพาะที่รวมข้อมูลมีลิงก์กับการเข้าถึงผ่านเครือข่าย โปรแกรมเอนไควร์ก่อนหน้าของเขาก็สำรวจการเชื่อมบันทึก บุคคล และโครงการ จึงเห็นได้ว่าข้อเสนอเติบโตจากประสบการณ์จริง",
+          "ต้องแยกเว็บกับอินเทอร์เน็ต อินเทอร์เน็ตเป็นฐานสื่อสารระหว่างเครือข่าย ส่วนเว็บเป็นระบบสารสนเทศที่ใช้ฐานนั้น ข้อเสนอ ค.ศ. 1989 ไม่ได้ประดิษฐ์การส่งแพ็กเก็ตหรือทีซีพีไอพี แต่ถามว่าคนจะระบุที่อยู่ ดึง และเดินตามข้อมูลข้ามคอมพิวเตอร์ที่เชื่อมกันอย่างไร การแยกชั้นช่วยทำให้บทบาทนวัตกรรมชัด"
+        ]
+      },
+      {
+        "heading": "จากเอกสารสู่ซอฟต์แวร์ทำงาน",
+        "paragraphs": [
+          "ใน ค.ศ. 1990 เบอร์เนิร์สลีกับโรเบิร์ต ไกโยพัฒนาข้อเสนอเป็นทางการขึ้น และเบอร์เนิร์สลีสร้างเซิร์ฟเวอร์กับเบราว์เซอร์ที่แก้เอกสารได้บนเครื่องเน็กซ์ที ชื่อเวิลด์ไวด์เว็บอยู่ในขั้นหลังนี้ ไม่ใช่ตัวตนสาธารณะที่เสร็จของเอกสารแรก ลำดับแสดงว่าแนวทางกลายเป็นระบบจริงอย่างไร",
+          "เว็บไซต์แรกที่เซิร์นอธิบายตัวโครงการ ที่อยู่ร่วม โพรโทคอลส่งข้อมูล และรูปแบบเอกสารทำให้ลิงก์ระหว่างทรัพยากรที่ดูแลแยกกันใช้ได้ เซิร์ฟเวอร์กับเบราว์เซอร์รุ่นอื่นเข้าร่วมโดยไม่ต้องให้ศูนย์กลางสร้างหรืออนุมัติทุกหน้า สถาปัตยกรรมจึงมีพื้นที่โตจากผู้ร่วมจำนวนมาก"
+        ]
+      },
+      {
+        "heading": "จุดเริ่มที่ต้องมีทางเลือกต่อเนื่อง",
+        "paragraphs": [
+          "การขยายเว็บพึ่งการเปิดนอกเซิร์น เบราว์เซอร์ที่ใช้สะดวก ซอฟต์แวร์เซิร์ฟเวอร์ และข้อกำหนดเปิด การปล่อยสู่สาธารณสมบัติใน ค.ศ. 1993 เป็นอีกหมุดหมายที่ลดอุปสรรค ไม่ควรถือว่าการตัดสินใจหลังเหล่านี้เสร็จทั้งหมดแล้วในเดือนมีนาคม ค.ศ. 1989 เพราะทำให้กระบวนการพัฒนาหายไป",
+          "ความสำคัญยั่งยืนคือวิธีเชื่อมข้อมูลโดยไม่ต้องกำหนดโครงสร้างเดียวให้ความรู้ทั้งหมด ปัญหาความจำองค์กรเฉพาะแห่งกลายเป็นสถาปัตยกรรมที่ร่วมระดับโลกได้ ขนาดปลายทางไม่ได้รับประกันจากเอกสารแรก แต่ความใส่ใจลิงก์ ความเข้ากัน และการมีส่วนร่วมกระจายให้ฐานที่การลงมือสร้างกับแรงงานชุมชนเปลี่ยนเป็นเว็บ การตามขั้นตอนจึงเผยทั้งแนวคิดและงานร่วมที่ทำให้แนวคิดมีผลจริง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Berners-Lee: Original information management proposal",
+        "url": "https://www.w3.org/History/1989/proposal.html"
+      },
+      {
+        "label": "CERN: Proposal background",
+        "url": "https://info.cern.ch/Proposal.html"
+      },
+      {
+        "label": "CERN: Short history of the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+      },
+      {
+        "label": "W3C: Little history of the Web",
+        "url": "https://www.w3.org/History.html"
+      },
+      {
+        "label": "CERN: Web at thirty history",
+        "url": "https://web30.web.cern.ch/web-history.html"
+      },
+      {
+        "label": "Computer History Museum: Networking and Web timeline",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+      }
+    ]
+  }
+}

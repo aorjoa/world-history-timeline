@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A conversational research preview",
+        "paragraphs": [
+          "OpenAI launched ChatGPT as a public research preview on 30 November 2022. The initial service allowed users to interact with a language model through a conversational interface, asking questions and giving follow-up instructions. The milestone concerned a particular public deployment, not the first chatbot or the first large language model ever created.",
+          "The launch brought capabilities that had often been encountered through technical demonstrations or developer tools into a form many people could try directly. A conversation could move from a first request to clarification, revision, or an example without requiring the user to construct a separate software application. That change in access was central to its public impact."
+        ]
+      },
+      {
+        "heading": "A model shaped to respond to people",
+        "paragraphs": [
+          "The original ChatGPT was fine-tuned from the GPT-3.5 series. Training combined supervised examples of dialogue with reinforcement learning from human feedback. Human judgments helped shape responses toward behavior considered more useful in an assistant setting, rather than relying only on the objective used during broad language-model pretraining.",
+          "The earlier InstructGPT research supplied an important part of this background. Training to follow instructions and training to predict text are related but different tasks. Preference-based improvement also does not amount to a guarantee of truth: a response can be fluent and appealing while still containing an error or overlooking a crucial condition."
+        ]
+      },
+      {
+        "heading": "Dialogue made capabilities easier to discover",
+        "paragraphs": [
+          "Users explored explanation, drafting, coding assistance, summarization, and other language tasks. The same interface supported many requests, so people could discover possible uses through ordinary interaction rather than selecting a narrowly predefined menu. Follow-up prompts let them ask for a different tone, more detail, or a revised approach.",
+          "This flexibility was not equivalent to unrestricted competence. A system might perform well on one formulation and poorly on another, and a persuasive explanation could exceed the reliability of the underlying answer. Evaluating the tool required looking at particular tasks and outputs, rather than treating conversational fluency as a single measure of general intelligence."
+        ]
+      },
+      {
+        "heading": "Limitations were part of the initial announcement",
+        "paragraphs": [
+          "OpenAI’s launch account explicitly discussed problems including plausible but incorrect answers, sensitivity to prompt wording, and excessive verbosity. The research-preview framing invited feedback about strengths and weaknesses. Public use became a source of evidence about behavior that controlled tests alone could not fully reveal.",
+          "The 2022 service should also be distinguished from later versions with different models, tools, and interfaces. Features introduced afterward are not automatically properties of the original release. A historical account needs to keep the launch, subsequent updates, and changing uses separate instead of describing today’s product as if it had appeared complete on the first day."
+        ]
+      },
+      {
+        "heading": "A public turning point with unsettled consequences",
+        "paragraphs": [
+          "The release accelerated discussion of how generative systems might affect education, research, work, and the production of information. Later surveys documented growing awareness and use, while researchers debated productivity, attribution, errors, and trust. Those developments unfolded over time and cannot all be treated as demonstrated effects of the launch itself.",
+          "The milestone’s significance lies in the combination of model development and accessible interaction. A broad audience gained practical experience with a system able to generate context-sensitive language on demand. That experience changed expectations and created new questions about responsibility and evaluation, making the research preview an important point in the social history of computing as well as in the development of conversational AI."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenAI: Original ChatGPT introduction",
+        "url": "https://openai.com/index/chatgpt/"
+      },
+      {
+        "label": "Ouyang et al: Instruction following with human feedback",
+        "url": "https://arxiv.org/abs/2203.02155"
+      },
+      {
+        "label": "Nature: ChatGPT and science in 2023",
+        "url": "https://www.nature.com/articles/d41586-023-03930-6"
+      },
+      {
+        "label": "Nature: Two years of ChatGPT",
+        "url": "https://www.nature.com/articles/d41586-024-03940-y"
+      },
+      {
+        "label": "Pew Research: Early awareness and use",
+        "url": "https://www.pewresearch.org/short-reads/2023/05/24/a-majority-of-americans-have-heard-of-chatgpt-but-few-have-tried-it-themselves/"
+      },
+      {
+        "label": "Associated Press: Early ChatGPT explainer",
+        "url": "https://apnews.com/article/ac4967a4fb41fda31c4d27f015e32660"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การเปิดให้ลองระบบสนทนา",
+        "paragraphs": [
+          "วันที่ 30 พฤศจิกายน ค.ศ. 2022 โอเพนเอไอเปิดแชตจีพีทีเป็นรุ่นทดลองวิจัยสู่สาธารณะ บริการแรกให้ผู้ใช้คุยกับโมเดลภาษา ถามและส่งคำสั่งต่อเนื่องได้ หมุดหมายเกี่ยวกับการเปิดใช้งานเฉพาะครั้ง ไม่ใช่แชตบอตหรือโมเดลภาษาขนาดใหญ่ตัวแรกของโลก จึงต้องแยกจากประวัติเทคโนโลยีที่มีมาก่อน",
+          "การเปิดนำความสามารถที่คนมักพบผ่านการสาธิตเทคนิคหรือเครื่องมือนักพัฒนาเข้าสู่รูปที่หลายคนลองได้ตรง บทสนทนาต่อจากคำขอแรกไปสู่การขยาย แก้ หรือยกตัวอย่างโดยไม่ต้องสร้างโปรแกรมใหม่ การเปลี่ยนวิธีเข้าถึงจึงเป็นหัวใจของผลต่อสาธารณะ ควบคู่กับสมรรถนะของโมเดล"
+        ]
+      },
+      {
+        "heading": "โมเดลที่ปรับให้ตอบผู้ใช้งาน",
+        "paragraphs": [
+          "แชตจีพีทีเดิมปรับจากโมเดลตระกูลจีพีที 3.5 การฝึกรวมตัวอย่างบทสนทนาแบบมีผู้สอนกับการเรียนรู้เสริมกำลังจากความเห็นมนุษย์ การตัดสินของผู้ประเมินช่วยปรับคำตอบสู่พฤติกรรมที่เห็นว่ามีประโยชน์ในบริบทผู้ช่วย แทนอาศัยเฉพาะเป้าหมายการฝึกภาษาทั่วไปก่อนหน้า",
+          "งานอินสตรักต์จีพีทีเป็นพื้นหลังสำคัญ การฝึกให้ตามคำสั่งกับการฝึกทำนายข้อความสัมพันธ์กันแต่ไม่ใช่งานเดียวกัน การปรับด้วยความชอบก็ไม่ได้รับประกันความจริง คำตอบอาจคล่องและถูกใจแต่ยังผิดหรือข้ามเงื่อนไข การเข้าใจความต่างช่วยแยกความสำเร็จด้านปฏิสัมพันธ์ออกจากความเชื่อถือของเนื้อหา"
+        ]
+      },
+      {
+        "heading": "บทสนทนาทำให้ค้นพบประโยชน์ง่ายขึ้น",
+        "paragraphs": [
+          "ผู้ใช้ลองการอธิบาย ร่างงาน ช่วยเขียนโปรแกรม สรุป และงานภาษาอื่น ส่วนติดต่อเดียวรองรับคำขอหลายชนิด จึงค้นการใช้งานผ่านการคุยได้แทนเลือกจากเมนูแคบ คำสั่งตามหลังให้ขอเปลี่ยนน้ำเสียง เพิ่มรายละเอียด หรือปรับแนวทาง ทำให้การทดลองมีลักษณะต่อเนื่อง",
+          "ความยืดหยุ่นไม่ได้เท่ากับความสามารถไร้ขอบเขต ระบบอาจทำดีเมื่อถามรูปหนึ่งแต่แย่อีกรูป และคำอธิบายน่าเชื่ออาจเกินความน่าเชื่อถือคำตอบจริง การประเมินต้องดูงานกับผลแต่ละครั้ง ไม่ถือความคล่องสนทนาเป็นมาตรวัดเดียวของสติปัญญาทั่วไป เพราะแต่ละความสามารถอาจมีข้อจำกัดไม่เหมือนกัน"
+        ]
+      },
+      {
+        "heading": "ข้อจำกัดอยู่ในประกาศตั้งต้น",
+        "paragraphs": [
+          "ประกาศโอเพนเอไอกล่าวถึงคำตอบที่ดูเป็นไปได้แต่ผิด ความไวต่อถ้อยคำถาม และความยืดยาวเกิน การเรียกรุ่นทดลองวิจัยเชิญผู้ใช้ให้ความเห็นเรื่องจุดแข็งจุดอ่อน การใช้สาธารณะกลายเป็นข้อมูลพฤติกรรมซึ่งการทดสอบควบคุมอย่างเดียวไม่อาจเผยครบ",
+          "ต้องแยกบริการ ค.ศ. 2022 จากรุ่นหลังที่เปลี่ยนโมเดล เครื่องมือ และส่วนติดต่อ คุณสมบัติเพิ่มภายหลังไม่ใช่ของรุ่นแรกโดยอัตโนมัติ ประวัติควรรักษาวันเปิด การปรับปรุง และวิธีใช้ที่เปลี่ยนแยกกัน แทนเขียนผลิตภัณฑ์ปัจจุบันราวกับปรากฏครบในวันเดียว การแยกทำให้เห็นพัฒนาการจริงและหลีกเลี่ยงการย้อนอดีตผิด"
+        ]
+      },
+      {
+        "heading": "จุดเปลี่ยนสาธารณะที่ผลยังพัฒนาต่อ",
+        "paragraphs": [
+          "การเปิดเร่งอภิปรายว่าระบบสร้างเนื้อหาจะกระทบการศึกษา งานวิจัย อาชีพ และข้อมูลอย่างไร แบบสำรวจภายหลังบันทึกการรู้จักและใช้เพิ่ม นักวิจัยถกผลิตภาพ การระบุผู้สร้าง ความผิดพลาด และความไว้วางใจ พัฒนาการเหล่านี้เกิดตามเวลา ไม่ใช่ผลทั้งหมดที่พิสูจน์เสร็จในวันเปิด",
+          "ความสำคัญอยู่ที่การรวมการพัฒนาโมเดลกับปฏิสัมพันธ์ที่เข้าถึงง่าย คนวงกว้างได้ประสบการณ์ตรงกับระบบสร้างภาษาตามบริบทเมื่อร้องขอ ประสบการณ์เปลี่ยนความคาดหมายและตั้งคำถามใหม่เรื่องความรับผิดชอบกับการประเมิน รุ่นทดลองจึงเป็นจุดสำคัญทั้งในประวัติสังคมของคอมพิวเตอร์และเอไอสนทนา การอ่านอย่างรอบคอบเห็นทั้งประโยชน์ที่ทดลองได้และคำถามที่ต้องค้นต่อ โดยไม่เปลี่ยนประกาศผลิตภัณฑ์ให้เป็นข้อพิสูจน์ความสำเร็จทุกด้าน"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenAI: Original ChatGPT introduction",
+        "url": "https://openai.com/index/chatgpt/"
+      },
+      {
+        "label": "Ouyang et al: Instruction following with human feedback",
+        "url": "https://arxiv.org/abs/2203.02155"
+      },
+      {
+        "label": "Nature: ChatGPT and science in 2023",
+        "url": "https://www.nature.com/articles/d41586-023-03930-6"
+      },
+      {
+        "label": "Nature: Two years of ChatGPT",
+        "url": "https://www.nature.com/articles/d41586-024-03940-y"
+      },
+      {
+        "label": "Pew Research: Early awareness and use",
+        "url": "https://www.pewresearch.org/short-reads/2023/05/24/a-majority-of-americans-have-heard-of-chatgpt-but-few-have-tried-it-themselves/"
+      },
+      {
+        "label": "Associated Press: Early ChatGPT explainer",
+        "url": "https://apnews.com/article/ac4967a4fb41fda31c4d27f015e32660"
+      }
+    ]
+  }
+}

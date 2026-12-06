@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Cold War Rivalry and Early Lunar Ambitions",
+        "paragraphs": [
+          "The launch of Sputnik 1 in October 1957 opened the Space Age and turned orbital achievement into a central arena of Cold War rivalry between the Soviet Union and the United States. Throughout 1958, both superpowers raced to send robotic probes beyond Earth orbit toward the Moon, seeking scientific prestige and proof of long-range rocket accuracy. Repeated launch failures underscored the difficulty of achieving escape velocity and aiming across cislunar space.",
+          "Under Chief Designer Sergei Korolev, the Soviet OKB-1 engineering bureau built the early Luna spacecraft specifically to strike the Moon. In January 1959, Luna 1 became the first human-made object to escape Earth’s gravity, yet a guidance error caused it to miss the Moon and enter a heliocentric orbit around the Sun. While celebrated as a milestone, Luna 1 left the goal of lunar contact unfulfilled, prompting engineers to refine trajectory calibration."
+        ]
+      },
+      {
+        "heading": "Spacecraft Design, Launch, and Trajectory",
+        "paragraphs": [
+          "Announced in the Soviet Union as the Second Cosmic Rocket and dubbed Lunik 2 by Western media, Luna 2 was a pressurized, spherical probe weighing 390.2 kilograms at launch. Lacking onboard propulsion for midcourse corrections, the spacecraft relied entirely on the precision of its three-stage Luna 8K72 booster, derived from the R-7 ballistic missile. On September 12, 1959, at 06:39:42 UTC, it lifted off from Baikonur Cosmodrome onto a direct lunar intercept course.",
+          "Luna 2 carried roughly 156 kilograms of instruments, including a magnetometer, scintillation and Geiger counters, Cherenkov detectors, and micrometeoroid sensors. Engineers sterilized the probe prior to launch to prevent biological contamination of the Moon. During transit, its upper stage released a glowing sodium vapor cloud so ground-based astronomers could photograph and verify its path. Inside, metallic spheres composed of pentagonal Soviet pennants inscribed with the Soviet coat of arms and \"CCCP\" were designed to scatter across the surface upon impact."
+        ]
+      },
+      {
+        "heading": "The Historic Impact Near Palus Putredinis",
+        "paragraphs": [
+          "After a flight of roughly thirty-three and a half hours, Luna 2 plunged into the Moon’s nearside without braking rockets, destroying itself on impact on September 13, 1959, at 21:02:24 UTC—early September 14 in Moscow. The probe struck east of Mare Imbrium near Palus Putredinis, close to the craters Archimedes, Aristides, and Autolycus, with its spent upper rocket stage impacting shortly afterward.",
+          "Because no cameras stood on the Moon to record the crash, confirmation depended on radio telemetry. At the exact moment of lunar contact, Luna 2’s radio transmitters abruptly fell silent. Crucially, Britain’s Jodrell Bank Observatory, led by Sir Bernard Lovell, independently tracked the spacecraft’s signals and verified their sudden cessation at the predicted impact time, dispelling Western doubts about the Soviet achievement."
+        ]
+      },
+      {
+        "heading": "Scientific Findings and Geopolitical Impact",
+        "paragraphs": [
+          "Before its destruction, Luna 2 transmitted groundbreaking measurements from cislunar space and the Moon’s vicinity. Its magnetometer and radiation counters confirmed that the Moon lacks an appreciable global magnetic field and has no trapped radiation belts like Earth’s Van Allen belts. The probe also recorded early direct observations of the solar wind and interplanetary radiation fluxes, reshaping models of airless planetary bodies.",
+          "The mission’s timing amplified its diplomatic weight. Impact occurred just days before Soviet Premier Nikita Khrushchev began a landmark visit to the United States. During meetings with President Dwight D. Eisenhower, Khrushchev presented a replica of the spherical Luna 2 pennant—a pointed demonstration of Soviet rocket guidance that intensified American concern over the strategic balance and accelerated U.S. commitment to lunar exploration."
+        ]
+      },
+      {
+        "heading": "Enduring Legacy in Space Exploration",
+        "paragraphs": [
+          "By proving spacecraft could be steered accurately to another celestial body, Luna 2 inaugurated direct planetary exploration. Weeks later, in October 1959, Luna 3 photographed the Moon’s hidden far side, and in 1966 Luna 9 achieved the first soft landing. Notably, Luna 2’s impact site near Palus Putredinis lies roughly a hundred kilometers from where Apollo 15 astronauts landed in 1971.",
+          "Luna 2 also influenced lasting standards for space governance and planetary stewardship. Pre-launch sterilization anticipated modern planetary protection protocols aimed at keeping celestial bodies free from terrestrial microbes. Meanwhile, placing Soviet emblems on lunar soil spurred early legal debates over extraterrestrial sovereignty, helping build momentum toward the 1967 Outer Space Treaty, which established the Moon as non-appropriable by any single nation."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA · Luna 2 makes impact",
+        "url": "https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/"
+      },
+      {
+        "label": "NASA Science · Luna 02 Mission Overview",
+        "url": "https://science.nasa.gov/mission/luna-02/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Luna space probe",
+        "url": "https://www.britannica.com/technology/Luna-space-probe"
+      },
+      {
+        "label": "European Space Agency (ESA) · 12 September: Launch of Luna 2",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/12_September_di_ls"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บริบทสงครามเย็นและความทะเยอทะยานสู่ดวงจันทร์",
+        "paragraphs": [
+          "การส่งดาวเทียมสปุตนิก 1 ในเดือนตุลาคม ค.ศ. 1957 เปิดฉากยุคอวกาศและเปลี่ยนความสำเร็จด้านนี้เป็นสมรภูมิหลักของสงครามเย็นระหว่างสหภาพโซเวียตกับสหรัฐอเมริกา ตลอดปี ค.ศ. 1958 ทั้งสองมหาอำนาจต่างเร่งส่งยานไร้คนขับสู่ดวงจันทร์เพื่อชิงเกียรติภูมิและพิสูจน์ความแม่นยำของจรวดพิสัยไกล ความล้มเหลวช่วงแรกสะท้อนความยากของการทำความเร็วหลุดพ้นและการเล็งเป้าข้ามห้วงอวกาศ",
+          "ภายใต้การนำของหัวหน้าผู้ออกแบบ เซอร์เกย์ โคโรเลฟ สำนักงานโอเคบี-1 ของโซเวียตได้พัฒนายานตระกูลลูนาเพื่อพุ่งชนดวงจันทร์ ในเดือนมกราคม ค.ศ. 1959 ลูนา 1 กลายเป็นวัตถุที่มนุษย์สร้างชิ้นแรกที่พ้นแรงดึงดูดโลก แต่ความคลาดเคลื่อนของการนำวิถีทำให้ยานพลาดเป้าและโคจรรอบดวงอาทิตย์แทน ภารกิจหลักจึงยังไม่สำเร็จและนำไปสู่การปรับเทียบวิถีสำหรับความพยายามครั้งใหม่ในปีเดียวกัน"
+        ]
+      },
+      {
+        "heading": "การออกแบบยาน การปล่อยสู่อวกาศ และวิถีโคจร",
+        "paragraphs": [
+          "ยานลูนา 2 ซึ่งโซเวียตเรียกว่าจรวดอวกาศลำที่สองและสื่อตะวันตกเรียกว่าลูนิก 2 เป็นยานทรงกลมปรับความดันหนัก 390.2 กิโลกรัมเมื่อปล่อย เนื่องจากไม่มีเครื่องยนต์ปรับเส้นทางกลางอวกาศ ยานจึงต้องพึ่งความแม่นยำของจรวดลูนา 8เค72 สามท่อนที่ดัดแปลงจากขีปนาวุธอาร์-7 วันที่ 12 กันยายน ค.ศ. 1959 เวลา 06:39:42 UTC จรวดได้ทะยานจากคอสโมโดรมไบโคนูร์ส่งยานเข้าสู่เส้นทางตัดตรงสู่ดวงจันทร์",
+          "ยานบรรทุกเครื่องมือวิทยาศาสตร์หนักราว 156 กิโลกรัม ได้แก่ เครื่องวัดสนามแม่เหล็ก เครื่องนับรังสีซินทิลเลชันและไกเกอร์ ตัวตรวจจับเชเรนคอฟ และเซนเซอร์ไมโครอุกกาบาต วิศวกรฆ่าเชื้อยานก่อนปล่อยเพื่อป้องกันการปนเปื้อนทางชีวภาพ ระหว่างทาง ท่อนบนของจรวดได้ปล่อยกลุ่มก๊าซโซเดียมเรืองแสงให้หอดูดาวบนโลกถ่ายภาพติดตามวิถี พร้อมบรรจุทรงกลมโลหะตราแผ่นดินโซเวียตจารึกอักษร \"CCCP\" เพื่อกระจายบนพื้นผิวดวงจันทร์"
+        ]
+      },
+      {
+        "heading": "การพุ่งชนครั้งประวัติศาสตร์ใกล้บริเวณปาลุส ปูเตรดีนิส",
+        "paragraphs": [
+          "หลังเดินทางราวสามสิบสามชั่วโมงครึ่ง ลูนา 2 ที่ไร้จรวดชะลอความเร็วได้พุ่งชนด้านใกล้ของดวงจันทร์เมื่อวันที่ 13 กันยายน ค.ศ. 1959 เวลา 21:02:24 UTC ซึ่งตรงกับเช้ามืดวันที่ 14 กันยายนตามเวลามอสโก จุดตกอยู่ทางตะวันออกของมาเร อิมเบรียม ใกล้ปาลุส ปูเตรดีนิส และแอ่งหลุมอาร์คิมีดีส อริสติเดส กับออโตลีคุส โดยท่อนบนของจรวดได้พุ่งตกตามลงมาในเวลาใกล้เคียงกัน",
+          "เพราะไม่มีกล้องบนดวงจันทร์คอยบันทึกเหตุการณ์ การยืนยันผลจึงพึ่งสัญญาณโทรมาตรทางวิทยุ ในวินาทีที่ยานกระทบพื้น สัญญาณวิทยุของลูนา 2 ได้ขาดหายไปทันที หอดูดาวโจดเรลล์แบงก์ในสหราชอาณาจักรภายใต้การนำของเซอร์เบอร์นาร์ด โลเวลล์ ได้ใช้กล้องโทรทรรศน์วิทยุติดตามวิถีและการหยุดชะงักของสัญญาณอย่างเป็นอิสระ ช่วยยืนยันความสำเร็จของโซเวียตและคลายข้อสงสัยของโลกตะวันตก"
+        ]
+      },
+      {
+        "heading": "การค้นพบทางวิทยาศาสตร์และผลกระทบทางภูมิรัฐศาสตร์",
+        "paragraphs": [
+          "ข้อมูลที่ยานลูนา 2 ส่งกลับมาก่อนถูกทำลายได้เปลี่ยนความเข้าใจด้านวิทยาศาสตร์ดาวเคราะห์ เครื่องวัดสนามแม่เหล็กและตัวตรวจจับรังสีพิสูจน์ว่าดวงจันทร์ไม่มีสนามแม่เหล็กโดยรวมที่มีนัยสำคัญ และไม่มีแถบรังสีคล้ายแถบแวนอัลเลนของโลก นอกจากนี้ อุปกรณ์วัดอนุภาคยังบันทึกข้อมูลเบื้องต้นของลมสุริยะและฟลักซ์รังสีในอวกาศ ช่วยปรับปรุงแบบจำลองของเทหวัตถุไร้ชั้นบรรยากาศ",
+          "จังหวะเวลาของภารกิจช่วยเพิ่มน้ำหนักทางการทูตแก่โซเวียตอย่างมาก เพราะการพุ่งชนเกิดขึ้นเพียงไม่กี่วันก่อนนายกรัฐมนตรีนิกิตา ครุสชอฟ เยือนสหรัฐอเมริกา ระหว่างการหารือกับประธานาธิบดีดไวต์ ดี. ไอเซนฮาวร์ ครุสชอฟได้มอบแบบจำลองทรงกลมตราแผ่นดินจากลูนา 2 เป็นของขวัญเชิงสัญลักษณ์ ตอกย้ำความก้าวหน้าด้านระบบนำวิถีและกระตุ้นให้สหรัฐอเมริกาเร่งพัฒนาโครงการสำรวจดวงจันทร์ของตน"
+        ]
+      },
+      {
+        "heading": "มรดกอันยั่งยืนในการสำรวจอวกาศ",
+        "paragraphs": [
+          "การพิสูจน์ว่ายานอวกาศสามารถบังคับวิถีไปสัมผัสเทหวัตถุอื่นได้เปิดฉากการสำรวจดาวเคราะห์โดยตรง สามสัปดาห์ต่อมาในเดือนตุลาคม ค.ศ. 1959 ลูนา 3 ได้ถ่ายภาพด้านไกลของดวงจันทร์เป็นครั้งแรก และในปี ค.ศ. 1966 ลูนา 9 ก็ลงจอดอย่างนุ่มนวลได้สำเร็จ จุดตกของลูนา 2 ใกล้ปาลุส ปูเตรดีนิส อยู่ห่างจากจุดลงจอดของภารกิจอะพอลโล 15 ในปี ค.ศ. 1971 เพียงราวหนึ่งร้อยกิโลเมตร",
+          "ลูนา 2 ยังวางรากฐานบรรทัดฐานระยะยาวของการสำรวจอวกาศ การฆ่าเชื้อยานก่อนปล่อยเป็นต้นแบบของแนวคิดการพิทักษ์ดาวเคราะห์เพื่อกันจุลินทรีย์จากโลกปนเปื้อนโลกอื่น ขณะเดียวกัน การนำสัญลักษณ์ของรัฐชาติไปวางบนดวงจันทร์ได้จุดชนวนข้อถกเถียงทางกฎหมายเรื่องอธิปไตยนอกโลก นำไปสู่สนธิสัญญาอวกาศ ค.ศ. 1967 ที่กำหนดให้ดวงจันทร์เป็นสมบัติร่วมของมนุษยชาติโดยไม่มีชาติใดครอบครองเป็นเจ้าของได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA · ยานลูนา 2 พุ่งชนดวงจันทร์ (Luna 2 makes impact)",
+        "url": "https://www.nasa.gov/history/60-years-ago-luna-2-makes-impact-in-moon-race/"
+      },
+      {
+        "label": "NASA Science · ข้อมูลภารกิจยานลูนา 02 (Luna 02)",
+        "url": "https://science.nasa.gov/mission/luna-02/"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา · โครงการยานอวกาศลูนา (Luna space probe)",
+        "url": "https://www.britannica.com/technology/Luna-space-probe"
+      },
+      {
+        "label": "องค์การอวกาศยุโรป (ESA) · การปล่อยยานลูนา 2 วันที่ 12 กันยายน 1959",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/12_September_di_ls"
+      }
+    ]
+  }
+}

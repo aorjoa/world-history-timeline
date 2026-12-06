@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Cold War Origins and Packet-Switching Theory",
+        "paragraphs": [
+          "During the 1960s, the United States Department of Defense's Advanced Research Projects Agency (ARPA) sought to maximize the productivity of rare, costly mainframe computers housed at major universities. Inspired by J.C.R. Licklider's vision of an \"Intergalactic Computer Network,\" Information Processing Techniques Office director Robert Taylor secured funding in 1966 to link these isolated machines, entrusting program manager Lawrence Roberts with architecting the experimental system known as ARPANET.",
+          "Rather than relying on dedicated telephone circuits that held an entire line open for a single conversation, ARPANET adopted packet switching—breaking digital messages into small, independently routed blocks of data. This paradigm drew on the independent research of Paul Baran at the RAND Corporation, Donald Davies at Britain's National Physical Laboratory, and Leonard Kleinrock's mathematical queuing theory demonstrating efficient shared-channel performance."
+        ]
+      },
+      {
+        "heading": "Engineering the IMPs and Inaugural Nodes",
+        "paragraphs": [
+          "Connecting incompatible university mainframes required a standardized intermediary. In 1968, ARPA selected Bolt Beranek and Newman (BBN) in Cambridge, Massachusetts, to build Interface Message Processors (IMPs) from ruggedized Honeywell DDP-516 minicomputers. Designed by a team under Frank Heart—including Bob Kahn, Dave Walden, and Severo Ornstein—these IMPs handled error checking, routing, and packet forwarding, freeing host computers from managing network traffic directly.",
+          "ARPA designated four western research institutions as the initial network nodes to simplify early testing. IMP #1 arrived at Leonard Kleinrock's Network Measurement Center in Room 3420 of UCLA's Boelter Hall in early September 1969 to connect with an SDS Sigma 7 mainframe. Weeks later, IMP #2 reached Douglas Engelbart's Augmentation Research Center at the Stanford Research Institute (SRI) in Menlo Park, pairing with an SDS 940."
+        ]
+      },
+      {
+        "heading": "The Night of 29 October 1969",
+        "paragraphs": [
+          "On the evening of Wednesday, 29 October 1969, engineers established the first long-distance link between UCLA and SRI over a leased 50-kilobit-per-second AT&T line. At 10:30 p.m. PST, UCLA student programmer Charley Kline sat at the SDS Sigma 7 console while wearing a telephone headset connected directly to SRI programmer Bill Duvall, allowing both researchers to confirm every transmitted character aloud in real time.",
+          "Kline attempted to initiate a remote session by typing the word \"LOGIN.\" After he typed \"L\" and \"O,\" Duvall confirmed both letters appeared on SRI's screen; when Kline pressed \"G,\" the remote SDS 940 suffered a buffer crash, rendering \"LO\" the first host-to-host message ever sent over ARPANET. Roughly an hour later, after SRI patched the software flaw, Kline transmitted the complete command and logged in successfully."
+        ]
+      },
+      {
+        "heading": "Early Protocols and Rapid Expansion",
+        "paragraphs": [
+          "Before the end of 1969, ARPANET connected the University of California, Santa Barbara, and the University of Utah, completing its initial four-node topology. Meanwhile, graduate students and researchers formed the Network Working Group, led by Steve Crocker, to establish shared software rules. They introduced the open, collaborative Request for Comments (RFC) series and implemented the Network Control Program (NCP), enabling reliable host-to-host communication across disparate operating systems.",
+          "Equipped with NCP, ARPANET quickly evolved from a hardware experiment into a practical research utility. Engineers built foundational applications upon it, including Telnet for remote terminal access and File Transfer Protocol (FTP) for moving datasets. In 1971, BBN programmer Ray Tomlinson adapted electronic mail to cross network boundaries using the \"@\" symbol, and by 1973 satellite links extended ARPANET internationally to Norway and the United Kingdom."
+        ]
+      },
+      {
+        "heading": "Architectural Legacy and the Modern Internet",
+        "paragraphs": [
+          "As packet-switched radio and satellite networks such as ALOHAnet and SATNET emerged, connecting separate networks became paramount. Starting in 1973, Vint Cerf and Bob Kahn designed the Transmission Control Protocol and Internet Protocol (TCP/IP) suite to unify heterogeneous networks into a single \"network of networks.\" On 1 January 1983, ARPANET officially switched from NCP to TCP/IP, establishing the core technical architecture of the modern Internet.",
+          "Although ARPANET was formally decommissioned in 1990 as NSFNET and commercial backbones assumed operational duties, the brief \"LO\" transmission in Boelter Hall remained a defining inflection point in technological history. By proving that autonomous computers across continents could share data dynamically through decentralized packet switching and open standards, the 1969 milestone laid the groundwork for global digital communication, science, and everyday modern life."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "UCLA Connection Lab · 3420 Boelter",
+        "url": "https://uclaconnectionlab.org/internet-museum/"
+      },
+      {
+        "label": "Encyclopaedia Britannica — ARPANET",
+        "url": "https://www.britannica.com/topic/ARPANET"
+      },
+      {
+        "label": "Internet Society — Brief History of the Internet",
+        "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+      },
+      {
+        "label": "Computer History Museum — Networking & the Web",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ต้นกำเนิดในยุคสงครามเย็นและทฤษฎีการสลับกลุ่มข้อมูล",
+        "paragraphs": [
+          "ในช่วงทศวรรษ 1960 สำนักงานโครงการวิจัยขั้นสูงแห่งกระทรวงกลาโหมสหรัฐอเมริกา หรืออาร์พา มุ่งยกระดับประสิทธิภาพการใช้คอมพิวเตอร์เมนเฟรมขนาดใหญ่ซึ่งมีราคาสูงและหาได้ยากตามมหาวิทยาลัยชั้นนำ แนวคิดเรื่องเครือข่ายคอมพิวเตอร์เชื่อมโยงข้ามทวีปของเจ. ซี. อาร์. ลิคลิเดอร์ เป็นแรงบันดาลใจให้โรเบิร์ต เทย์เลอร์ ผู้อำนวยการสำนักงานเทคนิคการประมวลผลสารสนเทศ อนุมัติงบประมาณในปี 1966 เพื่อเชื่อมเครื่องคอมพิวเตอร์ที่แยกส่วนกันอยู่ และมอบหมายให้ลอว์เรนซ์ โรเบิร์ตส์ เป็นผู้วางสถาปัตยกรรมระบบอาร์พาเน็ต",
+          "แทนที่จะพึ่งพาการสลับวงจรแบบโทรศัพท์ดั้งเดิมที่ต้องจองสายสัญญาณตลอดระยะเวลาการสื่อสาร อาร์พาเน็ตกลับเลือกใช้เทคโนโลยีการสลับกลุ่มข้อมูลหรือแพ็กเก็ตสวิตชิง โดยแบ่งข้อมูลดิจิทัลออกเป็นหน่วยย่อยเพื่อส่งผ่านเส้นทางที่ว่างอย่างอิสระ หลักการดังกล่าวต่อยอดจากงานวิจัยอิสระของพอล บารัน แห่งบรรษัทแรนด์ งานศึกษาของโดนัลด์ เดวีส์ แห่งห้องปฏิบัติการฟิสิกส์แห่งชาติของสหราชอาณาจักร และทฤษฎีแถวคอยเชิงคณิตศาสตร์ของเลนนาร์ด ไคลน์ร็อก"
+        ]
+      },
+      {
+        "heading": "การพัฒนาเครื่องประมวลผลข้อความและโหนดแรกเริ่ม",
+        "paragraphs": [
+          "การเชื่อมต่อคอมพิวเตอร์เมนเฟรมต่างรุ่นจากหลายผู้ผลิตจำเป็นต้องอาศัยอุปกรณ์ตัวกลางที่เป็นมาตรฐานเดียวกัน ในปี 1968 อาร์พาจึงว่าจ้างบริษัทโบลต์ เบราเนก แอนด์ นิวแมน หรือบีบีเอ็น ในรัฐแมสซาชูเซตส์ ให้สร้างเครื่องประมวลผลข้อความเชื่อมต่อหรือไอเอ็มพี โดยดัดแปลงมินิคอมพิวเตอร์ฮันนีเวลล์ ดีดีพี-516 ให้มีความทนทานสูง ทีมวิศวกรภายใต้การนำของแฟรงก์ ฮาร์ต และบ็อบ คาห์น ออกแบบให้ไอเอ็มพีรับผิดชอบการตรวจสอบความผิดพลาด การจัดเส้นทาง และการส่งต่อกลุ่มข้อมูลแทนคอมพิวเตอร์หลัก",
+          "อาร์พากำหนดสถาบันวิจัยสี่แห่งทางฝั่งตะวันตกของสหรัฐอเมริกาเป็นโหนดทดลองชุดแรกเพื่อความสะดวกในการทดสอบ เครื่องไอเอ็มพีหมายเลขหนึ่งถูกส่งไปยังศูนย์วัดผลเครือข่ายของเลนนาร์ด ไคลน์ร็อก ณ ห้อง 3420 อาคารโบเอลเทอร์ฮอลล์ มหาวิทยาลัยแคลิฟอร์เนีย ลอสแอนเจลิส หรือยูซีแอลเอ ในเดือนกันยายน 1969 เพื่อเชื่อมต่อกับเครื่องเอสดีเอส ซิกมา 7 ส่วนเครื่องหมายเลขสองถูกติดตั้ง ณ ศูนย์วิจัยการเสริมศักยภาพมนุษย์ของดักลาส เองเกลบาร์ต ที่สถาบันวิจัยสแตนฟอร์ด เพื่อเชื่อมกับเครื่องเอสดีเอส 940"
+        ]
+      },
+      {
+        "heading": "ค่ำคืนประวัติศาสตร์ วันที่ 29 ตุลาคม 1969",
+        "paragraphs": [
+          "ในคืนวันพุธที่ 29 ตุลาคม 1969 คณะนักวิจัยได้เชื่อมต่อสัญญาณระยะไกลระหว่างยูซีแอลเอกับสถาบันวิจัยสแตนฟอร์ดผ่านสายเช่าความเร็ว 50 กิโลบิตต่อวินาทีของบริษัทเอทีแอนด์ที เวลา 22 นาฬิกา 30 นาทีตามเวลาแปซิฟิก ชาร์ลี ไคลน์ นักศึกษาโปรแกรมเมอร์ของยูซีแอลเอ นั่งประจำหน้าเครื่องเอสดีเอส ซิกมา 7 พร้อมสวมหูฟังโทรศัพท์สายตรงเพื่อสนทนาตรวจสอบตัวอักษรกับบิล ดูวัลล์ โปรแกรมเมอร์ที่นั่งอยู่หน้าเครื่องปลายทาง ณ เมืองเมนโลพาร์ก แบบทันทีทันใด",
+          "ไคลน์เริ่มต้นทดลองเข้าสู่ระบบทางไกลด้วยการพิมพ์คำสั่งล็อกอิน เมื่อเขาพิมพ์ตัวอักษรแอลและโอ ดูวัลล์ได้ยืนยันทางโทรศัพท์ว่าเห็นตัวอักษรทั้งสองปรากฏขึ้นบนหน้าจอฝั่งสแตนฟอร์ด แต่ทันทีที่ไคลน์กดตัวอักษรจี ระบบหน่วยความจำพักข้อมูลของเครื่องเอสดีเอส 940 กลับขัดข้องและหยุดทำงาน ส่งผลให้คำว่าแอลโอกลายเป็นข้อความแรกสุดที่ถูกส่งข้ามเครือข่ายอาร์พาเน็ต ราวหนึ่งชั่วโมงต่อมา หลังแก้ไขข้อผิดพลาดของซอฟต์แวร์แล้วเสร็จ ไคลน์จึงส่งคำสั่งล็อกอินได้สำเร็จสมบูรณ์"
+        ]
+      },
+      {
+        "heading": "มาตรฐานโปรโตคอลยุคแรกและการขยายเครือข่าย",
+        "paragraphs": [
+          "ก่อนสิ้นปี 1969 อาร์พาเน็ตได้เชื่อมต่อมหาวิทยาลัยแคลิฟอร์เนีย ซานตาบาร์บารา และมหาวิทยาลัยยูทาห์ เข้ามาเป็นโหนดที่สามและสี่ตามลำดับ พร้อมกันนั้น กลุ่มนักศึกษาและนักวิจัยนำโดยสตีฟ คร็อกเกอร์ ได้ก่อตั้งคณะทำงานเครือข่ายเพื่อวางกติกากลางในการสื่อสาร พวกเขาริเริ่มระบบเอกสารขอความเห็นหรืออาร์เอฟซีที่เปิดกว้างต่อการร่วมพัฒนา และจัดทำโปรแกรมควบคุมเครือข่ายหรือเอ็นซีพี เพื่อให้คอมพิวเตอร์ต่างระบบปฏิบัติการแลกเปลี่ยนข้อมูลกันได้อย่างเสถียร",
+          "เมื่อมีมาตรฐานเอ็นซีพีรองรับ อาร์พาเน็ตจึงเปลี่ยนผ่านจากการทดลองด้านฮาร์ดแวร์สู่เครื่องมือวิจัยที่ใช้งานได้จริง นักพัฒนาได้สร้างแอปพลิเคชันสำคัญขึ้นบนเครือข่าย ทั้งเทลเน็ตสำหรับการเข้าถึงเครื่องระยะไกล และโปรโตคอลโอนย้ายแฟ้มหรือเอฟทีพีสำหรับการส่งชุดข้อมูล ในปี 1971 เรย์ ทอมลินสัน แห่งบีบีเอ็น ยังได้ดัดแปลงระบบจดหมายอิเล็กทรอนิกส์ให้ส่งข้ามเครือข่ายได้โดยใช้สัญลักษณ์แอด และภายในปี 1973 เครือข่ายก็ได้ขยายผ่านดาวเทียมไปยังนอร์เวย์และสหราชอาณาจักร"
+        ]
+      },
+      {
+        "heading": "มรดกทางสถาปัตยกรรมสู่อินเทอร์เน็ตยุคใหม่",
+        "paragraphs": [
+          "เมื่อเครือข่ายสลับกลุ่มข้อมูลผ่านคลื่นวิทยุและดาวเทียมอย่างอะโลฮาเน็ตและแซตเน็ตถือกำเนิดขึ้น ความท้าทายใหม่จึงอยู่ที่การเชื่อมโยงเครือข่ายที่แตกต่างกันเข้าด้วยกัน นับตั้งแต่ปี 1973 วินต์ เซิร์ฟ และบ็อบ คาห์น จึงร่วมกันออกแบบชุดโปรโตคอลทีซีพีไอพี เพื่อผสานเครือข่ายอิสระให้กลายเป็นเครือข่ายของเครือข่าย และในวันที่ 1 มกราคม 1983 อาร์พาเน็ตได้เปลี่ยนระบบจากเอ็นซีพีมาใช้ทีซีพีไอพีอย่างเป็นทางการ อันเป็นการวางรากฐานทางเทคนิคหลักของอินเทอร์เน็ตสมัยใหม่",
+          "แม้อาร์พาเน็ตจะถูกปลดระวางอย่างเป็นทางการในปี 1990 เมื่อเครือข่ายเอ็นเอสเอฟเน็ตและระบบสื่อสารเชิงพาณิชย์เข้ามารับช่วงต่อ แต่เหตุการณ์ส่งคำว่าแอลโอในห้องทดลองโบเอลเทอร์ฮอลล์ยังคงเป็นจุดเปลี่ยนสำคัญของประวัติศาสตร์เทคโนโลยีโลก ความสำเร็จครั้งนั้นพิสูจน์ว่าคอมพิวเตอร์ที่อยู่ห่างไกลกันสามารถแลกเปลี่ยนข้อมูลผ่านระบบกระจายศูนย์และมาตรฐานเปิดได้อย่างคล่องตัว ซึ่งได้พลิกโฉมการสื่อสาร วิทยาศาสตร์ เศรษฐกิจ และสังคมมนุษย์จวบจนปัจจุบัน"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "UCLA Connection Lab · ห้อง 3420 โบเอลเทอร์ฮอลล์",
+        "url": "https://uclaconnectionlab.org/internet-museum/"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา (Britannica) — ARPANET",
+        "url": "https://www.britannica.com/topic/ARPANET"
+      },
+      {
+        "label": "Internet Society — ประวัติสังเขปของอินเทอร์เน็ต",
+        "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+      },
+      {
+        "label": "พิพิธภัณฑ์ประวัติศาสตร์คอมพิวเตอร์ (CHM) — เส้นเวลาเครือข่ายและเว็บ",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+      }
+    ]
+  }
+}

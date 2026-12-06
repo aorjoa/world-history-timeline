@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "From Hardwired Machines to Stored-Program Theory",
+        "paragraphs": [
+          "In the mid-1940s, the earliest electronic calculating machines were powerful yet extraordinarily rigid. Wartime systems such as Britain's Colossus and the American ENIAC required engineers to reconfigure plugboards, flip banks of switches, or feed instructions from external punched paper tape whenever a new calculation was needed. Changing a task could take days of manual labor, leaving expensive electronic circuits idle while human operators rewired the machine's logic.",
+          "Mathematicians and engineers soon envisioned a more flexible architecture in which instructions would reside inside high-speed electronic memory just like numerical data. Building on Alan Turing's theoretical universal machine and John von Neumann's 1945 EDVAC report, Max Newman established the Computing Machine Laboratory at the Victoria University of Manchester, securing Royal Society funding and recruiting radar specialists to turn stored-program theory into functioning hardware."
+        ]
+      },
+      {
+        "heading": "The Williams–Kilburn Tube and Minimalist Engineering",
+        "paragraphs": [
+          "The decisive breakthrough came from Frederic C. Williams and Tom Kilburn, who arrived in Manchester from the wartime Telecommunications Research Establishment in Malvern. Adapting standard cathode-ray tubes originally used in radar displays, they invented the Williams–Kilburn tube, which stored binary digits as tiny electrostatic charges—dots and dashes—on a phosphor screen and continuously regenerated them before they dissipated, creating the first practical electronic random-access memory.",
+          "To verify that this delicate memory could withstand real computation, Williams, Kilburn, and engineer Geoff Tootill constructed the Small-Scale Experimental Machine, soon nicknamed \"Baby.\" Occupying racks roughly 5.2 meters wide and built from about 550 thermionic valves, Baby held only 32 words of 32 bits each—1,024 bits in total—and executed just seven basic instructions, deliberately omitting hardware addition and multiplication to keep the testbed simple."
+        ]
+      },
+      {
+        "heading": "Seventeen Instructions on 21 June 1948",
+        "paragraphs": [
+          "On the morning of 21 June 1948, Kilburn entered a 17-instruction program directly in binary using push-buttons and switches on the machine's control panel. Rather than attempting a trivial addition, he chose to compute the highest proper factor of 262,144 (2 to the 18th power) by testing candidate divisors sequentially downward through repeated subtraction, ensuring the machine would exercise memory reads, writes, and conditional branching thousands of times.",
+          "For 52 minutes, Baby hummed through roughly 3.5 million operations at a rate near 700 instructions per second while its operators watched patterns flicker across the monitoring display tube. When the stop lamp finally lit, the glowing dots on the screen spelled out 131,072 in binary—confirming that the electronic memory had retained and executed its stored program without a single fatal bit error."
+        ]
+      },
+      {
+        "heading": "Rapid Evolution into the Manchester and Ferranti Mark 1",
+        "paragraphs": [
+          "Because the Small-Scale Experimental Machine was built strictly as a memory testbed, its creators wasted no time scaling the design into a practical scientific computer. With backing from the British government and engineering support from the Manchester firm Ferranti, the team expanded Baby into the Manchester Mark 1 by 1949, introducing magnetic drum secondary storage, faster input and output hardware, and index registers known as B-lines.",
+          "This rapid iteration culminated in February 1951 with the delivery of the Ferranti Mark 1 to the University of Manchester, widely recognized as the world's first commercially available general-purpose electronic computer. Meanwhile, mathematician Alan Turing joined the Manchester laboratory in late 1948, writing early programming manuals and using the expanding machines for pioneering computational research in biology, number theory, and machine intelligence."
+        ]
+      },
+      {
+        "heading": "Founding Modern Software and Enduring Legacy",
+        "paragraphs": [
+          "The June 1948 demonstration validated the core principle that defines almost every modern computing device: hardware need not be rebuilt for each new problem when software instructions can be stored, modified, and branched inside electronic memory. That insight transformed programming from physical wiring into an abstract intellectual craft, laying the foundation for operating systems, compilers, and general-purpose digital infrastructure worldwide.",
+          "Although the original Baby was eventually dismantled so its vacuum tubes and racks could be reused in the Manchester Mark 1, its historic role was never forgotten. For the milestone's fiftieth anniversary in 1998, a volunteer team guided by surviving pioneers built a full-scale working replica now displayed at Manchester's Science and Industry Museum, preserving a tangible link to the birth of stored-program computing."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of Manchester · How Baby changed computing",
+        "url": "https://www.manchester.ac.uk/about/news/how-a-70-year-old-baby-changed-the-face-of-modern-computing/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Small-Scale Experimental Machine",
+        "url": "https://www.britannica.com/topic/Small-Scale-Experimental-Machine"
+      },
+      {
+        "label": "Science and Industry Museum · 'Baby' and the birth of modern computing",
+        "url": "https://www.scienceandindustrymuseum.org.uk/objects-and-stories/baby-and-birth-modern-computing"
+      },
+      {
+        "label": "Computer History Museum · Timeline of Computer History: 1948",
+        "url": "https://www.computerhistory.org/timeline/1948/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จากเครื่องคำนวณเดินสายสู่แนวคิดโปรแกรมเก็บในหน่วยความจำ",
+        "paragraphs": [
+          "ในช่วงกลางทศวรรษ 1940 เครื่องคำนวณอิเล็กทรอนิกส์ยุคบุกเบิกอย่างโคโลซัสของสหราชอาณาจักรและเอนิแอกของสหรัฐอเมริกา ยังคงต้องอาศัยการเดินสายแผงวงจร สับสวิตช์ หรืออ่านคำสั่งจากแถบกระดาษเจาะรูภายนอกทุกครั้งที่เปลี่ยนงาน การตั้งค่าเครื่องใหม่แต่ละครั้งอาจใช้เวลาหลายวัน ส่งผลให้วงจรอิเล็กทรอนิกส์ความเร็วสูงต้องหยุดนิ่งรอการปรับแต่งด้วยมืออยู่เสมอ",
+          "นักคณิตศาสตร์และวิศวกรจึงเริ่มเสนอสถาปัตยกรรมที่ยืดหยุ่นกว่า โดยเก็บทั้งชุดคำสั่งและข้อมูลตัวเลขไว้ในหน่วยความจำอิเล็กทรอนิกส์ความเร็วสูงร่วมกัน แม็กซ์ นิวแมน ซึ่งต่อยอดแนวคิดจากเครื่องจักรสากลของแอลัน ทัวริง และรายงานเรื่อง EDVAC ของจอห์น ฟอน นอยมันน์ ได้ก่อตั้งห้องปฏิบัติการเครื่องคำนวณที่มหาวิทยาลัยวิกตอเรียแห่งแมนเชสเตอร์ พร้อมระดมทุนจากราชสมาคมแห่งลอนดอน"
+        ]
+      },
+      {
+        "heading": "หลอดวิลเลียมส์–คิลเบิร์นและการออกแบบเครื่องทดลองขนาดเล็ก",
+        "paragraphs": [
+          "จุดเปลี่ยนสำคัญเกิดขึ้นเมื่อเฟรเดอริก ซี. วิลเลียมส์ และทอม คิลเบิร์น ย้ายจากศูนย์วิจัยโทรคมนาคมในเมืองมัลเวิร์นมายังแมนเชสเตอร์ ทั้งสองดัดแปลงหลอดรังสีแคโทดที่ใช้ในจอภาพเรดาร์ช่วงสงครามให้กลายเป็นหลอดวิลเลียมส์–คิลเบิร์น โดยบันทึกเลขฐานสองเป็นประจุไฟฟ้าสถิตแบบจุดและขีดบนหน้าจอเรืองแสง แล้วรีเฟรชซ้ำอย่างต่อเนื่องจนเกิดเป็นหน่วยความจำเข้าถึงโดยสุ่มยุคแรก",
+          "เพื่อพิสูจน์ว่าหน่วยความจำชนิดนี้ทนทานต่อการประมวลผลจริง วิลเลียมส์ คิลเบิร์น และเจฟฟ์ ทูทิลล์ จึงร่วมกันสร้างเครื่อง Small-Scale Experimental Machine หรือที่เรียกกันว่า \"เบบี\" โครงเครื่องกว้างราว 5.2 เมตร ใช้หลอดสุญญากาศประมาณ 550 หลอด เก็บข้อมูลได้ 32 เวิร์ด เวิร์ดละ 32 บิต รวม 1,024 บิต และรองรับคำสั่งพื้นฐานเพียง 7 คำสั่งโดยตัดวงจรบวกและคูณออกเพื่อความเรียบง่าย"
+        ]
+      },
+      {
+        "heading": "โปรแกรม 17 คำสั่งในเช้าวันที่ 21 มิถุนายน ค.ศ. 1948",
+        "paragraphs": [
+          "เช้าวันที่ 21 มิถุนายน ค.ศ. 1948 คิลเบิร์นป้อนโปรแกรมความยาว 17 คำสั่งเข้าสู่หน่วยความจำของเครื่องเบบีโดยตรงด้วยปุ่มกดและสวิตช์เลขฐานสองบนแผงควบคุม แทนที่จะทดสอบด้วยโจทย์คำนวณง่าย ๆ เขาเลือกเขียนโปรแกรมหาตัวหารแท้ที่มากที่สุดของ 262,144 (2 ยกกำลัง 18) ผ่านการทดลองลบซ้ำ ๆ เพื่อบังคับให้เครื่องอ่าน เขียน และกระโดดตามเงื่อนไขในหน่วยความจำอย่างต่อเนื่องหลายล้านรอบ",
+          "ตลอดเวลา 52 นาที เครื่องเบบีประมวลผลราว 3.5 ล้านขั้นตอนด้วยความเร็วประมาณ 700 คำสั่งต่อวินาที ขณะที่คณะผู้วิจัยเฝ้าสังเกตจุดสว่างที่กระพริบเปลี่ยนแปลงบนจอแสดงผล เมื่อหลอดไฟสัญญาณหยุดสว่างขึ้น จุดแสงบนหน้าจอได้แสดงผลลัพธ์เป็นเลขฐานสองของ 131,072 ยืนยันว่าเครื่องสามารถเก็บและรันชุดคำสั่งที่อยู่ในหน่วยความจำอิเล็กทรอนิกส์ได้สำเร็จโดยไม่เกิดความคลาดเคลื่อนร้ายแรง"
+        ]
+      },
+      {
+        "heading": "การต่อยอดสู่แมนเชสเตอร์มาร์กวันและคอมพิวเตอร์เชิงพาณิชย์",
+        "paragraphs": [
+          "เนื่องจากเบบีถูกสร้างขึ้นเป็นเพียงแท่นทดสอบหน่วยความจำ ทีมวิศวกรจึงเร่งพัฒนาสถาปัตยกรรมนี้ให้เป็นคอมพิวเตอร์ใช้งานจริงอย่างรวดเร็ว ด้วยการสนับสนุนด้านงบประมาณจากรัฐบาลอังกฤษและความร่วมมือจากบริษัทเฟอร์แรนติในเมืองแมนเชสเตอร์ เครื่องต้นแบบถูกขยายขนาดเป็น \"แมนเชสเตอร์มาร์กวัน\" ในปี 1949 โดยเพิ่มดรัมแม่เหล็กสำหรับเก็บข้อมูลสำรอง อุปกรณ์รับส่งข้อมูล และรีจิสเตอร์ดัชนี (B-lines)",
+          "ความก้าวหน้าดังกล่าวก้าวสู่จุดสูงสุดในเดือนกุมภาพันธ์ ค.ศ. 1951 เมื่อบริษัทเฟอร์แรนติส่งมอบเครื่อง \"เฟอร์แรนติมาร์กวัน\" ให้แก่มหาวิทยาลัยแมนเชสเตอร์ ซึ่งได้รับการยกย่องว่าเป็นคอมพิวเตอร์เอนกประสงค์เชิงพาณิชย์เครื่องแรกของโลก ขณะเดียวกัน แอลัน ทัวริง ได้ย้ายมาร่วมงานที่ห้องปฏิบัติการแห่งนี้ในปลายปี 1948 เพื่อเขียนคู่มือการเขียนโปรแกรมและบุกเบิกงานวิจัยเชิงคำนวณ"
+        ]
+      },
+      {
+        "heading": "รากฐานของซอฟต์แวร์ยุคใหม่และมรดกทางเทคโนโลยี",
+        "paragraphs": [
+          "ความสำเร็จเมื่อวันที่ 21 มิถุนายน ค.ศ. 1948 ได้พิสูจน์หลักการสำคัญที่ยังคงเป็นแกนกลางของคอมพิวเตอร์แทบทุกเครื่องในปัจจุบัน นั่นคือฮาร์ดแวร์หนึ่งชุดสามารถทำงานได้หลากหลายหากเปลี่ยนเพียงชุดคำสั่งที่เก็บไว้ในหน่วยความจำ แนวทางนี้ยกระดับการเขียนโปรแกรมจากงานเดินสายช่างเทคนิคให้กลายเป็นศาสตร์ด้านซอฟต์แวร์ ปูทางสู่ระบบปฏิบัติการ คอมไพเลอร์ และโครงสร้างพื้นฐานดิจิทัลสมัยใหม่",
+          "แม้เครื่องเบบีต้นฉบับจะถูกรื้อถอนในเวลาต่อมาเพื่อนำชิ้นส่วนไปสร้างเครื่องแมนเชสเตอร์มาร์กวัน แต่ความสำคัญในประวัติศาสตร์เทคโนโลยีไม่เคยเลือนหาย เนื่องในโอกาสครบรอบ 50 ปีเมื่อ ค.ศ. 1998 คณะอาสาสมัครโดยมีผู้บุกเบิกรุ่นแรกให้คำปรึกษาได้สร้างเครื่องจำลองที่ทำงานได้จริงขนาดเท่าของเดิม ซึ่งปัจจุบันจัดแสดงอยู่ที่พิพิธภัณฑ์วิทยาศาสตร์และอุตสาหกรรมในเมืองแมนเชสเตอร์"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "มหาวิทยาลัยแมนเชสเตอร์ · แมนเชสเตอร์เบบีเปลี่ยนโฉมหน้าคอมพิวเตอร์สมัยใหม่อย่างไร",
+        "url": "https://www.manchester.ac.uk/about/news/how-a-70-year-old-baby-changed-the-face-of-modern-computing/"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา · เครื่อง Small-Scale Experimental Machine",
+        "url": "https://www.britannica.com/topic/Small-Scale-Experimental-Machine"
+      },
+      {
+        "label": "พิพิธภัณฑ์วิทยาศาสตร์และอุตสาหกรรม · เบบีและการกำเนิดคอมพิวเตอร์สมัยใหม่",
+        "url": "https://www.scienceandindustrymuseum.org.uk/objects-and-stories/baby-and-birth-modern-computing"
+      },
+      {
+        "label": "พิพิธภัณฑ์ประวัติศาสตร์คอมพิวเตอร์ · เส้นเวลาประวัติศาสตร์คอมพิวเตอร์ ค.ศ. 1948",
+        "url": "https://www.computerhistory.org/timeline/1948/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A signal arrives at two observatories",
+        "paragraphs": [
+          "On 14 September 2015, the two LIGO observatories detected a brief gravitational-wave signal. One instrument stood in Livingston, Louisiana, and the other in Hanford, Washington. The event became known as GW150914, a name derived from its detection date. Its public announcement and scientific publication followed in February 2016, after investigators had examined the data. These are separate milestones: the waves reached the instruments before the collaboration presented its conclusion to the world.",
+          "The signal matched the expected final stages of two black holes spiralling together and merging. Scientists inferred masses of roughly 36 and 29 Suns for the original objects, with a somewhat smaller combined mass remaining in the final black hole because energy escaped as gravitational radiation. These quantities are estimates with uncertainty ranges, not exact measurements of objects photographed directly."
+        ]
+      },
+      {
+        "heading": "A prediction becomes a new observation",
+        "paragraphs": [
+          "General relativity describes gravity through the geometry of spacetime. Accelerating systems such as orbiting compact objects can produce disturbances that travel outward as gravitational waves. Earlier observations of binary pulsars had supplied strong indirect evidence: their orbits changed in a way consistent with energy loss through gravitational radiation. LIGO added a different kind of evidence by measuring the passing disturbance itself.",
+          "The distinction between indirect and direct observation does not mean earlier work was unimportant or unreliable. It means the experiments asked related questions through different measurements. Pulsar timing followed changes in an astronomical system; LIGO recorded a local response to waves arriving at Earth. Together, such approaches strengthened the empirical investigation of gravity rather than replacing one another in a simple sequence of obsolete discoveries."
+        ]
+      },
+      {
+        "heading": "Measuring with laser light",
+        "paragraphs": [
+          "LIGO uses laser interferometry. A beam is divided between two perpendicular arms, reflected by mirrors, and recombined. Changes in the relative paths alter the interference of the returning light. The instruments have arms four kilometres long, with additional mirrors that cause light to make repeated journeys. This arrangement increases sensitivity to extremely small changes.",
+          "The measurement required much more than a large ruler. Mirrors, vacuum systems, optical components, environmental monitoring, and isolation from unwanted motion all contributed to the experiment. A passing gravitational wave produces a characteristic pattern of relative stretching and squeezing. The challenge was to distinguish that tiny pattern from the many ordinary disturbances that can affect a sensitive apparatus on a moving, vibrating planet."
+        ]
+      },
+      {
+        "heading": "From a transient to a justified claim",
+        "paragraphs": [
+          "The geographically separated instruments provided an important check. A disturbance confined to one laboratory would not normally produce a matching signal at the other with the appropriate time relationship. Researchers also compared the data with predicted waveforms and investigated noise. The published analysis described both the signal and the statistical evidence supporting its interpretation.",
+          "The rising frequency near the end of the observed event reflected the increasing orbital rate as the black holes approached merger. The later part of the waveform was consistent with the newly formed black hole settling down. Interpretation depended on theory, numerical modelling, and careful instrument characterization together. Calling the event a detection therefore describes an evidential argument built from measurements, not merely an unusual mark noticed on a screen."
+        ]
+      },
+      {
+        "heading": "Opening gravitational-wave astronomy",
+        "paragraphs": [
+          "GW150914 demonstrated a way to study distant systems through gravity itself, alongside astronomy based on light and other messengers. It also provided observational evidence for a merging pair of stellar-mass black holes. The achievement belonged to a large collaboration and to decades of instrument development, with the upgraded Advanced LIGO detectors making the measurement possible. Its historical significance lies in creating a new observational capability while showing how demanding standards of calibration, cross-checking, and uncertainty remain central when a remarkable scientific claim is made."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "LIGO — Discovery announcement",
+        "url": "https://www.ligo.caltech.edu/page/press-release-gw150914"
+      },
+      {
+        "label": "LIGO/Virgo — Original research paper",
+        "url": "https://arxiv.org/abs/1602.03837"
+      },
+      {
+        "label": "LIGO — Interferometry",
+        "url": "https://www.ligo.caltech.edu/page/what-is-interferometer"
+      },
+      {
+        "label": "LIGO — Instrument design",
+        "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+      },
+      {
+        "label": "LIGO — Gravitational waves and earlier evidence",
+        "url": "https://www.ligo.caltech.edu/page/what-are-gw"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "สัญญาณมาถึงหอสังเกตการณ์สองแห่ง",
+        "paragraphs": [
+          "วันที่ 14 กันยายน ค.ศ. 2015 หอสังเกตการณ์ไลโกสองแห่งตรวจพบสัญญาณคลื่นความโน้มถ่วงช่วงสั้น เครื่องหนึ่งตั้งอยู่ที่ลิฟวิงสตัน รัฐลุยเซียนา อีกเครื่องอยู่แฮนฟอร์ด รัฐวอชิงตัน เหตุการณ์ได้รับชื่อ GW150914 ตามวันที่ตรวจพบ การประกาศสู่สาธารณะและตีพิมพ์ทางวิทยาศาสตร์เกิดในเดือนกุมภาพันธ์ 2016 หลังผู้วิจัยตรวจสอบข้อมูลแล้ว จึงต้องแยกสองหมุดหมายนี้ คลื่นมาถึงเครื่องมือก่อนที่ความร่วมมือวิจัยจะเสนอข้อสรุปต่อผู้คนทั่วโลก",
+          "สัญญาณสอดคล้องกับระยะสุดท้ายของหลุมดำสองดวงที่โคจรใกล้กันและรวมตัว นักวิทยาศาสตร์ประเมินว่าหลุมดำเริ่มต้นมีมวลประมาณ 36 และ 29 เท่าของดวงอาทิตย์ หลุมดำสุดท้ายมีมวลน้อยกว่าผลบวกเล็กน้อย เพราะพลังงานบางส่วนแผ่ออกไปเป็นคลื่นความโน้มถ่วง ปริมาณเหล่านี้เป็นค่าประมาณที่มีช่วงความไม่แน่นอน ไม่ใช่ตัวเลขแน่นอนจากภาพถ่ายวัตถุโดยตรง"
+        ]
+      },
+      {
+        "heading": "จากคำทำนายสู่การสังเกตรูปแบบใหม่",
+        "paragraphs": [
+          "ทฤษฎีสัมพัทธภาพทั่วไปอธิบายแรงโน้มถ่วงผ่านเรขาคณิตของปริภูมิเวลา ระบบที่มีความเร่ง เช่น วัตถุหนาแน่นที่โคจรรอบกัน สามารถสร้างการรบกวนซึ่งเดินทางออกไปเป็นคลื่นความโน้มถ่วง ก่อนหน้านั้นการสังเกตพัลซาร์คู่ให้หลักฐานทางอ้อมที่หนักแน่นแล้ว วงโคจรเปลี่ยนไปสอดคล้องกับการสูญเสียพลังงานผ่านการแผ่คลื่น ไลโกเพิ่มหลักฐานอีกชนิดด้วยการวัดการรบกวนที่เดินทางมาถึงเครื่องมือเอง",
+          "การแยกคำว่าทางอ้อมกับโดยตรงไม่ได้หมายความว่างานก่อนหน้าไม่สำคัญหรือไม่น่าเชื่อถือ แต่หมายถึงการทดลองใช้การวัดต่างชนิดเพื่อตอบคำถามที่เกี่ยวข้องกัน การจับเวลาพัลซาร์ติดตามการเปลี่ยนแปลงในระบบดาราศาสตร์ ส่วนไลโกบันทึกผลตอบสนองเฉพาะที่ต่อคลื่นซึ่งมาถึงโลก วิธีเหล่านี้ร่วมกันทำให้การศึกษาความโน้มถ่วงด้วยหลักฐานเข้มแข็งขึ้น แทนที่จะเป็นลำดับที่การค้นพบใหม่ทำให้งานเก่าหมดคุณค่าทั้งหมด"
+        ]
+      },
+      {
+        "heading": "วัดระยะด้วยแสงเลเซอร์",
+        "paragraphs": [
+          "ไลโกใช้การแทรกสอดของแสงเลเซอร์ ลำแสงถูกแบ่งไปตามแขนสองข้างที่ตั้งฉาก สะท้อนกับกระจก แล้วกลับมารวมกัน ความเปลี่ยนแปลงของเส้นทางสัมพัทธ์ส่งผลต่อการแทรกสอดของแสง เครื่องมือมีแขนยาวสี่กิโลเมตร และใช้กระจกเพิ่มเติมทำให้แสงเดินทางซ้ำหลายครั้ง การจัดวางนี้เพิ่มความไวต่อความเปลี่ยนแปลงขนาดเล็กมาก",
+          "การวัดต้องการมากกว่าไม้บรรทัดขนาดใหญ่ ทั้งกระจก ระบบสุญญากาศ ชิ้นส่วนทางแสง การตรวจสิ่งแวดล้อม และการแยกเครื่องมือจากการเคลื่อนที่ที่ไม่ต้องการ ล้วนเป็นส่วนสำคัญของการทดลอง คลื่นที่ผ่านสร้างรูปแบบการยืดและหดสัมพัทธ์ที่จำแนกได้ ความท้าทายคือแยกรูปแบบเล็กจิ๋วนั้นออกจากสิ่งรบกวนธรรมดามากมาย ซึ่งส่งผลต่อเครื่องมือไวสูงบนดาวเคราะห์ที่เคลื่อนที่และสั่นสะเทือนอยู่ตลอด"
+        ]
+      },
+      {
+        "heading": "จากเหตุการณ์ชั่วครู่สู่ข้อกล่าวอ้างที่ตรวจสอบได้",
+        "paragraphs": [
+          "เครื่องมือที่อยู่ห่างกันทางภูมิศาสตร์เป็นการตรวจทานสำคัญ การรบกวนที่จำกัดอยู่ในห้องทดลองเดียวโดยปกติจะไม่สร้างสัญญาณตรงกันในอีกแห่งพร้อมความสัมพันธ์เวลาที่เหมาะสม นักวิจัยยังเปรียบเทียบข้อมูลกับรูปคลื่นที่คำนวณไว้และตรวจสัญญาณรบกวน งานตีพิมพ์อธิบายทั้งสิ่งที่ตรวจได้และหลักฐานทางสถิติซึ่งสนับสนุนการตีความ",
+          "ความถี่ที่สูงขึ้นช่วงท้ายสัญญาณสะท้อนอัตราโคจรที่เพิ่มขึ้นเมื่อหลุมดำเข้าใกล้การรวมตัว ส่วนถัดมาของรูปคลื่นสอดคล้องกับหลุมดำใหม่ที่เข้าสู่สภาพนิ่งมากขึ้น การตีความอาศัยทฤษฎี แบบจำลองเชิงตัวเลข และความเข้าใจสมบัติเครื่องมือร่วมกัน การเรียกว่าเป็นการตรวจพบจึงหมายถึงข้อโต้แย้งจากหลักฐานและการวัด ไม่ใช่เพียงรอยแปลกตาที่เห็นบนจอ"
+        ]
+      },
+      {
+        "heading": "เปิดดาราศาสตร์คลื่นความโน้มถ่วง",
+        "paragraphs": [
+          "GW150914 สาธิตวิธีศึกษาระบบห่างไกลผ่านความโน้มถ่วงเอง ควบคู่กับดาราศาสตร์ที่อาศัยแสงและตัวนำข้อมูลแบบอื่น อีกทั้งให้หลักฐานสังเกตของหลุมดำมวลระดับดาวฤกษ์คู่หนึ่งที่รวมตัว ความสำเร็จเป็นของความร่วมมือขนาดใหญ่และการพัฒนาเครื่องมือหลายทศวรรษ โดยการปรับปรุงเป็น Advanced LIGO ทำให้การวัดเป็นไปได้ ความสำคัญทางประวัติศาสตร์อยู่ที่การสร้างความสามารถสังเกตใหม่ พร้อมแสดงว่ามาตรฐานการปรับเทียบ การตรวจทาน และการระบุความไม่แน่นอนยังคงจำเป็น เมื่อมีการเสนอข้อกล่าวอ้างทางวิทยาศาสตร์ที่น่าตื่นตา"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "LIGO — Discovery announcement",
+        "url": "https://www.ligo.caltech.edu/page/press-release-gw150914"
+      },
+      {
+        "label": "LIGO/Virgo — Original research paper",
+        "url": "https://arxiv.org/abs/1602.03837"
+      },
+      {
+        "label": "LIGO — Interferometry",
+        "url": "https://www.ligo.caltech.edu/page/what-is-interferometer"
+      },
+      {
+        "label": "LIGO — Instrument design",
+        "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+      },
+      {
+        "label": "LIGO — Gravitational waves and earlier evidence",
+        "url": "https://www.ligo.caltech.edu/page/what-are-gw"
+      }
+    ]
+  }
+}

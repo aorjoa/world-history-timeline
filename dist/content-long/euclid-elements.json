@@ -1,0 +1,62 @@
+{
+  "en": {
+    "sections": [
+      {"heading":"An approximate date for an enduring mathematical work","paragraphs":[
+        "Around 300 BCE, Euclid assembled the Elements, a mathematical work associated with Alexandria in Egypt. The date on the timeline is approximate: it does not identify a documented publication ceremony or the day a complete manuscript was finished. Reliable information about Euclid's personal life is scarce. Accounts written much later must therefore be handled more cautiously than the mathematical text itself. The milestone concerns the organization and transmission of knowledge, rather than a securely recorded episode in a detailed biography.",
+        "Euclid worked within an existing Greek mathematical tradition. His importance does not require treating every result in the Elements as his own discovery. Bringing results into a systematic sequence can itself change a field. A collection becomes especially powerful when a reader can see how a later claim depends on earlier claims, and can check the reasoning rather than merely accept an answer from an authority."
+      ]},
+      {"heading":"What it means to build a proof","paragraphs":[
+        "The opening of Book I distinguishes definitions, postulates and general principles from the propositions that follow. This organization makes the starting points of an argument visible. A definition tells the reader what a term means; a permitted construction specifies an operation; a proof explains why a conclusion follows. These functions are related but not interchangeable. Calling a figure a triangle does not by itself establish a theorem about its sides.",
+        "The first proposition provides an accessible example. Given a line segment, construct an equilateral triangle on it. Circles centered at the segment's endpoints supply a third vertex at an intersection. Connecting that point to the endpoints produces the triangle, and the equal radii explain the equal side lengths. The significance is not merely that a recognizable drawing appears. The construction and the explanation work together to justify a general claim, rather than a measurement taken from one particular picture."
+      ]},
+      {"heading":"More than a schoolbook of plane geometry","paragraphs":[
+        "The Elements contains thirteen books. Its scope extends beyond familiar triangles and circles to proportion, numbers, incommensurable magnitudes and solid figures. That breadth matters when interpreting the title: the work is a structured mathematical foundation, not simply a catalogue of practical rules for measuring land. Some subjects that modern readers separate into different school courses appear within one connected project.",
+        "Reading its arguments also requires care with modern notation. An ancient geometrical discussion should not automatically be treated as though its author were writing present-day algebra with different symbols. A useful approach is to ask what objects the text discusses, which operations it permits and what each proof establishes. This keeps the work's historical methods visible while allowing readers to compare them with mathematical ideas they already know."
+      ]},
+      {"heading":"Copies, translations and printed diagrams","paragraphs":[
+        "The surviving text reached later readers through copying and editing. One important Greek witness, MS D'Orville 301 in Oxford's Bodleian Library, was copied in Constantinople in 888 CE. Its existence illustrates the distance between the ancient composition and the manuscripts historians can inspect today. A manuscript date is therefore evidence about a particular copy, not a replacement date for Euclid's original work.",
+        "The history continued through translations and printing. Brown University Library's collection includes the Latin printed edition produced in Venice in 1482 and later editions in several languages. Diagrams were essential to these books, not optional decoration. Their placement alongside a proof helped readers connect named points, lines and figures with the argument. Changes in the material form of a book could consequently affect how mathematics was studied and shared."
+      ]},
+      {"heading":"How to understand this milestone","paragraphs":[
+        "The Elements is a reminder that compiling, ordering and teaching can be historically consequential forms of mathematical work. Its legacy includes an expectation that a statement should be supported by reasons another reader can examine. To explore the milestone, compare an individual proposition with a manuscript page or an early printed edition. The proof reveals the logical structure; the physical witness reveals the work of preservation. Together they connect an ancient mathematical project with the many communities that kept it available."
+      ]}
+    ],
+    "sources":[
+      {"label":"University of St Andrews · Euclid biography","url":"https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"},
+      {"label":"Clay Mathematics Institute · Euclid manuscript project","url":"https://www.claymath.org/online-resources/euclids-elements/"},
+      {"label":"Brown University Library · Historical mathematical editions","url":"https://library.brown.edu/exhibits/archive/math/textfr.html"},
+      {"label":"Clark University · Elements, Book I","url":"https://www.mathcs.clarku.edu/~djoyce/java/elements/bookI/bookI.html"},
+      {"label":"Trinity College Dublin · Book I, Proposition 1","url":"https://www.maths.tcd.ie/~dwilkins/Euclid/Elements_Heath1908/bk01_BookI/EuclidElementsBk01Prop01_Heath1908.php"}
+    ]
+  },
+  "th": {
+    "sections": [
+      {"heading":"วันที่โดยประมาณของผลงานที่ส่งอิทธิพลยาวนาน","paragraphs":[
+        "ราว 300 ปีก่อนคริสตกาล ยูคลิดเรียบเรียงเอเลเมนตส์ ผลงานคณิตศาสตร์ที่เชื่อมโยงกับเมืองอเล็กซานเดรียในอียิปต์ วันที่บนไทม์ไลน์เป็นการประมาณ ไม่ได้ระบุพิธีเผยแพร่ที่มีบันทึกแน่นอนหรือวันที่ต้นฉบับสมบูรณ์เสร็จลง หลักฐานที่น่าเชื่อถือเกี่ยวกับชีวิตส่วนตัวของยูคลิดมีจำกัด เรื่องเล่าที่เขียนภายหลังหลายศตวรรษจึงต้องพิจารณาอย่างระมัดระวังมากกว่าตัวข้อพิสูจน์ทางคณิตศาสตร์ หมุดหมายนี้มุ่งอธิบายการจัดระบบและการส่งต่อความรู้ มากกว่าการสร้างชีวประวัติอย่างละเอียดจากหลักฐานที่ไม่เพียงพอ",
+        "ยูคลิดทำงานบนพื้นฐานของคณิตศาสตร์กรีกที่มีอยู่ก่อน ความสำคัญของเขาไม่จำเป็นต้องอาศัยข้อสรุปว่าทุกผลลัพธ์ในเอเลเมนตส์เป็นสิ่งที่เขาค้นพบเองทั้งหมด การนำความรู้มาจัดลำดับอย่างเป็นระบบเปลี่ยนวิธีเรียนรู้ได้เช่นกัน เมื่อผู้อ่านเห็นว่าข้อความภายหลังอาศัยข้อความใดก่อนหน้า เขาสามารถตรวจเหตุผลด้วยตนเอง แทนที่จะยอมรับคำตอบเพียงเพราะผู้มีชื่อเสียงเป็นผู้กล่าว"
+      ]},
+      {"heading":"การสร้างข้อพิสูจน์มีความหมายอย่างไร","paragraphs":[
+        "ตอนต้นของเล่มหนึ่งแยกบทนิยาม สัจพจน์ และหลักการทั่วไปออกจากประพจน์ที่จะพิสูจน์ต่อไป การจัดเช่นนี้ทำให้เห็นจุดเริ่มต้นของเหตุผล บทนิยามบอกความหมายของคำ การสร้างที่อนุญาตระบุว่าทำอะไรได้ และข้อพิสูจน์อธิบายว่าเหตุใดจึงได้ข้อสรุป หน้าที่เหล่านี้สัมพันธ์กันแต่ใช้แทนกันไม่ได้ การเรียกรูปหนึ่งว่าสามเหลี่ยมยังไม่เพียงพอที่จะพิสูจน์สมบัติเกี่ยวกับด้านของรูปนั้น",
+        "ประพจน์แรกเป็นตัวอย่างที่เข้าใจได้ง่าย เมื่อมีส่วนของเส้นตรงกำหนดให้ ต้องสร้างสามเหลี่ยมด้านเท่าบนเส้นนั้น วงกลมที่มีศูนย์กลางอยู่ที่ปลายทั้งสองของเส้นช่วยกำหนดจุดยอดที่สามตรงตำแหน่งตัด เมื่อลากเส้นเชื่อมจุดดังกล่าวกับปลายเส้นจะได้สามเหลี่ยม และความเท่ากันของรัศมีช่วยอธิบายว่าด้านทั้งสามเท่ากัน ความสำคัญไม่ได้อยู่เพียงการวาดรูปที่ดูถูกต้อง แต่เป็นการใช้การสร้างร่วมกับเหตุผลเพื่อยืนยันข้อความทั่วไป ไม่ใช่ผลวัดจากภาพตัวอย่างเพียงภาพเดียว"
+      ]},
+      {"heading":"ขอบเขตที่กว้างกว่าเรขาคณิตในห้องเรียน","paragraphs":[
+        "เอเลเมนตส์ประกอบด้วยสิบสามเล่ม เนื้อหาไม่ได้จำกัดอยู่ที่สามเหลี่ยมและวงกลมที่คุ้นเคย แต่รวมถึงสัดส่วน จำนวน ปริมาณที่วัดร่วมกันไม่ได้ และรูปทรงสามมิติ ขอบเขตนี้ช่วยอธิบายลักษณะของงานว่าเป็นรากฐานคณิตศาสตร์ที่จัดระบบ ไม่ใช่เพียงรายการสูตรสำหรับวัดที่ดิน วิชาที่ผู้อ่านสมัยใหม่อาจเรียนแยกชั้นหรือแยกหลักสูตรปรากฏอยู่ในโครงการเดียวกัน",
+        "การอ่านยังต้องระวังไม่ใส่สัญลักษณ์และวิธีคิดสมัยใหม่ลงไปโดยอัตโนมัติ ข้อถกเถียงเชิงเรขาคณิตโบราณไม่จำเป็นต้องเป็นพีชคณิตปัจจุบันที่เปลี่ยนรูปแบบการเขียน วิธีอ่านที่มีประโยชน์คือถามว่าข้อความกำลังกล่าวถึงวัตถุชนิดใด อนุญาตให้ดำเนินการอะไร และแต่ละข้อพิสูจน์ยืนยันเรื่องใด วิธีนี้ทำให้มองเห็นวิธีการในบริบทประวัติศาสตร์ พร้อมเปิดทางให้เปรียบเทียบกับคณิตศาสตร์ที่รู้จักอยู่แล้ว"
+      ]},
+      {"heading":"สำเนา การแปล และภาพประกอบในหนังสือพิมพ์","paragraphs":[
+        "ข้อความที่เหลือถึงปัจจุบันผ่านการคัดลอกและการจัดทำฉบับต่าง ๆ หลักฐานภาษากรีกชิ้นสำคัญคือ MS D'Orville 301 ในหอสมุดบอดเลียนที่ออกซฟอร์ด ซึ่งคัดลอกที่คอนสแตนติโนเปิลใน ค.ศ. 888 สำเนานี้ทำให้เห็นระยะห่างระหว่างการเรียบเรียงในโลกโบราณกับต้นฉบับที่นักประวัติศาสตร์ตรวจดูได้จริง วันที่ของสำเนาจึงเป็นหลักฐานเกี่ยวกับวัตถุชิ้นหนึ่ง ไม่ใช่วันที่ใหม่ที่จะนำไปแทนยุคของยูคลิด",
+        "ประวัติการส่งต่อดำเนินต่อผ่านการแปลและการพิมพ์ คอลเลกชันของห้องสมุดมหาวิทยาลัยบราวน์มีฉบับพิมพ์ภาษาละตินที่ผลิตในเวนิส ค.ศ. 1482 และฉบับภาษาต่าง ๆ ในเวลาต่อมา แผนภาพเป็นส่วนสำคัญของหนังสือเหล่านี้ การวางรูปไว้ใกล้ข้อพิสูจน์ช่วยให้ผู้อ่านเชื่อมชื่อจุด เส้น และรูปกับข้อความ รูปลักษณ์ทางกายภาพของหนังสือจึงเกี่ยวข้องกับวิธีที่ผู้คนศึกษาและแบ่งปันคณิตศาสตร์ด้วย"
+      ]},
+      {"heading":"ความหมายของหมุดหมายนี้","paragraphs":[
+        "เอเลเมนตส์เตือนว่าการรวบรวม จัดระเบียบ และสอนความรู้เป็นงานคณิตศาสตร์ที่มีผลทางประวัติศาสตร์ได้ มรดกสำคัญคือความคาดหวังว่าข้อความควรมีเหตุผลซึ่งผู้อ่านคนอื่นตรวจสอบได้ ลองอ่านประพจน์หนึ่งคู่กับหน้าต้นฉบับหรือฉบับพิมพ์เก่า ข้อพิสูจน์ทำให้เห็นโครงสร้างทางตรรกะ ส่วนวัตถุทำให้เห็นแรงงานในการรักษาความรู้ ทั้งสองด้านเชื่อมโครงการคณิตศาสตร์ในโลกโบราณกับชุมชนจำนวนมากที่ช่วยให้ผลงานยังอ่านได้จนถึงปัจจุบัน"
+      ]}
+    ],
+    "sources":[
+      {"label":"มหาวิทยาลัยเซนต์แอนดรูส์ · ประวัติยูคลิด","url":"https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"},
+      {"label":"Clay Mathematics Institute · โครงการต้นฉบับเอเลเมนตส์","url":"https://www.claymath.org/online-resources/euclids-elements/"},
+      {"label":"ห้องสมุดมหาวิทยาลัยบราวน์ · หนังสือคณิตศาสตร์ในประวัติศาสตร์","url":"https://library.brown.edu/exhibits/archive/math/textfr.html"},
+      {"label":"มหาวิทยาลัยคลาร์ก · เอเลเมนตส์ เล่มหนึ่ง","url":"https://www.mathcs.clarku.edu/~djoyce/java/elements/bookI/bookI.html"},
+      {"label":"Trinity College Dublin · เล่มหนึ่ง ประพจน์แรก","url":"https://www.maths.tcd.ie/~dwilkins/Euclid/Elements_Heath1908/bk01_BookI/EuclidElementsBk01Prop01_Heath1908.php"}
+    ]
+  }
+}

@@ -1,6 +1,8 @@
 import { thaiEvents } from "./events-th.js?v=africa";
 
 const en = {
+  expandedReading: "The story in depth", readingReferences: "Sources and further reading",
+  readingLoading: "Loading the full story…", readingUnavailable: "The full story could not be loaded. Please try again.", readingRetry: "Try again",
   expandContentWidth: "Expand content panel", restoreContentWidth: "Restore content panel width",
   openMilestoneGroup: "View milestones in {title}",
   openThreeKingdomsMap: "Open the Three Kingdoms map", closeThreeKingdomsMap: "Close the map",
@@ -45,6 +47,8 @@ const en = {
   google: "Search Google for {title} (opens in a new tab)", noResults: "No events found. Try a name, place, or date.", rangeError: "Enter a start date before the end date, from 4000 BCE to {year} CE.", copied: "Link to this view copied", cultureExample: " (e.g., Cultures)", illustration: "Illustration of {title}",
 };
 const th = {
+  expandedReading: "เรื่องราวฉบับละเอียด", readingReferences: "แหล่งข้อมูลและอ่านเพิ่มเติม",
+  readingLoading: "กำลังโหลดเรื่องราวฉบับละเอียด…", readingUnavailable: "โหลดเนื้อหาไม่สำเร็จ กรุณาลองอีกครั้ง", readingRetry: "ลองอีกครั้ง",
   openMilestoneGroup: "ดูเหตุการณ์ในกลุ่ม {title}",
   expandContentWidth: "ขยายพื้นที่เนื้อหา", restoreContentWidth: "คืนความกว้างพื้นที่เนื้อหา",
   openThreeKingdomsMap: "เปิดแผนที่ยุคสามก๊ก", closeThreeKingdomsMap: "ปิดแผนที่",

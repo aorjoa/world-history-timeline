@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Alexandria and the Hellenistic Quest to Measure the World",
+        "paragraphs": [
+          "In the third century BCE, under the patronage of the Ptolemaic dynasty, Alexandria flourished as the premier center of scholarship in the Mediterranean world. Anchored by the Mouseion and the Great Library, the city gathered leading poets, astronomers, and mathematicians. Around 240 BCE, King Ptolemy III Euergetes appointed Eratosthenes of Cyrene (c. 276–194 BCE), an accomplished polymath trained in Athens in philosophy, philology, and geometry, as chief librarian, placing him at the crossroads of Hellenistic science and royal administration.",
+          "By that time, Greek thinkers such as the Pythagoreans, Aristotle, and Euclid had already concluded that Earth was spherical from lunar eclipse shadows and changing star altitudes. Yet estimates of Earth's actual dimensions remained speculative, ranging up to 300,000 or 400,000 stadia. Eratosthenes replaced conjecture with measurement in his treatise On the Measurement of the Earth, now lost and preserved chiefly through later accounts by Cleomedes, Strabo, and Pliny the Elder."
+        ]
+      },
+      {
+        "heading": "Observing the Solstice Sun at Syene and Alexandria",
+        "paragraphs": [
+          "Eratosthenes built his calculation on a striking seasonal observation reported from Syene (modern Aswan) in southern Egypt, near the Nile's First Cataract and close to the Tropic of Cancer. According to Cleomedes, at local noon on the summer solstice the Sun stood almost directly overhead. Vertical columns cast virtually no shadow, and sunlight fell straight down to illuminate the water at the bottom of a deep well.",
+          "On the same day and hour in Alexandria, situated roughly north on the Mediterranean coast, Eratosthenes measured the Sun's angle from the vertical using a gnomon—an upright rod fixed inside a graduated hemispherical bowl known as a skaphe. Instead of disappearing, the gnomon's noon shadow showed that the Sun stood one-fiftieth of a full circle, or 7.2 degrees, south of the zenith, providing direct observational proof of Earth's curvature."
+        ]
+      },
+      {
+        "heading": "Geometric Reasoning and the Stadia Calculation",
+        "paragraphs": [
+          "To convert this angular difference into a planetary circumference, Eratosthenes paired Euclidean geometry with two physical assumptions: that the Sun lay far enough away for its rays to strike Earth essentially parallel, and that Alexandria and Syene shared the same meridian. By the rule of alternate interior angles created when a line crosses parallel rays, the 7.2-degree shadow angle in Alexandria equaled the angle at Earth's center subtended by the arc between the two cities.",
+          "Because 7.2 degrees represents one-fiftieth of a 360-degree circle, the surface distance separating Alexandria and Syene had to equal one-fiftieth of Earth's circumference. Drawing on Ptolemaic surveys and royal bematists—professional pace-counters—who recorded the route as 5,000 stadia, Eratosthenes multiplied by 50 to obtain 250,000 stadia. Later ancient writers commonly reported the figure as 252,000 stadia, probably adjusted so each degree equaled 700 stadia."
+        ]
+      },
+      {
+        "heading": "Accuracy, Assumptions, and Ancient Measurements",
+        "paragraphs": [
+          "Modern historians assess Eratosthenes' accuracy carefully because ancient Greek writers used varying regional lengths for the stadion, from roughly 157.5 meters for an Egyptian itinerary measure to about 185 meters for the Attic standard. Using the shorter unit, 252,000 stadia equals roughly 39,690 kilometers, within one percent of Earth's true meridional circumference of 40,008 kilometers; using the Attic stadion yields about 46,620 kilometers, roughly sixteen percent too large.",
+          "Equally striking is how minor inaccuracies in his initial data tended to offset one another. Syene actually lies slightly north of the Tropic of Cancer and around three degrees east of Alexandria's meridian, overland Nile valley surveys were approximate, and Earth is an oblate spheroid rather than an exact sphere. Nevertheless, his geometric model was sound and far surpassed earlier Greek estimates."
+        ]
+      },
+      {
+        "heading": "Foundations of Mathematical Geography and Lasting Legacy",
+        "paragraphs": [
+          "Determining Earth's scale enabled Eratosthenes to transform geography from descriptive travelers' tales into a quantitative discipline whose Greek name, geographia, he helped establish. In his subsequent three-book Geographika, he mapped the known world onto a grid of parallels and meridians anchored to Rhodes and Alexandria, systematically organizing climate zones, coastlines, and continental proportions across Europe, Africa, and Asia.",
+          "Later authorities including Hipparchus, Strabo, and Claudius Ptolemy debated and revised his result, with Ptolemy ultimately adopting Posidonius's smaller estimate of 180,000 stadia—a miscalculation that centuries later led Christopher Columbus to underestimate the westward distance to Asia. Even so, Eratosthenes' achievement endured as a landmark of ancient science, demonstrating how disciplined local observation and geometry could reveal the scale of the entire planet."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Physical Society · Eratosthenes Measures Earth",
+        "url": "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Eratosthenes",
+        "url": "https://www.britannica.com/biography/Eratosthenes"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Eratosthenes of Cyrene",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/"
+      },
+      {
+        "label": "World History Encyclopedia · Eratosthenes",
+        "url": "https://www.worldhistory.org/Eratosthenes/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "อเล็กซานเดรียกับความพยายามวัดขนาดโลกในยุคเฮลเลนิสติก",
+        "paragraphs": [
+          "ในคริสต์ศตวรรษที่ 3 ก่อนคริสต์ศักราช ภายใต้การอุปถัมภ์ของราชวงศ์ปโตเลมี เมืองอเล็กซานเดรียในอียิปต์ได้รุ่งเรืองขึ้นเป็นศูนย์กลางวิชาการสำคัญที่สุดแห่งโลกเมดิเตอร์เรเนียน โดยมีมูเซอีออนและหอสมุดใหญ่เป็นแหล่งรวมกวี นักดาราศาสตร์ และนักคณิตศาสตร์ ราว 240 ปีก่อนคริสต์ศักราช พระเจ้าปโตเลมีที่ 3 ยูเออร์เกตีส ทรงแต่งตั้งเอราทอสเทนีสแห่งไซรีนี (ราว 276–194 ปีก่อนคริสต์ศักราช) ปราชญ์พหูสูตผู้เล่าเรียนปรัชญา นิรุกติศาสตร์ และเรขาคณิตจากเอเธนส์ ให้ดำรงตำแหน่งหัวหน้าบรรณารักษ์ จึงเปิดโอกาสให้เขาเชื่อมโยงวิทยาการกรีกเข้ากับข้อมูลการสำรวจของราชอาณาจักรอย่างเป็นระบบ",
+          "ก่อนหน้านั้น นักปราชญ์กรีกอย่างสำนักพีทาโกรัส อริสโตเติล และยุคลิด ต่างสรุปตรงกันว่าโลกมีสัณฐานทรงกลมจากลักษณะเงาโลกขณะเกิดจันทรุปราคาและการเปลี่ยนระดับของหมู่ดาวตามละติจูด ทว่าขนาดที่แท้จริงของโลกยังคงเป็นการคาดเดาที่สูงถึง 300,000 หรือ 400,000 สเตเดีย เอราทอสเทนีสจึงมุ่งเปลี่ยนการคาดคะเนเป็นการคำนวณเชิงประจักษ์ในตำราที่สูญหายไปแล้วเรื่อง ว่าด้วยการวัดขนาดโลก (On the Measurement of the Earth) ซึ่งสืบทอดเนื้อหาผ่านบันทึกของคลีโอมีดีส สตราโบ และพลินีผู้อาวุโส"
+        ]
+      },
+      {
+        "heading": "การสังเกตดวงอาทิตย์วันครีษมายันที่ไซอีนและอเล็กซานเดรีย",
+        "paragraphs": [
+          "เอราทอสเทนีสวางรากฐานการคำนวณจากรายงานปรากฏการณ์ธรรมชาติที่เมืองไซอีน (เมืองอัสวานในปัจจุบัน) ทางตอนใต้ของอียิปต์ ซึ่งตั้งอยู่ใกล้แก่งน้ำตกแรกของแม่น้ำไนล์และใกล้แนวเส้นทรอปิกออฟแคนเซอร์ ตามบันทึกของคลีโอมีดีส ในเวลาเที่ยงวันของวันครีษมายัน ดวงอาทิตย์จะเคลื่อนมาอยู่เกือบตรงจุดเหนือศีรษะ จนเสาตั้งฉากแทบไม่ทอดเงาและแสงอาทิตย์สามารถส่องดิ่งลงไปสะท้อนผิวน้ำที่ก้นบ่อน้ำลึกได้โดยตรง",
+          "ในวันและเวลาเดียวกัน ณ เมืองอเล็กซานเดรียที่อยู่ห่างขึ้นไปทางเหนือริมทะเลเมดิเตอร์เรเนียน เอราทอสเทนีสได้วัดมุมเงาของดวงอาทิตย์ด้วยโนมอน (gnomon) ซึ่งเป็นแท่งตั้งตรงภายในถ้วยครึ่งทรงกลมมีขีดวัดที่เรียกว่า สคาเฟ (skaphe) ผลปรากฏว่าเงายามเที่ยงเบี่ยงออกจากแนวดิ่งเหนือศีรษะคิดเป็นหนึ่งในห้าสิบของวงกลม หรือ 7.2 องศา ความต่างของมุมแสงในเวลาเดียวกันนี้จึงเป็นหลักฐานเชิงสังเกตที่ยืนยันความโค้งของผิวโลกระหว่างสองเมืองอย่างชัดเจน"
+        ]
+      },
+      {
+        "heading": "การใช้เหตุผลทางเรขาคณิตและการคำนวณหน่วยสเตเดีย",
+        "paragraphs": [
+          "เพื่อแปลงความต่างของมุมเงาให้เป็นความยาวเส้นรอบวงโลก เอราทอสเทนีสใช้เรขาคณิตแบบยุคลิดร่วมกับสมมติฐานสำคัญสองข้อ คือ ดวงอาทิตย์อยู่ไกลมากจนลำแสงที่ตกกระทบโลกขนานกันเกือบสมบูรณ์ และเมืองอเล็กซานเดรียกับไซอีนตั้งอยู่บนเส้นแวงแนวเหนือ–ใต้เดียวกัน ตามทฤษฎีมุมแย้งเมื่อเส้นตรงตัดผ่านเส้นขนาน มุมเงา 7.2 องศาที่อเล็กซานเดรียย่อมเท่ากับมุมที่จุดศูนย์กลางโลกซึ่งรองรับส่วนโค้งระหว่างเมืองทั้งสองพอดี",
+          "เมื่อมุม 7.2 องศาคิดเป็นหนึ่งในห้าสิบของวงกลมเต็ม 360 องศา ระยะทางบนพื้นผิวโลกระหว่างอเล็กซานเดรียถึงไซอีนจึงต้องเท่ากับหนึ่งในห้าสิบของเส้นรอบวงโลกทั้งหมด เอราทอสเทนีสอาศัยบันทึกการรังวัดของราชสำนักปโตเลมีและนักเดินนับก้าวอาชีพ (bematists) ที่ประเมินระยะทางไว้ราว 5,000 สเตเดีย แล้วคูณด้วย 50 ได้ผลลัพธ์ 250,000 สเตเดีย ก่อนที่นักเขียนโบราณรุ่นต่อมามักอ้างเป็น 252,000 สเตเดีย เพื่อให้หารด้วย 360 องศาลงตัวพอดีที่ 700 สเตเดียต่อหนึ่งองศา"
+        ]
+      },
+      {
+        "heading": "ความแม่นยำ สมมติฐาน และมาตรฐานการวัดในสมัยโบราณ",
+        "paragraphs": [
+          "นักประวัติศาสตร์สมัยใหม่ประเมินความแม่นยำของเอราทอสเทนีสอย่างระมัดระวัง เพราะโลกกรีกโบราณใช้ความยาวมาตรฐานของหน่วยสเตเดียนแตกต่างกันไปตามภูมิภาค ตั้งแต่ราว 157.5 เมตรในหน่วยเดินทางแบบอียิปต์ จนถึงราว 185 เมตรในหน่วยแอตติก หากคำนวณด้วยหน่วยสั้นของอียิปต์ ค่า 252,000 สเตเดียจะเท่ากับประมาณ 39,690 กิโลเมตร คลาดเคลื่อนจากเส้นรอบวงตามแนวเส้นแวงจริงราว 40,008 กิโลเมตรไม่ถึงร้อยละ 1 แต่หากใช้หน่วยแอตติกจะได้ราว 46,620 กิโลเมตร ซึ่งสูงเกินจริงประมาณร้อยละ 16",
+          "สิ่งที่น่าทึ่งไม่แพ้กันคือความคลาดเคลื่อนเล็กน้อยในข้อมูลตั้งต้นหลายด้านกลับหักล้างกันเองอย่างบังเอิญ แท้จริงแล้วไซอีนตั้งอยู่เหนือแนวทรอปิกออฟแคนเซอร์เล็กน้อยและเยื้องไปทางตะวันออกของเส้นแวงอเล็กซานเดรียราวสามองศา ระยะทางตามแนวลุ่มน้ำไนล์เป็นเพียงค่าประมาณ อีกทั้งโลกมีสัณฐานแป้นเล็กน้อยบริเวณขั้วโลกมิใช่ทรงกลมสมบูรณ์ กระนั้นแบบจำลองทางเรขาคณิตของเขาก็ถูกต้องตามหลักวิทยาศาสตร์และแม่นยำกว่าการประมาณการยุคก่อนหน้าอย่างเทียบไม่ติด"
+        ]
+      },
+      {
+        "heading": "รากฐานภูมิศาสตร์เชิงคณิตศาสตร์และมรดกทางวิทยาศาสตร์",
+        "paragraphs": [
+          "การวัดขนาดโลกได้สำเร็จเปิดทางให้เอราทอสเทนีสยกระดับวิชาภูมิศาสตร์จากบันทึกการเดินทางมาเป็นศาสตร์เชิงปริมาณ จนได้รับการยกย่องว่าเป็นผู้วางรากฐานคำว่า ภูมิศาสตร์ (geographia) ในผลงานชิ้นสำคัญต่อมาเรื่อง Geographika เขาได้จัดทำแผนที่โลกที่รู้จักในสมัยนั้นโดยวางโครงข่ายเส้นขนานละติจูดและเส้นแวงลองจิจูดอ้างอิงผ่านเกาะโรดส์และอเล็กซานเดรีย เพื่อจัดระบบเขตภูมิอากาศ แนวชายฝั่ง และสัดส่วนทวีปต่างๆ ทั้งในยุโรป แอฟริกา และเอเชียอย่างมีระเบียบ",
+          "นักวิชาการรุ่นหลังเช่นฮิปปาร์คัส สตราโบ และคลอดิอุส ปโตเลมี ต่างนำตัวเลขของเอราทอสเทนีสไปวิจารณ์และปรับปรุง โดยปโตเลมีหันไปเลือกใช้ค่าเส้นรอบวงที่เล็กกว่าของโพซิโดนิอุสคือ 180,000 สเตเดีย ซึ่งความผิดพลาดนี้ส่งผลให้คริสโตเฟอร์ โคลัมบัส ประเมินระยะทางเดินเรือไปทางตะวันตกสู่เอเชียต่ำกว่าความเป็นจริงในหลายศตวรรษต่อมา อย่างไรก็ตาม ผลงานของเอราทอสเทนีสยังคงเป็นหมุดหมายอันทรงคุณค่าที่แสดงให้เห็นว่าการสังเกตเชิงประจักษ์ควบคู่กับเรขาคณิตสามารถวัดขนาดของดาวเคราะห์ทั้งดวงได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "สมาคมฟิสิกส์อเมริกัน (APS) · เอราทอสเทนีสวัดขนาดโลก",
+        "url": "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา (Britannica) · เอราทอสเทนีส",
+        "url": "https://www.britannica.com/biography/Eratosthenes"
+      },
+      {
+        "label": "คลังประวัติศาสตร์คณิตศาสตร์ MacTutor · เอราทอสเทนีสแห่งไซรีนี",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/"
+      },
+      {
+        "label": "สารานุกรมประวัติศาสตร์โลก (World History Encyclopedia) · เอราทอสเทนีส",
+        "url": "https://www.worldhistory.org/Eratosthenes/"
+      }
+    ]
+  }
+}

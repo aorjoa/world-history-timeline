@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Poetry as a mathematical problem",
+        "paragraphs": [
+          "Piṅgala’s Chandaḥsūtra, a Sanskrit work on poetic metre, is commonly placed around the third or second century BCE, although its author’s biography and exact date remain uncertain. The timeline date of approximately 200 BCE therefore represents a scholarly convention. Its importance lies in rules for organizing possible patterns of syllables, demonstrating that combinatorial thinking developed within the study of language and verse.",
+          "The essential distinction is between light and heavy syllables. For a verse segment containing a fixed number of syllables, each position can take one of these two forms. Asking which patterns are possible immediately creates a problem of enumeration, even before a poet chooses which patterns sound appropriate or belong to an established metre."
+        ]
+      },
+      {
+        "heading": "Listing every possible arrangement",
+        "paragraphs": [
+          "One task was to construct a prastāra, an ordered expansion of possible patterns. With two positions and two choices at each position, there are four arrangements; with three positions, there are eight. This simple example illustrates why the number doubles when a new syllable position is added. It is an explanation of the mathematical structure, rather than a transcription of Piṅgala’s original wording.",
+          "An organized list also raises further questions. Given the position of a pattern in the list, how can one recover the pattern? Conversely, how can one determine a pattern’s position without writing every previous entry? Such questions turn counting into a collection of procedures. Order matters because a reliable procedure requires users to follow the same conventions."
+        ]
+      },
+      {
+        "heading": "Algorithms before modern notation",
+        "paragraphs": [
+          "Scholars study these rules as early examples of algorithmic and combinatorial reasoning. The procedures exploit the two possible syllable types, and modern readers can relate aspects of them to binary enumeration. That comparison is illuminating, but it should preserve the original purpose: the subject was Sanskrit metre, not electronic computation or modern computer arithmetic.",
+          "Calling Piṅgala the inventor of computers would erase the long history separating these activities. A more precise claim is that his tradition investigated structured choices and systematic transformations between patterns and numerical positions. Recognizing the shared mathematical idea does not require identifying ancient terminology, ordering conventions, and modern binary notation as exactly the same system."
+        ]
+      },
+      {
+        "heading": "A text extended by interpreters",
+        "paragraphs": [
+          "The work’s concise sūtra form made commentary especially important. Later scholars explained, interpreted, and extended its rules. The triangular arrangement called meruprastāra, associated with counts of patterns containing specified numbers of syllable types, is explicitly developed in the later commentary tradition, notably that of Halāyudha. It should not simply be reproduced as an unambiguous diagram drawn by Piṅgala himself.",
+          "This distinction reveals a productive intellectual history. A terse earlier text could invite new mathematical explanations centuries later. Counting arrangements with a fixed number of heavy syllables leads to quantities now described as binomial coefficients, but the surviving evidence must determine which author stated which rule and in what form."
+        ]
+      },
+      {
+        "heading": "Why this milestone changes the picture",
+        "paragraphs": [
+          "Piṅgala’s place in mathematical history broadens the range of activities from which abstract reasoning could emerge. Poetry, recitation, grammar, and scholarly classification supplied problems as demanding as those arising from commerce or land measurement. The possible patterns themselves became objects of study, including possibilities that need not all have appeared in actual poems.",
+          "The milestone also encourages careful comparison across cultures. Similar mathematical structures can appear in different languages and settings without proving a direct transmission between every example. Appreciating the Sanskrit prosodic tradition means understanding its own questions first, then explaining its relationships to modern combinatorics with both enthusiasm and chronological precision."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kim Plofker: Mathematics in India",
+        "url": "https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Lectures/IIT-Ropar/Material/Kim_Plofkar_Maths_in_India.pdf"
+      },
+      {
+        "label": "TIFR: Representation of numbers in Indian mathematics",
+        "url": "https://mathedu.hbcse.tifr.res.in/wp-content/uploads/RS-KS_2015_chp-79_First-sourcebook-on-Asian-res_Rep-of-numb-Indian-math-trad.pdf"
+      },
+      {
+        "label": "University of Hyderabad: Enumerative mathematics",
+        "url": "https://sanskrit.uohyd.ac.in/Algorithms_in_Ancient_India/Material/Diophantine/DuttaSriramarticle.pdf"
+      },
+      {
+        "label": "Gresham College: Sanskrit mathematics in poetry",
+        "url": "https://www.gresham.ac.uk/watch-now/sanskrit-mathematics"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "เมื่อฉันทลักษณ์ตั้งคำถามทางคณิตศาสตร์",
+        "paragraphs": [
+          "ฉันทสูตรของปิงคละเป็นงานภาษาสันสกฤตว่าด้วยแบบแผนของคำประพันธ์ นักวิชาการมักจัดไว้ประมาณศตวรรษที่สามหรือสองก่อนคริสตกาล แต่ประวัติผู้แต่งและวันที่แน่นอนยังไม่ชัดเจน ปีประมาณ 200 ก่อนคริสตกาลในไทม์ไลน์จึงเป็นกรอบอ้างอิง ความสำคัญของงานอยู่ที่กฎสำหรับจัดระเบียบรูปแบบพยางค์ ซึ่งแสดงให้เห็นว่าความคิดเรื่องการนับและการจัดหมู่เติบโตได้จากการศึกษาภาษา",
+          "ความแตกต่างพื้นฐานคือพยางค์เบาและพยางค์หนัก เมื่อกำหนดจำนวนพยางค์ของช่วงคำประพันธ์ แต่ละตำแหน่งเลือกได้สองแบบ คำถามว่ามีรูปแบบใดเกิดขึ้นได้บ้างจึงกลายเป็นปัญหาคณิตศาสตร์ แม้กวีจะยังไม่ได้ตัดสินว่ารูปใดไพเราะ เหมาะกับการใช้งาน หรือเป็นฉันทลักษณ์ที่ยอมรับกันแล้วก็ตาม"
+        ]
+      },
+      {
+        "heading": "การแจกแจงที่ต้องมีลำดับ",
+        "paragraphs": [
+          "งานสำคัญอย่างหนึ่งคือการสร้างปรัสตาระ หรือรายการแจกแจงรูปแบบอย่างเป็นระบบ ถ้ามีสองตำแหน่งและแต่ละตำแหน่งเลือกได้สองแบบ จะได้สี่รูปแบบ ถ้ามีสามตำแหน่งจะได้แปดรูปแบบ ตัวอย่างนี้อธิบายเหตุผลที่จำนวนเพิ่มเป็นสองเท่าเมื่อเพิ่มตำแหน่งใหม่ มิใช่การถอดข้อความจากต้นฉบับของปิงคละโดยตรง",
+          "เมื่อมีรายการที่เรียงลำดับแล้ว ยังถามต่อได้ว่า ถ้ารู้ลำดับที่ จะหารูปพยางค์นั้นอย่างไร และถ้ารู้รูปพยางค์ จะหาตำแหน่งของมันโดยไม่ต้องเขียนทุกข้อก่อนหน้าได้หรือไม่ คำถามเหล่านี้เปลี่ยนการนับให้เป็นกระบวนวิธี ผู้ใช้ต้องรักษาข้อตกลงเรื่องลำดับเดียวกัน จึงจะคำนวณและตรวจสอบคำตอบร่วมกันได้"
+        ]
+      },
+      {
+        "heading": "กระบวนวิธีกับการเปรียบเทียบสมัยใหม่",
+        "paragraphs": [
+          "นักประวัติศาสตร์คณิตศาสตร์ศึกษากฎเหล่านี้ในฐานะหลักฐานของการคิดเชิงกระบวนวิธีและการจัดหมู่ ตัวเลือกพยางค์สองชนิดทำให้ผู้อ่านปัจจุบันเชื่อมบางส่วนกับการแจกแจงแบบฐานสองได้ การเปรียบเทียบนี้ช่วยให้เข้าใจโครงสร้าง แต่ควรรักษาจุดมุ่งหมายเดิมไว้ เพราะหัวข้อของงานคือฉันทลักษณ์สันสกฤต ไม่ใช่วงจรอิเล็กทรอนิกส์หรือเลขคณิตของคอมพิวเตอร์",
+          "การเรียกปิงคละว่าผู้ประดิษฐ์คอมพิวเตอร์จึงข้ามพัฒนาการอีกยาวนาน คำอธิบายที่แม่นยำกว่าคือประเพณีนี้สำรวจทางเลือกที่มีโครงสร้างและวิธีแปลงระหว่างรูปแบบกับตำแหน่งตัวเลข การเห็นแนวคิดร่วมกันไม่จำเป็นต้องถือว่าศัพท์ ลำดับ และสัญลักษณ์ในอดีตเหมือนกับระบบที่เราใช้ในปัจจุบันทั้งหมด"
+        ]
+      },
+      {
+        "heading": "อรรถกถาและการขยายความรู้",
+        "paragraphs": [
+          "รูปแบบสูตรที่กระชับทำให้การอธิบายของคนรุ่นหลังมีบทบาทมาก นักปราชญ์ต่อมาแปลความและขยายกฎเดิม การจัดตัวเลขเป็นรูปสามเหลี่ยมที่เรียกเมรุปรัสตาระ ซึ่งเกี่ยวข้องกับการนับรูปที่มีจำนวนพยางค์แต่ละชนิดตามกำหนด ปรากฏชัดในประเพณีอรรถกถารุ่นหลัง โดยเฉพาะงานของหลายุธ จึงไม่ควรนำแผนภาพนั้นไปอ้างว่าเป็นภาพที่ปิงคละวาดไว้โดยปราศจากข้อสงสัย",
+          "ความแตกต่างระหว่างต้นฉบับกับคำอธิบายไม่ใช่อุปสรรคต่อคุณค่า แต่ช่วยให้เห็นกระบวนการสร้างความรู้ ข้อความเก่าเพียงสั้น ๆ อาจกระตุ้นคำอธิบายใหม่ในอีกหลายศตวรรษ การนับรูปแบบที่มีพยางค์หนักจำนวนคงที่นำไปสู่ปริมาณที่ปัจจุบันเรียกสัมประสิทธิ์ทวินาม ทว่าต้องตรวจหลักฐานเพื่อระบุว่าผู้ใดกล่าวกฎใดและในรูปแบบใด"
+        ]
+      },
+      {
+        "heading": "ภาพประวัติศาสตร์ที่กว้างขึ้น",
+        "paragraphs": [
+          "หมุดหมายของปิงคละขยายความเข้าใจเรื่องแหล่งกำเนิดการคิดนามธรรม กวีนิพนธ์ การท่องจำ ไวยากรณ์ และการจำแนกความรู้สามารถสร้างโจทย์ที่จริงจังได้เช่นเดียวกับการค้าและการวัดที่ดิน รูปแบบที่เป็นไปได้กลายเป็นวัตถุแห่งการศึกษา รวมถึงบางรูปที่ไม่จำเป็นต้องถูกใช้จริงในบทกวีที่หลงเหลืออยู่",
+          "การเปรียบเทียบข้ามวัฒนธรรมจึงควรเริ่มจากคำถามของผู้เขียนในบริบทเดิม โครงสร้างคณิตศาสตร์ที่คล้ายกันอาจเกิดขึ้นต่างภาษาและต่างยุค โดยไม่ได้พิสูจน์ว่ามีการถ่ายทอดโดยตรงทุกครั้ง การเข้าใจประเพณีฉันทลักษณ์สันสกฤตอย่างละเอียดทำให้เห็นทั้งความสร้างสรรค์ของงานและความต่อเนื่องของการตีความ อีกทั้งช่วยเชื่อมกับคณิตศาสตร์ปัจจุบันโดยไม่ทำให้ลำดับเวลาและผู้มีส่วนร่วมสูญหายไป"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kim Plofker: Mathematics in India",
+        "url": "https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Lectures/IIT-Ropar/Material/Kim_Plofkar_Maths_in_India.pdf"
+      },
+      {
+        "label": "TIFR: Representation of numbers in Indian mathematics",
+        "url": "https://mathedu.hbcse.tifr.res.in/wp-content/uploads/RS-KS_2015_chp-79_First-sourcebook-on-Asian-res_Rep-of-numb-Indian-math-trad.pdf"
+      },
+      {
+        "label": "University of Hyderabad: Enumerative mathematics",
+        "url": "https://sanskrit.uohyd.ac.in/Algorithms_in_Ancient_India/Material/Diophantine/DuttaSriramarticle.pdf"
+      },
+      {
+        "label": "Gresham College: Sanskrit mathematics in poetry",
+        "url": "https://www.gresham.ac.uk/watch-now/sanskrit-mathematics"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Eighteenth-Century Context and Publication in Lausanne",
+        "paragraphs": [
+          "Before the mid-eighteenth century, the calculus of Isaac Newton and Gottfried Wilhelm Leibniz remained closely tied to geometric intuition. Mathematicians analyzed curves, tangents, and areas through diagrams rather than purely algebraic rules, obscuring shared patterns across problems. Trained in Basel under Johann Bernoulli and acclaimed at the St. Petersburg Academy, Swiss mathematician Leonhard Euler moved to the Berlin Academy in 1741 under Frederick the Great, determined to give analysis a self-contained algebraic foundation.",
+          "Published in 1748 by Marc-Michel Bousquet in Lausanne, Switzerland, Euler’s two-volume Latin treatise Introductio in analysin infinitorum (\"Introduction to the Analysis of the Infinite\") fulfilled that ambition. Cataloged as E101 and E102, the work served as a systematic gateway preceding differential and integral calculus. Instead of treating infinite processes as an appendix to geometry, Euler reorganized higher mathematics around algebraic manipulation, infinite expansions, and classification, creating a coherent textbook for European scholars."
+        ]
+      },
+      {
+        "heading": "Placing the Function at the Center of Analysis",
+        "paragraphs": [
+          "The defining breakthrough of Volume I was placing the function—rather than the geometric curve—at the center of mathematical analysis. Euler defined a function as an analytic expression composed of variable quantities and constants. He distinguished algebraic functions from transcendental ones, examined rational, irrational, even, and odd forms, and showed how polynomials and rational expressions decompose, thereby establishing equations and functional expressions as the primary objects of mathematical study.",
+          "Building on this framework, Euler freed exponential and logarithmic quantities from traditional definitions based on hyperbolic areas. He defined logarithms directly as exponents—the inverse of exponentiation—and elevated the constant e as the natural base, computing it to eighteen decimal places via infinite series. By deriving the expansions of e^x and ln(1 + x) through algebraic limiting arguments without calculus, Euler grounded elementary transcendental functions on transparent, independent foundations."
+        ]
+      },
+      {
+        "heading": "Infinite Series, Products, and Trigonometric Identities",
+        "paragraphs": [
+          "Throughout Volume I, Euler showcased the reach of infinite series, infinite products, and continued fractions for uncovering arithmetic and analytic structures. He presented his celebrated solution to the Basel problem—evaluating the sum of reciprocals of squares as π²/6 and extending it to higher even powers—and introduced the Euler product connecting an infinite series over integers to an infinite product over primes, a result foundational to analytic number theory.",
+          "Euler also recast trigonometry as an analytic discipline rather than geometric ratios tied to chords in arbitrary circles. Standardizing the unit circle and popularizing the symbol π, he treated sine and cosine as numerical functions, derived their series and product expansions, and linked them to complex exponentials via e^(ix) = cos x + i sin x. From this synthesis followed the famous connection among e, i, π, 1, and 0, unifying algebra and geometry."
+        ]
+      },
+      {
+        "heading": "Analytic Geometry of Curves and Surfaces in Volume Two",
+        "paragraphs": [
+          "Whereas Volume I constructed the algebraic machinery of functions and infinite expansions, Volume II (E102) applied that apparatus back to geometry. Across twenty-two chapters, Euler developed a systematic theory of plane curves defined by algebraic and transcendental equations. He classified second-order conics and third-order cubics thoroughly, analyzing asymptotes, tangents, curvature, multiple points, and intersections without relying exclusively on differential calculus.",
+          "In a pioneering six-chapter appendix titled De superficiebus (\"On Surfaces\"), Euler extended coordinate geometry systematically into three dimensions. He formulated equations for planes, spheres, cylinders, and cones, and classified second-order quadric surfaces by examining their planar cross-sections and symmetries. By treating both plane curves and spatial surfaces through unified algebraic equations, Volume II bridged classical geometry and modern analysis."
+        ]
+      },
+      {
+        "heading": "Immediate Reception and Lasting Mathematical Legacy",
+        "paragraphs": [
+          "Upon publication, the Introductio became an essential reference across European academies in Berlin, St. Petersburg, Paris, and London. Euler followed it with Institutiones calculi differentialis (1755) and Institutiones calculi integralis (1768–1770), completing a landmark trilogy that defined eighteenth-century analysis. Subsequent mathematicians, notably Joseph-Louis Lagrange and Pierre-Simon Laplace, built directly upon Euler’s analytic methods in celestial mechanics, mathematical physics, and differential equations.",
+          "Over the long term, the Introductio shaped the concepts and notation of modern mathematics globally. Although nineteenth-century analysts like Augustin-Louis Cauchy and Niels Henrik Abel later introduced stricter convergence standards for infinite series and refined function definitions, they worked within Euler’s architecture. Historian Carl B. Boyer famously compared its role in modern analysis to Euclid’s Elements in ancient geometry, underscoring its enduring place in scientific education."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Euler Archive, University of the Pacific · E101 (Introductio in analysin infinitorum, Vol. 1)",
+        "url": "https://scholarlycommons.pacific.edu/euler-works/101/"
+      },
+      {
+        "label": "Euler Archive, University of the Pacific · E102 (Introductio in analysin infinitorum, Vol. 2)",
+        "url": "https://scholarlycommons.pacific.edu/euler-works/102/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Leonhard Euler",
+        "url": "https://www.britannica.com/biography/Leonhard-Euler"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Leonhard Euler",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บริบททางคณิตศาสตร์ในคริสต์ศตวรรษที่ 18 และการตีพิมพ์ ณ เมืองโลซาน",
+        "paragraphs": [
+          "ก่อนช่วงกลางคริสต์ศตวรรษที่ 18 แคลคูลัสของไอแซก นิวตัน และก็อทฟรีท วิลเฮ็ล์ม ไลบ์นิทซ์ ยังคงพึ่งพาการตีความทางเรขาคณิต นักคณิตศาสตร์วิเคราะห์เส้นโค้ง เส้นสัมผัส และพื้นที่ผ่านแผนภาพมากกว่ากฎพีชคณิตบริสุทธิ์ เลออนฮาร์ด ออยเลอร์ นักคณิตศาสตร์ชาวสวิสศิษย์ของโยฮันน์ แบร์นูลลี จึงย้ายจากเซนต์ปีเตอร์สเบิร์กสู่สถาบันวิทยาศาสตร์เบอร์ลินใน ค.ศ. 1741 เพื่อวางรากฐานพีชคณิตให้แก่คณิตวิเคราะห์",
+          "ใน ค.ศ. 1748 ออยเลอร์ตีพิมพ์ตำราภาษาละตินสองเล่มชุด Introductio in analysin infinitorum (\"บทนำสู่การวิเคราะห์อนันต์\") กับสำนักพิมพ์มาร์ก-มีแชล บูสเกต์ ณ เมืองโลซาน ประเทศสวิตเซอร์แลนด์ ผลงานดัชนี E101 และ E102 นี้ถูกออกแบบเป็นบทนำที่เป็นระบบก่อนเข้าสู่แคลคูลัสเชิงอนุพันธ์และปริพันธ์ แทนที่จะปล่อยให้อนันต์เป็นส่วนเสริมของเรขาคณิต ออยเลอร์จัดระเบียบคณิตศาสตร์ใหม่ด้วยการคำนวณเชิงพีชคณิตและการกระจายอนันต์สำหรับนักวิชาการทั่วยุโรป"
+        ]
+      },
+      {
+        "heading": "การวางแนวคิดเรื่องฟังก์ชันเป็นศูนย์กลางของคณิตวิเคราะห์",
+        "paragraphs": [
+          "จุดเปลี่ยนสำคัญที่สุดของเล่มที่หนึ่งคือการย้ายศูนย์กลางของคณิตวิเคราะห์จากเส้นโค้งเรขาคณิตมาสู่ \"ฟังก์ชัน\" ออยเลอร์นิยามฟังก์ชันว่าเป็นนิพจน์เชิงวิเคราะห์ที่ประกอบจากตัวแปรและค่าคงตัว เขาจำแนกฟังก์ชันพีชคณิตออกจากฟังก์ชันอดิศัย พิจารณาฟังก์ชันตรรกยะ อตรรกยะ ฟังก์ชันคู่ และฟังก์ชันคี่ พร้อมทั้งแสดงวิธีแยกตัวประกอบพหุนามและนิพจน์ตรรกยะ อันเป็นการสถาปนาสมการและฟังก์ชันเป็นวัตถุหลักของการศึกษาคณิตศาสตร์",
+          "บนรากฐานนี้ ออยเลอร์ปลดปล่อยเลขชี้กำลังและลอการิทึมจากการพึ่งพาพื้นที่ใต้เส้นโค้งไฮเพอร์โบลา เขาอธิบายลอการิทึมในฐานะส่วนกลับของการยกกำลัง และชูค่าคงตัว e เป็นฐานธรรมชาติพร้อมคำนวณถึง 18 ตำแหน่งทศนิยมด้วยอนุกรมอนันต์ การพิสูจน์การกระจายอนุกรมของ e^x และ ln(1 + x) ผ่านวิธีลิมิตเชิงพีชคณิตโดยไม่อาศัยแคลคูลัสช่วยวางฐานอันเป็นอิสระให้แก่ฟังก์ชันอดิศัยพื้นฐาน"
+        ]
+      },
+      {
+        "heading": "อนุกรมอนันต์ ผลคูณอนันต์ และความสัมพันธ์ตรีโกณมิติ",
+        "paragraphs": [
+          "ตลอดเล่มที่หนึ่ง ออยเลอร์แสดงพลังของอนุกรมอนันต์ ผลคูณอนันต์ และเศษส่วนต่อเนื่องในการเปิดเผยโครงสร้างทางเลขคณิตและการวิเคราะห์ เขานำเสนอคำตอบปัญหาบาเซิลด้วยการคำนวณผลบวกส่วนกลับของกำลังสองเป็น π²/6 และขยายผลสู่เลขชี้กำลังคู่ที่สูงขึ้น ทั้งยังเสนอผลคูณออยเลอร์ที่เชื่อมอนุกรมอนันต์ของจำนวนเต็มเข้ากับผลคูณอนันต์ของจำนวนเฉพาะ อันเป็นรากฐานของทฤษฎีจำนวนเชิงวิเคราะห์",
+          "ออยเลอร์ยังพลิกโฉมตรีโกณมิติให้เป็นสาขาเชิงวิเคราะห์แทนอัตราส่วนคอร์ดในวงกลมขนาดต่าง ๆ ด้วยการกำหนดมาตรฐานวงกลมหนึ่งหน่วยและทำให้สัญลักษณ์ π แพร่หลาย เขานิยามไซน์และโคไซน์เป็นฟังก์ชันเชิงตัวเลข พัฒนาอนุกรมกำลังและผลคูณอนันต์ และเชื่อมเข้ากับเลขชี้กำลังเชิงซ้อนผ่านความสัมพันธ์ e^(ix) = cos x + i sin x ซึ่งนำไปสู่ความสัมพันธ์ระหว่าง e, i, π, 1 และ 0 ที่หลอมรวมพีชคณิตและเรขาคณิตเข้าด้วยกัน"
+        ]
+      },
+      {
+        "heading": "เรขาคณิตวิเคราะห์ของเส้นโค้งและพื้นผิวในเล่มที่สอง",
+        "paragraphs": [
+          "ขณะที่เล่มที่หนึ่งสร้างเครื่องมือพีชคณิตของฟังก์ชันและการกระจายอนันต์ เล่มที่สอง (E102) นำกลไกเหล่านี้มาประยุกต์กับเรขาคณิต ตลอด 22 บท ออยเลอร์วางทฤษฎีเส้นโค้งบนระนาบที่นิยามด้วยสมการพีชคณิตและสมการอดิศัยอย่างเป็นระบบ เขาจำแนกภาคตัดกรวยอันดับสองและเส้นโค้งกำลังสามอย่างละเอียด รวมถึงวิเคราะห์เส้นกำกับ เส้นสัมผัส ความโค้ง จุดเอกฐาน และการตัดกันโดยไม่พึ่งพาแคลคูลัสเชิงอนุพันธ์เพียงอย่างเดียว",
+          "ในภาคผนวกหกบทชื่อ De superficiebus (\"ว่าด้วยพื้นผิว\") ออยเลอร์ขยายเรขาคณิตพิกัดเข้าสู่ปริภูมิสามมิติอย่างเป็นระบบ เขาจัดตั้งสมการของระนาบ ทรงกลม ทรงกระบอก และกรวย พร้อมทั้งจำแนกพื้นผิวอันดับสองหรือพื้นผิวควอดริกจากภาคตัดขวางและสมมาตร การอธิบายเส้นโค้งสองมิติและพื้นผิวสามมิติผ่านสมการพีชคณิตเดียวกันทำให้เล่มที่สองเชื่อมโยงเรขาคณิตคลาสสิกเข้ากับคณิตวิเคราะห์สมัยใหม่"
+        ]
+      },
+      {
+        "heading": "การตอบรับในยุคสมัยและมรดกทางคณิตศาสตร์อันยั่งยืน",
+        "paragraphs": [
+          "หลังตีพิมพ์ ตำรา Introductio กลายเป็นเอกสารอ้างอิงหลักในสถาบันวิชาการทั่วยุโรป ทั้งเบอร์ลิน เซนต์ปีเตอร์สเบิร์ก ปารีส และลอนดอน ต่อมาออยเลอร์เขียน Institutiones calculi differentialis (ค.ศ. 1755) และ Institutiones calculi integralis (ค.ศ. 1768–1770) จนครบชุดไตรภาคแห่งคณิตวิเคราะห์คริสต์ศตวรรษที่ 18 นักคณิตศาสตร์รุ่นถัดมาอย่างโฌแซ็ฟ-หลุยส์ ลากร็องฌ์ และปีแยร์-ซีมง ลาปลาส ต่างต่อยอดวิธีวิเคราะห์ของออยเลอร์ในกลศาสตร์ท้องฟ้าและฟิสิกส์",
+          "ในระยะยาว ตำราเล่มนี้หล่อหลอมแนวคิดและสัญลักษณ์ของคณิตศาสตร์สมัยใหม่ทั่วโลก แม้นักวิเคราะห์ในคริสต์ศตวรรษที่ 19 อย่างออกุสแต็ง-หลุยส์ โกชี และนีลส์ เฮนริก อาเบล จะกำหนดเกณฑ์การลู่เข้าของอนุกรมอนันต์และขัดเกลานิยามฟังก์ชันให้รัดกุมยิ่งขึ้น แต่ทั้งหมดล้วนต่อยอดบนสถาปัตยกรรมที่ออยเลอร์วางไว้ นักประวัติศาสตร์ คาร์ล บี. บอยเออร์ ยกย่องว่าผลงานนี้สำคัญต่อคณิตวิเคราะห์สมัยใหม่เทียบได้กับ Elements ของยุคลิดต่อเรขาคณิตโบราณ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Euler Archive, University of the Pacific · E101 (Introductio in analysin infinitorum เล่ม 1)",
+        "url": "https://scholarlycommons.pacific.edu/euler-works/101/"
+      },
+      {
+        "label": "Euler Archive, University of the Pacific · E102 (Introductio in analysin infinitorum เล่ม 2)",
+        "url": "https://scholarlycommons.pacific.edu/euler-works/102/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Leonhard Euler",
+        "url": "https://www.britannica.com/biography/Leonhard-Euler"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Leonhard Euler",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/"
+      }
+    ]
+  }
+}

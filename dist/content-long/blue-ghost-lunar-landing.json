@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "From Apollo to Commercial Lunar Delivery",
+        "paragraphs": [
+          "For more than half a century after Apollo 17 departed the Moon in December 1972, no American spacecraft performed a controlled soft landing on the lunar surface. While orbiters mapped geology and water-ice signatures from above, robotic landers remained prohibitively expensive under traditional government acquisition models. Inspired by commercial cargo and crew partnerships in low Earth orbit, policymakers sought a faster, lower-cost pathway back to the Moon.",
+          "In 2018, NASA established the Commercial Lunar Payload Services (CLPS) initiative as a cornerstone of its Artemis campaign. Rather than designing and operating landers in-house, the agency began awarding fixed-price task orders to private aerospace companies responsible for launch, transit, landing, and surface communications. Accepting higher mission risk in exchange for rapid cadence, CLPS aimed to build a recurring lunar delivery marketplace supporting sustained scientific and human exploration."
+        ]
+      },
+      {
+        "heading": "Firefly Aerospace and the Cislunar Transit",
+        "paragraphs": [
+          "Under CLPS Task Order 19D, awarded in February 2021, Texas-based Firefly Aerospace was selected to transport ten NASA science and technology instruments to the Moon’s near side. Engineers built the Blue Ghost lander with a low-profile, four-legged composite frame for touchdown stability, equipped with solar panels, star trackers, and autonomous hazard-avoidance sensors capable of identifying flat landing zones free of boulders or steep craters.",
+          "Named Blue Ghost Mission 1—informally dubbed \"Ghost Riders in the Sky\"—the spacecraft lifted off on 15 January 2025 aboard a SpaceX Falcon 9 rocket from Kennedy Space Center in Florida, sharing the launch with Japan-based ispace’s Resilience lander. Over a 45-day cislunar voyage, controllers executed Earth-orbit phasing, translunar injection, and lunar orbital insertion while commissioning payloads and collecting space-environment data."
+        ]
+      },
+      {
+        "heading": "Upright Touchdown in Mare Crisium",
+        "paragraphs": [
+          "At 08:34 UTC on 2 March 2025, Blue Ghost fired its engines to execute a fully autonomous descent into Mare Crisium, a vast basaltic impact basin in the Moon’s northeastern quadrant. Touching down upright near the volcanic feature Mons Latreille, the lander remained level and undamaged, making Firefly Aerospace the first commercial company in history to achieve a completely successful soft lunar landing.",
+          "Stable power and high-bandwidth communications enabled all ten NASA payloads to begin operations promptly. Core geophysical and sampling instruments included LISTER, a pneumatic drill measuring subsurface heat flow; LMS, a magnetotelluric sounder probing mantle conductivity; PlanetVac, a gas-powered regolith collector; SCALPSS 1.1, stereo cameras capturing rocket-plume dust erosion; and NGLR-1, a next-generation laser retroreflector refining Earth–Moon distance measurements."
+        ]
+      },
+      {
+        "heading": "Surface Science and Eclipse Observations",
+        "paragraphs": [
+          "Throughout roughly 346 hours of lunar daylight, Blue Ghost delivered landmark technology demonstrations alongside planetary science. The LuGRE receiver achieved a navigation first by acquiring and tracking Earth’s GPS and Galileo signals at lunar distance and on the surface. Meanwhile, the Electrodynamic Dust Shield repelled abrasive regolith using electric fields, RAC evaluated material dust adherence, RadPC tested radiation-tolerant electronics, and LEXI imaged Earth’s magnetosphere.",
+          "On 14 March 2025, as Earth’s shadow swept across the Moon during a total lunar eclipse, Blue Ghost photographed a total solar eclipse from Mare Crisium, capturing sunlight refracting through Earth’s atmosphere in a luminous \"diamond ring\" effect. Two days later, after recording lunar sunset and horizon glow from electrostatically levitated dust, the lander operated nearly five hours into lunar night before depleting its batteries."
+        ]
+      },
+      {
+        "heading": "Significance for Commercial Lunar Exploration",
+        "paragraphs": [
+          "Blue Ghost Mission 1 marked a decisive turning point for commercial spaceflight after earlier private lunar attempts suffered propulsion failures or tipped landings in 2023 and 2024. By achieving precision descent, upright touchdown, and full mission completion under a fixed-price contract, Firefly Aerospace demonstrated that emerging providers could deliver complex government payloads reliably, strengthening confidence in NASA’s CLPS model.",
+          "The datasets returned from Mare Crisium directly inform future Artemis crewed landings near the lunar south pole, providing empirical benchmarks for plume blast effects, dust mitigation, subsurface thermal gradients, and cislunar navigation. Moreover, the mission’s success laid operational groundwork for subsequent commercial flights to the lunar far side and polar regions, accelerating the transition toward a durable commercial lunar economy."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA · Blue Ghost touches down",
+        "url": "https://www.nasa.gov/blogs/missions/2025/03/02/nasa-science-touches-down-on-moon-aboard-firefly-aerospace-lander/"
+      },
+      {
+        "label": "NASA · Blue Ghost Mission Overview",
+        "url": "https://www.nasa.gov/mission/blue-ghost"
+      },
+      {
+        "label": "NASA · Commercial Lunar Payload Services (CLPS)",
+        "url": "https://www.nasa.gov/commercial-lunar-payload-services"
+      },
+      {
+        "label": "Firefly Aerospace · Blue Ghost Mission 1",
+        "url": "https://fireflyspace.com/missions/blue-ghost-mission-1/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จากโครงการอะพอลโลสู่การขนส่งเชิงพาณิชย์บนดวงจันทร์",
+        "paragraphs": [
+          "นับตั้งแต่ยานอะพอลโล 17 เดินทางออกจากดวงจันทร์ในเดือนธันวาคม ค.ศ. 1972 เป็นเวลากว่าครึ่งศตวรรษที่สหรัฐอเมริกาไม่มีภารกิจลงจอดอย่างนุ่มนวลบนพื้นผิวดวงจันทร์อีกเลย แม้ยานโคจรจะสำรวจธรณีวิทยาและร่องรอยน้ำแข็งอย่างต่อเนื่อง แต่การพัฒนายานลงจอดโดยภาครัฐมีต้นทุนสูงเกินกว่าจะดำเนินการได้บ่อยครั้ง นาซาจึงนำรูปแบบความร่วมมือเชิงพาณิชย์ในวงโคจรโลกมาต่อยอดเพื่อเปิดทางกลับสู่ดวงจันทร์",
+          "ใน ค.ศ. 2018 นาซาได้จัดตั้งโครงการ Commercial Lunar Payload Services หรือ CLPS เพื่อเป็นเสาหลักของแผนอาร์เทมิส โดยเปลี่ยนจากการออกแบบและควบคุมยานเองมาเป็นสัญญาจ้างเหมาจ่ายราคาคงที่ให้บริษัทเอกชนรับผิดชอบทั้งการปล่อยยาน การเดินทาง และการสื่อสารบนพื้นผิว แนวทางนี้ยอมรับความเสี่ยงที่สูงขึ้นเพื่อเพิ่มความถี่ของภารกิจและสร้างตลาดขนส่งสู่ดวงจันทร์อย่างยั่งยืน"
+        ]
+      },
+      {
+        "heading": "Firefly Aerospace และการเดินทางสู่ห้วงอวกาศใกล้ดวงจันทร์",
+        "paragraphs": [
+          "ภายใต้คำสั่งงานที่ 19D ของโครงการ CLPS ในเดือนกุมภาพันธ์ ค.ศ. 2021 บริษัท Firefly Aerospace จากรัฐเท็กซัสได้รับคัดเลือกให้ขนส่งอุปกรณ์วิทยาศาสตร์และเทคโนโลยีของนาซา 10 ชุดสู่ด้านใกล้ของดวงจันทร์ วิศวกรออกแบบยานบลูโกสต์ให้มีฐานกว้างสี่ขาเพื่อความมั่นคงขณะสัมผัสพื้น พร้อมแผงโซลาร์เซลล์ อุปกรณ์ติดตามดาว และระบบนำร่องอัตโนมัติที่หลบหลีกก้อนหินและหลุมบ่อได้อย่างแม่นยำ",
+          "บลูโกสต์ภารกิจ 1 ซึ่งมีชื่อเล่นว่า Ghost Riders in the Sky ทะยานขึ้นสู่อวกาศเมื่อวันที่ 15 มกราคม ค.ศ. 2025 ด้วยจรวดฟัลคอน 9 ของ SpaceX จากศูนย์อวกาศเคนเนดีในรัฐฟลอริดา โดยร่วมปล่อยพร้อมกับยาน Resilience ของบริษัท ispace ตลอดการเดินทางราว 45 วัน ทีมควบคุมภาคพื้นดินได้ปรับวงโคจรโลก ส่งยานมุ่งหน้าสู่ดวงจันทร์ และทดสอบระบบวิจัยก่อนเข้าสู่วงโคจรเป้าหมาย"
+        ]
+      },
+      {
+        "heading": "การลงจอดตั้งตรงที่มาเรครีเซียมและอุปกรณ์ทั้ง 10 ชุด",
+        "paragraphs": [
+          "เมื่อวันที่ 2 มีนาคม ค.ศ. 2025 เวลา 08:34 น. ตามเวลาสากล ยานบลูโกสต์จุดเครื่องยนต์หลักและตัวขับดันเพื่อลดระดับลงสู่พื้นผิวโดยอัตโนมัติ ก่อนลงจอดตั้งตรงอย่างสมบูรณ์บริเวณใกล้ภูเขามองส์ลาเทรยในแอ่งมาเรครีเซียม ทางตะวันออกเฉียงเหนือของด้านใกล้ดวงจันทร์ ยานคงความสมดุลโดยไม่เอียงล้ม ส่งผลให้ Firefly Aerospace เป็นบริษัทเอกชนรายแรกในประวัติศาสตร์ที่ลงจอดบนดวงจันทร์อย่างนุ่มนวลสำเร็จครบถ้วน",
+          "พลังงานไฟฟ้าที่เสถียรและการสื่อสารความเร็วสูงช่วยให้เครื่องมือของนาซาทั้ง 10 ชุดทำงานได้ทันที อุปกรณ์ธรณีฟิสิกส์และเก็บตัวอย่างหลักประกอบด้วย LISTER หัวเจาะวัดความร้อนใต้ผิวดิน LMS เครื่องวัดสนามแม่เหล็กไฟฟ้าเพื่อศึกษาชั้นเนื้อดวงจันทร์ PlanetVac ระบบเก็บฝุ่นดินด้วยก๊าซอัด SCALPSS 1.1 กล้องสามมิติบันทึกแรงปะทะของไอพ่น และ NGLR-1 แผ่นสะท้อนแสงเลเซอร์วัดระยะห่างโลกกับดวงจันทร์"
+        ]
+      },
+      {
+        "heading": "ปฏิบัติการบนพื้นผิว การสาธิตเทคโนโลยี และภาพสุริยุปราคา",
+        "paragraphs": [
+          "ตลอดช่วงกลางวันบนดวงจันทร์ราว 346 ชั่วโมง ยานได้สาธิตเทคโนโลยีสำคัญควบคู่กับการวิจัย โดยเครื่องรับสัญญาณ LuGRE สามารถจับและติดตามสัญญาณดาวเทียมนำร่อง GPS และ Galileo จากโลกได้ถึงพื้นผิวดวงจันทร์เป็นครั้งแรก ขณะที่ระบบ EDS ใช้สนามไฟฟ้าปัดเป่าฝุ่นผงดวงจันทร์ ส่วน RAC ทดสอบการเกาะตัวของฝุ่น RadPC ทดสอบคอมพิวเตอร์ทนรังสี และ LEXI ถ่ายภาพรังสีเอกซ์ของสนามแม่เหล็กโลก",
+          "วันที่ 14 มีนาคม ค.ศ. 2025 ขณะผู้คนบนโลกชมจันทรุปราคาเต็มดวง ยานบลูโกสต์ได้บันทึกภาพสุริยุปราคาเต็มดวงจากมาเรครีเซียม เผยให้เห็นแสงอาทิตย์ที่หักเหผ่านชั้นบรรยากาศโลกเกิดเป็นวงแหวนเพชรอันงดงาม สองวันต่อมาหลังเก็บภาพดวงอาทิตย์ตกและแสงสนธยาจากฝุ่นลอยตัว ยานพลังงานแสงอาทิตย์ยังทำงานต่อเนื่องเข้าสู่คืนดวงจันทร์ราวห้าชั่วโมงก่อนแบตเตอรี่หมดลงในวันที่ 16 มีนาคม"
+        ]
+      },
+      {
+        "heading": "ความสำคัญระดับโลกต่อการสำรวจดวงจันทร์ยุคใหม่",
+        "paragraphs": [
+          "บลูโกสต์ภารกิจ 1 นับเป็นจุดเปลี่ยนสำคัญของการบินอวกาศเชิงพาณิชย์ หลังความพยายามของเอกชนหลายครั้งระหว่าง ค.ศ. 2023 ถึง 2024 ประสบปัญหาแรงขับหรือยานเอียงล้มขณะลงจอด การลดระดับอย่างแม่นยำ การตั้งตรงอย่างมั่นคง และการปฏิบัติภารกิจหลักครบถ้วนภายใต้สัญญาเหมาจ่ายราคาคงที่ ช่วยพิสูจน์ว่าผู้ให้บริการเอกชนสามารถส่งมอบภารกิจห้วงอวกาศลึกได้อย่างน่าเชื่อถือและเสริมความเชื่อมั่นต่อโครงการ CLPS",
+          "ชุดข้อมูลจากมาเรครีเซียม ทั้งแรงปะทะของไอพ่นต่อพื้นดิน เทคนิคควบคุมฝุ่น ความร้อนใต้ผิว และการนำร่องด้วยดาวเทียม ล้วนกลายเป็นมาตรฐานวิศวกรรมโดยตรงสำหรับภารกิจอาร์เทมิสที่จะส่งมนุษย์ลงจอดใกล้ขั้วใต้ดวงจันทร์ ยิ่งกว่านั้น ความสำเร็จนี้ยังวางรากฐานให้ภารกิจเอกชนรุ่นถัดไปสู่ด้านไกลและขั้วดวงจันทร์ อันเป็นการเปลี่ยนผ่านจากยุคที่รัฐผูกขาดสู่เศรษฐกิจดวงจันทร์เชิงพาณิชย์อย่างแท้จริง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA · Blue Ghost touches down",
+        "url": "https://www.nasa.gov/blogs/missions/2025/03/02/nasa-science-touches-down-on-moon-aboard-firefly-aerospace-lander/"
+      },
+      {
+        "label": "NASA · ภาพรวมภารกิจบลูโกสต์ (Blue Ghost)",
+        "url": "https://www.nasa.gov/mission/blue-ghost"
+      },
+      {
+        "label": "NASA · โครงการ Commercial Lunar Payload Services (CLPS)",
+        "url": "https://www.nasa.gov/commercial-lunar-payload-services"
+      },
+      {
+        "label": "Firefly Aerospace · Blue Ghost Mission 1",
+        "url": "https://fireflyspace.com/missions/blue-ghost-mission-1/"
+      }
+    ]
+  }
+}

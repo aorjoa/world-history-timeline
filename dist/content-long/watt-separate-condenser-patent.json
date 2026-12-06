@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A patent for saving steam and fuel",
+        "paragraphs": [
+          "In 1769 James Watt obtained a patent for improvements intended to reduce the consumption of steam and fuel in fire engines, the contemporary term for steam engines. The separate condenser was central to the invention. The date marks legal protection for a developing system, not the first moment anyone used steam to perform mechanical work.",
+          "Earlier engines, especially those associated with Thomas Newcomen, already served important industrial purposes. Watt’s contribution arose from investigating their wasteful heating and cooling cycle. His work is therefore best understood as a major transformation of existing technology rather than the creation of the entire steam engine in a single act."
+        ]
+      },
+      {
+        "heading": "The cylinder’s conflicting requirements",
+        "paragraphs": [
+          "In an atmospheric engine, steam was condensed to create a low-pressure space so that atmospheric pressure could drive the piston. Cooling the cylinder helped produce that effect, but the cylinder then had to be heated again when fresh steam entered. Repeatedly warming and cooling the same material wasted energy.",
+          "Watt’s insight was to separate functions that required different temperatures. Steam could condense in a distinct vessel kept cold while the working cylinder remained hot. The two parts communicated through the system, allowing condensation to produce its useful effect without imposing the same repeated cooling on the cylinder."
+        ]
+      },
+      {
+        "heading": "A principle that required engineering",
+        "paragraphs": [
+          "Watt developed experimental arrangements in the 1760s, including condensers that survive in museum collections. Making a promising model into a full-scale industrial machine proved difficult. Seals, pumps, pipework, manufacturing accuracy, and the removal of air and condensed water all affected performance.",
+          "This gap between concept and application is central to the milestone. A patent can define an inventive arrangement, but it cannot guarantee that every practical component is already reliable. The separate condenser’s significance depended on the continued work needed to preserve the desired pressure and temperature relationships in actual operating conditions."
+        ]
+      },
+      {
+        "heading": "Partnership and industrial deployment",
+        "paragraphs": [
+          "Watt’s later partnership with Matthew Boulton helped supply the business organization and resources necessary to develop and market engines. Workshops, skilled makers, customers, and installation practices were part of the technology’s success. The inventor’s calculations and experiments became economically influential through a broader production network.",
+          "Subsequent developments expanded the range of tasks that steam engines could perform, including rotary applications. Those later mechanisms should not all be assigned to the 1769 patent. A clearer history follows the sequence from fuel-saving principle to workable pumping engines and then to additional arrangements serving different kinds of machinery."
+        ]
+      },
+      {
+        "heading": "Why efficiency changed the possibilities",
+        "paragraphs": [
+          "Using less fuel for a given amount of useful work could improve the economics of power, especially where coal was expensive to transport. The benefit depended on local conditions, engine design, and the task being performed. Efficiency was not merely an abstract percentage; it could affect where a machine was worthwhile and how often it could operate.",
+          "The milestone consequently links thermodynamic reasoning, material skill, legal protection, and industrial organization. Watt did not single-handedly cause the Industrial Revolution, nor did the patent immediately replace every earlier engine. It established a highly consequential approach to managing heat within a machine, whose influence grew through sustained engineering and commercial development over subsequent decades."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science Museum: Separate condenser patent",
+        "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
+      },
+      {
+        "label": "Science Museum: James Watt biography",
+        "url": "https://collection.sciencemuseumgroup.org.uk/people/ap24508/watt-james"
+      },
+      {
+        "label": "Powerhouse: 1769 patent specification",
+        "url": "https://collection.powerhouse.com.au/object/119115"
+      },
+      {
+        "label": "Historic Environment Scotland: James Watt",
+        "url": "https://www.historicenvironment.scot/about-us/our-work/commemorative-plaques/explore/james-watt/"
+      },
+      {
+        "label": "Science Museum: 1765 condenser",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765"
+      },
+      {
+        "label": "Science Museum: Boulton and Watt 1788 engine",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50948/rotative-steam-engine-by-boulton-and-watt-1788"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "สิทธิบัตรสำหรับประหยัดไอน้ำและเชื้อเพลิง",
+        "paragraphs": [
+          "ค.ศ. 1769 เจมส์ วัตต์ได้รับสิทธิบัตรปรับปรุงเครื่องจักรที่มุ่งลดการใช้ไอน้ำและเชื้อเพลิง ในภาษาเวลานั้นเรียกเครื่องจักรไฟ ตัวควบแน่นแยกเป็นหัวใจของสิ่งประดิษฐ์ วันที่จึงหมายถึงการคุ้มครองทางกฎหมายของระบบที่กำลังพัฒนา ไม่ใช่ครั้งแรกที่มนุษย์ใช้ไอน้ำทำงานกล",
+          "เครื่องรุ่นก่อน โดยเฉพาะแบบของโทมัส นิวโคเมน ใช้ในอุตสาหกรรมสำคัญอยู่แล้ว ผลงานวัตต์มาจากการตรวจวงจรร้อนเย็นที่สูญเปล่า จึงควรเข้าใจว่าเป็นการเปลี่ยนเทคโนโลยีเดิมอย่างมาก แทนเรื่องเล่าว่าคนเดียวสร้างเครื่องจักรไอน้ำทั้งหมดขึ้นในครั้งเดียวโดยไม่มีฐานก่อนหน้า"
+        ]
+      },
+      {
+        "heading": "กระบอกสูบที่ต้องร้อนและเย็นสลับกัน",
+        "paragraphs": [
+          "ในเครื่องแบบใช้ความดันบรรยากาศ ไอน้ำถูกควบแน่นเพื่อสร้างบริเวณความดันต่ำ แล้วความดันภายนอกผลักลูกสูบ การทำกระบอกเย็นช่วยให้เกิดผล แต่เมื่อไอน้ำใหม่เข้าก็ต้องอุ่นกระบอกอีก การทำวัสดุเดิมร้อนเย็นซ้ำจึงใช้พลังงานส่วนหนึ่งไปโดยไม่เกิดงานที่ต้องการ",
+          "วัตต์แยกหน้าที่ซึ่งต้องใช้อุณหภูมิต่างกัน ไอน้ำควบแน่นในภาชนะอีกใบที่รักษาให้เย็น ขณะที่กระบอกทำงานยังร้อน ทั้งสองสื่อสารผ่านระบบ จึงใช้ผลของการควบแน่นได้โดยไม่ต้องทำกระบอกเย็นซ้ำแบบเดิม การจัดความร้อนในตำแหน่งเหมาะจึงเป็นแก่นของการปรับปรุง"
+        ]
+      },
+      {
+        "heading": "หลักการที่ยังต้องสร้างให้ทำงาน",
+        "paragraphs": [
+          "วัตต์พัฒนาอุปกรณ์ทดลองในทศวรรษ 1760 รวมทั้งตัวควบแน่นที่ยังอยู่ในพิพิธภัณฑ์ การนำแบบจำลองที่มีแนวโน้มดีไปเป็นเครื่องขนาดจริงกลับยาก ซีล ปั๊ม ท่อ ความเที่ยงของการผลิต และการเอาอากาศกับน้ำที่ควบแน่นออก ล้วนส่งผลต่อสมรรถนะ",
+          "ช่องว่างระหว่างแนวคิดกับการใช้จริงเป็นหัวใจของหมุดหมาย สิทธิบัตรระบุการจัดระบบที่สร้างสรรค์ได้ แต่ไม่รับประกันว่าทุกชิ้นพร้อมเชื่อถือ ความสำคัญของตัวควบแน่นจึงขึ้นกับงานต่อเนื่องที่รักษาความดันและอุณหภูมิตามต้องการในสภาพทำงานจริง การประดิษฐ์กับการผลิตให้สำเร็จจึงเกี่ยวข้องแต่ไม่เหมือนกัน"
+        ]
+      },
+      {
+        "heading": "หุ้นส่วนและเครือข่ายอุตสาหกรรม",
+        "paragraphs": [
+          "ความร่วมมือภายหลังกับแมทธิว โบลตันช่วยให้มีทรัพยากรและองค์กรธุรกิจสำหรับพัฒนากับจำหน่ายเครื่อง โรงงาน ช่าง ลูกค้า และการติดตั้งเป็นส่วนของความสำเร็จ การคำนวณและทดลองของผู้ประดิษฐ์กลายเป็นอิทธิพลเศรษฐกิจผ่านเครือข่ายผลิตที่กว้างกว่า",
+          "การพัฒนารุ่นต่อมาขยายชนิดงาน รวมถึงการให้การเคลื่อนหมุน แต่ไม่ควรนำกลไกภายหลังทั้งหมดไปใส่ในสิทธิบัตร ค.ศ. 1769 ประวัติที่ชัดควรตามลำดับจากหลักประหยัดเชื้อเพลิง ไปสู่เครื่องสูบน้ำใช้จริง และการเพิ่มส่วนต่าง ๆ เพื่อขับเครื่องจักรหลายชนิดในเวลาต่อมา"
+        ]
+      },
+      {
+        "heading": "ประสิทธิภาพเปลี่ยนทางเลือกอย่างไร",
+        "paragraphs": [
+          "การใช้เชื้อเพลิงน้อยลงสำหรับงานเท่ากันเปลี่ยนความคุ้มค่าของพลังงาน โดยเฉพาะที่ขนถ่านหินแพง ประโยชน์ขึ้นกับพื้นที่ การออกแบบ และงานที่ทำ ประสิทธิภาพจึงไม่ใช่เพียงตัวเลขนามธรรม แต่อาจกำหนดว่าเครื่องเหมาะกับที่ใดและเปิดใช้งานบ่อยแค่ไหน ภายใต้ข้อจำกัดต้นทุนจริงของผู้ใช้",
+          "หมุดหมายเชื่อมเหตุผลเรื่องความร้อน ทักษะวัสดุ การคุ้มครองสิทธิ และการจัดอุตสาหกรรม วัตต์ไม่ได้ทำให้การปฏิวัติอุตสาหกรรมเกิดคนเดียว และสิทธิบัตรไม่ได้แทนเครื่องเดิมทุกแห่งทันที แต่ตั้งแนวทางจัดการความร้อนภายในเครื่องที่สำคัญอย่างยิ่ง อิทธิพลโตผ่านวิศวกรรมกับธุรกิจหลายทศวรรษ การเห็นทุกส่วนทำให้เข้าใจว่าความคิดที่ดีต้องเดินทางไกลเพียงใดกว่าจะเปลี่ยนวิถีการผลิตได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science Museum: Separate condenser patent",
+        "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
+      },
+      {
+        "label": "Science Museum: James Watt biography",
+        "url": "https://collection.sciencemuseumgroup.org.uk/people/ap24508/watt-james"
+      },
+      {
+        "label": "Powerhouse: 1769 patent specification",
+        "url": "https://collection.powerhouse.com.au/object/119115"
+      },
+      {
+        "label": "Historic Environment Scotland: James Watt",
+        "url": "https://www.historicenvironment.scot/about-us/our-work/commemorative-plaques/explore/james-watt/"
+      },
+      {
+        "label": "Science Museum: 1765 condenser",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765"
+      },
+      {
+        "label": "Science Museum: Boulton and Watt 1788 engine",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50948/rotative-steam-engine-by-boulton-and-watt-1788"
+      }
+    ]
+  }
+}

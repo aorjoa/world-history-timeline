@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "From Petascale to the Exascale Threshold",
+        "paragraphs": [
+          "In 2008, the supercomputer Roadrunner crossed the petascale barrier by executing one quadrillion floating-point operations per second, setting a milestone that shaped scientific computing for over a decade. Reaching the next thousandfold leap, one exaflop or one quintillion operations per second, required overcoming severe limits in processor density, memory bandwidth, and electrical power consumption, because traditional clock-frequency scaling had stalled across semiconductor manufacturing.",
+          "To meet that challenge, the United States Department of Energy organized a multi-laboratory effort through its Exascale Computing Project, investing concurrently in hardware co-design, scalable system software, and scientific simulation codes. At Oak Ridge National Laboratory in Tennessee, engineers built upon leadership machines including Jaguar, Titan, and Summit. Rather than enlarging older designs, Oak Ridge partnered with Hewlett Packard Enterprise and AMD to build an integrated exascale system."
+        ]
+      },
+      {
+        "heading": "Heterogeneous Architecture and Co-Design",
+        "paragraphs": [
+          "Installed at the Oak Ridge Leadership Computing Facility, Frontier was built on the HPE Cray EX architecture across 74 liquid-cooled cabinets housing 9,408 compute nodes. Each node pairs an optimized 64-core AMD EPYC central processor with four AMD Instinct MI250X graphics accelerators, totaling 8,730,112 cores across the machine. Concentrating numerical work inside parallel GPU accelerators with coherent CPU links minimized costly data movement between processors.",
+          "Coordinating nearly ten thousand compute nodes without creating communication delays demanded a specialized network fabric. Frontier employs the HPE Slingshot-11 interconnect, which routes data dynamically to avoid congestion during massive simulations. Equally crucial was power efficiency: operating within a 21.1-megawatt envelope on its benchmark run, Frontier achieved 52.23 gigaflops per watt, while its single-cabinet Test and Development System topped the June 2022 Green500 energy-efficiency ranking."
+        ]
+      },
+      {
+        "heading": "The May 2022 TOP500 Benchmark",
+        "paragraphs": [
+          "On May 30, 2022, in the 59th edition of the TOP500 list published for June 2022, Frontier debuted at number one worldwide, ending the two-year reign of Japan's Fugaku supercomputer at RIKEN. Running the 64-bit High-Performance Linpack benchmark, Frontier recorded a sustained speed of 1.102 exaflops against a theoretical peak of 1.685 exaflops, becoming the first publicly ranked TOP500 system to cross the exascale threshold.",
+          "Beyond double-precision linear algebra, Frontier demonstrated substantial capability on mixed-precision artificial intelligence workloads, reaching 6.86 exaflops on the HPL-AI benchmark. On the June 2022 TOP500 list, its Linpack score exceeded the combined output of the next seven supercomputers ranked second through eighth, from Fugaku to Selene. That verified run proved that GPU-accelerated architectures could scale across millions of cores under standardized international evaluation."
+        ]
+      },
+      {
+        "heading": "Immediate Scientific and Operational Rollout",
+        "paragraphs": [
+          "Following the May 2022 benchmark announcement, Oak Ridge specialists carried out months of acceptance testing, software tuning, and early science allocations before opening Frontier to broader research communities in 2023. Early teams adapted simulation codes prepared under the Exascale Computing Project to run on AMD's ROCm software ecosystem, allowing researchers to model fusion-plasma turbulence, kilometer-scale global cloud dynamics, and detailed combustion inside advanced power-generation turbines.",
+          "In materials science and biomedicine, Frontier enabled scientists to screen massive libraries of molecular compounds for drug discovery and compute quantum-mechanical interactions across thousands of atoms at once. Astrophysics groups used its high-bandwidth memory and interconnect speed to trace supernova explosions and cosmic structure formation in finer detail. Combining physics-based solvers with deep learning on one machine accelerated workflows that previously required separate clusters."
+        ]
+      },
+      {
+        "heading": "Global Significance in the Exascale Era",
+        "paragraphs": [
+          "Frontier's achievement opened a new chapter in global high-performance computing competition and collaboration. Within the United States, it served as the vanguard of the Department of Energy's exascale fleet, followed by Aurora at Argonne National Laboratory and El Capitan at Lawrence Livermore National Laboratory. Worldwide, its debut showed that sustained investment in semiconductor co-design, liquid cooling, and open scientific software had become vital to technological leadership.",
+          "Over the longer term, crossing the exascale threshold expanded what computational science could attempt in climate prediction, clean energy engineering, and fundamental physics. Rather than treating extreme computing purely as a race for peak arithmetic speed, Frontier demonstrated that dramatic gains in performance per watt were attainable at national-facility scale. Its architectural and software lessons continue to guide both scientific supercomputers and large-scale artificial intelligence infrastructure."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oak Ridge National Laboratory · Frontier breaks the exascale barrier",
+        "url": "https://www.ornl.gov/news/frontier-supercomputer-debuts-worlds-fastest-breaking-exascale-barrier/"
+      },
+      {
+        "label": "TOP500 · June 2022 TOP500 List",
+        "url": "https://www.top500.org/lists/top500/2022/06/"
+      },
+      {
+        "label": "U.S. Department of Energy · DOE Supercomputing Launches the Exascale Era",
+        "url": "https://www.energy.gov/articles/frontier-doe-supercomputing-launches-exascale-era"
+      },
+      {
+        "label": "Oak Ridge Leadership Computing Facility · Frontier System Overview",
+        "url": "https://www.olcf.ornl.gov/frontier/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จากยุคเพตาสเกลสู่กำแพงเอกซาสเกล",
+        "paragraphs": [
+          "ในปี 2008 ซูเปอร์คอมพิวเตอร์โรดรันเนอร์ก้าวข้ามระดับเพตาสเกลด้วยความเร็วหนึ่งพันล้านล้านคำสั่งต่อวินาที วางรากฐานให้วงการคำนวณสมรรถนะสูงมานานกว่าทศวรรษ แต่การก้าวสู่ระดับเอกซาสเกลซึ่งเร็วกว่าเดิมหนึ่งพันเท่าต้องเผชิญข้อจำกัดด้านความหนาแน่นของชิป แบนด์วิดท์หน่วยความจำ และพลังงานไฟฟ้า เมื่อการเพิ่มความถี่สัญญาณนาฬิกาแบบเดิมถึงจุดอิ่มตัว",
+          "เพื่อฝ่าขีดจำกัดดังกล่าว กระทรวงพลังงานสหรัฐอเมริกาจึงริเริ่มโครงการคอมพิวเตอร์ระดับเอกซาสเกล โดยลงทุนพร้อมกันทั้งการออกแบบร่วมระหว่างฮาร์ดแวร์กับซอฟต์แวร์ระบบและชุดโปรแกรมวิจัย ห้องปฏิบัติการแห่งชาติโอ๊กริดจ์ในรัฐเทนเนสซีต่อยอดประสบการณ์จากเครื่องรุ่นก่อนอย่างจากัวร์ ไททัน และซัมมิต แล้วร่วมมือกับบริษัทฮิวเลตต์ แพคการ์ด เอนเทอร์ไพรส์ และเอเอ็มดี เพื่อสร้างระบบใหม่ตั้งแต่ต้น"
+        ]
+      },
+      {
+        "heading": "สถาปัตยกรรมแบบผสมและการออกแบบร่วม",
+        "paragraphs": [
+          "ฟรอนเทียร์ติดตั้ง ณ ศูนย์คอมพิวเตอร์สมรรถนะสูงโอ๊กริดจ์ บนแพลตฟอร์ม HPE Cray EX จำนวน 74 ตู้ระบายความร้อนด้วยของเหลว ประกอบด้วยโหนดประมวลผล 9,408 โหนด แต่ละโหนดจับคู่ซีพียู AMD EPYC แบบ 64 คอร์ กับตัวเร่งประมวลผลกราฟิก AMD Instinct MI250X สี่ตัว รวมทั้งระบบมีแกนประมวลผล 8,730,112 คอร์ ช่วยลดการเคลื่อนย้ายข้อมูลที่สิ้นเปลืองพลังงานระหว่างหน่วยประมวลผล",
+          "การเชื่อมโยงโหนดเกือบหนึ่งหมื่นชุดโดยไม่ให้เกิดคอขวดจำเป็นต้องใช้โครงข่ายความเร็วสูงเฉพาะทาง ฟรอนเทียร์ใช้เครือข่าย HPE Slingshot-11 ที่จัดเส้นทางข้อมูลแบบพลวัตเพื่อลดความแออัดระหว่างการจำลองขนาดใหญ่ ขณะเดียวกันระบบใช้พลังงานราว 21.1 เมกะวัตต์ในการทดสอบ และทำประสิทธิภาพได้ 52.23 กิกะฟลอปต่อวัตต์ ส่วนชุดทดสอบและพัฒนาของฟรอนเทียร์ยังครองอันดับหนึ่งบนตาราง Green500 เดือนมิถุนายน 2022"
+        ]
+      },
+      {
+        "heading": "ผลทดสอบ TOP500 ในเดือนพฤษภาคม 2022",
+        "paragraphs": [
+          "เมื่อวันที่ 30 พฤษภาคม 2022 ในการจัดอันดับ TOP500 ครั้งที่ 59 สำหรับเดือนมิถุนายน 2022 ฟรอนเทียร์เปิดตัวเป็นอันดับหนึ่งของโลก แทนที่ซูเปอร์คอมพิวเตอร์ฟูกากุของสถาบันวิจัยริเก็นจากญี่ปุ่นที่ครองตำแหน่งมานานสองปี ผลทดสอบ High-Performance Linpack แบบ 64 บิตของฟรอนเทียร์ทำได้ 1.102 เอกซาฟลอป จากค่าสูงสุดตามทฤษฎี 1.685 เอกซาฟลอป นับเป็นระบบแรกในอันดับ TOP500 ที่เปิดเผยผลระดับเอกซาสเกล",
+          "นอกเหนือจากคณิตศาสตร์ความแม่นยำสองเท่าแบบดั้งเดิม ฟรอนเทียร์ยังแสดงศักยภาพด้านปัญญาประดิษฐ์แบบความแม่นยำผสม โดยทำสถิติ 6.86 เอกซาฟลอปบนเกณฑ์ HPL-AI ความเร็วจากการทดสอบ Linpack ของฟรอนเทียร์ยังสูงกว่ากำลังคำนวณรวมของซูเปอร์คอมพิวเตอร์อันดับสองถึงแปดในบัญชี TOP500 เดือนมิถุนายน 2022 ซึ่งพิสูจน์ว่าสถาปัตยกรรมที่ใช้จีพียูเป็นหลักสามารถขยายขนาดผ่านแกนประมวลผลหลายล้านแกนได้อย่างเสถียร"
+        ]
+      },
+      {
+        "heading": "การเปิดใช้งานจริงและงานวิจัยระยะแรก",
+        "paragraphs": [
+          "หลังการประกาศอันดับในเดือนพฤษภาคม 2022 ทีมวิศวกรที่โอ๊กริดจ์ได้ทดสอบระบบ ปรับจูนซอฟต์แวร์ และจัดสรรเวลาวิจัยระยะเริ่มต้น ก่อนเปิดให้นักวิทยาศาสตร์ทั่วไปเข้าใช้งานเต็มรูปแบบในปี 2023 คณะวิจัยรุ่นแรกนำชุดโปรแกรมจากโครงการเอกซาสเกลมาปรับใช้กับระบบซอฟต์แวร์ ROCm เพื่อจำลองความปั่นป่วนของพลาสมาในเตาปฏิกรณ์ฟิวชัน พลวัตของเมฆระดับกิโลเมตรในแบบจำลองภูมิอากาศโลก และการเผาไหม้ในกังหันพลังงานรุ่นใหม่",
+          "ในสาขาวัสดุศาสตร์และชีวการแพทย์ ฟรอนเทียร์ช่วยให้นักวิจัยคัดกรองสารประกอบระดับโมเลกุลจำนวนมหาศาลเพื่อพัฒนายา และคำนวณอันตรกิริยาเชิงควอนตัมของอะตอมนับพันพร้อมกัน ฝ่ายฟิสิกส์ดาราศาสตร์ใช้หน่วยความจำแบนด์วิดท์สูงในการติดตามการระเบิดของซูเปอร์โนวาและโครงสร้างจักรวาลอย่างละเอียด การผสานแบบจำลองฟิสิกส์เข้ากับการเรียนรู้เชิงลึกบนเครื่องเดียวกันช่วยเร่งกระบวนการวิจัยที่เดิมต้องแยกคลัสเตอร์"
+        ]
+      },
+      {
+        "heading": "ความสำคัญระดับโลกในยุคเอกซาสเกล",
+        "paragraphs": [
+          "ความสำเร็จของฟรอนเทียร์เปิดฉากยุคใหม่ของการแข่งขันและความร่วมมือด้านคอมพิวเตอร์สมรรถนะสูงระดับโลก ภายในสหรัฐอเมริกา ฟรอนเทียร์ทำหน้าที่เป็นหัวหอกของกองทัพเครื่องเอกซาสเกลของกระทรวงพลังงาน ก่อนจะตามมาด้วยเครื่องออโรรา ณ ห้องปฏิบัติการแห่งชาติอาร์กอนน์ และเอลแคปิทาน ณ ห้องปฏิบัติการแห่งชาติลอว์เรนซ์ลิเวอร์มอร์ สะท้อนว่าการลงทุนร่วมด้านชิป ระบบหล่อเย็น และซอฟต์แวร์เปิดเป็นหัวใจของความเป็นผู้นำทางเทคโนโลยี",
+          "ในระยะยาว การก้าวข้ามเกณฑ์เอกซาสเกลได้ขยายขอบเขตคำถามทางวิทยาศาสตร์ที่มนุษย์สามารถจำลองได้ ทั้งการพยากรณ์การเปลี่ยนแปลงสภาพภูมิอากาศ วิศวกรรมพลังงานสะอาด และฟิสิกส์พื้นฐาน ฟรอนเทียร์ไม่เพียงแข่งขันด้านความเร็วสูงสุด แต่ยังพิสูจน์ว่าศูนย์วิจัยระดับชาติสามารถเพิ่มประสิทธิภาพพลังงานต่อวัตต์ได้อย่างก้าวกระโดด บทเรียนด้านสถาปัตยกรรมและซอฟต์แวร์ของระบบนี้ยังคงเป็นรากฐานให้ทั้งซูเปอร์คอมพิวเตอร์และโครงสร้างพื้นฐานปัญญาประดิษฐ์ยุคใหม่"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ห้องปฏิบัติการแห่งชาติโอ๊กริดจ์ · ฟรอนเทียร์ก้าวข้ามกำแพงเอกซาสเกล",
+        "url": "https://www.ornl.gov/news/frontier-supercomputer-debuts-worlds-fastest-breaking-exascale-barrier/"
+      },
+      {
+        "label": "TOP500 · รายชื่ออันดับซูเปอร์คอมพิวเตอร์โลก เดือนมิถุนายน 2022",
+        "url": "https://www.top500.org/lists/top500/2022/06/"
+      },
+      {
+        "label": "กระทรวงพลังงานสหรัฐอเมริกา · ซูเปอร์คอมพิวเตอร์ DOE เปิดศักราชเอกซาสเกล",
+        "url": "https://www.energy.gov/articles/frontier-doe-supercomputing-launches-exascale-era"
+      },
+      {
+        "label": "ศูนย์คอมพิวเตอร์สมรรถนะสูงโอ๊กริดจ์ · ข้อมูลระบบฟรอนเทียร์",
+        "url": "https://www.olcf.ornl.gov/frontier/"
+      }
+    ]
+  }
+}

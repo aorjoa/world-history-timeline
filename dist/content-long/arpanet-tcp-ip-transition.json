@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A coordinated change on New Year’s Day",
+        "paragraphs": [
+          "On 1 January 1983 ARPANET reached the scheduled transition from its older host protocol, NCP, to the TCP/IP protocol suite. The event is often called a flag day because participating systems had to move toward a common operational standard. It was a major milestone in the development of the Internet, though neither networking nor TCP/IP began on that single day.",
+          "The transition followed years of design, implementation, and testing. A published plan, RFC 801, described the stages needed to prepare hosts and services. The visible date therefore represented the culmination of distributed work, not a switch that one operator could throw to transform every machine without preparation."
+        ]
+      },
+      {
+        "heading": "Connecting networks with different characteristics",
+        "paragraphs": [
+          "ARPANET had demonstrated packet-switched communication among computers, but a broader challenge was to connect different networks without requiring each one to adopt the same internal technology. Internetworking made those differences part of the design problem. Computers needed a common way to exchange information across boundaries between networks.",
+          "TCP/IP offered a layered approach. The Internet Protocol provided a means of addressing and forwarding packets, while the Transmission Control Protocol supported reliable communication between endpoints. The distinction allowed the network to move individual packets without guaranteeing every application’s entire conversation at every intermediate step."
+        ]
+      },
+      {
+        "heading": "Reliability without assuming a perfect network",
+        "paragraphs": [
+          "Packets can be lost, delayed, duplicated, or delivered out of order. TCP manages such difficulties through mechanisms that allow endpoints to track data and arrange retransmission when needed. This does not make the underlying networks infallible; it creates a service that can work despite some imperfections in their behavior.",
+          "The separation of responsibilities was important to growth. A network could participate in the larger system through appropriate connections and agreed protocols, while retaining its own internal arrangements. The architecture was not tied to a single vendor’s computer or one kind of physical link, making continued expansion more practical."
+        ]
+      },
+      {
+        "heading": "A transition involving people and software",
+        "paragraphs": [
+          "Moving away from NCP required hosts to install and test working implementations and ensure that applications could operate with the new protocols. Services such as electronic mail and remote access depended on that preparation. A standard written on paper was not enough: administrators and developers had to make systems interoperate.",
+          "Historical accounts emphasize the January deadline, but technical changes unfolded through preparation, temporary arrangements, and follow-up work. It is more accurate to see a coordinated migration than an instant worldwide birth. Most people outside the research and defense networking communities did not suddenly acquire Internet access in January 1983."
+        ]
+      },
+      {
+        "heading": "A foundation distinct from the later Web",
+        "paragraphs": [
+          "The transition helped ARPANET become part of a larger network of networks. Later developments in naming, routing, backbone networks, and public connectivity extended that foundation. The World Wide Web arrived years afterward as an application using the Internet; it was not what the 1983 protocol change introduced.",
+          "This milestone highlights the power of shared interfaces and coordinated adoption. The underlying achievement was an architecture that could connect diverse systems while assigning responsibilities clearly enough for independent implementations to work together. The Internet’s later scale depended on many additional decisions, but the TCP/IP transition supplied a durable operational foundation on which those developments could build."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Internet Society: Brief Internet history",
+        "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+      },
+      {
+        "label": "RFC Editor: NCP TCP transition plan",
+        "url": "https://www.rfc-editor.org/info/rfc801/"
+      },
+      {
+        "label": "Internet Society: 1983 transition anniversary",
+        "url": "https://www.internetsociety.org/news/press-releases/2013/new-years-day-marks-30th-anniversary-of-major-milestone-for-global-internet/"
+      },
+      {
+        "label": "DARPA: ARPANET history",
+        "url": "https://www.darpa.mil/news/features/arpanet"
+      },
+      {
+        "label": "Computer History Museum: 1980s Internet",
+        "url": "https://www.computerhistory.org/internethistory/1980s/"
+      },
+      {
+        "label": "IEEE Communications Society: TCP design",
+        "url": "https://www.comsoc.org/node/19581"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การเปลี่ยนมาตรฐานร่วมในวันปีใหม่",
+        "paragraphs": [
+          "วันที่ 1 มกราคม ค.ศ. 1983 อาร์พาเน็ตถึงกำหนดเปลี่ยนจากโพรโทคอลเอ็นซีพีไปใช้ชุดทีซีพีไอพี เหตุการณ์มักเรียกแฟล็กเดย์ เพราะระบบที่ร่วมต้องย้ายเข้ามาตรฐานปฏิบัติการเดียวกัน นี่เป็นหมุดหมายใหญ่ของอินเทอร์เน็ต แต่เครือข่ายและทีซีพีไอพีไม่ได้เกิดทั้งหมดในวันเดียว",
+          "ก่อนกำหนดมีการออกแบบ พัฒนา และทดสอบหลายปี แผนที่เผยแพร่ในอาร์เอฟซี 801 อธิบายขั้นเตรียมเครื่องกับบริการ วันที่มองเห็นจึงเป็นผลรวมของงานกระจายหลายแห่ง ไม่ใช่สวิตช์ที่เจ้าหน้าที่คนเดียวกดแล้วเปลี่ยนทุกเครื่องได้โดยไม่มีการเตรียม"
+        ]
+      },
+      {
+        "heading": "เชื่อมเครือข่ายที่มีลักษณะต่างกัน",
+        "paragraphs": [
+          "อาร์พาเน็ตแสดงความเป็นไปได้ของการสื่อสารแบบแพ็กเก็ตระหว่างคอมพิวเตอร์แล้ว แต่โจทย์กว้างกว่าคือเชื่อมหลายเครือข่ายโดยไม่บังคับทุกแห่งใช้เทคโนโลยีภายในเดียวกัน การเชื่อมข้ามเครือข่ายทำให้ความแตกต่างกลายเป็นส่วนของปัญหาออกแบบ เครื่องต้องมีวิธีร่วมแลกเปลี่ยนข้อมูลข้ามขอบเขต",
+          "ทีซีพีไอพีแบ่งหน้าที่เป็นชั้น ไอพีให้การระบุที่อยู่และส่งต่อแพ็กเก็ต ส่วนทีซีพีสนับสนุนการสื่อสารเชื่อถือได้ระหว่างปลายทาง การแยกช่วยให้เครือข่ายขนชิ้นข้อมูลโดยไม่ต้องรับประกันบทสนทนาทั้งหมดของทุกแอปพลิเคชันในทุกจุดผ่านทาง หน้าที่บางส่วนจึงอยู่ใกล้ผู้ใช้มากกว่า"
+        ]
+      },
+      {
+        "heading": "ความน่าเชื่อถือบนทางที่ไม่สมบูรณ์",
+        "paragraphs": [
+          "แพ็กเก็ตอาจสูญหาย ช้า ซ้ำ หรือถึงไม่เรียงลำดับ ทีซีพีจัดการด้วยกลไกติดตามข้อมูลและส่งซ้ำเมื่อจำเป็น วิธีไม่ได้ทำให้เครือข่ายพื้นฐานไม่มีวันผิด แต่สร้างบริการที่ทำงานได้ท่ามกลางความไม่สมบูรณ์บางแบบ การเข้าใจข้อนี้แยกความเชื่อถือของบริการออกจากความสมบูรณ์ของสื่อส่ง",
+          "การแบ่งความรับผิดชอบสำคัญต่อการเติบโต เครือข่ายเข้าร่วมระบบใหญ่ผ่านการเชื่อมและโพรโทคอลที่ตกลง ขณะที่ยังคงการจัดภายในของตน สถาปัตยกรรมไม่ผูกกับคอมพิวเตอร์ผู้ขายเดียวหรือสายเชื่อมชนิดเดียว จึงทำให้การขยายเป็นไปได้มากขึ้น และเปิดให้ผู้พัฒนาอิสระสร้างส่วนที่ทำงานร่วมกัน"
+        ]
+      },
+      {
+        "heading": "งานย้ายระบบมีทั้งคนและซอฟต์แวร์",
+        "paragraphs": [
+          "การเลิกเอ็นซีพีต้องติดตั้งและตรวจโปรแกรมโพรโทคอลบนเครื่อง รวมทั้งทำให้แอปพลิเคชันใช้ชุดใหม่ได้ บริการอย่างจดหมายอิเล็กทรอนิกส์และเข้าเครื่องระยะไกลพึ่งการเตรียม มาตรฐานบนกระดาษจึงยังไม่พอ ผู้ดูแลและผู้พัฒนาต้องทำให้ระบบจริงสื่อสารร่วมกันได้",
+          "เรื่องเล่ามักเน้นกำหนดมกราคม แต่การเปลี่ยนเทคนิคมีทั้งช่วงเตรียม ทางออกชั่วคราว และงานตามหลัง จึงควรมองเป็นการย้ายอย่างประสานมากกว่าการเกิดทั่วโลกทันที คนส่วนใหญ่นอกชุมชนวิจัยและกลาโหมไม่ได้มีการเข้าถึงอินเทอร์เน็ตขึ้นทันใดในเดือนนั้น การแพร่สู่สังคมกว้างต้องใช้พัฒนาการอื่นต่อ"
+        ]
+      },
+      {
+        "heading": "รากฐานที่ต่างจากเว็บรุ่นหลัง",
+        "paragraphs": [
+          "การเปลี่ยนช่วยให้อาร์พาเน็ตเป็นส่วนหนึ่งของเครือข่ายแห่งเครือข่ายที่ใหญ่กว่า ระบบชื่อ การหาเส้นทาง เครือข่ายแกน และการเชื่อมสาธารณะภายหลังขยายฐาน เวิลด์ไวด์เว็บมาทีหลังหลายปีในฐานะแอปพลิเคชันที่ใช้อินเทอร์เน็ต ไม่ใช่สิ่งที่การเปลี่ยนโพรโทคอล ค.ศ. 1983 นำมาโดยตรง",
+          "หมุดหมายเผยพลังของส่วนต่อร่วมและการยอมรับพร้อมกัน ความสำเร็จพื้นฐานคือสถาปัตยกรรมที่เชื่อมระบบต่างชนิดและแบ่งหน้าที่ชัดพอให้การพัฒนาแยกกันทำงานร่วมได้ ขนาดอินเทอร์เน็ตในภายหลังยังพึ่งการตัดสินใจอีกมาก แต่การย้ายสู่ทีซีพีไอพีให้ฐานปฏิบัติการที่คงทน การมองฐานแยกจากบริการที่เกิดบนฐานช่วยอ่านลำดับประวัติได้แม่นยำกว่าเดิม"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Internet Society: Brief Internet history",
+        "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+      },
+      {
+        "label": "RFC Editor: NCP TCP transition plan",
+        "url": "https://www.rfc-editor.org/info/rfc801/"
+      },
+      {
+        "label": "Internet Society: 1983 transition anniversary",
+        "url": "https://www.internetsociety.org/news/press-releases/2013/new-years-day-marks-30th-anniversary-of-major-milestone-for-global-internet/"
+      },
+      {
+        "label": "DARPA: ARPANET history",
+        "url": "https://www.darpa.mil/news/features/arpanet"
+      },
+      {
+        "label": "Computer History Museum: 1980s Internet",
+        "url": "https://www.computerhistory.org/internethistory/1980s/"
+      },
+      {
+        "label": "IEEE Communications Society: TCP design",
+        "url": "https://www.comsoc.org/node/19581"
+      }
+    ]
+  }
+}

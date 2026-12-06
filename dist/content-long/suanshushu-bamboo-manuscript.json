@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Archaeological Discovery and Early Han Context",
+        "paragraphs": [
+          "Between December 1983 and January 1984, archaeologists excavating Tomb M247 at Zhangjiashan near Jingzhou in Hubei province uncovered a bundle of bamboo strips bearing the Suan shu shu (Writings on Reckoning). Accompanying legal codes—most notably the Ernian lüling (Statutes and Ordinances of the Second Year), issued under Empress Lü—and calendrical texts indicate that the tomb was sealed around 186 BCE during the early Western Han dynasty.",
+          "The tomb belonged to a local civil official whose career bridged the Qin collapse and early Han consolidation. Alongside the mathematical manuscript, his burial goods included bamboo-strip writings on statutory law, judicial cases, medicine, and military affairs. Far from abstract speculation, the Suan shu shu served as an administrator's working manual, demonstrating that numerical proficiency stood alongside legal literacy as a core qualification for local governance."
+        ]
+      },
+      {
+        "heading": "Physical Form and Textual Compilation",
+        "paragraphs": [
+          "Written in early Han clerical script, the Suan shu shu survives on roughly 190 bamboo strips totaling about 7,000 characters, originally bound with cords into a scroll. Conservators identified 69 titled sections, each heading inscribed near the top of a strip for quick reference. Variations in brushwork and personal names such as Wang and Yang on the reverse of several strips suggest multiple scribes copied or checked the text.",
+          "Internal evidence shows that the Suan shu shu was not written by a single theorist, but compiled from older Qin and late Warring States instructional materials. Several sections offer alternative solutions to similar problems or preserve pre-Han administrative terminology. This composite structure reveals how computational rules circulated across regional scribal offices long before imperial editors organized Chinese mathematics into canonical treatises."
+        ]
+      },
+      {
+        "heading": "Algorithmic Methods and Computational Techniques",
+        "paragraphs": [
+          "Each entry follows a concise problem-oriented pattern: a concrete question, a numerical answer, and a step-by-step procedure (shu). Rather than using written symbolic algebra, practitioners calculated with counting rods on a gridded board employing a decimal place-value system. Operations with fractions—finding common denominators, reducing ratios, and multiplying or dividing mixed quantities—form the technical foundation supporting nearly every procedure in the manuscript.",
+          "Beyond basic arithmetic, the manuscript records advanced computational algorithms. It presents direct and inverse proportions, unit conversions, and geometric formulas for areas of rectangles, triangles, trapezoids, and circles, as well as volumes of prisms, cones, and frustums. Remarkably, the text also preserves early applications of double false position—solving linear problems via excess and deficit—alongside iterative approximations for extracting square roots."
+        ]
+      },
+      {
+        "heading": "Mathematical Practice in Han Administration",
+        "paragraphs": [
+          "Nearly all problems in the Suan shu shu reflect the fiscal and logistical demands of an agrarian empire. Local clerks used its rules to calculate grain-milling ratios between unhusked millet and polished rice, assess taxes in kind, apportion labor rations, and compute interest or commodity exchanges in silk and coin. Dedicated sections also estimate granary capacities and earthwork quotas for canals, dikes, and walls.",
+          "Because the Qin and Han dynasties relied on uniform weights and measures to integrate former warring states, reliable calculation functioned as an instrument of imperial control. Miscalculating regional bushel conversions or corvée labor obligations could distort tax revenues and trigger penalties under strict Han statutes. The manuscript thus reveals how standardized arithmetic enabled mid-level officials to survey fields, audit stores, and administer uniform policy."
+        ]
+      },
+      {
+        "heading": "Historiographical Impact and Long-Term Legacy",
+        "paragraphs": [
+          "Before the Zhangjiashan excavation, historians relied mainly on the Jiuzhang suanshu (The Nine Chapters on the Mathematical Art), compiled later in the Han period, as the earliest comprehensive witness to Chinese mathematics. The Suan shu shu pushed direct archaeological evidence back roughly two centuries, proving that sophisticated algorithmic reasoning, fractional arithmetic, and specialized mathematical terminology were already well established by 186 BCE.",
+          "Modern critical editions and translations—notably Christopher Cullen's English study published by the Needham Research Institute in Cambridge—have allowed historians to trace the lineage linking early Han scribal manuals to classical East Asian science. By revealing the administrative origins of the Nine Chapters tradition, the Suan shu shu highlights the emergence of an algorithmic mathematical culture that later shaped scholarship across China, Korea, Japan, and Vietnam."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Needham Research Institute, Cambridge · Suan shu shu",
+        "url": "https://www.nri.cam.ac.uk/1564-2/"
+      },
+      {
+        "label": "Encyclopædia Britannica · East Asian mathematics",
+        "url": "https://www.britannica.com/science/East-Asian-mathematics"
+      },
+      {
+        "label": "MacTutor History of Mathematics Archive · Ancient Chinese mathematics",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Chinese_overview/"
+      },
+      {
+        "label": "Wikipedia · Book on Numbers and Computation",
+        "url": "https://en.wikipedia.org/wiki/Book_on_Numbers_and_Computation"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การค้นพบทางโบราณคดีและบริบทของราชวงศ์ฮั่นตอนต้น",
+        "paragraphs": [
+          "ระหว่างเดือนธันวาคม ค.ศ. 1983 ถึงมกราคม ค.ศ. 1984 นักโบราณคดีขุดค้นสุสานหมายเลข 247 ณ จางเจียซาน ใกล้เมืองจิงโจว มณฑลหูเป่ย์ และพบแถบไม้ไผ่จารึกตำราคณิตศาสตร์ “ซ่วนซู่ซู” (บันทึกว่าด้วยตัวเลขและการคำนวณ) เอกสารกฎหมายที่ฝังร่วมด้วยอย่างบทบัญญัติ “เอ้อร์เหนียนลวี่ลิ่ง” สมัยพระนางหลวี่ไท่โฮ่ว ชี้ว่าสุสานนี้ปิดผนึกเมื่อราว 186 ปีก่อนคริสตกาลในยุคต้นราชวงศ์ฮั่นตะวันตก",
+          "เจ้าของสุสานเป็นขุนนางฝ่ายปกครองระดับท้องถิ่นที่รับราชการตั้งแต่ปลายราชวงศ์ฉินจนถึงยุคต้นราชวงศ์ฮั่น นอกจากตำราคำนวณแล้ว ยังพบแถบไม้ไผ่ด้านกฎหมาย สำนวนคดี การแพทย์ และพิชัยสงคราม สิ่งเหล่านี้แสดงให้เห็นว่า ซ่วนซู่ซู มิใช่ตำราปรัชญา หากเป็นคู่มือปฏิบัติงานของข้าราชการ ซึ่งชี้ว่าทักษะคณิตศาสตร์มีความสำคัญเคียงคู่กับความรู้กฎหมายในการปกครองมณฑลยุคจักรวรรดิ"
+        ]
+      },
+      {
+        "heading": "ลักษณะทางกายภาพและการรวบรวมต้นฉบับ",
+        "paragraphs": [
+          "ต้นฉบับ ซ่วนซู่ซู จารึกด้วยอักษรลี่ซูยุคฮั่นตอนต้นบนแถบไม้ไผ่ราว 190 แถบ รวมประมาณ 7,000 ตัวอักษร ซึ่งเดิมมัดด้วยเชือกเป็นม้วนเอกสาร นักอนุรักษ์จำแนกหัวข้ออิสระได้ 69 เรื่อง โดยเขียนชื่อเรื่องไว้ด้านบนของแถบไม้ไผ่เพื่อความสะดวกในการเปิดค้น ลายมือที่ต่างกันเล็กน้อยและชื่อบุคคลอย่าง หวัง และ หยาง ด้านหลังแถบไม้ไผ่บางชิ้น สะท้อนว่ามีอาลักษณ์หลายคนร่วมคัดลอกและตรวจทาน",
+          "ลักษณะภายในตัวบทบ่งชี้ว่า ซ่วนซู่ซู มิได้แต่งขึ้นโดยนักคณิตศาสตร์คนเดียวอย่างเป็นเอกภาพ แต่เป็นการรวบรวมตำราฝึกหัดจากยุคฉินและปลายยุครณรัฐ หลายตอนบันทึกวิธีคำนวณคู่ขนานสำหรับโจทย์ประเภทเดียวกันหรือยังคงใช้ศัพท์บริหารราชการก่อนสมัยฮั่น โครงสร้างที่ผสมผสานนี้เผยให้เห็นการถ่ายทอดความรู้เชิงปริมาณในสำนักอาลักษณ์ท้องถิ่น ก่อนจะถูกจัดระเบียบเป็นคัมภีร์มาตรฐานในภายหลัง"
+        ]
+      },
+      {
+        "heading": "วิธีคำนวณเชิงอัลกอริทึมและเทคนิคทางคณิตศาสตร์",
+        "paragraphs": [
+          "แต่ละตอนใน ซ่วนซู่ซู ใช้รูปแบบเฉพาะตัวคือตั้งโจทย์ ระบุคำตอบ และแจกแจงขั้นตอนวิธีคำนวณ (ซู่) แทนที่จะเขียนสมการเชิงสัญลักษณ์บนกระดาษ อาลักษณ์ใช้แท่งนับวางบนกระดานตารางด้วยระบบเลขฐานสิบแบบประจำหลัก การคำนวณเศษส่วน ทั้งการทำส่วนให้เท่ากัน การทอนอัตราส่วน และการคูณหารจำนวนคละ ถือเป็นกลไกหลักที่รองรับวิธีแก้ปัญหาแทบทั้งหมดในต้นฉบับฉบับนี้",
+          "นอกจากเลขคณิตพื้นฐานแล้ว ต้นฉบับยังบันทึกอัลกอริทึมขั้นสูง ได้แก่ สัดส่วนตรงและผกผัน การแปลงหน่วยวัด และสูตรหาพื้นที่สี่เหลี่ยมผืนผ้า สามเหลี่ยม สี่เหลี่ยมคางหมู และวงกลม รวมถึงปริมาตรปริซึม กรวย และทรงตัด ที่น่าทึ่งคือการปรากฏของวิธีเกินและขาด (เทียบได้กับกฎตำแหน่งผิดสองครั้ง) และวิธีประมาณค่ารากที่สองสำหรับการรังวัดที่ดิน"
+        ]
+      },
+      {
+        "heading": "การใช้คณิตศาสตร์ในการบริหารและเศรษฐกิจยุคฮั่น",
+        "paragraphs": [
+          "โจทย์เกือบทั้งหมดสะท้อนภารกิจด้านการคลังและพลาธิการของจักรวรรดิเกษตรกรรม เสมียนท้องถิ่นใช้สูตรเหล่านี้คำนวณอัตราขัดสีข้าวเปลือกเป็นข้าวสาร ประเมินภาษีผลผลิต จัดสรรเสบียงแก่แรงงานเกณฑ์ และคิดดอกเบี้ยหรือแลกเปลี่ยนสินค้าระหว่างผ้าไหม เงินเหรียญ และธัญพืช ทั้งยังมีหมวดคำนวณความจุฉางข้าวและปริมาณดินในการขุดคลอง ทำนบ และกำแพงเมือง",
+          "เนื่องจากราชวงศ์ฉินและฮั่นต้องใช้ระบบมาตราชั่งตวงวัดที่เป็นมาตรฐานเดียวในการรวมอาณาจักร ความแม่นยำในการคำนวณจึงเป็นเครื่องมือค้ำจุนอำนาจรัฐและเศรษฐกิจ การคำนวณหน่วยตวงหรือโควตาแรงงานผิดพลาดอาจกระทบต่อรายได้ภาษีและนำไปสู่โทษตามกฎหมายฮั่นอันเข้มงวด ซ่วนซู่ซู จึงเผยให้เห็นบทบาทของเลขคณิตประจำวันในการตรวจสอบคลัง เก็บภาษี และบริหารราชการอย่างสม่ำเสมอ"
+        ]
+      },
+      {
+        "heading": "ความสำคัญทางประวัติศาสตร์วิทยาศาสตร์และมรดกระยะยาว",
+        "paragraphs": [
+          "ก่อนการค้นพบที่จางเจียซาน นักประวัติศาสตร์อาศัยคัมภีร์ “จิ่วจางซ่วนซู่” (เก้าบทแห่งศิลปะการคำนวณ) ซึ่งรวบรวมสมบูรณ์ในสมัยฮั่นและมีอรรถกถาของหลิวฮุยในคริสต์ศตวรรษที่ 3 เป็นหลักฐานหลักของคณิตศาสตร์จีนโบราณ การพบ ซ่วนซู่ซู ได้เลื่อนหลักฐานทางโบราณคดีถอยหลังไปราวสองศตวรรษ พิสูจน์ว่าวิธีคิดเชิงอัลกอริทึม เศษส่วน และศัพท์คณิตศาสตร์มั่นคงแล้วตั้งแต่ 186 ปีก่อนคริสตกาล",
+          "การศึกษาและฉบับแปลเชิงวิพากษ์ในปัจจุบัน โดยเฉพาะผลงานของคริสโตเฟอร์ คัลเลน ที่จัดพิมพ์โดยสถาบันวิจัยนีดแฮมแห่งเคมบริดจ์ ช่วยให้นักวิจัยเชื่อมโยงพัฒนาการจากคู่มืออาลักษณ์ยุคฮั่นตอนต้นสู่คัมภีร์คลาสสิกของเอเชียตะวันออกได้ชัดเจน การเผยให้เห็นรากฐานด้านการปกครองของธรรมเนียม “เก้าบท” ยังตอกย้ำว่าคณิตศาสตร์เชิงขั้นตอนวิธีได้หยั่งรากในจีน ก่อนแผ่ขยายสู่เกาหลี ญี่ปุ่น และเวียดนาม"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "สถาบันวิจัยนีดแฮม เคมบริดจ์ · ซ่วนซู่ซู (Needham Research Institute)",
+        "url": "https://www.nri.cam.ac.uk/1564-2/"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา · คณิตศาสตร์เอเชียตะวันออก (Britannica)",
+        "url": "https://www.britannica.com/science/East-Asian-mathematics"
+      },
+      {
+        "label": "คลังประวัติศาสตร์คณิตศาสตร์ MacTutor · คณิตศาสตร์จีนโบราณ",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Chinese_overview/"
+      },
+      {
+        "label": "วิกิพีเดีย · ซ่วนซู่ซู (Book on Numbers and Computation)",
+        "url": "https://en.wikipedia.org/wiki/Book_on_Numbers_and_Computation"
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A mathematical account of nature",
+        "paragraphs": [
+          "Isaac Newton’s Philosophiae Naturalis Principia Mathematica appeared in 1687. Written in Latin, it brought laws of motion and the analysis of gravitational attraction into a powerful framework for investigating terrestrial and celestial phenomena. Its significance was not simply the announcement that objects fall: it connected different kinds of motion through mathematical relationships that could be compared with observation.",
+          "The book emerged from earlier work and exchanges with other natural philosophers. Edmond Halley’s visit to Newton in 1684 helped stimulate its development, and Halley subsequently supervised and financed publication. Recognizing that assistance places an extraordinary authored work within the networks of discussion, correspondence, and practical support that made a printed book possible."
+        ]
+      },
+      {
+        "heading": "Motion described through laws",
+        "paragraphs": [
+          "The opening definitions and laws established terms for reasoning about bodies and forces. Inertia described the persistence of rest or uniform straight-line motion unless impressed forces changed it. Changes of motion were related to force, and mutual interactions were treated through equal and opposite actions. These principles supported a structured analysis rather than a list of separate descriptions.",
+          "Modern classroom formulas provide useful entry points, but they are not exact transcriptions of Newton’s presentation. The Principia used geometrical demonstrations and its own carefully defined vocabulary. Reading it historically requires attending to that form, including the difference between proving a proposition about an idealized system and determining whether the system adequately represents an actual phenomenon."
+        ]
+      },
+      {
+        "heading": "From mathematical models to the heavens",
+        "paragraphs": [
+          "The first book investigated motion without resistance; the second considered resisting media. The third applied the earlier mathematical work to the system of the world. This arrangement allowed Newton to move from conditional results toward arguments about the forces acting in the observed solar system.",
+          "An inverse-square attraction supplied a relationship between orbital motion and distance. The same broad gravitational framework connected the Moon’s motion with terrestrial falling bodies, rather than assigning the heavens and Earth wholly separate kinds of explanation. Planets, satellites, comets, and tides became parts of a connected investigation, although each application introduced its own difficulties."
+        ]
+      },
+      {
+        "heading": "Evidence, approximation, and dispute",
+        "paragraphs": [
+          "The work depended on observational knowledge accumulated by astronomers as well as on mathematical ingenuity. Kepler’s orbital relationships were especially important to the questions Newton addressed. Real bodies also interact with more than one other body, so a simple idealized orbit could not settle every astronomical calculation without further refinement.",
+          "The Principia did not end disagreement about gravity or the proper standards of natural philosophy. Readers questioned how attraction should be understood and what counted as an acceptable explanation. Newton’s mathematical account could organize and test effects without supplying a mechanical account of gravity’s underlying cause that satisfied every contemporary critic."
+        ]
+      },
+      {
+        "heading": "A book revised and extended",
+        "paragraphs": [
+          "Newton revised the work for editions published in 1713 and 1726. These changes matter because a statement familiar from a later edition should not automatically be assigned to the first edition of 1687. Subsequent generations also developed new analytical methods for working through the problems that the book posed.",
+          "This milestone marks a durable research framework rather than a complete final theory of nature. Later physics established important limits to Newtonian mechanics and gravitation, while their methods remain highly effective in appropriate conditions. Historically, the Principia’s achievement lies in making the relationship between mathematical assumptions, inferred forces, and observable motions a central and productive subject of investigation."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Newton Principia",
+        "url": "https://plato.stanford.edu/entries/newton-principia/"
+      },
+      {
+        "label": "University of Glasgow: Newton Principia",
+        "url": "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/revolutionsinastronomy/sirisaacnewtonprincipia/"
+      },
+      {
+        "label": "Cambridge Library: Glory and gravity",
+        "url": "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Footprints_of_the_Lion/glory.pdf"
+      },
+      {
+        "label": "Library of Congress: Principia editions",
+        "url": "https://www.loc.gov/item/2021667054/"
+      },
+      {
+        "label": "American Physical Society: Principia publication",
+        "url": "https://www.aps.org/apsnews/2000/07/isaac-newton-principia"
+      },
+      {
+        "label": "Queens College Oxford: Edmond Halley in print",
+        "url": "https://www.queens.ox.ac.uk/exhibitions/edmond-halley-in-print/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ธรรมชาติที่อธิบายด้วยความสัมพันธ์คณิตศาสตร์",
+        "paragraphs": [
+          "ค.ศ. 1687 ไอแซก นิวตันเผยแพร่ปรินซิเปีย หรือหลักคณิตศาสตร์ของปรัชญาธรรมชาติ งานภาษาละตินนำกฎการเคลื่อนที่และการวิเคราะห์แรงดึงดูดมาเชื่อมเป็นกรอบศึกษาปรากฏการณ์บนโลกและท้องฟ้า ความสำคัญไม่ได้อยู่เพียงการบอกว่าสิ่งของตก แต่เป็นการเชื่อมการเคลื่อนที่ต่างชนิดด้วยความสัมพันธ์ที่นำไปเทียบกับการสังเกตได้",
+          "หนังสือเกิดจากงานก่อนหน้าและการแลกเปลี่ยนกับนักปรัชญาธรรมชาติคนอื่น การพบกันกับเอ็ดมอนด์ แฮลลีย์ใน ค.ศ. 1684 ช่วยกระตุ้นการพัฒนา ต่อมาแฮลลีย์ดูแลและออกค่าใช้จ่ายในการพิมพ์ การกล่าวถึงบทบาทนี้ทำให้เห็นผลงานของผู้แต่งภายในเครือข่ายการสนทนา จดหมาย และการสนับสนุนที่ทำให้หนังสือออกสู่ผู้อ่านได้"
+        ]
+      },
+      {
+        "heading": "กฎที่ใช้จัดระเบียบความคิดเรื่องการเคลื่อนที่",
+        "paragraphs": [
+          "นิยามและกฎตอนต้นกำหนดภาษาสำหรับคิดเกี่ยวกับวัตถุและแรง ความเฉื่อยอธิบายการคงสภาพหยุดนิ่งหรือเคลื่อนเป็นเส้นตรงอย่างสม่ำเสมอ เว้นแต่มีแรงมาทำให้เปลี่ยน การเปลี่ยนการเคลื่อนสัมพันธ์กับแรง และปฏิสัมพันธ์ถูกพิจารณาผ่านการกระทำที่เท่ากันแต่ตรงข้ามกัน หลักการเหล่านี้รองรับการวิเคราะห์ที่เชื่อมโยงกัน",
+          "สูตรที่ใช้ในห้องเรียนสมัยใหม่เป็นจุดเริ่มต้นที่มีประโยชน์ แต่ไม่ใช่การถอดหน้าหนังสือของนิวตันตรงตัว ปรินซิเปียใช้บทแสดงเหตุผลเรขาคณิตและศัพท์ที่กำหนดอย่างละเอียด การอ่านเชิงประวัติศาสตร์ต้องแยกการพิสูจน์ข้อความเกี่ยวกับระบบอุดมคติออกจากการพิจารณาว่าระบบนั้นแทนปรากฏการณ์จริงได้ดีเพียงใด"
+        ]
+      },
+      {
+        "heading": "จากแบบจำลองสู่ระบบสุริยะ",
+        "paragraphs": [
+          "เล่มแรกศึกษาการเคลื่อนที่ที่ไม่มีแรงต้าน เล่มที่สองพิจารณาตัวกลางที่ต้านการเคลื่อน ส่วนเล่มที่สามนำผลก่อนหน้าไปใช้กับระบบโลกและท้องฟ้า การจัดเช่นนี้ทำให้นิวตันเริ่มจากผลที่ขึ้นกับเงื่อนไขทางคณิตศาสตร์ แล้วค่อยสร้างเหตุผลเกี่ยวกับแรงในระบบสุริยะที่สังเกตได้",
+          "แรงดึงดูดที่เปลี่ยนตามส่วนกลับของระยะทางยกกำลังสองให้ความสัมพันธ์ระหว่างวงโคจรกับระยะ กรอบแรงโน้มถ่วงเดียวกันเชื่อมการเคลื่อนของดวงจันทร์กับการตกของวัตถุบนโลก แทนที่จะแยกสวรรค์กับพื้นโลกเป็นคำอธิบายคนละชนิด ดาวเคราะห์ ดาวบริวาร ดาวหาง และน้ำขึ้นน้ำลงจึงอยู่ในโครงการศึกษาที่สัมพันธ์กัน แม้แต่ละเรื่องมีความยากของตน"
+        ]
+      },
+      {
+        "heading": "หลักฐานกับข้อถกเถียงที่ยังดำเนินต่อ",
+        "paragraphs": [
+          "งานอาศัยทั้งความคิดคณิตศาสตร์และข้อมูลที่นักดาราศาสตร์สะสมไว้ ความสัมพันธ์ของวงโคจรที่เคปเลอร์เสนอมีความสำคัญต่อคำถามที่นิวตันแก้ วัตถุจริงยังถูกดึงดูดจากหลายวัตถุพร้อมกัน แบบจำลองง่ายที่พิจารณาเพียงคู่เดียวจึงไม่ตอบรายละเอียดทางดาราศาสตร์ทั้งหมดโดยไม่ปรับปรุงเพิ่มเติม",
+          "ปรินซิเปียไม่ได้ยุติข้อขัดแย้งเรื่องแรงโน้มถ่วงหรือมาตรฐานของปรัชญาธรรมชาติ ผู้อ่านยังถามว่าควรเข้าใจแรงดึงดูดอย่างไรและอะไรนับเป็นคำอธิบายที่ยอมรับได้ กรอบคณิตศาสตร์จัดระเบียบและทดสอบผลของแรงได้ โดยไม่ได้ให้กลไกต้นเหตุของแรงที่ทำให้นักวิจารณ์ร่วมสมัยทุกคนพอใจ"
+        ]
+      },
+      {
+        "heading": "หนังสือที่มีทั้งฉบับแก้ไขและชีวิตภายหลัง",
+        "paragraphs": [
+          "นิวตันปรับงานสำหรับฉบับ ค.ศ. 1713 และ 1726 ความเปลี่ยนแปลงนี้สำคัญ เพราะข้อความที่คุ้นจากฉบับหลังไม่ควรถูกย้อนไปใส่ในฉบับแรกโดยอัตโนมัติ นักคณิตศาสตร์และนักฟิสิกส์รุ่นต่อมายังพัฒนาวิธีวิเคราะห์ใหม่เพื่อแก้ปัญหาที่งานเปิดไว้",
+          "หมุดหมายนี้จึงบันทึกกรอบวิจัยที่ยืนยาว ไม่ใช่ทฤษฎีธรรมชาติสุดท้ายที่สมบูรณ์ทุกด้าน ฟิสิกส์ภายหลังแสดงขอบเขตสำคัญของกลศาสตร์และแรงโน้มถ่วงแบบนิวตัน ขณะเดียวกัน วิธีเหล่านี้ยังใช้ได้อย่างมีประสิทธิภาพในเงื่อนไขที่เหมาะสม ความสำเร็จทางประวัติศาสตร์อยู่ที่การทำให้ความสัมพันธ์ระหว่างสมมติฐานคณิตศาสตร์ แรงที่อนุมาน และการเคลื่อนที่ที่วัดได้ กลายเป็นหัวใจของการค้นคว้าที่ตรวจสอบและขยายต่อได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Newton Principia",
+        "url": "https://plato.stanford.edu/entries/newton-principia/"
+      },
+      {
+        "label": "University of Glasgow: Newton Principia",
+        "url": "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/revolutionsinastronomy/sirisaacnewtonprincipia/"
+      },
+      {
+        "label": "Cambridge Library: Glory and gravity",
+        "url": "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Footprints_of_the_Lion/glory.pdf"
+      },
+      {
+        "label": "Library of Congress: Principia editions",
+        "url": "https://www.loc.gov/item/2021667054/"
+      },
+      {
+        "label": "American Physical Society: Principia publication",
+        "url": "https://www.aps.org/apsnews/2000/07/isaac-newton-principia"
+      },
+      {
+        "label": "Queens College Oxford: Edmond Halley in print",
+        "url": "https://www.queens.ox.ac.uk/exhibitions/edmond-halley-in-print/"
+      }
+    ]
+  }
+}

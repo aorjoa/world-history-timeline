@@ -1,0 +1,114 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A change in how sequences were processed",
+        "paragraphs": [
+          "In June 2017, eight researchers released Attention Is All You Need, introducing a neural network called the Transformer. Its immediate subject was machine translation: learning to turn a sentence in one language into a sentence in another. The historical importance of this publication lies in a change of architecture. Rather than building the main sequence-processing machinery around recurrent steps, the team made attention central to the design. This allowed relationships between words to be calculated without first passing every item through a single chain of successive hidden states.",
+          "The authors were Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Łukasz Kaiser, and Illia Polosukhin. Their contribution belonged to an existing research community. Neural translation, encoder–decoder systems, word representations, and attention mechanisms already had histories. The paper combined and reworked these ingredients; it did not invent machine learning or attention from nothing."
+        ]
+      },
+      {
+        "heading": "Learning relationships within a sentence",
+        "paragraphs": [
+          "An attention operation assigns different weights to available information. In self-attention, representations inside a sequence are compared with other representations from that sequence. A word can therefore be interpreted using nearby or distant context. Consider a sentence containing a pronoun: the relevant information may appear several words earlier. A model needs a way to connect those positions, while also distinguishing the order in which they occur.",
+          "Multi-head attention performs several such comparisons using different learned transformations. It gives the network several opportunities to represent relationships rather than forcing every dependency into one calculation. Positional information supplies an additional ingredient, because a set of word representations alone would lose the difference between different word orders. These numerical operations are learned through training; the term attention should not be taken as evidence that the system has human awareness."
+        ]
+      },
+      {
+        "heading": "A complete translation system",
+        "paragraphs": [
+          "The original architecture included an encoder and a decoder. The encoder built contextual representations of the input. The decoder used those representations while producing the output sequence. During training, masks prevented the decoder from consulting future output positions that would be unavailable when generating text. Feed-forward layers, residual connections, and normalization helped turn the attention mechanism into a trainable network.",
+          "This distinction matters when reading the famous title. Attention was the organizing idea, but the practical system also needed numerical representations, optimization, training examples, and supporting layers. An architecture describes how computations are arranged; it is not a database of correct translations and does not automatically guarantee reliable answers. A trained model reflects both its design and the material used to train it."
+        ]
+      },
+      {
+        "heading": "Experiments and practical consequences",
+        "paragraphs": [
+          "The researchers tested translation between English and German and between English and French, reporting strong benchmark results alongside training-efficiency improvements. Such comparisons were concrete demonstrations on selected datasets, not proof that one model would be superior on every language or every task. Benchmark scores help researchers compare systems under specified conditions, but they do not fully measure cultural meaning, factual accuracy, or a reader’s experience of a translation.",
+          "The design also offered a practical advantage for training: many sequence positions could be processed together. Educational implementations later made the architecture easier for others to inspect, reproduce, and modify. This circulation of explanations and working code helped turn a research proposal into a shared technical foundation. Understanding that process requires looking beyond an isolated publication date to the tools and communities that carried the design forward."
+        ]
+      },
+      {
+        "heading": "Reading the milestone carefully",
+        "paragraphs": [
+          "The milestone marks publication of a particular architecture, not the completion of artificial intelligence. Its durable significance is that it provided a flexible way to model contextual relationships and a reproducible starting point for further research. Later uses must be evaluated on their own evidence, data, and intended purposes. The original paper remains the primary record for its claims, while explanatory articles and annotated implementations help readers understand the computations without replacing the experimental evidence."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Attention Is All You Need — original paper",
+        "url": "https://arxiv.org/abs/1706.03762"
+      },
+      {
+        "label": "Google Research — Transformer architecture",
+        "url": "https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/"
+      },
+      {
+        "label": "Harvard NLP — The Annotated Transformer",
+        "url": "https://nlp.seas.harvard.edu/annotated-transformer/"
+      },
+      {
+        "label": "Jay Alammar — The Illustrated Transformer",
+        "url": "https://jalammar.github.io/illustrated-transformer/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จุดเปลี่ยนของการประมวลผลลำดับ",
+        "paragraphs": [
+          "เดือนมิถุนายน ค.ศ. 2017 นักวิจัยแปดคนเผยแพร่บทความ Attention Is All You Need และเสนอเครือข่ายประสาทเทียมชื่อ Transformer โจทย์หลักในเวลานั้นคือการแปลด้วยเครื่อง โดยให้ระบบเรียนรู้การเปลี่ยนประโยคจากภาษาหนึ่งเป็นอีกภาษาหนึ่ง ความสำคัญของเหตุการณ์นี้อยู่ที่การจัดโครงสร้างการคำนวณใหม่ ทีมวิจัยนำกลไกความสนใจมาเป็นส่วนกลางของระบบ แทนการพึ่งขั้นตอนวนซ้ำเป็นแกนหลักในการประมวลผลลำดับ จึงเปิดทางให้คำนวณความสัมพันธ์ระหว่างตำแหน่งต่าง ๆ ของประโยคได้โดยไม่ต้องส่งข้อมูลทั้งหมดผ่านสายโซ่ของสถานะภายในตามลำดับเพียงอย่างเดียว",
+          "ผู้เขียนประกอบด้วย Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Łukasz Kaiser และ Illia Polosukhin งานของพวกเขาสืบต่อจากชุมชนวิจัยที่มีอยู่แล้ว ทั้งการแปลด้วยเครือข่ายประสาท ระบบตัวเข้ารหัสและตัวถอดรหัส การแทนคำด้วยตัวเลข และกลไกความสนใจ ล้วนมีพัฒนาการมาก่อน บทความนี้จึงเป็นการผสมและปรับองค์ประกอบหลายอย่างให้เกิดโครงสร้างใหม่ ไม่ใช่การคิดค้นการเรียนรู้ของเครื่องขึ้นมาจากจุดเริ่มต้นทั้งหมด"
+        ]
+      },
+      {
+        "heading": "ความสัมพันธ์ของคำและบริบท",
+        "paragraphs": [
+          "กลไกความสนใจให้น้ำหนักแก่ข้อมูลแต่ละส่วนไม่เท่ากัน ในการคำนวณแบบ self-attention ระบบเปรียบเทียบตัวแทนเชิงตัวเลขของตำแหน่งหนึ่งกับตัวแทนจากตำแหน่งอื่นในลำดับเดียวกัน คำหนึ่งจึงได้รับข้อมูลประกอบจากทั้งคำใกล้และคำไกล ตัวอย่างเช่น ประโยคที่มีคำสรรพนามอาจต้องอาศัยคำนามซึ่งอยู่ก่อนหน้าหลายตำแหน่ง การตีความจำเป็นต้องเชื่อมข้อมูลเหล่านี้เข้าด้วยกัน พร้อมกับรักษาความแตกต่างของลำดับคำเอาไว้ด้วย",
+          "ส่วน multi-head attention ใช้การแปลงเชิงตัวเลขที่เรียนรู้ได้หลายชุดเพื่อคำนวณความสัมพันธ์หลายแบบ ระบบจึงมีโอกาสแทนความเกี่ยวข้องของข้อมูลมากกว่าหนึ่งมุมมอง ข้อมูลเกี่ยวกับตำแหน่งเป็นอีกองค์ประกอบหนึ่งที่จำเป็น เพราะชุดตัวแทนคำเพียงอย่างเดียวไม่สามารถแยกประโยคที่ใช้คำเหมือนกันแต่เรียงต่างกันได้ การคำนวณเหล่านี้เกิดจากการฝึกด้วยข้อมูล คำว่าความสนใจในบริบทนี้เป็นชื่อของวิธีคำนวณ ไม่ใช่หลักฐานว่าระบบมีจิตสำนึกหรือประสบการณ์ภายในเหมือนมนุษย์"
+        ]
+      },
+      {
+        "heading": "ระบบแปลที่มีองค์ประกอบหลายส่วน",
+        "paragraphs": [
+          "โครงสร้างดั้งเดิมมีทั้งตัวเข้ารหัสและตัวถอดรหัส ตัวเข้ารหัสสร้างตัวแทนของข้อมูลขาเข้าที่คำนึงถึงบริบท ส่วนตัวถอดรหัสใช้ตัวแทนเหล่านั้นประกอบการสร้างลำดับผลลัพธ์ ระหว่างการฝึกมีการปิดบังตำแหน่งอนาคต เพื่อไม่ให้ตัวถอดรหัสเห็นคำตอบส่วนที่ยังไม่ควรเข้าถึงเมื่อใช้งานจริง ชั้นคำนวณแบบป้อนไปข้างหน้า การเชื่อมข้ามชั้น และการปรับค่าภายใน ช่วยให้กลไกความสนใจประกอบเป็นเครือข่ายที่ฝึกได้อย่างเป็นระบบ",
+          "ชื่อบทความจึงควรอ่านในฐานะการเน้นแนวคิดสำคัญ ระบบใช้งานจริงยังต้องมีการแทนข้อมูลด้วยตัวเลข วิธีปรับพารามิเตอร์ ตัวอย่างสำหรับฝึก และชั้นคำนวณสนับสนุน สถาปัตยกรรมบอกว่าการคำนวณเชื่อมต่อกันอย่างไร แต่ไม่ได้เป็นคลังคำแปลที่ถูกต้องทั้งหมด และไม่ได้รับประกันคำตอบที่เชื่อถือได้โดยอัตโนมัติ ความสามารถของแบบจำลองที่ผ่านการฝึกแล้วขึ้นอยู่กับทั้งการออกแบบและเนื้อหาที่ใช้ฝึก"
+        ]
+      },
+      {
+        "heading": "หลักฐานจากการทดลองและการเผยแพร่",
+        "paragraphs": [
+          "ทีมวิจัยทดลองงานแปลภาษาอังกฤษเป็นภาษาเยอรมันและภาษาฝรั่งเศส พร้อมรายงานผลเปรียบเทียบและประสิทธิภาพการฝึก ผลเหล่านี้เป็นหลักฐานจากชุดข้อมูลและเงื่อนไขที่กำหนด ไม่ใช่ข้อพิสูจน์ว่าสถาปัตยกรรมเดียวจะเหนือกว่าทุกวิธีในทุกภาษาและทุกงาน คะแนนทดสอบช่วยให้เปรียบเทียบระบบอย่างมีหลักเกณฑ์ แต่ไม่ครอบคลุมความหมายทางวัฒนธรรม ความถูกต้องของข้อเท็จจริง หรือประสบการณ์ของผู้อ่านคำแปลทั้งหมด",
+          "การประมวลผลหลายตำแหน่งพร้อมกันเป็นข้อได้เปรียบเชิงปฏิบัติที่สำคัญสำหรับการฝึก ต่อมาบทอธิบายและตัวอย่างโปรแกรมที่เปิดให้ศึกษา ช่วยให้นักวิจัยและผู้เรียนตรวจสอบ ทำซ้ำ และปรับแก้แนวคิดได้ง่ายขึ้น การเดินทางจากข้อเสนอในบทความไปสู่พื้นฐานทางเทคนิคที่ใช้ร่วมกัน จึงเกี่ยวข้องกับชุมชน เครื่องมือ และการเผยแพร่ความรู้ด้วย ไม่อาจอธิบายได้จากวันที่ตีพิมพ์เพียงวันเดียว"
+        ]
+      },
+      {
+        "heading": "ความสำคัญและข้อจำกัดของเหตุการณ์",
+        "paragraphs": [
+          "หมุดหมายนี้บันทึกการเผยแพร่สถาปัตยกรรมเฉพาะแบบหนึ่ง ไม่ใช่วันที่ปัญญาประดิษฐ์พัฒนาเสร็จสมบูรณ์ ความสำคัญที่ยั่งยืนคือการเสนอวิธีเชื่อมความสัมพันธ์ตามบริบท และจุดตั้งต้นที่ผู้อื่นนำไปตรวจสอบและต่อยอดได้ การใช้งานในภายหลังต้องประเมินจากหลักฐาน ข้อมูล และวัตถุประสงค์ของแต่ละระบบ บทความต้นฉบับยังเป็นหลักฐานหลักของข้อกล่าวอ้างในการทดลอง ขณะที่บทอธิบายและตัวอย่างที่มีคำอธิบายประกอบช่วยทำให้ผู้อ่านเข้าใจวิธีคำนวณ โดยไม่อาจใช้แทนหลักฐานการทดลองทั้งหมดได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Attention Is All You Need — original paper",
+        "url": "https://arxiv.org/abs/1706.03762"
+      },
+      {
+        "label": "Google Research — Transformer architecture",
+        "url": "https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/"
+      },
+      {
+        "label": "Harvard NLP — The Annotated Transformer",
+        "url": "https://nlp.seas.harvard.edu/annotated-transformer/"
+      },
+      {
+        "label": "Jay Alammar — The Illustrated Transformer",
+        "url": "https://jalammar.github.io/illustrated-transformer/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Cold War Rivalry and the Road to Apollo",
+        "paragraphs": [
+          "The Apollo 11 mission grew out of the intense Cold War Space Race between the United States and the Soviet Union. After the Soviet Union shocked Western observers by launching Sputnik 1 in October 1957 and placing cosmonaut Yuri Gagarin into Earth orbit in April 1961, U.S. President John F. Kennedy addressed Congress on May 25, 1961, committing the nation to landing a human on the Moon and returning safely before the decade ended.",
+          "Meeting that deadline mobilized roughly 400,000 engineers, scientists, and technicians across NASA, universities, and aerospace contractors. NASA practiced orbital rendezvous, docking, and spacewalks during Project Gemini and adopted Lunar Orbit Rendezvous to reduce spacecraft weight. After the January 1967 Apollo 1 pad fire killed three astronauts, sweeping redesigns enabled Apollo 8 to orbit the Moon in December 1968 and Apollo 10 to rehearse lunar descent in May 1969."
+        ]
+      },
+      {
+        "heading": "The Saturn V Launch and Journey to Lunar Orbit",
+        "paragraphs": [
+          "At 13:32 UTC on July 16, 1969, Apollo 11 launched from Kennedy Space Center's Launch Complex 39A in Florida atop a 110.6-meter Saturn V rocket developed under Wernher von Braun. Aboard were Commander Neil A. Armstrong, Command Module Pilot Michael Collins, and Lunar Module Pilot Edwin \"Buzz\" Aldrin Jr., three veteran aviators and Gemini astronauts.",
+          "After leaving Earth orbit, the crew docked the Command and Service Module Columbia with the Lunar Module Eagle for the three-day voyage across roughly 386,000 kilometers of space. On July 19, Columbia's main engine fired to enter lunar orbit. The following day, Armstrong and Aldrin boarded Eagle and undocked, while Collins remained alone in Columbia to monitor systems and await their ascent."
+        ]
+      },
+      {
+        "heading": "The Perilous Descent to Tranquility Base",
+        "paragraphs": [
+          "On July 20, 1969, as Eagle descended toward the Sea of Tranquility (Mare Tranquillitatis), the Apollo Guidance Computer flashed 1202 and 1201 overload alarms triggered by excessive rendezvous radar data. Under Flight Director Gene Kranz at Houston's Mission Control, guidance officer Steve Bales and his backroom team quickly confirmed that the computer was prioritizing vital landing calculations and cleared Eagle to continue.",
+          "Seeing the automated path aimed at a boulder-filled crater, Armstrong took semi-manual control and skimmed across the surface in search of flat terrain. With fewer than thirty seconds of hover fuel remaining before an abort limit, Eagle touched down at 20:17:40 UTC. Moments later, Armstrong radioed Houston: \"Houston, Tranquility Base here. The Eagle has landed.\""
+        ]
+      },
+      {
+        "heading": "First Footsteps on Another World",
+        "paragraphs": [
+          "Roughly six and a half hours later, Armstrong descended Eagle's ladder as an exterior television camera broadcast live images to an estimated 600 to 650 million viewers worldwide. At 02:56:15 UTC on July 21 (10:56 p.m. EDT on July 20 in the United States), he stepped onto the lunar dust and declared: \"That's one small step for [a] man, one giant leap for mankind.\"",
+          "Aldrin soon joined him for a two-and-a-half-hour moonwalk, during which they deployed seismic and laser-ranging experiments, unveiled a plaque reading \"We came in peace for all mankind,\" spoke by phone with President Richard Nixon, and collected 21.55 kilograms (47.5 pounds) of lunar samples. Eagle's ascent stage rejoined Columbia on July 21, and the crew splashed down in the Pacific Ocean on July 24 for recovery by USS Hornet and a twenty-one-day quarantine."
+        ]
+      },
+      {
+        "heading": "Scientific Discoveries and Enduring Legacy",
+        "paragraphs": [
+          "Radiometric and chemical studies of Apollo 11's basalts and breccias revolutionized planetary science by delivering the first laboratory-dated samples from another celestial body. Analyses showed the lunar lowlands formed over 3.5 billion years ago, revealed an absence of water or indigenous life, and yielded oxygen-isotope evidence supporting the giant-impact theory of the Moon's origin.",
+          "By fulfilling Kennedy's pledge, Apollo 11 decided the Cold War race to the Moon and reshaped modern technology and culture. The program catalyzed breakthroughs in integrated circuits, fault-tolerant flight software, and life-support engineering, while five later Apollo landings through 1972 expanded lunar science. Most profoundly, it proved humans could visit another world and return safely."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — Apollo 11 Mission Overview",
+        "url": "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/"
+      },
+      {
+        "label": "Encyclopædia Britannica — Apollo 11",
+        "url": "https://www.britannica.com/topic/Apollo-11"
+      },
+      {
+        "label": "Smithsonian National Air and Space Museum — Apollo 11 Moon Landing",
+        "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing"
+      },
+      {
+        "label": "U.S. National Archives — Space Exploration Reference Guide",
+        "url": "https://www.archives.gov/research/alic/reference/space-exploration"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การแข่งขันอวกาศยุคสงครามเย็นและเส้นทางสู่อะพอลโล",
+        "paragraphs": [
+          "ภารกิจอะพอลโล 11 เกิดขึ้นท่ามกลางการแข่งขันทางเทคโนโลยีและอุดมการณ์ยุคสงครามเย็นระหว่างสหรัฐอเมริกากับสหภาพโซเวียต หลังโซเวียตส่งดาวเทียมสปุตนิก 1 ขึ้นสู่วงโคจรในเดือนตุลาคม ค.ศ. 1957 และส่งยูริ กาการิน โคจรรอบโลกสำเร็จในเดือนเมษายน ค.ศ. 1961 ประธานาธิบดีจอห์น เอฟ. เคนเนดี จึงแถลงต่อรัฐสภาสหรัฐฯ วันที่ 25 พฤษภาคม ค.ศ. 1961 ตั้งเป้าส่งมนุษย์ลงดวงจันทร์และพากลับอย่างปลอดภัยภายในทศวรรษนั้น",
+          "เป้าหมายนี้ต้องระดมวิศวกรและนักวิทยาศาสตร์กว่าสี่แสนคนจากองค์การนาซา มหาวิทยาลัย และภาคอุตสาหกรรม นาซาฝึกฝนการนัดพบ เชื่อมต่อยาน และเดินอวกาศในโครงการเจมิไน พร้อมเลือกแผนการนัดพบในวงโคจรดวงจันทร์เพื่อลดมวลยาน หลังเหตุเพลิงไหม้อะพอลโล 1 ในปี ค.ศ. 1967 การปรับปรุงความปลอดภัยนำไปสู่ความสำเร็จของอะพอลโล 8 และ 10 ก่อนภารกิจประวัติศาสตร์"
+        ]
+      },
+      {
+        "heading": "การปล่อยจรวดแซเทิร์น 5 และการเดินทางสู่วงโคจรดวงจันทร์",
+        "paragraphs": [
+          "วันที่ 16 กรกฎาคม ค.ศ. 1969 เวลา 13:32 น. UTC อะพอลโล 11 ทะยานจากฐานปล่อย 39A ศูนย์อวกาศเคนเนดี รัฐฟลอริดา ด้วยจรวดแซเทิร์น 5 สูง 110.6 เมตร ซึ่งพัฒนาภายใต้การนำของแวร์เนอร์ ฟอน เบราน์ ลูกเรือประกอบด้วยผู้บังคับการ นีล อาร์มสตรอง นักบินยานบังคับการ ไมเคิล คอลลินส์ และนักบินยานลงดวงจันทร์ เอ็ดวิน \"บัซ\" อัลดริน",
+          "เมื่อพ้นแรงโน้มถ่วงโลก ยานบังคับการโคลัมเบีย (Columbia) เชื่อมต่อกับยานลงดวงจันทร์อีเกิล (Eagle) เพื่อเดินทางข้ามห้วงอวกาศราว 386,000 กิโลเมตรนานสามวัน วันที่ 19 กรกฎาคม ยานเข้าสู่วงโคจรดวงจันทร์ วันรุ่งขึ้นอาร์มสตรองและอัลดรินแยกยานอีเกิลลงสู่เบื้องล่าง ขณะคอลลินส์ควบคุมยานโคลัมเบียเพียงลำพังในวงโคจรเพื่อรอรับกลับ"
+        ]
+      },
+      {
+        "heading": "นาทีระทึกขวัญในการร่อนลงสู่ฐานแห่งความสงบ",
+        "paragraphs": [
+          "วันที่ 20 กรกฎาคม ขณะยานอีเกิลลดระดับสู่ทะเลแห่งความสงบ (Mare Tranquillitatis) คอมพิวเตอร์นำวิถีแจ้งเตือนรหัส 1202 และ 1201 จากข้อมูลเรดาร์ส่วนเกิน ภายใต้การนำของจีน แครนซ์ ณ ศูนย์ควบคุมฮิวสตัน เจ้าหน้าที่นำวิถีสตีฟ เบลส์ ตรวจสอบอย่างฉับไวและยืนยันว่าคอมพิวเตอร์ยังจัดลำดับงานลงจอดได้ถูกต้อง จึงอนุมัติให้ร่อนลงต่อ",
+          "เมื่อระบบอัตโนมัตินำยานมุ่งสู่หลุมอุกกาบาตที่เต็มไปด้วยหิน อาร์มสตรองจึงเข้าควบคุมกึ่งอัตโนมัติและบินเลียบพื้นเพื่อหาที่ราบ ขณะเชื้อเพลิงลอยตัวเหลือไม่ถึงสามสิบวินาที ยานอีเกิลแตะพื้นดวงจันทร์เวลา 20:17:40 น. UTC อาร์มสตรองจึงส่งสัญญาณกลับมายังโลกอย่างสงบว่า \"ฮิวสตัน ที่นี่ฐานแห่งความสงบ ยานอีเกิลลงจอดแล้ว\""
+        ]
+      },
+      {
+        "heading": "ก้าวแรกบนต่างดาวและการเดินทางกลับอย่างปลอดภัย",
+        "paragraphs": [
+          "ราวหกชั่วโมงครึ่งหลังลงจอด อาร์มสตรองไต่บันไดลงจากยานอีเกิลต่อหน้ากล้องโทรทัศน์ที่ถ่ายทอดสู่ผู้ชมทั่วโลกราว 600 ถึง 650 ล้านคน เวลา 02:56:15 น. UTC ของวันที่ 21 กรกฎาคม (คืนวันที่ 20 กรกฎาคมในสหรัฐฯ) เขาย่างเท้าลงบนฝุ่นดวงจันทร์พร้อมกล่าววลีอมตะว่า \"นี่คือก้าวเล็กๆ ของมนุษย์คนหนึ่ง แต่เป็นก้าวกระโดดอันยิ่งใหญ่ของมนุษยชาติ\"",
+          "สิบเก้านาทีต่อมา อัลดรินตามลงมาสำรวจพื้นผิวนานราวสองชั่วโมงครึ่ง ทั้งคู่ติดตั้งเครื่องวัดแผ่นดินไหว แผ่นสะท้อนเลเซอร์ เปิดแผ่นจารึกสันติภาพ สนทนาทางโทรศัพท์กับประธานาธิบดีริชาร์ด นิกสัน และเก็บหินกับดินดวงจันทร์หนัก 21.55 กิโลกรัม ยานอีเกิลทะยานกลับไปเชื่อมต่อยานโคลัมเบียวันที่ 21 กรกฎาคม ก่อนร่อนลงมหาสมุทรแปซิฟิกวันที่ 24 กรกฎาคม โดยมีเรือ ยูเอสเอส ฮอร์เน็ต เก็บกู้และเข้ากักกันโรค 21 วัน"
+        ]
+      },
+      {
+        "heading": "การค้นพบทางวิทยาศาสตร์และมรดกต่อโลก",
+        "paragraphs": [
+          "การวิเคราะห์หินบะซอลต์และหินกรวดมนของอะพอลโล 11 ปฏิวัติวิทยาศาสตร์ดาวเคราะห์ด้วยตัวอย่างแรกจากต่างโลกที่หาอายุด้วยกัมมันตรังสีได้โดยตรง นักวิจัยพบว่าที่ราบดวงจันทร์ก่อตัวเมื่อกว่า 3.5 พันล้านปีก่อน ปราศจากน้ำหรือสิ่งมีชีวิตพื้นถิ่น และมีองค์ประกอบทางเคมีที่สนับสนุนทฤษฎีการชนครั้งใหญ่ในการกำเนิดดวงจันทร์",
+          "อะพอลโล 11 ปิดฉากการแข่งขันพิชิตดวงจันทร์ในยุคสงครามเย็นและยกระดับขีดความสามารถทางเทคโนโลยีของมนุษยชาติอย่างยั่งยืน โครงการนี้ผลักดันความก้าวหน้าด้านวงจรรวม ซอฟต์แวร์การบิน ระบบยังชีพ และสื่อสารดาวเทียม พร้อมปูทางสู่ภารกิจอะพอลโลอีกห้าครั้งจนถึง ค.ศ. 1972 เพื่อพิสูจน์ว่ามนุษย์สามารถเยือนโลกอื่นและกลับบ้านได้อย่างปลอดภัย"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA — ภาพรวมภารกิจอะพอลโล 11",
+        "url": "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/"
+      },
+      {
+        "label": "Encyclopædia Britannica — Apollo 11",
+        "url": "https://www.britannica.com/topic/Apollo-11"
+      },
+      {
+        "label": "พิพิธภัณฑ์การบินและอวกาศแห่งชาติสมิธโซเนียน — การลงจอดบนดวงจันทร์ของอะพอลโล 11",
+        "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing"
+      },
+      {
+        "label": "หอจดหมายเหตุแห่งชาติสหรัฐฯ — เอกสารอ้างอิงด้านการสำรวจอวกาศ",
+        "url": "https://www.archives.gov/research/alic/reference/space-exploration"
+      }
+    ]
+  }
+}

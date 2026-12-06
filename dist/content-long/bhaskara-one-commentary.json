@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Historical Context and the Challenge of the Aryabhatiya",
+        "paragraphs": [
+          "In 499 CE, the Indian astronomer and mathematician Aryabhata I composed the Aryabhatiya, a foundational Sanskrit treatise compressing arithmetic, algebra, geometry, trigonometry, and planetary astronomy into 121 concise verses. To aid memorization, Aryabhata packed complex algorithms into terse sutras and encoded large numbers through a phonetic-alphabetic numeration system. While this extreme brevity suited oral transmission, it left students and working astronomers without worked examples, intermediate steps, or prose explanations.",
+          "By the early seventh century, scholars in western and southern India needed systematic ways to teach and apply Aryabhata’s compact formulas. In the Valabhi region of Saurashtra—present-day Gujarat, then the capital territory of the Maitraka dynasty—and across the network of Aryabhata’s followers known as the Asmaka school, mathematical astronomy underpinned calendrical reckoning and eclipse prediction. Unlocking Aryabhata’s verses required an instructional commentary linking cryptic aphorisms to practical calculation."
+        ]
+      },
+      {
+        "heading": "Bhaskara I and the 629 CE Prose Commentary",
+        "paragraphs": [
+          "In 629 CE, the mathematician and astronomer Bhaskara I—numbered by modern historians to distinguish him from the twelfth-century scholar Bhaskara II—completed the Aryabhatiyabhasya, an authoritative prose commentary on Aryabhata’s treatise. Although few personal details of Bhaskara I’s life survive, geographical references in his writings to Valabhi, Sivarajapura, and the Asmaka region locate his career within the thriving scholarly corridors connecting Gujarat and the Deccan.",
+          "Dated to 629 CE from elapsed Kaliyuga year calculations embedded in the text, the Aryabhatiyabhasya stands among the oldest surviving Sanskrit prose works in mathematics and astronomy. Choosing prose over traditional verse allowed Bhaskara I to adopt a classroom-like register, addressing student doubts, critiquing rival interpretations, and preserving quotations from earlier Indian mathematical authors whose independent treatises have long since been lost."
+        ]
+      },
+      {
+        "heading": "Worked Calculations, Kuttaka, and Place-Value Notation",
+        "paragraphs": [
+          "A hallmark of Bhaskara I’s commentary is its pedagogical clarity, especially across his detailed exposition of the Ganitapada, the thirty-three mathematical verses of the Aryabhatiya. Wherever Aryabhata compressed a rule into a single stanza, Bhaskara I supplied concrete numerical exercises, walked step by step through each arithmetic operation, and integrated geometric diagrams to illustrate spatial proofs, transforming an esoteric manual into a teachable textbook.",
+          "Among the methods Bhaskara I elaborated most thoroughly was the kuttaka, or 'pulverizer' algorithm, a general procedure for solving first-degree indeterminate equations essential for calculating planetary conjunctions and calendar cycles. Equally significant for world mathematical history, his prose examples employ the Hindu-Arabic decimal place-value system with a small circular symbol for zero, offering vital seventh-century textual evidence of positional notation in scientific Sanskrit."
+        ]
+      },
+      {
+        "heading": "Companion Treatises and Astronomical Innovations",
+        "paragraphs": [
+          "The Aryabhatiyabhasya formed part of a cohesive trilogy through which Bhaskara I consolidated the Aryabhata astronomical tradition. Alongside his prose commentary, he composed two influential Sanskrit verse treatises: the Mahabhaskariya ('Great Book of Bhaskara') and the Laghubhaskariya ('Small Book of Bhaskara'). Together, these works translated Aryabhata’s parameters into practical handbooks for computing solar and lunar longitudes, true planetary positions, and eclipses.",
+          "Across these writings, Bhaskara I also introduced original mathematical refinements alongside his interpretive exegesis. Most famously, the Mahabhaskariya preserves his remarkably accurate rational approximation for the sine function, expressing sine values as a simple algebraic ratio accurate within roughly one percent from zero to 180 degrees without calculus or extensive tables. This synthesis of clear exposition and computational ingenuity strengthened observational practice."
+        ]
+      },
+      {
+        "heading": "Transmission, Pedagogy, and Enduring Global Legacy",
+        "paragraphs": [
+          "In the centuries following 629 CE, Bhaskara I’s writings anchored the teaching of classical Indian mathematical astronomy across South Asia. Medieval commentators such as Govindasvamin and Sankaranarayana built directly upon his commentary and Laghubhaskariya, while fifteenth- and sixteenth-century scholars of the Kerala school, including Paramesvara and Nilakantha Somayaji, relied on Bhaskara I’s exegesis when advancing planetary theory and infinite series.",
+          "Beyond South Asia, the mathematical astronomy that Bhaskara I clarified—uniting decimal place-value arithmetic, zero, trigonometric sines, and algorithmic problem-solving—helped shape the Indian siddhanta heritage transmitted into the Islamicate scientific world from the eighth century onward. For modern historians of science, the Aryabhatiyabhasya remains an irreplaceable primary source, illuminating both classical Indian mathematical theory and how masters trained students to compute with rigor."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · Bhaskara I",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_I/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Bhaskara I",
+        "url": "https://www.britannica.com/biography/Bhaskara-I"
+      },
+      {
+        "label": "Encyclopædia Britannica · Aryabhatiya",
+        "url": "https://www.britannica.com/topic/Aryabhatiya"
+      },
+      {
+        "label": "University of St Andrews · Aryabhata I",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บริบททางประวัติศาสตร์และความท้าทายของคัมภีร์อารยภัฏฏียะ",
+        "paragraphs": [
+          "ในปี ค.ศ. 499 อารยภัฏ นักดาราศาสตร์และนักคณิตศาสตร์ชาวอินเดีย ประพันธ์คัมภีร์อารยภัฏฏียะขึ้นเป็นโศลกสันสกฤต 121 บท เพื่อรวบรวมหลักเลขคณิต พีชคณิต เรขาคณิต ตรีโกณมิติ และดาราศาสตร์ดาวเคราะห์ ด้วยต้องการให้จดจำได้ง่าย ท่านจึงย่อกฎคำนวณไว้ในถ้อยคำอันสั้นกระชับและใช้ระบบพยัญชนะสระแทนตัวเลข ความรัดกุมนี้ช่วยให้ถ่ายทอดได้สะดวก แต่ก็ทำให้ผู้เรียนรุ่นหลังขาดตัวอย่างและคำอธิบายประกอบ",
+          "ครั้นถึงต้นคริสต์ศตวรรษที่ 7 นักปราชญ์ในอินเดียตะวันตกและอินเดียใต้ต่างเผชิญโจทย์สำคัญในการสอนหลักดาราศาสตร์ของอารยภัฏ โดยเฉพาะในแถบเมืองวลภี แคว้นเสาราษฏระ ซึ่งเป็นราชธานีของราชวงศ์ไมตรกะในรัฐคุชราตปัจจุบัน รวมถึงเครือข่ายสำนักอัศมกะ การคำนวณปฏิทินและอุปราคาอย่างแม่นยำจำเป็นต้องอาศัยอรรถกถาที่เชื่อมสูตรคำประพันธ์อันลี้ลับเข้ากับการคำนวณภาคปฏิบัติ"
+        ]
+      },
+      {
+        "heading": "ภาสกรที่ 1 และการเรียบเรียงอรรถกถาในปี ค.ศ. 629",
+        "paragraphs": [
+          "ในปี ค.ศ. 629 ภาสกรที่ 1 นักคณิตศาสตร์และนักดาราศาสตร์ผู้ยิ่งใหญ่แห่งคริสต์ศตวรรษที่ 7 ซึ่งนักประวัติศาสตร์เติมเลขลำดับไว้เพื่อแยกจากภาสกรที่ 2 ในคริสต์ศตวรรษที่ 12 ได้เรียบเรียงคัมภีร์อรรถกถาอารยภัฏฏียะขึ้น แม้ประวัติส่วนตัวของท่านจะหลงเหลืออยู่น้อย แต่การเอ่ยถึงเมืองวลภี ศิวราชปุระ และแคว้นอัศมกะในงานเขียนสะท้อนถึงสายสัมพันธ์ทางวิชาการระหว่างคุชราตกับภูมิภาคเดคข่าน",
+          "การกำหนดปี ค.ศ. 629 ของอรรถกถานี้อ้างอิงจากการคำนวณปีกลียุคที่ล่วงไปแล้วซึ่งแทรกอยู่ในตัวบท ผลงานนี้ถือเป็นหนึ่งในตำราร้อยแก้วสันสกฤตด้านคณิตศาสตร์และดาราศาสตร์ที่เก่าแก่ที่สุดที่ยังหลงเหลืออยู่ การเขียนด้วยร้อยแก้วเปิดทางให้ภาสกรที่ 1 อธิบายเหตุผลเป็นลำดับขั้น โต้แย้งแนวคิดคู่แข่ง และเก็บรักษาข้อความจากนักคณิตศาสตร์รุ่นก่อนที่ต้นฉบับเดิมสูญหายไปแล้ว"
+        ]
+      },
+      {
+        "heading": "ตัวอย่างคำนวณ วิธีคุตตกะ และเลขคณิตระบบฐานสิบ",
+        "paragraphs": [
+          "หัวใจสำคัญของอรรถกถาอารยภัฏฏียะคือการสอนผ่านโจทย์ตัวอย่างและการแสดงวิธีทำอย่างเป็นระบบ โดยเฉพาะในการอธิบายหมวดคณิตปาทะซึ่งมี 33 โศลก เมื่ออารยภัฏสรุปกฎเกณฑ์ไว้เพียงหนึ่งบท ภาสกรที่ 1 จะสร้างโจทย์ตัวเลขที่เป็นรูปธรรม แสดงขั้นตอนการคำนวณทีละขั้น และวาดแผนภาพเรขาคณิตประกอบการพิสูจน์ วิธีสอนเช่นนี้ช่วยเปลี่ยนคัมภีร์สูตรย่อให้เป็นตำราเรียนที่ศิษย์ฝึกปฏิบัติตามได้จริง",
+          "เนื้อหาที่ภาสกรที่ 1 ขยายความไว้อย่างโดดเด่นคือวิธีคุตตกะ หรือตัวบดย่อย ซึ่งเป็นขั้นตอนวิธีแก้สมการเชิงเส้นไม่กำหนดดีกรีหนึ่งที่จำเป็นต่อการคำนวณคาบดาวเคราะห์และการเทียบปฏิทิน ยิ่งไปกว่านั้น ในตัวอย่างร้อยแก้วของท่านยังปรากฏการใช้ระบบเลขฐานสิบประจำหลักควบคู่กับสัญลักษณ์วงกลมแทนเลขศูนย์ นับเป็นหลักฐานยุคต้นอันสำคัญของระบบตัวเลขฮินดู-อารบิกในงานวิทยาศาสตร์สันสกฤต"
+        ]
+      },
+      {
+        "heading": "ตำราร่วมสมัยและนวัตกรรมทางดาราศาสตร์คณิตศาสตร์",
+        "paragraphs": [
+          "อรรถกถาอารยภัฏฏียะเป็นส่วนหนึ่งของชุดตำราสามเล่มที่ภาสกรที่ 1 ใช้สร้างความมั่นคงให้สำนักดาราศาสตร์สายอารยภัฏ ควบคู่กับงานอรรถกถา ท่านได้ประพันธ์คัมภีร์ร้อยกรองอีกสองเล่มคือ มหาภาสกรียะ และ ลฆุภาสกรียะ เพื่อเรียบเรียงค่าพารามิเตอร์ของอารยภัฏให้เป็นคู่มือคำนวณลองจิจูดดวงอาทิตย์และดวงจันทร์ ตำแหน่งจริงของดาวเคราะห์ ตลอดจนการพยากรณ์อุปราคาได้อย่างเป็นระบบ",
+          "ภายในชุดตำราเหล่านี้ ภาสกรที่ 1 ยังนำเสนอความก้าวหน้าทางคณิตศาสตร์ของตนเองด้วย โดยเฉพาะในคัมภีร์มหาภาสกรียะที่บันทึกสูตรประมาณค่าเชิงตรรกยะของฟังก์ชันไซน์อันเลื่องชื่อ สูตรดังกล่าวคำนวณค่าไซน์ด้วยอัตราส่วนพีชคณิตอย่างง่ายโดยไม่ต้องใช้แคลคูลัสหรือตารางค่า แต่ให้ความแม่นยำคลาดเคลื่อนไม่ถึงร้อยละหนึ่งตลอดช่วงมุมศูนย์ถึง 180 องศา ช่วยยกระดับทั้งทฤษฎีและการสังเกตการณ์จริง"
+        ]
+      },
+      {
+        "heading": "การสืบทอด การสอน และมรดกทางวิชาการระยะยาว",
+        "paragraphs": [
+          "หลายศตวรรษหลังปี ค.ศ. 629 งานของภาสกรที่ 1 ได้เป็นแกนหลักของการสอนดาราศาสตร์คณิตศาสตร์ในเอเชียใต้ นักดาราศาสตร์สมัยกลางอย่างโควินทสวามินและศังกรนารายณะต่างต่อยอดจากลฆุภาสกรียะและคำอธิบายของท่านโดยตรง ขณะที่นักปราชญ์สำนักเกรละในคริสต์ศตวรรษที่ 15 ถึง 16 เช่น ปรเมศวระ และนิลกัณฐะ โสมยาชี ก็ยังพึ่งพาอรรถกถาของภาสกรที่ 1 เพื่อพัฒนาทฤษฎีดาวเคราะห์และอนุกรมอนันต์",
+          "ในระดับโลก คณิตศาสตร์ดาราศาสตร์อินเดียที่ภาสกรที่ 1 ช่วยอธิบายและรักษารูปแบบไว้ ทั้งเลขฐานสิบประจำหลัก เลขศูนย์ ตรีโกณมิติ และพีชคณิตเชิงขั้นตอนวิธี ได้เป็นส่วนหนึ่งขององค์ความรู้ที่ถ่ายทอดสู่โลกอิสลามตั้งแต่คริสต์ศตวรรษที่ 8 เป็นต้นมา สำหรับนักประวัติศาสตร์วิทยาศาสตร์ยุคปัจจุบัน อรรถกถาอารยภัฏฏียะยังคงเป็นหลักฐานชั้นต้นอันทรงคุณค่าในการเข้าใจวิธีคิดและวิธีสอนคณิตศาสตร์อินเดีย"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · Bhaskara I (ภาสกรที่ 1)",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_I/"
+      },
+      {
+        "label": "Encyclopædia Britannica · Bhaskara I",
+        "url": "https://www.britannica.com/biography/Bhaskara-I"
+      },
+      {
+        "label": "Encyclopædia Britannica · Aryabhatiya",
+        "url": "https://www.britannica.com/topic/Aryabhatiya"
+      },
+      {
+        "label": "University of St Andrews · Aryabhata I (อารยภัฏที่ 1)",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      }
+    ]
+  }
+}

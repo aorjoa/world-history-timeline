@@ -1,0 +1,122 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Recording a magnetic instrument",
+        "paragraphs": [
+          "Around 1088, the Northern Song scholar-official Shen Kuo recorded the behaviour of a magnetized needle in his Dream Pool Essays, or Mengxi bitan. The passage is an important early written account of a magnetic direction-finding instrument. It should be treated as evidence for a practice and an observation, rather than a certificate that every form of compass was invented by one person in that year.",
+          "Shen’s book collected notes on many subjects. Its breadth matters because practical techniques, astronomy, materials, and natural observations could inform one another. The magnetic needle appears within that wider habit of inquiry. A surviving description lets historians examine what an educated observer considered worth recording, even when the instruments themselves and their makers have not survived."
+        ]
+      },
+      {
+        "heading": "A needle that does not point exactly true",
+        "paragraphs": [
+          "Shen noted a deviation between the needle’s direction and the geographical direction against which it was compared. This is associated with magnetic declination: magnetic alignment and a true meridian are not identical. In his south-pointing convention, the reported small deviation was described relative to south. Modern explanations must preserve that convention rather than casually switching north and south in translation.",
+          "Recognizing a discrepancy requires an independent reference. An observer cannot establish that a magnetic instrument is inaccurate simply by comparing it with itself. Astronomical determination of direction supplied a different basis for comparison. Shen’s interests in the sky and his work on locating the celestial pole therefore form an important context for understanding the magnetic observation."
+        ]
+      },
+      {
+        "heading": "An instrument is also a way of supporting material",
+        "paragraphs": [
+          "The account discusses ways of supporting or suspending the needle. Such details are technically important because friction, balance, and contact affect whether a small object can align freely. A magnetic property alone does not automatically produce a useful direction-finding device. Someone must arrange the material so that its response can become stable and readable.",
+          "This connection between natural behaviour and practical construction is central to the history of instruments. An observation becomes useful through a physical arrangement, then must be interpreted against an agreed reference. Shen’s record preserves both attention to the object and awareness that the indicated direction needs qualification. The result was knowledge about the limits of an instrument, not only praise for its ability."
+        ]
+      },
+      {
+        "heading": "The relationship with navigation",
+        "paragraphs": [
+          "The magnetic needle later became important in navigation, but Shen’s passage should not be made to say more than it does. Written evidence for shipboard use belongs to a broader and developing record. Describing needle behaviour, making an instrument, and applying it routinely at sea are connected stages that need not share one date.",
+          "Navigation also requires more than a compass. Mariners use information about location, hazards, weather, distance, and destinations. A direction indicator can be extremely useful while remaining one part of a larger body of practice. Its movement into different settings involved adaptation by people whose names are often missing from the surviving sources. The historical contribution of the written account coexists with those less visible practical traditions."
+        ]
+      },
+      {
+        "heading": "Why this observation deserves a milestone",
+        "paragraphs": [
+          "Shen Kuo’s description shows a scholar examining a useful technique closely enough to notice a systematic difference between indication and reference. That difference became a subject of knowledge rather than an inconvenience to ignore. The milestone is therefore about careful observation and documentation within Song China, as well as the history of magnetism. Its value lies in the surviving evidence for how material behaviour, astronomical comparison, and instrument design could be brought together, while its approximate date reminds readers that written records preserve a moment within a longer development."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Schools’ Observatory — Shen Kuo",
+        "url": "https://www.schoolsobservatory.org/learn/history/biographies/shen-kuo"
+      },
+      {
+        "label": "Dictionary of Scientific Biography — Shen Kua",
+        "url": "https://mathshistory.st-andrews.ac.uk/DSB/Shen_Kua.pdf"
+      },
+      {
+        "label": "History of Cartography, University of Chicago Press — Chinese measurement",
+        "url": "https://press.uchicago.edu/books/hoc/HOC_V2_B2/HOC_VOLUME2_Book2_chapter5.pdf"
+      },
+      {
+        "label": "UN Office for Outer Space Affairs — Chinese navigation technology",
+        "url": "https://www.unoosa.org/documents/pdf/icg/misc/Ancient_Chinese_Navigation_Technology.pdf"
+      },
+      {
+        "label": "Cambridge University Press — History of magnetism excerpt",
+        "url": "https://assets.cambridge.org/97811084/77840/excerpt/9781108477840_excerpt.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บันทึกเครื่องมือแม่เหล็ก",
+        "paragraphs": [
+          "ราวปี ค.ศ. 1088 เสิ่นคั่ว นักปราชญ์ขุนนางซ่งเหนือ บันทึกพฤติกรรมเข็มที่ทำให้เป็นแม่เหล็กใน Mengxi bitan หรือบันทึกจากสระฝัน ข้อความเป็นหลักฐานเขียนยุคต้นสำคัญของเครื่องมือหาทิศด้วยแม่เหล็ก ควรอ่านเป็นหลักฐานแนวปฏิบัติและข้อสังเกต ไม่ใช่ใบรับรองว่าเข็มทิศทุกรูปแบบถูกประดิษฐ์โดยคนเดียวในปีนั้น",
+          "หนังสือรวบรวมเรื่องหลายสาขา ความกว้างสำคัญเพราะเทคนิคปฏิบัติ ดาราศาสตร์ วัสดุ และการสังเกตธรรมชาติสนับสนุนกันได้ เข็มแม่เหล็กอยู่ในนิสัยศึกษาที่กว้างนี้ คำบรรยายที่เหลือให้ดูว่าผู้สังเกตมีการศึกษาเห็นสิ่งใดควรบันทึก แม้เครื่องมือจริงกับชื่อช่างไม่เหลือแล้ว"
+        ]
+      },
+      {
+        "heading": "เข็มที่ไม่ชี้ตรงทิศจริง",
+        "paragraphs": [
+          "เสิ่นคั่วสังเกตความต่างระหว่างแนวเข็มกับทิศภูมิศาสตร์ที่ใช้เทียบ เกี่ยวกับมุมเบี่ยงเบนแม่เหล็ก เพราะแนวแม่เหล็กกับเส้นเมริเดียนจริงไม่เหมือนกัน ในธรรมเนียมชี้ใต้ของเขา ความเบี่ยงเล็กอธิบายเทียบทิศใต้ คำอธิบายปัจจุบันต้องรักษาธรรมเนียม ไม่สลับเหนือใต้ในการแปลอย่างไม่ระวัง",
+          "การรู้ว่าคลาดต้องมีมาตรฐานอิสระ ผู้สังเกตยืนยันว่าเครื่องมือไม่ตรงโดยเทียบกับตัวมันเองไม่ได้ การหาทิศทางดาราศาสตร์ให้ฐานอีกแบบ ความสนใจท้องฟ้าของเสิ่นคั่วกับงานกำหนดขั้วฟ้าจึงเป็นบริบทสำคัญของข้อสังเกตแม่เหล็ก"
+        ]
+      },
+      {
+        "heading": "การรองรับวัสดุเป็นส่วนของเครื่องมือ",
+        "paragraphs": [
+          "ข้อความกล่าวถึงวิธีรองหรือแขวนเข็ม รายละเอียดสำคัญทางเทคนิค เพราะความฝืด สมดุล และการสัมผัสมีผลต่อวัตถุเล็กว่าจะจัดแนวอิสระได้ไหม สมบัติแม่เหล็กอย่างเดียวไม่สร้างเครื่องมือหาทิศใช้ได้ทันที ต้องจัดวัสดุให้ผลตอบสนองนิ่งและอ่านได้",
+          "ความเชื่อมพฤติกรรมธรรมชาติกับการสร้างปฏิบัติเป็นหัวใจประวัติเครื่องมือ ข้อสังเกตมีประโยชน์ผ่านการจัดทางกายภาพ แล้วตีความเทียบมาตรฐานร่วม บันทึกเสิ่นคั่วเก็บทั้งความใส่ใจวัตถุและความรู้ว่าทิศที่ชี้ต้องมีข้อกำกับ ผลเป็นความรู้ขอบเขตเครื่องมือ ไม่ใช่เพียงชื่นชมความสามารถ"
+        ]
+      },
+      {
+        "heading": "ความสัมพันธ์กับการเดินเรือ",
+        "paragraphs": [
+          "เข็มแม่เหล็กสำคัญต่อการเดินเรือภายหลัง แต่ไม่ควรทำให้ข้อความเสิ่นคั่วกล่าวเกินเนื้อหา หลักฐานเขียนการใช้บนเรืออยู่ในบันทึกกว้างที่ค่อยพัฒนา การบรรยายพฤติกรรม การสร้างเครื่องมือ และใช้ประจำกลางทะเลเป็นขั้นเกี่ยวกันแต่ไม่จำเป็นต้องมีวันเดียว",
+          "การเดินเรือต้องมากกว่าเข็มทิศ นักเดินเรือใช้ข้อมูลตำแหน่ง อันตราย อากาศ ระยะ และจุดหมาย เครื่องชี้ทิศมีประโยชน์มากได้ขณะยังเป็นส่วนหนึ่งของความรู้ปฏิบัติใหญ่ การนำไปสภาพต่างกันต้องปรับโดยผู้คนที่มักไม่เหลือชื่อในแหล่งข้อมูล คุณค่างานเขียนดำรงร่วมกับประเพณีปฏิบัติที่มองเห็นน้อยกว่า"
+        ]
+      },
+      {
+        "heading": "เหตุใดข้อสังเกตจึงเป็นหมุดหมาย",
+        "paragraphs": [
+          "คำบรรยายเสิ่นคั่วแสดงนักปราชญ์ตรวจเทคนิคใช้จริงใกล้พอที่จะพบความต่างเป็นระบบระหว่างค่าที่ชี้กับมาตรฐาน ความต่างกลายเป็นเรื่องความรู้ แทนความไม่สะดวกที่มองข้าม หมุดหมายจึงเกี่ยวกับการสังเกตละเอียดและบันทึกในจีนซ่ง ควบคู่ประวัติแม่เหล็ก คุณค่าอยู่ที่หลักฐานว่าพฤติกรรมวัสดุ การเทียบดาราศาสตร์ และออกแบบเครื่องมือรวมกันอย่างไร อายุโดยประมาณยังเตือนว่างานเขียนรักษาขณะหนึ่งในพัฒนาการยาวกว่า การอ่านแบบนี้ทำให้ไม่สับสนระหว่างปีบันทึกกับปีเริ่มใช้ และไม่ทำให้เรื่องประวัติศาสตร์กลายเป็นการแข่งขันหาผู้คิดคนแรกเพียงอย่างเดียว"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Schools’ Observatory — Shen Kuo",
+        "url": "https://www.schoolsobservatory.org/learn/history/biographies/shen-kuo"
+      },
+      {
+        "label": "Dictionary of Scientific Biography — Shen Kua",
+        "url": "https://mathshistory.st-andrews.ac.uk/DSB/Shen_Kua.pdf"
+      },
+      {
+        "label": "History of Cartography, University of Chicago Press — Chinese measurement",
+        "url": "https://press.uchicago.edu/books/hoc/HOC_V2_B2/HOC_VOLUME2_Book2_chapter5.pdf"
+      },
+      {
+        "label": "UN Office for Outer Space Affairs — Chinese navigation technology",
+        "url": "https://www.unoosa.org/documents/pdf/icg/misc/Ancient_Chinese_Navigation_Technology.pdf"
+      },
+      {
+        "label": "Cambridge University Press — History of magnetism excerpt",
+        "url": "https://assets.cambridge.org/97811084/77840/excerpt/9781108477840_excerpt.pdf"
+      }
+    ]
+  }
+}

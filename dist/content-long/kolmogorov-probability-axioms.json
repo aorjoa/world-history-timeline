@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Probability Before Rigor and Hilbert's Sixth Problem",
+        "paragraphs": [
+          "From the seventeenth-century correspondence of Blaise Pascal and Pierre de Fermat through Pierre-Simon Laplace's 1812 Théorie analytique des probabilités, probability theory relied chiefly on combinatorial counting and intuitive appeals to equally likely outcomes. As nineteenth-century physicists and statisticians confronted continuous distributions, infinite trials, and kinetic gas models, classical definitions faltered, generating geometric contradictions such as Bertrand's paradox and leaving limit theorems without firm analytical foundations.",
+          "In 1900, David Hilbert spotlighted this structural weakness in his Sixth Problem at the International Congress of Mathematicians in Paris, urging scholars to axiomatize probability alongside theoretical physics. Early twentieth-century pioneers—including Émile Borel, Georg Bohlmann, Sergei Bernstein, and Richard von Mises—proposed partial formalisms rooted in infinite series or limiting frequencies, yet none delivered a unified system capable of handling general continuous spaces and stochastic trajectories."
+        ]
+      },
+      {
+        "heading": "The 1933 Berlin Monograph and Kolmogorov's Axioms",
+        "paragraphs": [
+          "In 1933, the Soviet mathematician Andrey Nikolayevich Kolmogorov published Grundbegriffe der Wahrscheinlichkeitsrechnung (Foundations of the Theory of Probability) with Julius Springer in Berlin as part of the series Ergebnisse der Mathematik und ihrer Grenzgebiete. Synthesizing Henri Lebesgue's measure and integration theory with Constantin Carathéodory's extension methods, the compact German monograph elevated probability from an empirical collection of heuristic rules into a rigorous branch of pure mathematical analysis.",
+          "Kolmogorov modeled any random phenomenon as a structured triple comprising a set of elementary events, a field of measurable event subsets, and a real-valued probability function. He postulated non-negativity for every event, assigned unit probability to the entire sample space, and required finite additivity for mutually exclusive events, supplemented by a continuity axiom for infinite collections that guaranteed countable additivity across modern sigma-algebras."
+        ]
+      },
+      {
+        "heading": "Random Variables, Conditioning, and Infinite-Dimensional Spaces",
+        "paragraphs": [
+          "Rather than stopping at abstract postulates, Kolmogorov systematically translated classical probabilistic notions into the exact vocabulary of measure theory. Random variables were defined as measurable functions from the sample space to the real numbers, while mathematical expectation took the form of an abstract Lebesgue integral. This equivalence immediately unlocked powerful analytical machinery, allowing convergence theorems and integral transformations to operate seamlessly on random quantities.",
+          "The monograph also resolved longstanding obstacles involving conditional probability and infinite sequences of dependent variables. Drawing on Radon–Nikodym differentiation ideas, Kolmogorov formulated conditional probabilities and expectations with respect to sub-fields even when conditioning events carry zero probability. Equally vital, his extension theorem proved when consistent finite-dimensional distributions induce a unique probability measure on an infinite product space, establishing the rigorous basis for stochastic processes."
+        ]
+      },
+      {
+        "heading": "The Moscow School and International Mathematical Adoption",
+        "paragraphs": [
+          "Published when Kolmogorov was thirty years old, Grundbegriffe consolidated his earlier breakthroughs on the strong law of large numbers, zero-one laws, and analytic equations for Markov processes. It reinforced the global stature of the Moscow probability school alongside Aleksandr Khinchin and Evgeny Slutsky. Although issued in Berlin during Germany's turbulent political transition of 1933, the slim treatise rapidly engaged leading European analysts such as Paul Lévy and Harald Cramér.",
+          "Worldwide acceptance accelerated sharply after the Second World War, aided by Nathan Morrison's 1950 English translation published in New York. Landmark textbooks by William Feller and Joseph Doob embedded Kolmogorov's measure-theoretic framework into university curricula across North America, Europe, and Asia. Within two decades of its Berlin debut, the axiomatic approach had displaced competing formalisms to become the shared foundation of mathematical statistics."
+        ]
+      },
+      {
+        "heading": "Enduring Scientific and Technological Significance",
+        "paragraphs": [
+          "A decisive strength of Kolmogorov's formulation was its deliberate philosophical neutrality. By separating the internal logic of probability measures from debates over whether probabilities represent empirical long-run frequencies or subjective Bayesian degrees of belief, the axioms enabled rival statistical traditions to communicate in one mathematical language. That common grammar soon powered ergodic theory, statistical mechanics, Claude Shannon's 1948 information theory, and Kiyosi Itô's stochastic calculus.",
+          "Nearly a century later, quantitative science and modern technology operate on the edifice erected in Berlin in 1933. Continuous-time martingales and diffusion models underlie quantitative finance and risk management, while measure-theoretic probability governs signal processing, queuing networks, clinical biostatistics, and modern machine learning. In answering Hilbert's Sixth Problem, Kolmogorov provided humanity with an enduring calculus for reasoning rigorously under uncertainty."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · Andrey Kolmogorov",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kolmogorov/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Andrey Nikolayevich Kolmogorov",
+        "url": "https://www.britannica.com/biography/Andrey-Nikolayevich-Kolmogorov"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Interpretations of Probability",
+        "url": "https://plato.stanford.edu/entries/probability-interpret/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Probability Theory",
+        "url": "https://www.britannica.com/science/probability-theory"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บริบทก่อนยุคสัจพจน์และโจทย์ปัญหาของฮิลเบิร์ต",
+        "paragraphs": [
+          "นับตั้งแต่การโต้ตอบทางจดหมายระหว่างปัสกาลและแฟร์มาต์ในคริสต์ศตวรรษที่ 17 จนถึงตำราวิเคราะห์ของลาปลาซในปี 1812 ความน่าจะเป็นอาศัยการนับเชิงการจัดและสมมติฐานโอกาสเท่ากันเป็นหลัก เมื่อนักฟิสิกส์และนักสถิติในคริสต์ศตวรรษที่ 19 เผชิญการแจกแจงต่อเนื่องและกระบวนการอนันต์ นิยามเดิมจึงเกิดปฏิทรรศน์ทางเรขาคณิตและขาดฐานรองรับทฤษฎีบทลิมิต",
+          "ในปี 1900 ดาวิด ฮิลเบิร์ต ชี้จุดอ่อนนี้ในโจทย์ข้อที่หก ณ ที่ประชุมนักคณิตศาสตร์นานาชาติกรุงปารีส เรียกร้องให้วางสัจพจน์ของความน่าจะเป็นเคียงคู่ฟิสิกส์เชิงทฤษฎี นักคณิตศาสตร์ต้นศตวรรษที่ 20 เช่น โบเรล เบิร์นสไตน์ และฟอน มีเซิส ต่างเสนอแนวทางรูปนัยจากอนุกรมหรือความถี่สัมพัทธ์ ทว่ายังไม่รองรับปริภูมิต่อเนื่องได้ครบถ้วน"
+        ]
+      },
+      {
+        "heading": "หนังสือปี 1933 ณ กรุงเบอร์ลิน และสัจพจน์ของคอลโมโกรอฟ",
+        "paragraphs": [
+          "ค.ศ. 1933 นักคณิตศาสตร์โซเวียต อันเดรย์ นีโคลาเยวิช คอลโมโกรอฟ ตีพิมพ์หนังสือภาษาเยอรมัน Grundbegriffe der Wahrscheinlichkeitsrechnung (รากฐานของทฤษฎีความน่าจะเป็น) กับสำนักพิมพ์สปริงเกอร์ในเบอร์ลิน งานนี้ผสานทฤษฎีการวัดของเลอเบกกับทฤษฎีบทการขยายของคาราธีโอดอรี ยกระดับความน่าจะเป็นสู่สาขาหนึ่งของคณิตวิเคราะห์บริสุทธิ์",
+          "คอลโมโกรอฟจำลองการทดลองสุ่มด้วยสามองค์ประกอบ ได้แก่ เซตเหตุการณ์มูลฐาน ฟีลด์ของเหตุการณ์ที่วัดได้ และฟังก์ชันความน่าจะเป็น พร้อมตั้งสัจพจน์หลักสามประการ คือ ค่าไม่เป็นลบ ค่าหนึ่งสำหรับปริภูมิทั้งหมด และสมบัติการบวกแบบจำกัดสำหรับเหตุการณ์ไม่เกิดร่วมกัน เสริมด้วยสัจพจน์ความต่อเนื่องเพื่อให้บวกได้แบบนับได้บนซิกมา-พีชคณิต"
+        ]
+      },
+      {
+        "heading": "ตัวแปรสุ่ม ความน่าจะเป็นมีเงื่อนไข และปริภูมิอนันต์",
+        "paragraphs": [
+          "คอลโมโกรอฟมิได้หยุดเพียงสัจพจน์ หากแปลมโนทัศน์ความน่าจะเป็นสู่ภาษาของทฤษฎีการวัดอย่างเป็นระบบ ตัวแปรสุ่มถูกนิยามเป็นฟังก์ชันที่วัดได้จากปริภูมิตัวอย่างสู่จำนวนจริง ส่วนค่าคาดหมายวางรูปเป็นปริพันธ์เลอเบกเชิงนามธรรม ความสมมูลนี้ปลดล็อกเครื่องมือคณิตวิเคราะห์ ทำให้ใช้ทฤษฎีบทการลู่เข้ากับการแปลงปริพันธ์ได้อย่างแม่นยำ",
+          "ตำราฉบับเบอร์ลินยังแก้โจทย์ความน่าจะเป็นมีเงื่อนไขและลำดับอนันต์ที่พึ่งพากัน โดยอาศัยแนวคิดเรดอน-นิโคดิมเพื่อนิยามความน่าจะเป็นมีเงื่อนไขเทียบกับฟีลด์ย่อยแม้เหตุการณ์เงื่อนไขมีความน่าจะเป็นศูนย์ อีกทั้งทฤษฎีบทการขยายของคอลโมโกรอฟยังพิสูจน์ว่าเมื่อใดการแจกแจงจำกัดมิติจะสร้างมาตรวัดหนึ่งเดียวบนปริภูมิผลคูณอนันต์ของกระบวนการสุ่ม"
+        ]
+      },
+      {
+        "heading": "สำนักความน่าจะเป็นมอสโกและการยอมรับในระดับโลก",
+        "paragraphs": [
+          "ผลงานขณะคอลโมโกรอฟอายุสามสิบปีเล่มนี้รวบรวมผลลัพธ์ก่อนหน้าเรื่องกฎเข้มของจำนวนมาก กฎศูนย์-หนึ่ง และกระบวนการมาร์คอฟ ตอกย้ำเกียรติภูมิสำนักความน่าจะเป็นมอสโกร่วมกับอเล็กซานเดอร์ คินชิน และเยฟเกนี สลุตสกี แม้ตีพิมพ์ในเบอร์ลินช่วงความผันผวนทางการเมืองปี 1933 แต่ตำรานี้ก็ดึงดูดนักวิเคราะห์ยุโรปอย่างปอล เลวี และฮารัลด์ คราเมอร์ ทันที",
+          "การยอมรับทั่วโลกเร่งตัวหลังสงครามโลกครั้งที่สอง โดยมีฉบับแปลภาษาอังกฤษของเนธาน มอร์ริสัน ในปี 1950 เป็นแรงส่งสำคัญ ตำราของวิลเลียม เฟลเลอร์ และโจเซฟ ดูบ ได้นำกรอบทฤษฎีการวัดของคอลโมโกรอฟเข้าสู่หลักสูตรมหาวิทยาลัยในยุโรป อเมริกาเหนือ และเอเชีย ภายในสองทศวรรษ แนวทางสัจพจน์จึงกลายเป็นภาษากลางของสถิติศาสตร์คณิตศาสตร์"
+        ]
+      },
+      {
+        "heading": "มรดกอันยั่งยืนต่อวิทยาศาสตร์และเทคโนโลยีสมัยใหม่",
+        "paragraphs": [
+          "จุดแข็งของระบบคอลโมโกรอฟคือความเป็นกลางเชิงปรัชญา โดยแยกตรรกะของมาตรวัดความน่าจะเป็นออกจากการถกเถียงเรื่องความถี่ระยะยาวหรือความเชื่อแบบเบส์ ทำให้สำนักสถิติต่างแนวคิดสื่อสารกันด้วยภาษาคณิตศาสตร์เดียวกัน ไวยากรณ์ร่วมนี้จึงหล่อเลี้ยงทฤษฎีเออร์โกดิก กลศาสตร์สถิติ ทฤษฎีสารสนเทศของแชนนอน ปี 1948 และแคลคูลัสสุ่มของอิโตะ",
+          "เกือบศตวรรษต่อมา วิทยาศาสตร์เชิงปริมาณและเทคโนโลยียังคงยืนหยัดบนรากฐานจากเบอร์ลินปี 1933 มาร์ติงเกลและแบบจำลองการแพร่ขับเคลื่อนการเงินเชิงปริมาณและการบริหารความเสี่ยง ขณะที่ความน่าจะเป็นเชิงทฤษฎีการวัดกำกับการประมวลผลสัญญาณ โครงข่ายคิว การทดลองคลินิก และการเรียนรู้ของเครื่อง ตอบโจทย์ข้อที่หกของฮิลเบิร์ตได้อย่างยั่งยืน"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of St Andrews · Andrey Kolmogorov",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kolmogorov/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Andrey Nikolayevich Kolmogorov",
+        "url": "https://www.britannica.com/biography/Andrey-Nikolayevich-Kolmogorov"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Interpretations of Probability",
+        "url": "https://plato.stanford.edu/entries/probability-interpret/"
+      },
+      {
+        "label": "Encyclopaedia Britannica · Probability Theory",
+        "url": "https://www.britannica.com/science/probability-theory"
+      }
+    ]
+  }
+}

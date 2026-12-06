@@ -1,0 +1,124 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A royal year preserved in numbers",
+        "paragraphs": [
+          "The astronomical tablet known as BM 33066 preserves lunar and planetary material associated with the seventh year of Cambyses II, conventionally dated 523–522 BCE. Its place in the timeline marks a surviving numerical record, not the beginning of Babylonian astronomy. The tablet belongs to a much longer culture of observing, calculating, and recording the sky in cuneiform.",
+          "Cambyses was a Persian king, but the record illustrates the continuation of Babylonian scholarly practices under imperial rule. Political change did not erase the local expertise needed to recognize celestial configurations, organize a calendar, and preserve technical information. A regnal year gave those activities a chronological framework that modern researchers can compare with other evidence."
+        ]
+      },
+      {
+        "heading": "What observers turned into a record",
+        "paragraphs": [
+          "The text contains material concerning the Moon and planets, including intervals around lunar rising and setting and reports of eclipses. Scholars classify these technical quantities carefully because they can reveal both what was observed and how observations were organized. A numerical entry is therefore more than an isolated number: its meaning depends on the event being timed and the conventions used to express it.",
+          "Two lunar eclipses associated with this material are identified with events in July 523 and January 522 BCE. Matching several astronomical circumstances is more informative than matching a single statement. Nevertheless, a tablet may contain mistakes, copied material, or calculated information, so historians must examine individual entries rather than treating every line as an equally reliable eyewitness report."
+        ]
+      },
+      {
+        "heading": "A sustained scholarly practice",
+        "paragraphs": [
+          "The wider Babylonian astronomical tradition produced diaries that assembled celestial observations over months and years. Later examples also mention weather, commodity prices, river levels, and political occurrences. Those broader features explain the intellectual setting of numerical records, but they should not all be projected onto this particular tablet without checking its contents.",
+          "Regular terminology and repeated categories allowed observations made at different times to be compared. Clouds and visibility could interrupt the work; surviving clay tablets are also incomplete. The resulting archive was not a perfectly continuous modern database. Its value lies in the accumulated discipline of recording recurring phenomena in forms that other trained readers could interpret."
+        ]
+      },
+      {
+        "heading": "Calculation and interpretation",
+        "paragraphs": [
+          "Babylonian numerical methods used a sexagesimal, or base-sixty, tradition. In astronomy, such practices supported the description of intervals and periodic relationships. Their later influence helps explain why divisions involving sixty remain familiar in measurements of time and angle. This connection does not mean that ancient notation and modern clocks were identical systems.",
+          "Observation also existed alongside divination and other learned interpretations of the heavens. Separating scientific curiosity from religious and political concerns too sharply would distort the ancient setting. At the same time, recognizing that setting should not obscure the technical achievements: precise categories, numerical comparison, and accumulated records made systematic analysis possible."
+        ]
+      },
+      {
+        "heading": "Why the tablet matters now",
+        "paragraphs": [
+          "Astronomical records can connect a historical calendar to independently calculable celestial events. That makes texts such as BM 33066 important to chronology, including the study of Persian-period Babylonia. The inference depends on translation, calendar reconstruction, and astronomical analysis together; it is not simply a modern date written directly on the clay.",
+          "The milestone also highlights collective labor. The observer, compiler, copyist, and later reader may not have been the same person, and the circumstances of composition require investigation. Preserving this complexity gives a more accurate picture of early quantitative knowledge: dependable understanding grew through repeated practices and transmitted records, rather than through one spectacular discovery by a named individual."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Electronic Babylonian Library: BM.33066",
+        "url": "https://www.ebl.lmu.de/library/BM.33066"
+      },
+      {
+        "label": "Utrecht University: Sun and Moon bibliography",
+        "url": "https://webspace.science.uu.nl/~gent0113/babylon/babybibl_sunmoon.htm"
+      },
+      {
+        "label": "Cambridge: Ancient Mesopotamian science",
+        "url": "https://www.cambridge.org/core/books/cambridge-history-of-science/science-and-ancient-mesopotamia/C48D6E70188ED938863F479B692D465B"
+      },
+      {
+        "label": "Edition Topoi: Babylonian Diaries",
+        "url": "https://repository.edition-topoi.org/collection/BDIA/overview"
+      },
+      {
+        "label": "UNESCO astronomy heritage: Mesopotamia",
+        "url": "https://web.astronomicalheritage.net/index.php/show-theme?idtheme=12"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ปีรัชกาลที่อยู่บนแผ่นดินเหนียว",
+        "paragraphs": [
+          "แผ่นจารึกดาราศาสตร์หมายเลข BM 33066 เก็บข้อมูลเกี่ยวกับดวงจันทร์และดาวเคราะห์ที่สัมพันธ์กับปีที่เจ็ดของรัชกาลแคมไบซีสที่สอง โดยทั่วไปเทียบเป็นช่วง 523–522 ปีก่อนคริสตกาล หมุดหมายนี้แสดงหลักฐานตัวเลขที่หลงเหลืออยู่ ไม่ใช่จุดเริ่มต้นของดาราศาสตร์บาบิโลน เพราะการสังเกตและคำนวณท้องฟ้ามีประวัติยาวนานมาก่อนแล้ว",
+          "แม้แคมไบซีสเป็นกษัตริย์เปอร์เซีย แต่บันทึกแสดงความต่อเนื่องของความรู้ท้องถิ่นภายใต้การปกครองจักรวรรดิ การเปลี่ยนอำนาจไม่ได้ทำให้ทักษะการจำแนกปรากฏการณ์ การจัดปฏิทิน และการรักษาข้อมูลทางเทคนิคหายไป ปีรัชกาลเป็นกรอบเวลาที่ผู้ศึกษาปัจจุบันนำไปเปรียบเทียบกับหลักฐานอื่นได้"
+        ]
+      },
+      {
+        "heading": "จากสิ่งที่เห็นสู่ค่าที่เขียน",
+        "paragraphs": [
+          "เนื้อหามีข้อมูลดวงจันทร์และดาวเคราะห์ รวมถึงช่วงเวลาที่เกี่ยวข้องกับการขึ้นและตกของดวงจันทร์ ตลอดจนรายงานจันทรุปราคา นักวิชาการจำแนกปริมาณเหล่านี้อย่างระมัดระวัง เพราะช่วยบอกทั้งสิ่งที่ผู้บันทึกสนใจและวิธีจัดระเบียบข้อมูล ตัวเลขจึงไม่ได้อธิบายตัวเอง แต่ต้องอ่านพร้อมชนิดของเหตุการณ์ หน่วย และข้อตกลงในการบันทึก",
+          "จันทรุปราคาสองครั้งในข้อมูลกลุ่มนี้เทียบกับปรากฏการณ์เดือนกรกฎาคม 523 และเดือนมกราคม 522 ปีก่อนคริสตกาล การเปรียบเทียบเงื่อนไขหลายอย่างมีน้ำหนักมากกว่าการจับคู่ข้อความเดียว อย่างไรก็ตาม บันทึกอาจมีข้อผิดพลาด ข้อมูลที่คัดลอก หรือค่าจากการคำนวณ จึงไม่ควรถือว่าทุกบรรทัดเป็นคำให้การของผู้เห็นเหตุการณ์โดยตรงที่น่าเชื่อถือเท่ากัน"
+        ]
+      },
+      {
+        "heading": "งานประจำของชุมชนนักปราชญ์",
+        "paragraphs": [
+          "ประเพณีดาราศาสตร์บาบิโลนในภาพกว้างสร้างบันทึกที่รวบรวมปรากฏการณ์เป็นเดือนและปี ตัวอย่างรุ่นหลังยังกล่าวถึงอากาศ ราคาสินค้า ระดับแม่น้ำ และเหตุการณ์การเมือง ข้อมูลเหล่านี้ช่วยอธิบายสภาพแวดล้อมทางความคิดของงานบันทึก แต่ไม่ควรนำลักษณะทุกอย่างไปใส่ในแผ่น BM 33066 โดยไม่ตรวจเนื้อหาของแผ่นนั้นก่อน",
+          "คำศัพท์และหมวดหมู่ที่ใช้ซ้ำทำให้เปรียบเทียบข้อมูลต่างเวลาได้ การมองเห็นย่อมถูกขัดขวางด้วยเมฆหรือสภาพท้องฟ้า และแผ่นดินเหนียวที่รอดมาก็ไม่ครบถ้วน คลังข้อมูลนี้จึงไม่ใช่ฐานข้อมูลสมัยใหม่ที่ต่อเนื่องสมบูรณ์ คุณค่าอยู่ที่วินัยในการเก็บปรากฏการณ์ซ้ำ ๆ ให้อยู่ในรูปที่ผู้อ่านซึ่งผ่านการฝึกสามารถเข้าใจและใช้ต่อได้"
+        ]
+      },
+      {
+        "heading": "ตัวเลขกับโลกความหมายโบราณ",
+        "paragraphs": [
+          "ระบบตัวเลขฐานหกสิบเป็นส่วนสำคัญของความรู้เมโสโปเตเมีย การใช้ตัวเลขในดาราศาสตร์ช่วยบรรยายช่วงเวลาและความสัมพันธ์ที่เกิดเป็นคาบ อิทธิพลในยุคต่อมาช่วยอธิบายความคุ้นเคยของเรากับการแบ่งเวลาและมุมเป็นหน่วยที่เกี่ยวกับหกสิบ แต่ไม่ควรเข้าใจว่ารูปแบบการเขียนและเครื่องมือโบราณเหมือนนาฬิกาหรือสัญลักษณ์ในปัจจุบันทุกประการ",
+          "การสังเกตท้องฟ้ายังดำเนินร่วมกับการพยากรณ์และการตีความทางศาสนาหรือการเมือง การแยกความสนใจทางวิทยาศาสตร์ออกจากโลกความหมายเหล่านั้นอย่างเด็ดขาดจะทำให้ภาพอดีตคลาดเคลื่อน ขณะเดียวกัน บริบทดังกล่าวไม่ได้ลบความสำเร็จด้านเทคนิค การจำแนกอย่างละเอียด การเปรียบเทียบปริมาณ และการสะสมหลักฐานทำให้เกิดการวิเคราะห์อย่างเป็นระบบได้"
+        ]
+      },
+      {
+        "heading": "หลักฐานที่เชื่อมปฏิทินกับท้องฟ้า",
+        "paragraphs": [
+          "บันทึกดาราศาสตร์ช่วยเชื่อมปฏิทินในเอกสารกับเหตุการณ์บนท้องฟ้าที่คำนวณย้อนหลังได้ จึงมีความสำคัญต่อการศึกษาลำดับเวลา รวมถึงบาบิโลเนียสมัยเปอร์เซีย ข้อสรุปต้องอาศัยทั้งการอ่านอักษร การสร้างปฏิทิน และการวิเคราะห์ดาราศาสตร์ มิใช่การพบวันที่แบบปัจจุบันเขียนอยู่บนแผ่นดินเหนียวโดยตรง",
+          "หมุดหมายนี้ยังชวนมองแรงงานร่วมกัน ผู้สังเกต ผู้รวบรวม ผู้คัดลอก และผู้ใช้ข้อมูลอาจเป็นคนละคนกัน การตรวจสอบว่าบันทึกถูกจัดทำอย่างไรจึงเป็นส่วนหนึ่งของการทำความเข้าใจหลักฐาน ความรู้เชิงปริมาณที่มีคุณค่าไม่ได้เกิดจากการค้นพบครั้งใหญ่ของบุคคลชื่อดังเท่านั้น แต่เติบโตจากกิจวัตรที่ทำซ้ำ การฝึกผู้อ่าน และการส่งต่อข้อมูลข้ามรุ่น เมื่อเราเห็นทั้งความแม่นยำและช่องว่างของบันทึก ก็จะใช้หลักฐานนี้อธิบายอดีตได้อย่างรอบคอบยิ่งขึ้น"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Electronic Babylonian Library: BM.33066",
+        "url": "https://www.ebl.lmu.de/library/BM.33066"
+      },
+      {
+        "label": "Utrecht University: Sun and Moon bibliography",
+        "url": "https://webspace.science.uu.nl/~gent0113/babylon/babybibl_sunmoon.htm"
+      },
+      {
+        "label": "Cambridge: Ancient Mesopotamian science",
+        "url": "https://www.cambridge.org/core/books/cambridge-history-of-science/science-and-ancient-mesopotamia/C48D6E70188ED938863F479B692D465B"
+      },
+      {
+        "label": "Edition Topoi: Babylonian Diaries",
+        "url": "https://repository.edition-topoi.org/collection/BDIA/overview"
+      },
+      {
+        "label": "UNESCO astronomy heritage: Mesopotamia",
+        "url": "https://web.astronomicalheritage.net/index.php/show-theme?idtheme=12"
+      }
+    ]
+  }
+}

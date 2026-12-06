@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A momentary signal in a second circuit",
+        "paragraphs": [
+          "On 29 August 1831 Michael Faraday obtained a striking result with an iron ring carrying two separate coils of insulated wire. When he connected one coil to a battery, a brief electrical effect appeared in the other circuit. The wires of the two circuits did not need to touch. The important response occurred when the first current changed, rather than continuing steadily for as long as the battery remained connected.",
+          "The experiment took place at the Royal Institution in London after years of interest in the relationship between electricity and magnetism. The ring apparatus survives as a material witness to that work. Its ordinary materials conceal considerable preparation: winding and insulating wire reliably were essential conditions for obtaining and interpreting the result."
+        ]
+      },
+      {
+        "heading": "The importance of change",
+        "paragraphs": [
+          "Earlier work had established that an electric current could produce magnetic effects. Faraday investigated the reverse question: under what circumstances could magnetism produce electricity? The ring experiment showed that the answer depended on a changing condition. Making or breaking the battery connection produced a response in the neighboring circuit.",
+          "Other experiments involved relative motion between magnets and conductors. In a modern explanation, a changing magnetic flux linked with a circuit induces an electromotive force; a current follows if the circuit permits it. This language summarizes later theoretical organization. It should be distinguished from the sequence of experiments and developing concepts through which Faraday arrived at his results."
+        ]
+      },
+      {
+        "heading": "An experiment becomes a program",
+        "paragraphs": [
+          "Faraday varied arrangements rather than relying on a single successful trial. Coils, magnets, movement, and detection methods provided different ways to examine the same emerging phenomenon. Repetition and comparison helped separate a genuine induced effect from an accidental contact or a misleading movement of the detector.",
+          "He communicated the research in the first series of Experimental Researches in Electricity, read to the Royal Society in November 1831 and published subsequently. The written account connected apparatus, observations, and further questions. Its historical importance lies not only in priority but in making the phenomenon available for other investigators to examine and extend."
+        ]
+      },
+      {
+        "heading": "From the ring to useful machines",
+        "paragraphs": [
+          "The ring is often compared with a transformer because one circuit influences another through a shared magnetic arrangement. Modern transformers use changing currents and engineered magnetic structures to transfer electrical energy between circuits. The comparison helps identify a principle, while the 1831 apparatus should not be mistaken for a complete modern power-system component.",
+          "Faraday also explored the production of electricity through motion, including a rotating conducting disk in a magnetic field. Such work supplied a basis for electrical generators. It did not create energy from nothing: mechanical work is required to drive a generator. Large practical machines, distribution networks, and commercial applications depended on extensive later engineering."
+        ]
+      },
+      {
+        "heading": "A foundation for field thinking",
+        "paragraphs": [
+          "Induction became central to the understanding of electromagnetic interactions. Faraday’s ways of thinking about surrounding space and lines of force later helped inspire mathematical treatments, especially those associated with James Clerk Maxwell. The experimental discovery and its later mathematical expression were connected stages, rather than an identical event occurring in 1831.",
+          "This milestone shows how a fleeting signal can change science when it is made reproducible and placed within a sustained investigation. The decisive feature was not simply a stronger battery or magnet, but a newly recognized relationship between changing conditions and electrical effects. That relationship opened both conceptual questions about fields and practical routes toward converting and transferring energy."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Institution: Faraday ring-coil apparatus",
+        "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus"
+      },
+      {
+        "label": "Smithsonian Libraries: Induction papers",
+        "url": "https://library.si.edu/digital-library/book/oninductionofele00fara"
+      },
+      {
+        "label": "Faraday: Experimental Researches full text",
+        "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html"
+      },
+      {
+        "label": "Computer History Museum: Electromagnetic induction",
+        "url": "https://www.computerhistory.org/storageengine/faraday-describes-electro-magnetic-induction/"
+      },
+      {
+        "label": "Royal Institution: Michael Faraday biography",
+        "url": "https://www.rigb.org/explore-science/explore/person/michael-faraday-1791-1867"
+      },
+      {
+        "label": "UCL: Instruments from scratch",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10122862/1/RI5%20Instruments%20from%20Scratch.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "สัญญาณชั่วครู่ในวงจรอีกชุด",
+        "paragraphs": [
+          "วันที่ 29 สิงหาคม ค.ศ. 1831 ไมเคิล ฟาราเดย์ได้ผลสำคัญจากวงแหวนเหล็กที่พันขดลวดแยกกันสองชุดและหุ้มฉนวน เมื่อเชื่อมขดหนึ่งกับแบตเตอรี่ เกิดผลทางไฟฟ้าสั้น ๆ ในอีกวงจรหนึ่ง ทั้งที่ลวดของสองวงจรไม่ต้องสัมผัสกัน ผลสำคัญปรากฏขณะกระแสแรกเปลี่ยน มิได้ไหลต่อเนื่องตลอดเวลาที่เชื่อมแบตเตอรี่ไว้",
+          "การทดลองเกิดที่ราชสถาบันในลอนดอน หลังเขาสนใจความสัมพันธ์ของไฟฟ้ากับแม่เหล็กมาหลายปี อุปกรณ์วงแหวนยังหลงเหลือเป็นหลักฐานวัตถุ วัสดุธรรมดาอย่างลวด ผ้าฝ้าย และเหล็กต้องผ่านการเตรียมอย่างตั้งใจ การพันและแยกฉนวนให้ถูกต้องเป็นเงื่อนไขสำคัญในการเห็นผลและตีความโดยไม่สับสนกับการสัมผัสโดยตรง"
+        ]
+      },
+      {
+        "heading": "สิ่งสำคัญคือการเปลี่ยนแปลง",
+        "paragraphs": [
+          "งานก่อนหน้านั้นแสดงว่ากระแสไฟฟ้าทำให้เกิดผลแม่เหล็ก ฟาราเดย์ถามย้อนว่าภายใต้เงื่อนไขใดแม่เหล็กจะทำให้เกิดไฟฟ้าได้ การทดลองวงแหวนชี้ว่าการเปลี่ยนแปลงสำคัญ การต่อหรือปลดวงจรแบตเตอรี่ทำให้เครื่องตรวจในวงจรใกล้เคียงตอบสนอง",
+          "เขายังทดลองการเคลื่อนที่สัมพัทธ์ระหว่างแม่เหล็กกับตัวนำ หากอธิบายด้วยภาษาปัจจุบัน ฟลักซ์แม่เหล็กที่เปลี่ยนและเชื่อมโยงกับวงจรทำให้เกิดแรงเคลื่อนไฟฟ้า และกระแสจะไหลเมื่อวงจรเอื้ออำนวย แต่ภาษานี้สรุปการจัดทฤษฎีภายหลัง ควรแยกจากลำดับการทดลองและแนวคิดที่ฟาราเดย์ค่อย ๆ พัฒนาขึ้นในเวลานั้น"
+        ]
+      },
+      {
+        "heading": "การทดลองที่กลายเป็นโครงการค้นคว้า",
+        "paragraphs": [
+          "ฟาราเดย์เปลี่ยนรูปแบบอุปกรณ์และเงื่อนไข ไม่ได้พึ่งผลสำเร็จครั้งเดียว ขดลวด แม่เหล็ก การเคลื่อน และวิธีตรวจให้ทางเข้าหลายแบบสู่ปรากฏการณ์เดียวกัน การทำซ้ำและเปรียบเทียบช่วยแยกผลเหนี่ยวนำจริงออกจากการสัมผัสโดยบังเอิญหรือการเคลื่อนของเครื่องตรวจที่ชวนเข้าใจผิด",
+          "เขารายงานในชุดแรกของงานวิจัยทดลองด้านไฟฟ้า ซึ่งอ่านต่อราชสมาคมในเดือนพฤศจิกายน ค.ศ. 1831 และตีพิมพ์ภายหลัง ข้อความเชื่อมการจัดเครื่องมือ สิ่งที่สังเกต และคำถามต่อไป ความสำคัญทางประวัติศาสตร์จึงไม่ได้มีแค่สิทธิในการค้นพบ แต่รวมถึงการทำให้ผู้อื่นตรวจสอบและขยายงานได้"
+        ]
+      },
+      {
+        "heading": "จากหลักการสู่เครื่องจักร",
+        "paragraphs": [
+          "วงแหวนมักถูกเปรียบกับหม้อแปลง เพราะวงจรหนึ่งส่งผลต่ออีกวงจรผ่านการจัดสนามแม่เหล็กร่วมกัน หม้อแปลงปัจจุบันใช้กระแสที่เปลี่ยนและโครงสร้างแม่เหล็กที่ออกแบบเพื่อถ่ายโอนพลังงาน การเปรียบเทียบช่วยระบุหลักการ แต่เครื่องมือ ค.ศ. 1831 ยังไม่ใช่อุปกรณ์ระบบกำลังสมัยใหม่ที่พร้อมใช้งานครบถ้วน",
+          "ฟาราเดย์ยังศึกษาการผลิตไฟฟ้าด้วยการเคลื่อน รวมถึงจานตัวนำที่หมุนในสนามแม่เหล็ก งานนี้เป็นรากฐานของเครื่องกำเนิดไฟฟ้า แต่ไม่ได้สร้างพลังงานจากความว่างเปล่า เพราะต้องใช้งานกลขับเครื่อง เครื่องจักรขนาดใหญ่ โครงข่ายส่งไฟ และการใช้เชิงพาณิชย์ยังต้องอาศัยงานวิศวกรรมอีกมากในภายหลัง"
+        ]
+      },
+      {
+        "heading": "รากฐานของการคิดเรื่องสนาม",
+        "paragraphs": [
+          "การเหนี่ยวนำกลายเป็นหัวใจของความเข้าใจปฏิสัมพันธ์แม่เหล็กไฟฟ้า แนวคิดของฟาราเดย์เกี่ยวกับพื้นที่รอบวัตถุและเส้นแรงช่วยกระตุ้นการอธิบายด้วยคณิตศาสตร์ โดยเฉพาะงานของเจมส์ เคลิร์ก แมกซ์เวลล์ การค้นพบเชิงทดลองกับการเขียนกฎในรูปทฤษฎีจึงเป็นขั้นตอนที่สัมพันธ์กัน ไม่ใช่เหตุการณ์เดียวที่เกิดครบใน ค.ศ. 1831",
+          "หมุดหมายนี้แสดงว่าสัญญาณเพียงชั่วครู่เปลี่ยนวิทยาศาสตร์ได้ เมื่อทำให้เกิดซ้ำและศึกษาอย่างต่อเนื่อง จุดตัดสินไม่ใช่เพียงมีแบตเตอรี่หรือแม่เหล็กแรงกว่า แต่เป็นการเห็นความสัมพันธ์ใหม่ระหว่างเงื่อนไขที่เปลี่ยนกับผลทางไฟฟ้า ความสัมพันธ์นี้เปิดทั้งคำถามเรื่องสนามและแนวทางปฏิบัติในการแปลงหรือถ่ายโอนพลังงาน การติดตามจากอุปกรณ์เล็กไปสู่งานภายหลังจึงช่วยให้เห็นทั้งความสำเร็จและระยะทางของพัฒนาการ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Institution: Faraday ring-coil apparatus",
+        "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus"
+      },
+      {
+        "label": "Smithsonian Libraries: Induction papers",
+        "url": "https://library.si.edu/digital-library/book/oninductionofele00fara"
+      },
+      {
+        "label": "Faraday: Experimental Researches full text",
+        "url": "https://museufaraday.tecnico.ulisboa.pt/Books/Experimental%20Researches%20in%20Electricity%2C%20Volume%201%2C%20by%20Michael%20Faraday.html"
+      },
+      {
+        "label": "Computer History Museum: Electromagnetic induction",
+        "url": "https://www.computerhistory.org/storageengine/faraday-describes-electro-magnetic-induction/"
+      },
+      {
+        "label": "Royal Institution: Michael Faraday biography",
+        "url": "https://www.rigb.org/explore-science/explore/person/michael-faraday-1791-1867"
+      },
+      {
+        "label": "UCL: Instruments from scratch",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10122862/1/RI5%20Instruments%20from%20Scratch.pdf"
+      }
+    ]
+  }
+}

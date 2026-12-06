@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "The Ptolemaic Inheritance and Early Doubts",
+        "paragraphs": [
+          "For over a millennium, European astronomy relied on the geocentric framework of Aristotle and Claudius Ptolemy. Ptolemy’s Almagest positioned a motionless Earth at the center of the universe, modeling planetary paths with nested spheres, deferents, and epicycles. Yet by the late fifteenth century, calendar drift and errors in existing planetary tables prompted growing unease, particularly over Ptolemy’s equant—a geometric device that compromised uniform circular motion.",
+          "Born in Toruń in 1473, Nicolaus Copernicus studied mathematics, canon law, and medicine at Kraków, Bologna, Padua, and Ferrara before becoming a cathedral canon in Frombork. Conducting quiet observations along the Baltic coast, he sought a more harmonious celestial geometry. Around 1514, Copernicus circulated a short manuscript, the Commentariolus, outlining a Sun-centered cosmos that eliminated the equant while naturally explaining planetary retrograde motion."
+        ]
+      },
+      {
+        "heading": "From Manuscript to Print in Nuremberg",
+        "paragraphs": [
+          "Despite encouragement from ecclesiastical colleagues and European scholars, Copernicus hesitated for nearly three decades to publish his complete treatise, fearing both technical criticism and public ridicule. The turning point came in 1539, when Georg Joachim Rheticus, a young mathematics professor from Wittenberg, traveled to Frombork. Impressed by the manuscript, Rheticus published a glowing preview, the Narratio prima, in 1540 and persuaded his mentor to release the full work.",
+          "Rheticus carried the manuscript to Nuremberg, a premier hub of Renaissance printing and instrument making, where Johannes Petreius undertook its publication in 1543. After Rheticus departed for a post in Leipzig, the Lutheran theologian Andreas Osiander oversaw final production. Without Copernicus’s authorization, Osiander inserted an unsigned preface presenting heliocentrism purely as a mathematical calculating tool rather than physical truth. Copernicus reportedly received a printed copy shortly before dying in May 1543."
+        ]
+      },
+      {
+        "heading": "Architecture of De revolutionibus",
+        "paragraphs": [
+          "Published under the title De revolutionibus orbium coelestium (On the Revolutions of the Heavenly Spheres), the six-book treatise combined philosophical argument with technical geometry. Book I asserted a spherical cosmos and assigned Earth three distinct motions: a daily rotation on its axis, an annual orbit around the Sun, and a slow conical axial shift. This arrangement immediately explained daily celestial motion and apparent retrograde loops as perspective effects.",
+          "Books II through VI supplied the spherical trigonometry, star catalog, and planetary models needed to compute celestial positions for the Sun, Moon, and five known planets. Although Copernicus banished Ptolemy’s equant to preserve strict uniform circular motion, he retained circular orbits, eccentrics, and secondary epicycles. Consequently, his mathematical apparatus remained nearly as intricate as Ptolemy’s while achieving comparable predictive accuracy."
+        ]
+      },
+      {
+        "heading": "Cautious Reception and Theological Friction",
+        "paragraphs": [
+          "De revolutionibus initially circulated among a specialized audience of astronomers, mathematicians, and university scholars rather than sparking immediate upheaval. At Wittenberg, Philip Melanchthon and Erasmus Reinhold praised Copernicus’s geometric rigor while rejecting Earth’s physical motion, an approach historians call the Wittenberg interpretation. Using Copernican methods, Reinhold compiled the Prutenic Tables in 1551, which improved astronomical calculations and informed the Gregorian calendar reform of 1582.",
+          "Physical and scriptural objections nonetheless persisted across confessional lines. Critics noted that a moving Earth seemed to contradict everyday experience, Aristotelian mechanics, and the absence of observable stellar parallax. As theological debates intensified during the early seventeenth century, both Protestant and Catholic authorities grew wary of realist claims for heliocentrism. In 1616, the Catholic Church suspended De revolutionibus pending corrections, issuing specific textual emendations four years later."
+        ]
+      },
+      {
+        "heading": "Catalyst for Modern Celestial Mechanics",
+        "paragraphs": [
+          "Over the ensuing century, a new generation of astronomers transformed Copernicus’s geometric hypothesis into physical science. Tycho Brahe amassed unprecedented observational data while proposing a hybrid geo-heliocentric compromise. Johannes Kepler then discarded circular orbits altogether, demonstrating in 1609 that Mars moves in an ellipse with the Sun at one focus, while Galileo Galilei’s 1610 telescopic discoveries of Jupiter’s moons and Venus’s phases undermined strict geocentrism.",
+          "The Copernican shift culminated in 1687 with Isaac Newton’s Principia, which united terrestrial and celestial physics under universal gravitation and the laws of motion. By explaining why planets orbit the Sun rather than merely mapping their paths, Newton completed the conceptual revolution initiated in Nuremberg in 1543. Copernicus’s book thus stands as a foundational landmark in modern astronomy, mathematical physics, and humanity’s understanding of the cosmos."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Library of Congress · Documenting New Knowledge",
+        "url": "https://loc.gov/exhibits/exploring-the-early-americas/documenting-new-knowledge.html"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Nicolaus Copernicus",
+        "url": "https://plato.stanford.edu/entries/copernicus/"
+      },
+      {
+        "label": "Britannica · Nicolaus Copernicus",
+        "url": "https://www.britannica.com/biography/Nicolaus-Copernicus"
+      },
+      {
+        "label": "Britannica · De revolutionibus orbium coelestium",
+        "url": "https://www.britannica.com/topic/De-revolutionibus-orbium-coelestium"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "มรดกของปโตเลมีและข้อกังขาแรกเริ่มของโคเปอร์นิคัส",
+        "paragraphs": [
+          "เป็นเวลากว่าพันปีที่ดาราศาสตร์ยุโรปยึดถือระบบโลกเป็นศูนย์กลางตามแนวคิดของอริสโตเติลและปโตเลมี คัมภีร์อัลมาเจสต์วางโลกให้อยู่นิ่งกลางเอกภพและอธิบายเส้นทางดาวเคราะห์ด้วยทรงกลมซ้อนกับวงโคจรย่อย ทว่าปลายคริสต์ศตวรรษที่ 15 ความคลาดเคลื่อนของปฏิทินและตารางดาราศาสตร์ทำให้เกิดความคลางแคลงใจ โดยเฉพาะการใช้จุดอีควันต์ซึ่งขัดต่อหลักวงกลมสม่ำเสมอ",
+          "นิโคเลาส์ โคเปอร์นิคัส เกิดที่เมืองโตรูนเมื่อ ค.ศ. 1473 เขาสำเร็จการศึกษาด้านคณิตศาสตร์ กฎหมายศาสนจักร และการแพทย์จากกรากุฟ โบโลญญา ปาดัว และแฟร์รารา ก่อนเข้ารับตำแหน่งบาทหลวงนักพรตที่เมืองฟรอมบอร์ก ระหว่างสังเกตการณ์ท้องฟ้าริมฝั่งทะเลบอลติก เขาสะสมข้อมูลเพื่อสร้างเรขาคณิตจักรวาลที่กลมกลืนยิ่งขึ้น และราว ค.ศ. 1514 ได้เผยแพร่ต้นฉบับย่อชื่อ Commentariolus ซึ่งเสนอให้ดวงอาทิตย์เป็นศูนย์กลางแทน"
+        ]
+      },
+      {
+        "heading": "จากต้นฉบับสู่แท่นพิมพ์ ณ เมืองนูเรมแบร์ก",
+        "paragraphs": [
+          "แม้ได้รับแรงสนับสนุนจากนักวิชาการและนักบวชระดับสูง โคเปอร์นิคัสกลับลังเลที่จะตีพิมพ์ผลงานฉบับสมบูรณ์นานเกือบสามทศวรรษ เพราะเกรงเสียงวิจารณ์ทางเทคนิคและการถูกเย้ยหยัน จุดเปลี่ยนเกิดขึ้นใน ค.ศ. 1539 เมื่อเกออร์ก โยอาคิม เรติคุส อาจารย์คณิตศาสตร์หนุ่มจากวิทเทนแบร์ก เดินทางมาศึกษาที่ฟรอมบอร์ก เรติคุสประทับใจในระบบใหม่นี้ จึงตีพิมพ์บทสรุปนำร่องชื่อ Narratio prima ใน ค.ศ. 1540 และโน้มน้าวให้อาจารย์ยอมตีพิมพ์ฉบับเต็ม",
+          "เรติคุสนำต้นฉบับไปยังเมืองนูเรมแบร์ก ศูนย์กลางการพิมพ์และเครื่องมือวิทยาศาสตร์แห่งยุคเรอเนสซองส์ โดยโยฮันเนส เพเทรอุส รับหน้าที่จัดพิมพ์ใน ค.ศ. 1543 ครั้นเรติคุสย้ายไปสอนที่ไลพ์ซิก อันเดรอัส โอซีอันเดอร์ นักเทววิทยาลูเทอรันจึงดูแลการพิมพ์ต่อ เขาแทรกคำนำไม่ลงนามโดยพลการเพื่อระบุว่าแบบจำลองนี้เป็นเพียงวิธีคำนวณมิใช่ความจริงทางกายภาพ โคเปอร์นิคัสได้รับฉบับพิมพ์ไม่นานก่อนสิ้นใจในเดือนพฤษภาคมปีเดียวกัน"
+        ]
+      },
+      {
+        "heading": "โครงสร้างทางคณิตศาสตร์ของหนังสือ De revolutionibus",
+        "paragraphs": [
+          "หนังสือ De revolutionibus orbium coelestium แบ่งออกเป็นหกบรรพ โดยผสานการโต้แย้งเชิงปรัชญาเข้ากับเรขาคณิตขั้นสูง บรรพที่ 1 ยืนยันว่าเอกภพมีสัณฐานทรงกลมและกำหนดให้โลกเคลื่อนที่สามลักษณะ ได้แก่ การหมุนรอบแกนตัวเองรายวัน การโคจรรอบดวงอาทิตย์รายปี และการส่ายแกนโลกอย่างช้า ๆ การจัดวางเช่นนี้ช่วยอธิบายการหมุนของท้องฟ้าประจำวันและการเคลื่อนที่ถอยหลังของดาวเคราะห์ได้โดยธรรมชาติในฐานะผลจากมุมมองของผู้สังเกต",
+          "บรรพที่ 2 ถึงบรรพที่ 6 นำเสนอตรีโกณมิติทรงกลม บัญชีดาวฤกษ์ และแบบจำลองทางเรขาคณิตสำหรับคำนวณตำแหน่งดวงอาทิตย์ ดวงจันทร์ และดาวเคราะห์ห้าดวงที่รู้จักในยุคนั้น แม้โคเปอร์นิคัสจะขจัดจุดอีควันต์ของปโตเลมีเพื่อรักษาหลักการเคลื่อนที่แบบวงกลมสม่ำเสมอ แต่เขายังคงใช้เส้นทางโคจรวงกลม จุดเยื้องศูนย์ และวงโคจรย่อย ทำให้กลไกคำนวณยังคงซับซ้อนใกล้เคียงระบบเดิมและให้ความแม่นยำในการทำนายระดับเดียวกัน"
+        ]
+      },
+      {
+        "heading": "การตอบรับในยุคแรกและข้อถกเถียงทางเทววิทยา",
+        "paragraphs": [
+          "ในระยะแรก หนังสือ De revolutionibus แพร่หลายอยู่ในวงจำกัดของนักดาราศาสตร์ นักคณิตศาสตร์ และคณาจารย์มหาวิทยาลัย มากกว่าจะก่อความปั่นป่วนในสังคมทันที ที่เมืองวิทเทนแบร์ก ฟิลิป เมลันช์ธอน และเอรัสมุส ไรน์โฮลด์ ชื่นชมความเฉียบคมทางเรขาคณิตของโคเปอร์นิคัสแต่ปฏิเสธว่าโลกเคลื่อนที่จริง แนวทางนี้เรียกว่าการตีความแบบวิทเทนแบร์ก ต่อมาไรน์โฮลด์ใช้แบบจำลองนี้จัดทำตารางพรูเทนิกใน ค.ศ. 1551 ซึ่งมีบทบาทสำคัญต่อการปฏิรูปปฏิทินเกรกอเรียนใน ค.ศ. 1582",
+          "อย่างไรก็ตาม ข้อคัดค้านด้านฟิสิกส์และพระคัมภีร์ยังคงดำรงอยู่ทั้งในฝ่ายโปรเตสแตนต์และคาทอลิก นักวิจารณ์ชี้ว่าโลกที่เคลื่อนที่ขัดต่อสามัญสำนึก ฟิสิกส์ของอริสโตเติล และการไม่พบพารัลแลกซ์ของดาวฤกษ์ เมื่อข้อพิพาททางศาสนารุนแรงขึ้นในต้นคริสต์ศตวรรษที่ 17 ศาสนจักรคาทอลิกจึงสั่งระงับการใช้หนังสือเล่มนี้เป็นการชั่วคราวใน ค.ศ. 1616 เพื่อรอการแก้ไข และประกาศข้อความที่ต้องปรับแก้ในสี่ปีถัดมา"
+        ]
+      },
+      {
+        "heading": "รากฐานของการปฏิวัติวิทยาศาสตร์และกลศาสตร์ท้องฟ้า",
+        "paragraphs": [
+          "ตลอดหนึ่งศตวรรษถัดมา นักดาราศาสตร์รุ่นใหม่ได้แปรเปลี่ยนสมมติฐานทางเรขาคณิตของโคเปอร์นิคัสให้เป็นวิทยาศาสตร์เชิงประจักษ์ ทิโค บราเฮ รวบรวมข้อมูลสังเกตการณ์ที่แม่นยำอย่างยิ่งพร้อมเสนอระบบลูกผสม ต่อมาโยฮันเนส เคปเลอร์ ละทิ้งวงกลมโดยพิสูจน์ใน ค.ศ. 1609 ว่าดาวอังคารโคจรเป็นวงรีรอบดวงอาทิตย์ ขณะที่กาลิเลโอ กาลิเลอี ใช้กล้องโทรทรรศน์ใน ค.ศ. 1610 ค้นพบดวงจันทร์ของดาวพฤหัสบดีและดิถีของดาวศุกร์",
+          "การเปลี่ยนแปลงทางความคิดนี้บรรลุผลสมบูรณ์ใน ค.ศ. 1687 เมื่อไอแซก นิวตัน ตีพิมพ์ Principia ซึ่งผสานฟิสิกส์บนโลกและฟากฟ้าเข้าด้วยกันภายใต้กฎการเคลื่อนที่และแรงโน้มถ่วงสากล นิวตันอธิบายเหตุผลเชิงพลวัตที่ดาวเคราะห์โคจรรอบดวงอาทิตย์ แทนที่จะเพียงคำนวณเส้นทางเหมือนยุคก่อน หนังสือที่พิมพ์ในนูเรมแบร์กเมื่อ ค.ศ. 1543 จึงเป็นหมุดหมายสำคัญที่วางรากฐานดาราศาสตร์สมัยใหม่และนิยามตำแหน่งของมนุษยชาติในจักรวาลขึ้นใหม่"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Library of Congress · Documenting New Knowledge",
+        "url": "https://loc.gov/exhibits/exploring-the-early-americas/documenting-new-knowledge.html"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Nicolaus Copernicus",
+        "url": "https://plato.stanford.edu/entries/copernicus/"
+      },
+      {
+        "label": "Britannica · Nicolaus Copernicus",
+        "url": "https://www.britannica.com/biography/Nicolaus-Copernicus"
+      },
+      {
+        "label": "Britannica · De revolutionibus orbium coelestium",
+        "url": "https://www.britannica.com/topic/De-revolutionibus-orbium-coelestium"
+      }
+    ]
+  }
+}

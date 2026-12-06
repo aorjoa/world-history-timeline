@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A processor offered as a general-purpose product",
+        "paragraphs": [
+          "Intel introduced the 4004 microprocessor commercially in November 1971. The small integrated circuit placed a central processing unit on a single chip and became part of the MCS-4 family. Its announcement marked an important step toward making programmable computing a component that could be incorporated into many products, rather than an entire large machine purchased for one institution.",
+          "The device emerged from work for the Japanese calculator company Busicom. A practical customer requirement helped stimulate an architecture with wider possibilities. The milestone therefore joins the history of calculators, semiconductor manufacturing, and general-purpose computation, rather than belonging exclusively to the later story of personal computers."
+        ]
+      },
+      {
+        "heading": "Replacing fixed arrangements with instructions",
+        "paragraphs": [
+          "A programmable processor carries out operations according to instructions. Different behavior can be produced by changing a program rather than redesigning every logical function as a new collection of special-purpose circuitry. The principle was older than the 4004, but integration made it available in a new physical and commercial form.",
+          "The 4004 was a four-bit processor, a scale appropriate to its original calculator setting and much more limited than later processors. Its importance does not depend on pretending it had modern performance. A compact, reusable processing unit could still transform the relationship between a product’s hardware and the sequence of actions it performed."
+        ]
+      },
+      {
+        "heading": "One chip within a family of components",
+        "paragraphs": [
+          "The CPU was not a complete standalone computer containing every necessary resource. The MCS-4 family included associated memory and input-output components. A functioning system required those supporting parts, connections, power, and a program. Describing the whole computer as already contained in the 4004 would hide the actual architecture.",
+          "This distinction remains useful when comparing historical devices. Central processing, data storage, program storage, and communication with the outside world are different functions, even when later technology combines more of them. The 4004’s achievement was to integrate the processing role in a form that worked with a carefully designed chip family."
+        ]
+      },
+      {
+        "heading": "A collaborative design and manufacturing effort",
+        "paragraphs": [
+          "Ted Hoff and Stan Mazor contributed to the architectural development, Federico Faggin led essential implementation work at Intel, and Masatoshi Shima of Busicom played an important role in design and the calculator application. Their contributions differed, and accounts of priority have sometimes emphasized different stages of the project.",
+          "Architecture alone could not produce a working chip. Circuit design, semiconductor processes, layout, testing, and integration with the customer’s system were all necessary. The surviving technical and oral-history records show how an inventive idea became a manufacturable device through detailed engineering and coordination between companies."
+        ]
+      },
+      {
+        "heading": "Commercial rights and later influence",
+        "paragraphs": [
+          "Intel obtained broader rights to market the design, allowing the chip family to be offered beyond the original calculator arrangement. The November announcement invited other users to imagine applications for programmable integrated electronics. The business decision was therefore part of the technology’s wider influence, alongside the design itself.",
+          "The 4004 did not create the personal computer market immediately or end the development of other processor designs. It helped establish the microprocessor as a commercially available building block. Subsequent devices expanded speed, word size, memory access, and software support, but the milestone remains significant because it showed that a general-purpose processing architecture could become a small, reproducible product with uses extending beyond the customer problem that first brought it into being."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Smithsonian: Intel 4004 microprocessor",
+        "url": "https://www.si.edu/object/intel-4004-microprocessor%3Anmah_713495"
+      },
+      {
+        "label": "Computer History Museum: Intel 4004 history",
+        "url": "https://archive.computerhistory.org/resources/access/text/2017/03/102770826-05-01-acc.pdf"
+      },
+      {
+        "label": "Intel: 30th anniversary history",
+        "url": "https://www.intel.com/pressroom/archive/releases/2001/20011115corp_a.htm"
+      },
+      {
+        "label": "Science Museum: Intel 4004 object",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co523245"
+      },
+      {
+        "label": "IEEE Spectrum: 4004 turns fifty",
+        "url": "https://read.nxtbook.com/ieee/spectrum/spectrum_na_november_2021/intel_s_4004_turns_50.html"
+      },
+      {
+        "label": "Intel: 50th anniversary account",
+        "url": "https://download.intel.com/newsroom/archive/2025/en-us-2021-11-15-intel-marks-50th-anniversary-of-the-intel-4004.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "หน่วยประมวลผลที่เสนอขายใช้งานได้หลายแบบ",
+        "paragraphs": [
+          "เดือนพฤศจิกายน ค.ศ. 1971 อินเทลเปิดตัวไมโครโพรเซสเซอร์ 4004 เชิงพาณิชย์ วงจรรวมขนาดเล็กนำหน่วยประมวลผลกลางไว้บนชิปเดียวและเป็นส่วนของตระกูลเอ็มซีเอสโฟร์ ประกาศเป็นขั้นสำคัญที่ทำให้การคำนวณกำหนดโปรแกรมได้กลายเป็นส่วนประกอบในผลิตภัณฑ์หลายชนิด แทนภาพเครื่องใหญ่ทั้งชุดสำหรับสถาบันหนึ่ง",
+          "อุปกรณ์มาจากงานให้บริษัทเครื่องคิดเลขบิวสิคอมของญี่ปุ่น ความต้องการลูกค้าจริงกระตุ้นสถาปัตยกรรมที่ใช้ได้กว้างกว่า หมุดหมายจึงเชื่อมประวัติเครื่องคิดเลข การผลิตสารกึ่งตัวนำ และการคำนวณทั่วไป ไม่ได้เป็นเพียงบทนำของคอมพิวเตอร์ส่วนบุคคลในเวลาต่อมา"
+        ]
+      },
+      {
+        "heading": "เปลี่ยนพฤติกรรมด้วยคำสั่ง",
+        "paragraphs": [
+          "หน่วยประมวลผลที่กำหนดโปรแกรมได้ทำงานตามคำสั่ง การเปลี่ยนโปรแกรมให้พฤติกรรมต่างออกไปโดยไม่ต้องออกแบบหน้าที่ตรรกะทุกส่วนเป็นวงจรเฉพาะใหม่ หลักการเก่ากว่า 4004 แต่การรวมวงจรทำให้เข้าถึงในรูปกายภาพและการค้าชนิดใหม่",
+          "4004 เป็นโพรเซสเซอร์สี่บิต เหมาะกับบริบทเครื่องคิดเลขตั้งต้นและจำกัดกว่ารุ่นหลังมาก คุณค่าไม่จำเป็นต้องอาศัยคำอ้างว่ามีสมรรถนะปัจจุบัน หน่วยประมวลผลกะทัดรัดที่นำกลับใช้ได้ยังเปลี่ยนความสัมพันธ์ระหว่างฮาร์ดแวร์ผลิตภัณฑ์กับลำดับงานได้ ทำให้หน้าที่ไม่ผูกกับสายวงจรเฉพาะทั้งหมด"
+        ]
+      },
+      {
+        "heading": "ชิปหนึ่งภายในครอบครัวชิ้นส่วน",
+        "paragraphs": [
+          "ซีพียูไม่ได้เป็นคอมพิวเตอร์เดี่ยวที่มีทรัพยากรจำเป็นครบ ตระกูลเอ็มซีเอสโฟร์มีหน่วยความจำและส่วนรับส่งข้อมูลประกอบ ระบบใช้งานต้องมีชิ้นส่วน การเชื่อม ไฟฟ้า และโปรแกรม การบอกว่าคอมพิวเตอร์ทั้งหมดอยู่ใน 4004 แล้วจะปิดบังสถาปัตยกรรมจริง",
+          "ความต่างช่วยเปรียบเทียบอุปกรณ์ในประวัติศาสตร์ การประมวลผล การเก็บข้อมูล การเก็บโปรแกรม และการติดต่อภายนอกเป็นคนละหน้าที่ แม้เทคโนโลยีรุ่นหลังรวมได้มากขึ้น ความสำเร็จ 4004 คือรวมบทบาทประมวลผลในรูปที่ทำงานกับครอบครัวชิปที่ออกแบบร่วมกัน ไม่ใช่ทำให้ส่วนอื่นไม่จำเป็น"
+        ]
+      },
+      {
+        "heading": "ความร่วมมือจากแนวคิดถึงชิปใช้จริง",
+        "paragraphs": [
+          "เท็ด ฮอฟฟ์กับสแตน เมเซอร์มีส่วนพัฒนาสถาปัตยกรรม เฟเดริโก ฟาจจินนำงานสำคัญด้านลงมือสร้างที่อินเทล และมาซาโตชิ ชิมะจากบิวสิคอมมีบทบาทด้านออกแบบกับการใช้งานเครื่องคิดเลข ผลงานแต่ละคนต่างกัน และเรื่องลำดับความสำคัญบางครั้งเน้นขั้นตอนต่างกันของโครงการ",
+          "สถาปัตยกรรมอย่างเดียวไม่ทำให้ได้ชิปใช้จริง ต้องมีการออกแบบวงจร กระบวนการสารกึ่งตัวนำ การวางผัง การทดสอบ และการประกอบกับระบบลูกค้า หลักฐานเทคนิคกับประวัติบอกเล่าแสดงว่าแนวคิดกลายเป็นสิ่งผลิตซ้ำได้ผ่านวิศวกรรมละเอียดและการประสานบริษัท การเห็นทุกขั้นช่วยจัดสรรการยอมรับอย่างเหมาะสม"
+        ]
+      },
+      {
+        "heading": "สิทธิการตลาดกับอิทธิพลที่ขยาย",
+        "paragraphs": [
+          "อินเทลได้สิทธิกว้างขึ้นในการขายแบบ ทำให้เสนอครอบครัวชิปนอกเหนือข้อตกลงเครื่องคิดเลขเดิม ประกาศเดือนพฤศจิกายนชวนผู้ใช้อื่นคิดการประยุกต์วงจรรวมที่กำหนดโปรแกรมได้ การตัดสินใจธุรกิจจึงเป็นส่วนของอิทธิพลเทคโนโลยีควบคู่การออกแบบ มิใช่เรื่องแยกที่ไม่ส่งผลต่อการแพร่หลาย",
+          "4004 ไม่ได้สร้างตลาดคอมพิวเตอร์ส่วนบุคคลทันทีหรือยุติแบบประมวลผลอื่น แต่ช่วยตั้งไมโครโพรเซสเซอร์เป็นส่วนประกอบที่ซื้อได้ อุปกรณ์ต่อมาขยายความเร็ว ขนาดคำ การเข้าถึงความจำ และซอฟต์แวร์ หมุดหมายยังสำคัญเพราะแสดงว่าสถาปัตยกรรมประมวลผลทั่วไปเป็นผลิตภัณฑ์เล็กที่ทำซ้ำได้ และนำไปใช้เกินโจทย์ลูกค้าซึ่งทำให้โครงการเริ่มต้น การตามจากความต้องการเฉพาะสู่วัสดุอเนกประสงค์จึงเผยลักษณะสำคัญของนวัตกรรมคอมพิวเตอร์"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Smithsonian: Intel 4004 microprocessor",
+        "url": "https://www.si.edu/object/intel-4004-microprocessor%3Anmah_713495"
+      },
+      {
+        "label": "Computer History Museum: Intel 4004 history",
+        "url": "https://archive.computerhistory.org/resources/access/text/2017/03/102770826-05-01-acc.pdf"
+      },
+      {
+        "label": "Intel: 30th anniversary history",
+        "url": "https://www.intel.com/pressroom/archive/releases/2001/20011115corp_a.htm"
+      },
+      {
+        "label": "Science Museum: Intel 4004 object",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co523245"
+      },
+      {
+        "label": "IEEE Spectrum: 4004 turns fifty",
+        "url": "https://read.nxtbook.com/ieee/spectrum/spectrum_na_november_2021/intel_s_4004_turns_50.html"
+      },
+      {
+        "label": "Intel: 50th anniversary account",
+        "url": "https://download.intel.com/newsroom/archive/2025/en-us-2021-11-15-intel-marks-50th-anniversary-of-the-intel-4004.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A problem about the spectrum of heat",
+        "paragraphs": [
+          "In 1900 Max Planck developed a law describing the spectrum of black-body radiation and presented a statistical derivation using finite energy elements on 14 December. A black body is an ideal absorber and emitter, useful for investigating how radiation depends on temperature and frequency. The problem concerned the distribution of energy across a spectrum, not merely the total heat emitted by an object.",
+          "Precise measurements were crucial. Experimental work, including results communicated by Heinrich Rubens, challenged existing expressions in parts of the spectrum. Planck first obtained a formula that agreed with the measurements, then sought a physical and statistical justification. Separating those stages explains why finding a successful expression was not yet the end of the investigation."
+        ]
+      },
+      {
+        "heading": "Why a universal spectrum mattered",
+        "paragraphs": [
+          "A cavity with a small opening provided an important way to study radiation approaching the black-body ideal. At thermal equilibrium, the distribution could be investigated as a function of temperature without making the particular surface material the central variable. This made the spectrum a demanding test of general physical reasoning.",
+          "The familiar story that Planck simply repaired an already named ultraviolet catastrophe compresses a complicated chronology. Experimental discrepancies, competing formulas, and attempts to connect radiation with thermodynamics all mattered. The later textbook presentation makes the conceptual conflict vivid, but it should not replace the sequence of questions and evidence available in 1900."
+        ]
+      },
+      {
+        "heading": "Energy elements in a counting argument",
+        "paragraphs": [
+          "Planck’s December derivation used statistical reasoning associated with Ludwig Boltzmann. In counting the possible distributions of energy among model resonators, he divided the energy into elements proportional to frequency. The proportionality involved the constant now denoted h, which became fundamental to quantum physics.",
+          "The relation is commonly written as an energy element equal to h times frequency. Its consequence is not that one fixed energy packet applies to every color of radiation. Higher frequency corresponds to a larger element. The mathematical counting procedure supplied the route to the radiation law, while the physical interpretation of that procedure became a subject of continuing development."
+        ]
+      },
+      {
+        "heading": "The beginning was not a complete quantum theory",
+        "paragraphs": [
+          "Historians debate how Planck understood the energy elements and how sharply his 1900 reasoning departed from classical physics. It is misleading to assign him the entire later quantum framework at that moment. His treatment of resonators and statistics should not be merged without qualification with Einstein’s 1905 light-quantum proposal.",
+          "Einstein and other physicists subsequently drew more radical consequences and exposed difficulties in the older framework. The quantum mechanics developed in the 1920s required further concepts and mathematical structures. Calling December 1900 a birth of quantum theory is a useful landmark, provided that it describes an opening rather than a finished revolution."
+        ]
+      },
+      {
+        "heading": "A constant with an expanding significance",
+        "paragraphs": [
+          "Planck’s law became a remarkably successful account of thermal radiation. The constant introduced in the argument acquired significance far beyond the original problem, entering explanations of atomic processes and the general structure of quantum theory. That wider role became clear through later work rather than through a complete program already visible in the initial derivation.",
+          "The milestone illustrates the productive tension between measurements, formulas, and interpretation. An expression can fit observations before its implications are understood, and a technical device in a calculation can open a new research direction. Remembering that uneven development gives a more accurate picture of scientific change than imagining that every consequence of a new idea arrives fully formed on the day it is announced."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "APS: Planck physics history",
+        "url": "https://www.aps.org/apsnews/2002/10/this-month-in-physics-history"
+      },
+      {
+        "label": "Max Planck Society: Energy packets",
+        "url": "https://www.mpg.de/19252749/what-did-max-planck-discover"
+      },
+      {
+        "label": "Max Planck Institute: Historians disagreements",
+        "url": "https://www.mpiwg-berlin.mpg.de/sites/default/files/migrated/p150_3.pdf"
+      },
+      {
+        "label": "Joint Quantum Institute: Planck and quantum mechanics",
+        "url": "https://jqi.umd.edu/news/planck-and-birth-quantum-mechanics"
+      },
+      {
+        "label": "Physics Education Research: Blackbody breakthrough",
+        "url": "https://doi.org/10.1103/PhysRevPhysEducRes.15.020130"
+      },
+      {
+        "label": "Gearhart: Planck quantum hypothesis",
+        "url": "https://employees.csbsju.edu/cgearhart/planck/pqh.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ปัญหาว่าพลังงานแผ่กระจายอย่างไร",
+        "paragraphs": [
+          "ค.ศ. 1900 มักซ์ พลังค์พัฒนากฎอธิบายสเปกตรัมการแผ่รังสีของวัตถุดำ และวันที่ 14 ธันวาคมเสนอการอนุมานเชิงสถิติที่ใช้หน่วยพลังงานจำกัด วัตถุดำเป็นตัวดูดกลืนและแผ่รังสีอุดมคติสำหรับศึกษาความสัมพันธ์กับอุณหภูมิและความถี่ โจทย์ไม่ได้ถามเพียงความร้อนรวม แต่ถามว่าพลังงานกระจายอยู่ในช่วงความถี่ต่าง ๆ อย่างไร",
+          "การวัดละเอียดมีบทบาทสำคัญ ผลทดลอง รวมถึงข้อมูลที่ไฮน์ริช รูเบนส์แจ้งให้พลังค์ทราบ ท้าทายสูตรเดิมในบางช่วงสเปกตรัม พลังค์หาสูตรที่สอดคล้องกับข้อมูลก่อน แล้วจึงแสวงหาเหตุผลทางฟิสิกส์และสถิติรองรับ การแยกสองขั้นช่วยอธิบายว่าการได้สูตรที่ใช้ได้ยังไม่ใช่จุดสิ้นสุดของการค้นคว้า"
+        ]
+      },
+      {
+        "heading": "เหตุใดสเปกตรัมทั่วไปจึงสำคัญ",
+        "paragraphs": [
+          "โพรงที่มีช่องเปิดเล็กเป็นวิธีสำคัญในการศึกษารังสีที่ใกล้อุดมคติวัตถุดำ เมื่ออยู่ในสมดุลความร้อน นักฟิสิกส์ศึกษาการกระจายตามอุณหภูมิได้โดยไม่ต้องให้ชนิดผิววัสดุเป็นตัวแปรหลัก สเปกตรัมจึงเป็นการทดสอบเหตุผลฟิสิกส์ทั่วไปอย่างเข้มงวด ไม่ใช่เพียงสมบัติของวัตถุชิ้นหนึ่ง",
+          "เรื่องเล่าที่ว่าพลังค์เพียงแก้หายนะอัลตราไวโอเลตซึ่งมีชื่อชัดอยู่แล้วทำให้ลำดับซับซ้อนสั้นเกินไป ความต่างระหว่างข้อมูลกับสูตร การแข่งขันของคำอธิบาย และความพยายามเชื่อมรังสีกับอุณหพลศาสตร์ล้วนสำคัญ หนังสือเรียนรุ่นหลังช่วยให้เห็นความขัดแย้งชัด แต่ไม่ควรแทนที่คำถามและหลักฐานที่มีจริงใน ค.ศ. 1900"
+        ]
+      },
+      {
+        "heading": "การแบ่งพลังงานเพื่อการนับ",
+        "paragraphs": [
+          "การอนุมานเดือนธันวาคมใช้เหตุผลเชิงสถิติที่สัมพันธ์กับลุดวิก โบลทซ์มันน์ เมื่อนับวิธีกระจายพลังงานให้ตัวสั่นในแบบจำลอง พลังค์แบ่งพลังงานออกเป็นหน่วยที่แปรตามความถี่ ค่าคงตัวในความสัมพันธ์นี้ปัจจุบันเขียนด้วย h และกลายเป็นค่าพื้นฐานของฟิสิกส์ควอนตัม",
+          "ความสัมพันธ์มักเขียนว่าหน่วยพลังงานเท่ากับ h คูณความถี่ จึงไม่ได้หมายความว่ารังสีทุกสีใช้ห่อพลังงานขนาดเดียวกัน ความถี่สูงให้หน่วยใหญ่ขึ้น ขั้นตอนนับเชิงคณิตศาสตร์เป็นเส้นทางไปสู่กฎรังสี ส่วนความหมายทางกายภาพของขั้นตอนนั้นยังเป็นเรื่องที่ถูกพัฒนาและตรวจสอบต่อมา"
+        ]
+      },
+      {
+        "heading": "จุดเริ่มต้นที่ยังไม่ใช่ทฤษฎีครบถ้วน",
+        "paragraphs": [
+          "นักประวัติศาสตร์อภิปรายว่าพลังค์เข้าใจหน่วยพลังงานอย่างไร และเหตุผล ค.ศ. 1900 แยกจากฟิสิกส์คลาสสิกมากเพียงใด การมอบกรอบควอนตัมรุ่นหลังทั้งหมดให้เขาในขณะนั้นจึงทำให้คลาดเคลื่อน วิธีจัดการตัวสั่นและสถิติไม่ควรถูกรวมโดยไม่แยกแยะกับข้อเสนอควอนตัมแสงของไอน์สไตน์ใน ค.ศ. 1905",
+          "ไอน์สไตน์และนักฟิสิกส์คนอื่นดึงผลที่รุนแรงกว่าออกมา พร้อมเปิดปัญหาของกรอบเดิม กลศาสตร์ควอนตัมในทศวรรษ 1920 ต้องใช้แนวคิดและโครงสร้างคณิตศาสตร์เพิ่มเติม การเรียกเดือนธันวาคม ค.ศ. 1900 ว่าจุดกำเนิดจึงมีประโยชน์เมื่อหมายถึงประตูที่เปิด ไม่ใช่การปฏิวัติที่เสร็จสมบูรณ์ทันที"
+        ]
+      },
+      {
+        "heading": "ค่าคงตัวที่มีความหมายกว้างขึ้น",
+        "paragraphs": [
+          "กฎของพลังค์อธิบายรังสีความร้อนได้อย่างประสบความสำเร็จ ค่าคงตัวจากเหตุผลเดิมมีความสำคัญไกลกว่าปัญหาแรก เข้าไปอยู่ในคำอธิบายกระบวนการอะตอมและโครงสร้างทฤษฎีควอนตัม บทบาทกว้างนั้นชัดขึ้นผ่านงานภายหลัง มิใช่โครงการครบถ้วนที่มองเห็นทั้งหมดตั้งแต่การอนุมานครั้งแรก",
+          "หมุดหมายแสดงความสัมพันธ์ที่ก่อผลระหว่างการวัด สูตร และการตีความ สูตรอาจตรงกับข้อมูลก่อนที่นักวิจัยเข้าใจนัยทั้งหมด และเครื่องมือทางคณิตศาสตร์ในขั้นคำนวณอาจเปิดเส้นทางวิจัยใหม่ การรักษาพัฒนาการที่ไม่พร้อมกันนี้ทำให้เห็นวิทยาศาสตร์ใกล้หลักฐานมากกว่าเรื่องเล่าว่าแนวคิดหนึ่งเกิดพร้อมผลทั้งหมดในวันประกาศ อีกทั้งทำให้เห็นความสำคัญของผู้ทดลองและผู้ตีความที่ร่วมสร้างความเปลี่ยนแปลงต่อจากพลังค์"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "APS: Planck physics history",
+        "url": "https://www.aps.org/apsnews/2002/10/this-month-in-physics-history"
+      },
+      {
+        "label": "Max Planck Society: Energy packets",
+        "url": "https://www.mpg.de/19252749/what-did-max-planck-discover"
+      },
+      {
+        "label": "Max Planck Institute: Historians disagreements",
+        "url": "https://www.mpiwg-berlin.mpg.de/sites/default/files/migrated/p150_3.pdf"
+      },
+      {
+        "label": "Joint Quantum Institute: Planck and quantum mechanics",
+        "url": "https://jqi.umd.edu/news/planck-and-birth-quantum-mechanics"
+      },
+      {
+        "label": "Physics Education Research: Blackbody breakthrough",
+        "url": "https://doi.org/10.1103/PhysRevPhysEducRes.15.020130"
+      },
+      {
+        "label": "Gearhart: Planck quantum hypothesis",
+        "url": "https://employees.csbsju.edu/cgearhart/planck/pqh.pdf"
+      }
+    ]
+  }
+}

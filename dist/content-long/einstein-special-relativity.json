@@ -1,0 +1,116 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Bern and the Crisis of Classical Physics",
+        "paragraphs": [
+          "In early 1905, Albert Einstein worked six days a week as a patent examiner at the Swiss Federal Patent Office in Bern, having failed to secure an academic post after graduating from the Zurich Polytechnic in 1900. Outside work, he tested ideas with friends in the Olympia Academy and colleague Michele Besso. During this annus mirabilis, Einstein published four landmark papers in Annalen der Physik, transforming modern physics.",
+          "Late nineteenth-century physics faced a sharp conflict between Newtonian mechanics and James Clerk Maxwell’s electromagnetism. Classical mechanics assumed absolute space and time, whereas Maxwell’s equations fixed light’s vacuum speed, seemingly requiring a stationary luminiferous ether. Yet the 1887 Michelson–Morley experiment failed to detect Earth’s motion through it. While Hendrik Lorentz and Henri Poincaré proposed mathematical fixes, Einstein saw asymmetries—such as a moving magnet and stationary conductor—demanding deeper reform."
+        ]
+      },
+      {
+        "heading": "Two Postulates and the Relativity of Simultaneity",
+        "paragraphs": [
+          "Submitted on June 30, 1905, and published in September as \"On the Electrodynamics of Moving Bodies,\" Einstein’s paper discarded the luminiferous ether entirely. He rebuilt kinematics from two postulates: the principle of relativity, holding that physical laws share the same form in all inertial frames, and the constancy of light’s speed in vacuum regardless of its source’s motion, eliminating any privileged state of absolute rest.",
+          "Reconciling these postulates required analyzing how distant observers synchronize clocks using light signals. Einstein showed that events simultaneous in one inertial frame occur at different times in another moving relative to it. From this relativity of simultaneity, the Lorentz transformations emerged directly without ad hoc assumptions: moving clocks run slower through time dilation, lengths contract along the direction of motion, and velocities combine beneath a strict speed limit."
+        ]
+      },
+      {
+        "heading": "Mass-Energy Equivalence and Four-Dimensional Spacetime",
+        "paragraphs": [
+          "In a short sequel submitted in September 1905, \"Does the Inertia of a Body Depend Upon Its Energy Content?,\" Einstein uncovered another profound implication. Analyzing a body emitting radiation from two reference frames, he proved that losing energy reduces the body’s inertial mass proportionally to the square of light’s speed. Formulating what became known as E = mc², he established mass and energy as interconvertible aspects of one physical reality.",
+          "Although initial reactions in Europe were cautious, leading German physicist Max Planck championed special relativity in 1906, helping bring Einstein into the academic mainstream. Soon after, in 1907 and 1908, Einstein’s former mathematics professor Hermann Minkowski reformulated the theory geometrically. Minkowski merged three spatial dimensions and one time dimension into four-dimensional spacetime, demonstrating that observers in relative motion simply slice this invariant structure at different angles."
+        ]
+      },
+      {
+        "heading": "Experimental Confirmation and the Path to General Relativity",
+        "paragraphs": [
+          "Over the following years, laboratory tests and theoretical monographs steadily reinforced Einstein’s framework. Measurements of high-speed electrons—most notably Alfred Bucherer’s 1908 deflection experiments—supported relativistic dynamics over competing classical models. As his reputation grew, Einstein left the Bern patent office in 1909 for professorships in Zurich, Prague, and eventually Berlin, while Max von Laue published the first comprehensive textbook on special relativity in 1911.",
+          "Yet Einstein recognized that special relativity was incomplete because it applied only to non-accelerating inertial frames and excluded gravity. Guided by the equivalence principle—the insight that uniform acceleration is locally indistinguishable from a gravitational field—he spent the next decade generalizing his work. In November 1915, Einstein completed general relativity, replacing Newton’s gravitational force with the curvature of four-dimensional spacetime shaped by mass and energy."
+        ]
+      },
+      {
+        "heading": "Enduring Legacy in Modern Science and Technology",
+        "paragraphs": [
+          "Special relativity became a cornerstone of twentieth-century physics alongside quantum mechanics. When Paul Dirac merged special relativity with quantum theory in 1928, his relativistic equation explained electron spin and predicted antimatter, laying the foundation for quantum field theory and the Standard Model. Meanwhile, mass-energy equivalence provided the quantitative key to nuclear binding energy, illuminating stellar fusion and enabling both nuclear power generation and atomic weaponry.",
+          "Beyond fundamental theory, special relativity underpins major modern technologies and scientific instruments. High-energy accelerators like CERN’s Large Hadron Collider rely on relativistic mechanics as particles approach light speed, extending unstable particle lifetimes and increasing effective mass. Global navigation satellite systems such as GPS must apply relativistic clock corrections to preserve accuracy. Philosophically, Einstein’s 1905 achievement permanently transformed how humanity understands space, time, causality, and physical measurement."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ETH Library · Einstein in the patent office",
+        "url": "https://library.ethz.ch/en/collections-and-archives/platforms/einstein-online/beamter-im-patentamt-1900-1909.html"
+      },
+      {
+        "label": "Encyclopædia Britannica · Special relativity",
+        "url": "https://www.britannica.com/science/special-relativity"
+      },
+      {
+        "label": "Stanford Encyclopedia of Philosophy · Space and Time: Inertial Frames",
+        "url": "https://plato.stanford.edu/entries/spacetime-iframes/"
+      },
+      {
+        "label": "The Nobel Prize · Albert Einstein – Biographical",
+        "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "เบิร์นกับวิกฤตของฟิสิกส์แบบดั้งเดิม",
+        "paragraphs": [
+          "ในช่วงต้น ค.ศ. 1905 อัลเบิร์ต ไอน์สไตน์ ทำงานเป็นเจ้าหน้าที่ตรวจสอบสิทธิบัตรที่กรุงเบิร์นสัปดาห์ละหกวัน หลังพลาดตำแหน่งอาจารย์มหาวิทยาลัยนับแต่สำเร็จการศึกษาจากซูริกใน ค.ศ. 1900 นอกเวลางาน เขาแลกเปลี่ยนความคิดกับเพื่อนในกลุ่มอะคาเดเมียโอลิมเปียและมิเชเล เบสโซ จนตีพิมพ์บทความสำคัญสี่ฉบับในวารสารวิชาการเยอรมันซึ่งพลิกโฉมฟิสิกส์สมัยใหม่",
+          "ปลายคริสต์ศตวรรษที่ 19 ฟิสิกส์เผชิญความขัดแย้งระหว่างกลศาสตร์นิวตันกับทฤษฎีแม่เหล็กไฟฟ้าของแมกซ์เวลล์ กลศาสตร์ดั้งเดิมยึดถืออวกาศและเวลาสัมบูรณ์ แต่สมการแมกซ์เวลล์ชี้ว่าแสงมีความเร็วคงที่จนเกิดสมมติฐานเรื่องอีเทอร์ การทดลองของไมเคิลสันและมอร์ลีย์ใน ค.ศ. 1887 กลับไม่พบอีเทอร์ ทำให้โลเรินตส์และปวงกาเรเสนอวิธีปรับแก้ แต่ไอน์สไตน์เห็นว่าต้องปฏิรูปรากฐานทั้งหมด"
+        ]
+      },
+      {
+        "heading": "สัจพจน์สองประการและความสัมพัทธ์ของความพร้อมกัน",
+        "paragraphs": [
+          "ไอน์สไตน์ส่งบทความเรื่อง \"ว่าด้วยพลศาสตร์ไฟฟ้าของวัตถุที่เคลื่อนที่\" เมื่อวันที่ 30 มิถุนายน ค.ศ. 1905 และตีพิมพ์ในเดือนกันยายน โดยตัดแนวคิดเรื่องอีเทอร์ทิ้งทั้งหมด เขาสร้างจลนศาสตร์บนสัจพจน์สองประการ คือ หลักสัมพัทธภาพที่ว่ากฎฟิสิกส์เหมือนกันในทุกกรอบเฉื่อย และหลักความคงที่ของความเร็วแสงในสุญญากาศโดยไม่ขึ้นกับแหล่งกำเนิด จึงไม่มีกรอบหยุดนิ่งสัมบูรณ์อีกต่อไป",
+          "การประสานสัจพจน์ทั้งสองทำให้ไอน์สไตน์วิเคราะห์วิธีปรับเทียบนาฬิกาที่อยู่ห่างไกลกันด้วยสัญญาณแสง เขาแสดงให้เห็นว่าเหตุการณ์ที่เกิดพร้อมกันในกรอบหนึ่งอาจไม่พร้อมกันในอีกกรอบที่เคลื่อนที่สัมพัทธ์กัน จากนั้นจึงนิรนัยสมการการแปลงของโลเรินตส์ได้โดยตรง นาฬิกาที่เคลื่อนที่จะเดินช้าลงตามปรากฏการณ์ยืดเวลา ความยาวหดสั้นตามแนวเคลื่อนที่ และความเร็วรวมกันภายใต้ขีดจำกัดความเร็วแสง"
+        ]
+      },
+      {
+        "heading": "ความสมมูลของมวลกับพลังงานและกาลอวกาศสี่มิติ",
+        "paragraphs": [
+          "ในบทความต่อเนื่องเดือนกันยายน ค.ศ. 1905 เรื่อง \"ความเฉื่อยของวัตถุขึ้นอยู่กับปริมาณพลังงานของมันหรือไม่\" ไอน์สไตน์ค้นพบผลสืบเนื่องสำคัญอีกประการ เมื่อวิเคราะห์วัตถุที่แผ่รังสีจากสองกรอบอ้างอิง เขาพิสูจน์ว่าการคายพลังงานทำให้มวลเฉื่อยลดลงเป็นสัดส่วนกับกำลังสองของความเร็วแสง แนวคิดซึ่งสรุปเป็นสมการ E = mc² นี้แสดงว่ามวลและพลังงานเป็นสองด้านที่แปรเปลี่ยนหากันได้",
+          "แม้การตอบรับช่วงแรกในยุโรปจะยังระมัดระวัง แต่มักซ์ พลังค์ นักฟิสิกส์ชั้นนำชาวเยอรมัน ได้สนับสนุนสัมพัทธภาพพิเศษตั้งแต่ ค.ศ. 1906 และช่วยผลักดันไอน์สไตน์สู่แวดวงวิชาการ ต่อมาใน ค.ศ. 1907–1908 แฮร์มันน์ มิงคอฟสกี อดีตอาจารย์คณิตศาสตร์ของเขา ได้จัดรูปทฤษฎีเชิงเรขาคณิต โดยผสานอวกาศสามมิติกับเวลาหนึ่งมิติเป็นกาลอวกาศสี่มิติที่ผู้สังเกตซึ่งเคลื่อนที่ต่างกันแบ่งตัดคนละมุม"
+        ]
+      },
+      {
+        "heading": "การยืนยันเชิงทดลองและเส้นทางสู่สัมพัทธภาพทั่วไป",
+        "paragraphs": [
+          "หลายปีต่อมา การทดลองและตำราวิชาการช่วยยืนยันความถูกต้องของทฤษฎีนี้อย่างต่อเนื่อง การวัดอิเล็กตรอนความเร็วสูงโดยอัลเฟรด บุคเคอเรอร์ ใน ค.ศ. 1908 สนับสนุนพลศาสตร์เชิงสัมพัทธภาพเหนือแบบจำลองดั้งเดิม เมื่อชื่อเสียงเพิ่มขึ้น ไอน์สไตน์จึงลาออกจากสำนักงานสิทธิบัตรใน ค.ศ. 1909 เพื่อเป็นศาสตราจารย์ในซูริก ปราก และเบอร์ลิน ส่วนมักซ์ ฟอน เลาเออ ตีพิมพ์ตำราเล่มแรกใน ค.ศ. 1911",
+          "อย่างไรก็ตาม ไอน์สไตน์ตระหนักว่าสัมพัทธภาพพิเศษยังไม่สมบูรณ์ เพราะใช้ได้เฉพาะกับกรอบอ้างอิงเฉื่อยที่ไม่เร่งและไม่รวมแรงโน้มถ่วง ด้วยหลักความสมมูลที่ว่าความเร่งสม่ำเสมอไม่อาจแยกจากสนามโน้มถ่วงได้ในระดับเฉพาะที่ เขาจึงใช้เวลาอีกทศวรรษหลัง ค.ศ. 1905 ขยายทฤษฎีจนสำเร็จเป็นสัมพัทธภาพทั่วไปในเดือนพฤศจิกายน ค.ศ. 1915 ซึ่งอธิบายแรงโน้มถ่วงเป็นความโค้งของกาลอวกาศสี่มิติ"
+        ]
+      },
+      {
+        "heading": "มรดกอันยั่งยืนในวิทยาศาสตร์และเทคโนโลยีสมัยใหม่",
+        "paragraphs": [
+          "สัมพัทธภาพพิเศษกลายเป็นเสาหลักของฟิสิกส์สมัยใหม่เคียงคู่กลศาสตร์ควอนตัม เมื่อ พอล ดิแรก ผสานทฤษฎีทั้งสองใน ค.ศ. 1928 สมการของเขาอธิบายสปินของอิเล็กตรอนและทำนายการมีอยู่ของปฏิสสาร จนวางรากฐานแก่ทฤษฎีสนามควอนตัม ขณะเดียวกัน ความสมมูลของมวลกับพลังงานยังอธิบายพลังงานยึดเหนี่ยวนิวเคลียร์ การส่องสว่างของดวงดาว และเทคโนโลยีพลังงานนิวเคลียร์",
+          "นอกจากทฤษฎีพื้นฐาน สัมพัทธภาพพิเศษยังรองรับเทคโนโลยีสมัยใหม่ทั่วโลก เครื่องเร่งอนุภาคพลังงานสูงอย่างเซิร์นต้องใช้จลนศาสตร์เชิงสัมพัทธภาพเมื่อเร่งอนุภาคใกล้ความเร็วแสง ระบบนำทางดาวเทียมอย่างจีพีเอสต้องปรับแก้ความคลาดเคลื่อนของเวลาตามหลักสัมพัทธภาพเพื่อความแม่นยำ ในเชิงปรัชญา ผลงาน ค.ศ. 1905 นี้ได้เปลี่ยนความเข้าใจเรื่องเวลาและการวัดทางฟิสิกส์อย่างถาวร"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ห้องสมุด ETH · ไอน์สไตน์ในสำนักงานสิทธิบัตร",
+        "url": "https://library.ethz.ch/en/collections-and-archives/platforms/einstein-online/beamter-im-patentamt-1900-1909.html"
+      },
+      {
+        "label": "สารานุกรมบริแทนนิกา · สัมพัทธภาพพิเศษ",
+        "url": "https://www.britannica.com/science/special-relativity"
+      },
+      {
+        "label": "สารานุกรมปรัชญาสแตนฟอร์ด · อวกาศและเวลา: กรอบอ้างอิงเฉื่อย",
+        "url": "https://plato.stanford.edu/entries/spacetime-iframes/"
+      },
+      {
+        "label": "รางวัลโนเบล · ชีวประวัติอัลเบิร์ต ไอน์สไตน์",
+        "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/"
+      }
+    ]
+  }
+}

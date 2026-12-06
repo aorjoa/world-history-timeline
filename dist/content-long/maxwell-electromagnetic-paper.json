@@ -1,0 +1,124 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A paper linking electricity, magnetism, and light",
+        "paragraphs": [
+          "James Clerk Maxwell’s A Dynamical Theory of the Electromagnetic Field was published in the Philosophical Transactions of the Royal Society in 1865. The paper had been read to the Society in December 1864, so the dates refer to different stages of its communication. It developed a mathematical account in which electrical and magnetic phenomena could be understood through the condition of the surrounding field.",
+          "This was part of a continuing investigation, building on Maxwell’s earlier work and on experimental discoveries by Michael Faraday and others. The milestone does not represent the sudden creation of electromagnetism from nothing. Its importance lies in the coherence and consequences of bringing previously connected observations into a more powerful theoretical structure."
+        ]
+      },
+      {
+        "heading": "Making the field central",
+        "paragraphs": [
+          "A field assigns physical quantities throughout space rather than describing only a direct interaction between distant objects. Changes in those quantities can be related locally. For Maxwell, the region between electrical and magnetic bodies was therefore a central subject of investigation, not an empty background that could be ignored.",
+          "The historical paper also used dynamical reasoning shaped by nineteenth-century ideas about a medium. Modern electromagnetic theory retained important mathematical relationships while changing their interpretation. Reading the original account requires separating the equations’ enduring explanatory power from every mechanical picture or assumption that accompanied their development."
+        ]
+      },
+      {
+        "heading": "Why changing electric conditions mattered",
+        "paragraphs": [
+          "One key development concerned displacement current, associated with changing electric conditions. A charging capacitor offers an accessible illustration: conduction current arrives at the plates even though ordinary charge flow does not cross the insulating gap in the same manner. A complete account must relate the changing electrical condition between the plates to magnetic effects.",
+          "This addition helped make the theory more than a collection of established static laws. It supplied a relationship needed to describe time-dependent electromagnetic processes consistently. The modern illustration is useful for understanding the principle, but the exact vocabulary and compact notation of present-day textbooks should not be projected unchanged onto the 1865 text."
+        ]
+      },
+      {
+        "heading": "A wave speed with a remarkable implication",
+        "paragraphs": [
+          "The mathematical relationships allowed disturbances to propagate through the field as waves. Their predicted speed could be compared with independently measured values for the speed of light. The agreement supported the conclusion that light itself was an electromagnetic phenomenon, linking optics with electricity and magnetism.",
+          "The argument was theoretical and quantitative; it was not an experimental detection of radio waves in 1865. Later experiments, particularly those associated with Heinrich Hertz, supplied further evidence for electromagnetic waves. Practical wireless communication required additional work on producing, detecting, and controlling such disturbances. The connections were profound, but they unfolded across distinct stages."
+        ]
+      },
+      {
+        "heading": "From the original paper to a lasting framework",
+        "paragraphs": [
+          "The equations commonly displayed today in a compact set of four vector equations reflect later reformulation and notation. Maxwell’s own presentation involved a larger collection of component equations and quantities. The difference illustrates how a theory can become clearer and easier to use through the work of subsequent interpreters without losing its historical roots.",
+          "This milestone is therefore both a publication and a conceptual bridge. It joined the experimental study of electrical and magnetic effects to a mathematical explanation of light, while opening new questions about propagation, energy, and matter. Its enduring lesson is that relationships established in one area of research can reveal unexpected unity with another when their quantitative consequences are followed carefully."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Society: Original paper and archive",
+        "url": "https://doi.org/10.1098/rstl.1865.0008"
+      },
+      {
+        "label": "Smithsonian Libraries: Dynamical theory",
+        "url": "https://library.si.edu/digital-library/book/dynamicaltheoryo00maxw"
+      },
+      {
+        "label": "Institute of Physics: Maxwell equations",
+        "url": "https://www.iop.org/explore-physics/big-ideas-physics/maxwells-equations"
+      },
+      {
+        "label": "Maxwell 1865 paper: Heidelberg copy",
+        "url": "https://www.thphys.uni-heidelberg.de/~ewerz/ps/Maxwell1865.pdf"
+      },
+      {
+        "label": "Royal Society: William Thomson referee report",
+        "url": "https://makingscience.royalsociety.org/items/rr_5_137/referees-report-by-william-thomson-lord-kelvin-on-a-paper-a-dynamical-theory-of-the-electromagnetic-field-by-james-clerk-maxwell"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บทความที่เชื่อมไฟฟ้า แม่เหล็ก และแสง",
+        "paragraphs": [
+          "เจมส์ เคลิร์ก แมกซ์เวลล์ตีพิมพ์ทฤษฎีพลวัตของสนามแม่เหล็กไฟฟ้าในวารสารของราชสมาคมเมื่อ ค.ศ. 1865 ก่อนหน้านั้นงานถูกอ่านต่อสมาคมในเดือนธันวาคม ค.ศ. 1864 สองปีจึงหมายถึงคนละขั้นตอนของการสื่อสาร บทความพัฒนาคำอธิบายคณิตศาสตร์ที่เข้าใจปรากฏการณ์ไฟฟ้าและแม่เหล็กผ่านสภาพของสนามในบริเวณรอบวัตถุ",
+          "งานเป็นส่วนหนึ่งของการค้นคว้าต่อเนื่อง อาศัยทั้งผลงานก่อนหน้าของแมกซ์เวลล์และการค้นพบเชิงทดลองของไมเคิล ฟาราเดย์กับผู้อื่น หมุดหมายจึงไม่ได้แสดงการสร้างศาสตร์จากความว่างเปล่าในครั้งเดียว แต่แสดงผลของการนำข้อสังเกตที่เกี่ยวข้องกันมาจัดเป็นโครงสร้างทฤษฎีที่ให้ข้อสรุปได้มากขึ้น"
+        ]
+      },
+      {
+        "heading": "พื้นที่ระหว่างวัตถุมีบทบาท",
+        "paragraphs": [
+          "แนวคิดสนามกำหนดปริมาณทางฟิสิกส์ในตำแหน่งต่าง ๆ ของอวกาศ แทนที่จะกล่าวถึงเพียงแรงระหว่างวัตถุที่ห่างกัน การเปลี่ยนปริมาณในบริเวณหนึ่งสัมพันธ์กับบริเวณใกล้เคียงได้ สำหรับแมกซ์เวลล์ พื้นที่ระหว่างแหล่งไฟฟ้าและแม่เหล็กจึงเป็นหัวข้อสำคัญ ไม่ใช่ฉากว่างที่ละเลยได้",
+          "บทความเดิมยังใช้เหตุผลพลวัตที่สัมพันธ์กับความคิดเรื่องตัวกลางในคริสต์ศตวรรษที่สิบเก้า ทฤษฎีปัจจุบันรักษาความสัมพันธ์คณิตศาสตร์สำคัญไว้ แต่ปรับการตีความ การอ่านเชิงประวัติศาสตร์จึงต้องแยกพลังอธิบายที่ยั่งยืนของสมการออกจากภาพกลไกและสมมติฐานทุกข้อที่เคยช่วยให้ผู้เขียนพัฒนาความคิด"
+        ]
+      },
+      {
+        "heading": "เมื่อสภาพไฟฟ้าเปลี่ยนตามเวลา",
+        "paragraphs": [
+          "พัฒนาการสำคัญประการหนึ่งคือกระแสการกระจัดซึ่งสัมพันธ์กับสภาพไฟฟ้าที่เปลี่ยน ตัวเก็บประจุขณะชาร์จช่วยอธิบายได้ กระแสนำไฟฟ้ามาถึงแผ่น แต่ประจุไม่ได้ไหลข้ามช่องฉนวนแบบเดียวกับในลวด คำอธิบายที่ครบต้องเชื่อมสภาพไฟฟ้าระหว่างแผ่นซึ่งกำลังเปลี่ยนกับผลทางแม่เหล็ก",
+          "การเพิ่มความสัมพันธ์นี้ช่วยให้ทฤษฎีเป็นมากกว่าชุดกฎของสภาพคงที่ และทำให้พิจารณากระบวนการที่เปลี่ยนตามเวลาได้สอดคล้องขึ้น ตัวอย่างสมัยใหม่ทำให้หลักการเข้าใจง่าย แต่ศัพท์และสัญลักษณ์ย่อในหนังสือเรียนปัจจุบันไม่ควรถูกนำกลับไปถือว่าเป็นรูปแบบเดียวกับข้อความ ค.ศ. 1865 ทุกประการ"
+        ]
+      },
+      {
+        "heading": "ความเร็วคลื่นที่ชี้ไปยังแสง",
+        "paragraphs": [
+          "ความสัมพันธ์ทางคณิตศาสตร์ยอมให้การรบกวนแพร่ผ่านสนามเป็นคลื่น ความเร็วที่ทฤษฎีให้สามารถเปรียบเทียบกับค่าความเร็วแสงซึ่งวัดด้วยวิธีอิสระ ความสอดคล้องสนับสนุนข้อสรุปว่าแสงเป็นปรากฏการณ์แม่เหล็กไฟฟ้า จึงเชื่อมทัศนศาสตร์กับการศึกษาไฟฟ้าและแม่เหล็กอย่างมีพลัง",
+          "ข้อเสนอนี้เป็นเหตุผลเชิงทฤษฎีและปริมาณ ไม่ใช่การตรวจพบคลื่นวิทยุด้วยการทดลองใน ค.ศ. 1865 งานทดลองภายหลัง โดยเฉพาะของไฮน์ริช เฮิรตซ์ ให้หลักฐานเพิ่มเติม ส่วนการสื่อสารไร้สายต้องพัฒนาวิธีผลิต ตรวจ และควบคุมคลื่นอีกมาก ความเชื่อมโยงจึงลึกซึ้ง แต่เกิดผ่านขั้นตอนต่างกันที่ควรรักษาลำดับไว้"
+        ]
+      },
+      {
+        "heading": "กรอบที่ถูกเขียนใหม่และใช้ต่อ",
+        "paragraphs": [
+          "สมการสี่สมการในรูปเวกเตอร์ที่คุ้นในปัจจุบันสะท้อนการจัดรูปและสัญลักษณ์ของคนรุ่นหลัง การนำเสนอของแมกซ์เวลล์เองมีสมการองค์ประกอบและปริมาณจำนวนมากกว่า ความต่างแสดงว่าทฤษฎีอาจชัดเจนและใช้สะดวกขึ้นผ่านผู้ตีความต่อมา โดยยังมีรากฐานทางประวัติศาสตร์ร่วมกัน",
+          "หมุดหมายนี้จึงเป็นทั้งการพิมพ์บทความและสะพานทางแนวคิด เชื่อมงานทดลองเกี่ยวกับผลไฟฟ้าแม่เหล็กกับคำอธิบายแสงด้วยคณิตศาสตร์ พร้อมเปิดคำถามเรื่องการแพร่ พลังงาน และสสาร บทเรียนสำคัญคือความสัมพันธ์ที่พัฒนาจากงานด้านหนึ่งอาจเผยความเป็นอันหนึ่งอันเดียวกับอีกด้าน เมื่อศึกษาผลเชิงปริมาณอย่างรอบคอบ การเห็นทั้งความสำเร็จและส่วนที่ถูกปรับภายหลังช่วยให้เข้าใจวิธีเติบโตของฟิสิกส์ได้ดีกว่าการจดจำเพียงสูตรหรือชื่อผู้ค้นพบ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Society: Original paper and archive",
+        "url": "https://doi.org/10.1098/rstl.1865.0008"
+      },
+      {
+        "label": "Smithsonian Libraries: Dynamical theory",
+        "url": "https://library.si.edu/digital-library/book/dynamicaltheoryo00maxw"
+      },
+      {
+        "label": "Institute of Physics: Maxwell equations",
+        "url": "https://www.iop.org/explore-physics/big-ideas-physics/maxwells-equations"
+      },
+      {
+        "label": "Maxwell 1865 paper: Heidelberg copy",
+        "url": "https://www.thphys.uni-heidelberg.de/~ewerz/ps/Maxwell1865.pdf"
+      },
+      {
+        "label": "Royal Society: William Thomson referee report",
+        "url": "https://makingscience.royalsociety.org/items/rr_5_137/referees-report-by-william-thomson-lord-kelvin-on-a-paper-a-dynamical-theory-of-the-electromagnetic-field-by-james-clerk-maxwell"
+      }
+    ]
+  }
+}

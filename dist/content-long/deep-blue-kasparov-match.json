@@ -1,0 +1,94 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A match that made computer chess public history",
+        "paragraphs": [
+          "In May 1997, IBM's Deep Blue defeated Garry Kasparov in a six-game chess match in New York. Kasparov was the reigning world chess champion. The final score, three and a half points to two and a half, made the encounter a landmark in the public history of artificial intelligence. It was a match victory under standard tournament time controls, a more demanding distinction than winning an isolated game. The achievement had a precise scope: a machine had beaten an exceptional human opponent at a formally defined intellectual task.",
+          "The result also belonged to a longer contest. Kasparov had won their 1996 match, despite losing a game to the computer. The rematch therefore tested an improved system against an opponent who already knew that computers could pose a serious challenge. Thinking of 1997 as one stage in an extended engineering effort gives a clearer picture than imagining a machine unexpectedly acquiring intelligence overnight."
+        ]
+      },
+      {
+        "heading": "Searching possibilities rather than imitating a person",
+        "paragraphs": [
+          "Chess offers a useful computational setting because its rules specify legal moves, the board is visible to both players, and the objective is clear. Even so, the number of possible continuations grows rapidly. A program must decide which branches deserve investigation and how to compare positions before a game has reached its conclusion. Deep Blue combined extensive calculation with ways of evaluating chess positions. Its performance cannot be understood simply by counting how many possibilities it could inspect.",
+          "The researchers' technical accounts describe specialized circuitry, parallel processing and selective search. These were connected design decisions: hardware supplied speed, while search methods directed the work toward promising or dangerous continuations. A machine exploring a game tree does not have to reproduce a grandmaster's conscious reasoning to find a strong move. The match demonstrated that different methods can lead to competitive results within the same rules."
+        ]
+      },
+      {
+        "heading": "The people behind the machine",
+        "paragraphs": [
+          "Deep Blue was a human-built research system. Feng-hsiung Hsu, Murray Campbell, A. Joseph Hoane and other collaborators contributed to the project and its predecessors. Their publications make the engineering process visible behind the dramatic image of one man facing a computer. Programs, circuits, evaluation choices and testing procedures all embodied accumulated human work. The useful historical comparison is consequently between a player and a designed system, rather than between humanity and an independent mechanical species.",
+          "Kasparov's participation mattered just as much to the event's significance. A victory against a weak or unfamiliar opponent would not have carried the same evidential force. Tournament conditions and a recognized champion supplied a demanding public benchmark. Nevertheless, a six-game match remains a particular competition, with its own decisions and circumstances; it is not an experiment measuring every aspect of either participant."
+        ]
+      },
+      {
+        "heading": "What the victory established",
+        "paragraphs": [
+          "The result showed that a carefully engineered computer could surpass the reigning champion across a complete match. It did not establish that the system understood conversation, possessed ordinary experience or could transfer its chess ability to every other problem. Those are different capabilities and require different evidence. This distinction helps readers appreciate the achievement without turning a specific benchmark into a universal claim about intelligence.",
+          "It also provides a useful way to compare milestones across the timeline. A later advance in another game, language processing or scientific analysis should be examined through its own methods, resources and evaluation conditions. Similar headlines about machines outperforming people can conceal substantially different technical accomplishments. Deep Blue remains important because its result was concrete and publicly legible, not because every later artificial intelligence system followed its design."
+        ]
+      },
+      {
+        "heading": "Reading the surviving evidence",
+        "paragraphs": [
+          "Museum collections preserve photographs and contemporary coverage, while the researchers' papers explain the machinery. These sources answer different questions: a match record establishes the outcome, a technical account explains design choices, and press material reveals how the encounter was presented. Reading them together keeps the memorable contest connected to its engineering history. The milestone represents both a sporting result and a moment when a specialized computer system changed public expectations about what computation could accomplish."
+        ]
+      }
+    ],
+    "sources": [
+      {"label":"IBM · Deep Blue history","url":"https://www.ibm.com/history/deep-blue"},
+      {"label":"IBM Research · Deep Blue system overview (1995)","url":"https://research.ibm.com/publications/deep-blue-system-overview"},
+      {"label":"Campbell, Hoane and Hsu · Deep Blue (2002)","url":"https://www.sciencedirect.com/science/article/pii/S0004370201001291"},
+      {"label":"AAAI · Search Control Methods in Deep Blue","url":"https://aaai.org/papers/0004-ss99-07-004-search-control-methods-in-deep-blue/"},
+      {"label":"Computer History Museum · 1997 post-match press conference","url":"https://www.computerhistory.org/chess/stl-430b9bbc8d8ff/"},
+      {"label":"Smithsonian · Contemporary press coverage collection","url":"https://www.si.edu/object/ibm-press-coverage-kasparov-vs-deep-blue%3Anmah_1408642"}
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การแข่งขันที่ทำให้หมากรุกคอมพิวเตอร์เป็นข่าวประวัติศาสตร์",
+        "paragraphs": [
+          "ในเดือนพฤษภาคม ค.ศ. 1997 ดีปบลูของไอบีเอ็มเอาชนะการี คาสปารอฟในการแข่งขันหมากรุกหกเกมที่นครนิวยอร์ก ขณะนั้นคาสปารอฟดำรงตำแหน่งแชมป์โลก ผลรวมสามคะแนนครึ่งต่อสองคะแนนครึ่งทำให้การแข่งขันครั้งนี้เป็นหมุดหมายสำคัญของปัญญาประดิษฐ์ในสายตาสาธารณชน ความสำเร็จอยู่ที่การชนะทั้งแมตช์ภายใต้การควบคุมเวลามาตรฐานของการแข่งขัน ไม่ใช่เพียงชนะเกมเดียว ขอบเขตของหลักฐานจึงชัดเจนว่าเครื่องจักรสามารถเอาชนะคู่แข่งมนุษย์ระดับสูงมากในงานทางสติปัญญาที่มีกติกาแน่นอนได้",
+          "ผลครั้งนี้มีภูมิหลังจากการพบกันก่อนหน้า ในปี 1996 คาสปารอฟยังชนะคะแนนรวม แม้คอมพิวเตอร์จะชนะได้หนึ่งเกม การกลับมาแข่งขันในปีถัดไปจึงเป็นการทดสอบระบบที่พัฒนาขึ้นกับคู่แข่งซึ่งรู้แล้วว่าคอมพิวเตอร์เป็นผู้ท้าชิงที่จริงจัง การมองปี 1997 เป็นส่วนหนึ่งของงานวิศวกรรมที่ต่อเนื่องช่วยให้เข้าใจเหตุการณ์ได้ดีกว่าการคิดว่าเครื่องจักรเกิดความฉลาดขึ้นอย่างฉับพลันในวันเดียว"
+        ]
+      },
+      {
+        "heading": "ค้นหาความเป็นไปได้ด้วยวิธีที่ต่างจากมนุษย์",
+        "paragraphs": [
+          "หมากรุกเป็นพื้นที่ทดสอบที่เหมาะกับการคำนวณ เพราะกติกากำหนดการเดินที่อนุญาต ผู้เล่นทั้งสองเห็นกระดานเดียวกัน และมีเป้าหมายชัดเจน อย่างไรก็ตาม จำนวนทางเลือกเพิ่มขึ้นอย่างรวดเร็วเมื่อพิจารณาการเดินล่วงหน้าหลายตา โปรแกรมต้องเลือกว่าจะค้นหากิ่งใดของความเป็นไปได้ และจะเปรียบเทียบตำแหน่งบนกระดานอย่างไรในเมื่อเกมยังไม่จบ ดีปบลูจึงใช้ทั้งการคำนวณจำนวนมากและวิธีประเมินตำแหน่ง การนับจำนวนรูปแบบที่เครื่องตรวจได้เพียงอย่างเดียวไม่อธิบายความสามารถทั้งหมด",
+          "บทความของผู้พัฒนาอธิบายวงจรเฉพาะทาง การประมวลผลแบบขนาน และการค้นหาอย่างเลือกสรร องค์ประกอบเหล่านี้สัมพันธ์กัน ฮาร์ดแวร์เพิ่มความเร็ว ส่วนวิธีค้นหาช่วยจัดสรรการคำนวณให้กับทางเลือกที่มีความสำคัญหรืออันตราย เครื่องที่สำรวจต้นไม้ของการเดินหมากไม่จำเป็นต้องเลียนแบบกระบวนการคิดอย่างรู้ตัวของปรมาจารย์จึงจะพบตาเดินที่ดีได้ การแข่งขันแสดงให้เห็นว่าวิธีแก้ปัญหาที่ต่างกันสามารถให้ผลแข่งขันกันได้ภายใต้กติกาเดียวกัน"
+        ]
+      },
+      {
+        "heading": "ผู้คนที่อยู่เบื้องหลังระบบ",
+        "paragraphs": [
+          "ดีปบลูเป็นระบบวิจัยที่มนุษย์สร้างขึ้น เฟิงสยง สวี่ เมอร์เรย์ แคมป์เบลล์ เอ. โจเซฟ โฮเอน และผู้ร่วมงานคนอื่นมีส่วนพัฒนาโครงการและระบบรุ่นก่อนหน้า งานตีพิมพ์ของทีมช่วยให้เห็นกระบวนการทางวิศวกรรมที่อยู่หลังภาพการแข่งขันระหว่างคนหนึ่งคนกับคอมพิวเตอร์ โปรแกรม วงจร เกณฑ์ประเมิน และขั้นตอนทดสอบล้วนสะสมการตัดสินใจของผู้สร้าง การเปรียบเทียบที่เหมาะสมจึงเป็นระหว่างนักหมากรุกกับระบบที่ได้รับการออกแบบ มากกว่าระหว่างมนุษยชาติกับสิ่งมีชีวิตจักรกลที่เกิดขึ้นอย่างอิสระ",
+          "การเข้าร่วมของคาสปารอฟมีความสำคัญต่อความหมายของเหตุการณ์เช่นกัน ชัยชนะเหนือผู้เล่นที่อ่อนกว่าหรือไม่เป็นที่รู้จักย่อมมีน้ำหนักต่างออกไป เงื่อนไขการแข่งขันกับแชมป์โลกทำให้เกิดเกณฑ์ทดสอบที่เข้มข้นและสาธารณชนเข้าใจได้ ถึงอย่างนั้น แมตช์หกเกมก็ยังเป็นการแข่งขันเฉพาะครั้ง ซึ่งมีการตัดสินใจและสถานการณ์ของตนเอง ไม่ใช่การทดลองที่วัดความสามารถทุกด้านของผู้เข้าร่วมทั้งสองฝ่าย"
+        ]
+      },
+      {
+        "heading": "ชัยชนะนี้พิสูจน์อะไร",
+        "paragraphs": [
+          "ผลการแข่งขันแสดงว่าคอมพิวเตอร์ที่ออกแบบอย่างรอบคอบสามารถทำคะแนนเหนือแชมป์โลกที่ครองตำแหน่งอยู่ตลอดหนึ่งแมตช์ แต่ผลนี้ไม่ได้เป็นหลักฐานว่าระบบเข้าใจบทสนทนา มีประสบการณ์ชีวิตประจำวัน หรือย้ายความสามารถทางหมากรุกไปแก้ปัญหาทุกชนิดได้ ความสามารถเหล่านั้นเป็นคำถามคนละข้อและต้องใช้หลักฐานต่างกัน การแยกประเด็นเช่นนี้ช่วยให้เห็นคุณค่าของความสำเร็จโดยไม่ขยายข้อสรุปเกินสิ่งที่การแข่งขันทดสอบจริง",
+          "แนวคิดนี้ยังช่วยเปรียบเทียบเหตุการณ์บนไทม์ไลน์ ความก้าวหน้าในเกมประเภทอื่น การประมวลผลภาษา หรือการวิเคราะห์ทางวิทยาศาสตร์ควรพิจารณาจากวิธีทำงาน ทรัพยากร และเงื่อนไขประเมินของแต่ละระบบ พาดหัวข่าวที่คล้ายกันว่าเครื่องชนะคนอาจกล่าวถึงความสำเร็จทางเทคนิคที่ต่างกันมาก ดีปบลูสำคัญเพราะผลทดสอบชัดเจนและสื่อสารต่อสาธารณะได้ ไม่ได้หมายความว่าระบบปัญญาประดิษฐ์ทุกชนิดในเวลาต่อมาใช้แบบแผนเดียวกัน"
+        ]
+      },
+      {
+        "heading": "อ่านหลักฐานที่เหลืออยู่ร่วมกัน",
+        "paragraphs": [
+          "คอลเลกชันพิพิธภัณฑ์เก็บภาพถ่ายและข่าวร่วมสมัย ส่วนบทความของนักวิจัยอธิบายการทำงานของเครื่อง หลักฐานเหล่านี้ตอบคำถามต่างกัน บันทึกการแข่งขันยืนยันผล บทความเทคนิคอธิบายเหตุผลในการออกแบบ และเอกสารข่าวเผยให้เห็นวิธีที่สังคมรับรู้การแข่งขัน การอ่านประกอบกันทำให้ภาพจำอันน่าตื่นเต้นยังเชื่อมกับประวัติศาสตร์วิศวกรรม หมุดหมายนี้จึงเป็นทั้งผลการแข่งขันกีฬาและช่วงเวลาที่ระบบคอมพิวเตอร์เฉพาะงานเปลี่ยนความคาดหวังของผู้คนต่อขอบเขตของการคำนวณ"
+        ]
+      }
+    ],
+    "sources": [
+      {"label":"ไอบีเอ็ม · ประวัติดีปบลู","url":"https://www.ibm.com/history/deep-blue"},
+      {"label":"IBM Research · ภาพรวมระบบดีปบลู (1995)","url":"https://research.ibm.com/publications/deep-blue-system-overview"},
+      {"label":"Campbell, Hoane และ Hsu · Deep Blue (2002)","url":"https://www.sciencedirect.com/science/article/pii/S0004370201001291"},
+      {"label":"AAAI · วิธีควบคุมการค้นหาในดีปบลู","url":"https://aaai.org/papers/0004-ss99-07-004-search-control-methods-in-deep-blue/"},
+      {"label":"Computer History Museum · แถลงข่าวหลังแมตช์ปี 1997","url":"https://www.computerhistory.org/chess/stl-430b9bbc8d8ff/"},
+      {"label":"สมิธโซเนียน · คอลเลกชันข่าวร่วมสมัย","url":"https://www.si.edu/object/ibm-press-coverage-kasparov-vs-deep-blue%3Anmah_1408642"}
+    ]
+  }
+}

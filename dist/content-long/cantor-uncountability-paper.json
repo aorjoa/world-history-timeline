@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A publication about different infinities",
+        "paragraphs": [
+          "Georg Cantor’s 1874 paper on a property of the collection of real algebraic numbers established a decisive distinction between infinite sets. The real numbers could not be arranged in a sequence that assigned every one of them a natural-number position. The result grew from work and correspondence in 1873, while 1874 marks its publication.",
+          "The statement concerns the possibility of any complete enumeration, not the time needed to finish writing an actual list. An infinite sequence is already allowed. Cantor showed that even this mathematical permission is insufficient for the real line, giving a precise sense in which some infinite collections are larger than others."
+        ]
+      },
+      {
+        "heading": "What counting an infinite set means",
+        "paragraphs": [
+          "For finite collections, counting assigns a number to each object without omission or repetition. The corresponding idea for a countably infinite set is a one-to-one matching with the positive integers. The matching need not preserve the ordinary order of the objects; it only has to reach them all exactly once.",
+          "That distinction produces surprising results. The even positive integers can be matched with all positive integers by pairing each number with twice itself. A proper part can therefore have the same infinite size as the whole. Rational numbers can also be organized into a countable collection, despite their density along the number line. Density alone does not determine cardinality."
+        ]
+      },
+      {
+        "heading": "The original proof and a later famous method",
+        "paragraphs": [
+          "Cantor’s original argument used a construction involving successively chosen intervals to find a real number outside a proposed sequence. The completeness properties of the real numbers are important to why such reasoning succeeds. The conclusion defeats an arbitrary proposed enumeration, rather than merely showing that one poorly chosen list fails.",
+          "The familiar diagonal argument belongs to a later publication in 1891 and should not be substituted silently for the 1874 proof. In modern teaching, diagonalization makes the idea especially memorable by constructing an object that differs from each listed object in an assigned position. It is a related route to uncountability with its own historical date."
+        ]
+      },
+      {
+        "heading": "Algebraic numbers and transcendence",
+        "paragraphs": [
+          "A real algebraic number satisfies a nonzero polynomial equation with integer coefficients. Cantor showed that the algebraic numbers form a countable collection. There are only countably many such finite coefficient lists, and each nonzero polynomial has finitely many roots. This organizational reasoning makes an infinite mathematical category available for enumeration.",
+          "Since all real numbers are not countable, the algebraic numbers cannot exhaust them. Real numbers outside that collection are transcendental. The comparison supplies an existence argument without requiring an explicit formula for each missing number. It illustrates how studying the size of a class can establish a conclusion about objects within a larger class."
+        ]
+      },
+      {
+        "heading": "A starting point for set-theoretic research",
+        "paragraphs": [
+          "The paper is often treated as a landmark in the emergence of set theory, although it did not contain every later concept or axiom of that subject. Cantor and other mathematicians subsequently investigated cardinalities, order, and the continuum in greater depth. Questions about infinite collections developed into a major area of foundational research.",
+          "The milestone changes the meaning of a familiar word: infinite no longer settles the question of size. Precise definitions and proof reveal distinctions that everyday intuition does not readily supply. Its lasting value lies in making those distinctions mathematically usable, while the separate histories of the original proof and diagonalization remind us that even a famous result can acquire new explanations over time."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Early set theory",
+        "url": "https://plato.stanford.edu/entries/settheory-early/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Set theory",
+        "url": "https://plato.stanford.edu/entries/set-theory/"
+      },
+      {
+        "label": "MacTutor: Beginnings of set theory",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Beginnings_of_set_theory/"
+      },
+      {
+        "label": "University of British Columbia: Cantor first proof",
+        "url": "https://personal.math.ubc.ca/~PLP/book/sec_cantor_first.html"
+      },
+      {
+        "label": "University of Munich: Straightened proof",
+        "url": "https://epub.ub.uni-muenchen.de/15120/1/A_straightened_proof.pdf"
+      },
+      {
+        "label": "Cantor: Original 1874 paper",
+        "url": "https://doi.org/10.1515/crll.1874.77.258"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "บทความที่แยกอนันต์ออกเป็นขนาดต่างกัน",
+        "paragraphs": [
+          "บทความของเกออร์ก คันทอร์ใน ค.ศ. 1874 ว่าด้วยสมบัติของกลุ่มจำนวนจริงพีชคณิตแสดงความต่างสำคัญระหว่างเซตอนันต์ จำนวนจริงทั้งหมดไม่สามารถจัดเป็นลำดับที่ให้จำนวนธรรมชาติเป็นตำแหน่งแก่สมาชิกทุกตัวได้ ผลเกิดจากการทำงานและจดหมายใน ค.ศ. 1873 ส่วนปี 1874 เป็นหมุดหมายของการตีพิมพ์",
+          "ข้อความนี้ไม่ได้ถามว่าจะใช้เวลานานเท่าใดในการเขียนรายการจริง ๆ แต่ถามว่ามีการแจกแจงครบถ้วนเช่นนั้นได้หรือไม่ แม้อนุญาตให้รายการยาวอนันต์แล้วก็ยังไม่พอสำหรับเส้นจำนวนจริง คันทอร์จึงให้ความหมายที่แม่นยำว่ากลุ่มอนันต์บางกลุ่มใหญ่กว่ากลุ่มอื่นได้อย่างไร"
+        ]
+      },
+      {
+        "heading": "การนับเซตอนันต์หมายถึงอะไร",
+        "paragraphs": [
+          "สำหรับของจำนวนจำกัด การนับจับคู่แต่ละชิ้นกับหมายเลขโดยไม่ซ้ำและไม่ตกหล่น แนวคิดที่สอดคล้องกันสำหรับเซตอนันต์นับได้คือการจับคู่หนึ่งต่อหนึ่งกับจำนวนเต็มบวก การจับคู่ไม่จำเป็นต้องรักษาลำดับปกติของสิ่งเหล่านั้น ขอเพียงเข้าถึงทุกตัวและไม่ใช้สมาชิกซ้ำก็พอ",
+          "ผลที่ตามมาอาจขัดกับความคุ้นเคย จำนวนคู่บวกจับคู่กับจำนวนเต็มบวกทั้งหมดได้ โดยให้แต่ละจำนวนคู่กับสองเท่าของมัน ส่วนแท้ของเซตอนันต์จึงมีขนาดเท่ากับทั้งเซตได้ จำนวนตรรกยะก็จัดให้นับได้ แม้จะกระจายหนาแน่นบนเส้นจำนวน ความหนาแน่นกับขนาดในความหมายการจับคู่จึงไม่ใช่เรื่องเดียวกัน"
+        ]
+      },
+      {
+        "heading": "บทพิสูจน์เดิมกับวิธีทแยงที่มาภายหลัง",
+        "paragraphs": [
+          "เหตุผลเดิมของคันทอร์ใช้การสร้างช่วงที่เลือกต่อเนื่องเพื่อหาจำนวนจริงซึ่งอยู่นอกลำดับที่เสนอ สมบัติความบริบูรณ์ของจำนวนจริงมีบทบาทต่อความสำเร็จของเหตุผล ข้อสรุปโต้การแจกแจงที่สมมติขึ้นมาอย่างใดก็ได้ ไม่ใช่เพียงแสดงว่ารายการหนึ่งซึ่งจัดไม่ดีใช้ไม่ได้",
+          "วิธีทแยงที่คุ้นในห้องเรียนเป็นงานตีพิมพ์ภายหลังใน ค.ศ. 1891 จึงไม่ควรนำไปแทนบทพิสูจน์ ค.ศ. 1874 โดยไม่บอก วิธีทแยงสร้างวัตถุที่แตกต่างจากสมาชิกแต่ละตัวในรายการ ณ ตำแหน่งที่กำหนด ทำให้แนวคิดจดจำง่าย เป็นเส้นทางสัมพันธ์กันสู่ความนับไม่ได้ แต่มีประวัติและวันที่ของตน"
+        ]
+      },
+      {
+        "heading": "จำนวนพีชคณิตกับจำนวนอดิศัย",
+        "paragraphs": [
+          "จำนวนจริงพีชคณิตเป็นรากของสมการพหุนามไม่เป็นศูนย์ที่มีสัมประสิทธิ์จำนวนเต็ม คันทอร์แสดงว่ากลุ่มนี้นับได้ เพราะรายการสัมประสิทธิ์ซึ่งมีความยาวจำกัดทั้งหมดจัดให้นับได้ และพหุนามแต่ละตัวมีรากจำนวนจำกัด เหตุผลเรื่องการจัดระเบียบจึงทำให้หมวดทางคณิตศาสตร์ที่มีสมาชิกอนันต์สามารถแจกแจงได้",
+          "เมื่อจำนวนจริงทั้งหมดนับไม่ได้ จำนวนพีชคณิตย่อมไม่ครอบคลุมจำนวนจริงทั้งหมด จำนวนที่เหลือเป็นจำนวนอดิศัยหรือทรานเซนเดนทัล การเปรียบเทียบให้เหตุผลยืนยันการมีอยู่โดยไม่ต้องเขียนสูตรเฉพาะของจำนวนที่ขาดทุกตัว จึงแสดงว่าการศึกษาขนาดของกลุ่มช่วยพิสูจน์ข้อความเกี่ยวกับสมาชิกภายในกลุ่มที่ใหญ่กว่าได้"
+        ]
+      },
+      {
+        "heading": "ประตูสู่งานวิจัยเรื่องเซต",
+        "paragraphs": [
+          "บทความมักถูกมองเป็นหลักหมายของการเกิดทฤษฎีเซต แต่ไม่ได้มีทุกแนวคิดหรือสัจพจน์ที่ศาสตร์นี้ใช้ภายหลัง คันทอร์กับนักคณิตศาสตร์คนอื่นศึกษาขนาด ลำดับ และปัญหาคอนทินิวอัมต่อเนื่อง คำถามเรื่องกลุ่มอนันต์จึงขยายเป็นงานวิจัยพื้นฐานขนาดใหญ่",
+          "หมุดหมายนี้เปลี่ยนความหมายของคำคุ้นเคย อนันต์ไม่ใช่คำตอบสุดท้ายของคำถามเรื่องขนาดอีกต่อไป นิยามและบทพิสูจน์เปิดความต่างที่สัญชาตญาณทั่วไปไม่เห็นชัด คุณค่าระยะยาวอยู่ที่ทำให้ความต่างนั้นนำไปใช้งานคณิตศาสตร์ได้ ขณะเดียวกัน การรักษาประวัติบทพิสูจน์เดิมและวิธีทแยงแยกกันก็เตือนว่า ผลที่มีชื่อเสียงอาจได้คำอธิบายใหม่เมื่อเวลาผ่านไป โดยไม่ควรย้อนคำอธิบายหลังทั้งหมดกลับไปใส่ในเหตุการณ์แรก"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Stanford Encyclopedia: Early set theory",
+        "url": "https://plato.stanford.edu/entries/settheory-early/"
+      },
+      {
+        "label": "Stanford Encyclopedia: Set theory",
+        "url": "https://plato.stanford.edu/entries/set-theory/"
+      },
+      {
+        "label": "MacTutor: Beginnings of set theory",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Beginnings_of_set_theory/"
+      },
+      {
+        "label": "University of British Columbia: Cantor first proof",
+        "url": "https://personal.math.ubc.ca/~PLP/book/sec_cantor_first.html"
+      },
+      {
+        "label": "University of Munich: Straightened proof",
+        "url": "https://epub.ub.uni-muenchen.de/15120/1/A_straightened_proof.pdf"
+      },
+      {
+        "label": "Cantor: Original 1874 paper",
+        "url": "https://doi.org/10.1515/crll.1874.77.258"
+      }
+    ]
+  }
+}

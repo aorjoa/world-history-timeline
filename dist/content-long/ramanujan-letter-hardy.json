@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A letter from Madras to Cambridge",
+        "paragraphs": [
+          "On 16 January 1913 Srinivasa Ramanujan wrote from Madras to the Cambridge mathematician G. H. Hardy, introducing himself and enclosing mathematical results. The communication became a turning point in the recognition of his work outside India. It was not the beginning of his mathematics: notebooks, investigations, and local relationships already lay behind the formulas that reached Hardy.",
+          "Ramanujan was then employed at the Madras Port Trust. His unusual educational path had not provided the conventional credentials that usually opened a university research career. The letter therefore asked a reader to judge mathematical substance across a substantial institutional and geographical distance, rather than relying on an established academic position."
+        ]
+      },
+      {
+        "heading": "Results that required serious attention",
+        "paragraphs": [
+          "The material ranged across subjects such as infinite series, continued fractions, and number-theoretic formulas. Some statements were familiar, some needed qualification, and others displayed striking originality. A responsible response required distinguishing those categories instead of assuming that an unfamiliar author must be either wholly mistaken or right about everything.",
+          "Hardy discussed the results with J. E. Littlewood. Their attention helped turn an unsolicited letter into a sustained exchange. The episode illustrates how expert recognition works through detailed engagement: the structure and difficulty of particular formulas supplied reasons for investigation, while reputation alone could not explain what the pages contained."
+        ]
+      },
+      {
+        "heading": "The central question of proof",
+        "paragraphs": [
+          "Hardy’s reply of 8 February expressed interest and repeatedly asked for proofs or further explanations. That request was not simply a rejection of intuition. A mathematical statement can be suggestive and even correct while its conditions, derivation, or generality remain unclear. Communication requires making enough of the reasoning available for others to assess it.",
+          "The correspondence also shows differences in training and style. Ramanujan often recorded results compactly, whereas Hardy sought the forms of demonstration needed for publication and shared evaluation. Their later collaboration should not be reduced to one man supplying imagination and the other all rigor; both contributed substantial mathematical insight, and the actual work varied from problem to problem."
+        ]
+      },
+      {
+        "heading": "Recognition depended on more than one reader",
+        "paragraphs": [
+          "Hardy’s interest helped support arrangements that eventually brought Ramanujan to Cambridge in 1914. Yet the story also includes people and institutions in India who had encouraged his work, helped secure employment, or supported research opportunities. The famous letter was a bridge within an existing network, not an encounter between mathematics and a person previously without any assistance.",
+          "The setting of British colonial rule shaped access to education, employment, travel, and recognition. Acknowledging that context does not replace the mathematics with a social explanation. It clarifies why a letter and the willingness to take it seriously could have such large consequences for a researcher’s opportunities."
+        ]
+      },
+      {
+        "heading": "A continuing mathematical legacy",
+        "paragraphs": [
+          "The collaboration that followed produced important work, including results on partitions and modular functions. Ramanujan’s independent investigations also continued, and later generations studied many statements preserved in his papers. The January letter should therefore be read as an opening to further work rather than a complete inventory of his achievements.",
+          "This milestone highlights both originality and the conditions needed for it to circulate. Formulas had to reach readers, readers had to recognize a reason to investigate, and explanations had to develop through exchange. The surviving correspondence makes that process unusually visible, showing how mathematical discovery and mathematical recognition are related but distinct parts of a research life."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Institute of Mathematical Sciences: Historic letter",
+        "url": "https://www.imsc.res.in/~rao/ramanujan/rao/page7.htm"
+      },
+      {
+        "label": "Institute of Mathematical Sciences: Hardy reply",
+        "url": "https://www.imsc.res.in/~rao/ramanujan/newnow/hardyreply.htm"
+      },
+      {
+        "label": "Institute of Mathematical Sciences: March correspondence",
+        "url": "https://www.imsc.res.in/~rao/ramanujan/newnow/hardy2ramletter26.htm"
+      },
+      {
+        "label": "Trinity College: Annual Record 2020",
+        "url": "https://www.trin.cam.ac.uk/wp-content/uploads/TRINITY-2020-AR-WEB.pdf"
+      },
+      {
+        "label": "Royal Society: Revisiting Ramanujan",
+        "url": "https://royalsociety.org/blog/2018/10/revisiting-ramanujan/"
+      },
+      {
+        "label": "Waldschmidt: Ramanujan letter and mathematics",
+        "url": "https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/RamanujanEn.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จดหมายจากมัทราสถึงเคมบริดจ์",
+        "paragraphs": [
+          "วันที่ 16 มกราคม ค.ศ. 1913 ศรีนิวาสะ รามานุชันเขียนจากมัทราสถึงจี เอช ฮาร์ดี นักคณิตศาสตร์ที่เคมบริดจ์ เพื่อแนะนำตัวและส่งผลคณิตศาสตร์ การติดต่อนี้กลายเป็นจุดเปลี่ยนของการรับรู้ผลงานนอกอินเดีย แต่ไม่ใช่จุดเริ่มต้นการคิดคณิตศาสตร์ของเขา เพราะเบื้องหลังสูตรมีทั้งสมุดบันทึก การค้นคว้า และความสัมพันธ์กับผู้สนับสนุนในท้องถิ่นอยู่แล้ว",
+          "เวลานั้นรามานุชันทำงานที่การท่าเรือมัทราส เส้นทางการศึกษาที่ไม่เป็นแบบแผนไม่ได้ให้คุณวุฒิตามปกติที่เปิดทางสู่อาชีพวิจัยมหาวิทยาลัย จดหมายจึงขอให้ผู้รับพิจารณาสาระทางคณิตศาสตร์ข้ามระยะห่างทั้งด้านสถาบันและภูมิศาสตร์ แทนการตัดสินจากตำแหน่งทางวิชาการที่ผู้เขียนยังไม่มี"
+        ]
+      },
+      {
+        "heading": "สูตรที่ต้องตรวจอย่างจริงจัง",
+        "paragraphs": [
+          "เนื้อหาครอบคลุมอนุกรมอนันต์ เศษส่วนต่อเนื่อง และสูตรทางทฤษฎีจำนวน บางข้อความเป็นสิ่งที่รู้แล้ว บางข้อความต้องกำหนดเงื่อนไข และบางข้อความแสดงความคิดริเริ่มโดดเด่น การตอบอย่างรับผิดชอบจึงต้องแยกประเภท ไม่ใช่ถือว่าผู้เขียนที่ไม่คุ้นชื่อจะผิดทุกอย่างหรือถูกทุกอย่าง",
+          "ฮาร์ดีนำผลไปพิจารณากับเจ อี ลิตเติลวูด ความสนใจของทั้งคู่เปลี่ยนจดหมายที่ส่งมาเองให้เป็นการแลกเปลี่ยนต่อเนื่อง เหตุการณ์แสดงว่าการรับรู้ของผู้เชี่ยวชาญอาศัยการอ่านรายละเอียด โครงสร้างและความยากของสูตรให้เหตุผลว่าควรตรวจต่อ ขณะที่ชื่อเสียงเพียงอย่างเดียวไม่อาจอธิบายสิ่งที่อยู่บนหน้ากระดาษได้"
+        ]
+      },
+      {
+        "heading": "ทำไมบทพิสูจน์จึงเป็นคำถามหลัก",
+        "paragraphs": [
+          "คำตอบของฮาร์ดีลงวันที่ 8 กุมภาพันธ์แสดงความสนใจ พร้อมขอบทพิสูจน์หรือคำอธิบายเพิ่มเติมหลายครั้ง นี่ไม่ใช่เพียงการปฏิเสธสัญชาตญาณ ข้อความหนึ่งอาจน่าสนใจและถูกต้อง แต่เงื่อนไข ที่มา หรือขอบเขตยังไม่ชัด การสื่อสารทางคณิตศาสตร์ต้องทำให้เหตุผลพอปรากฏแก่ผู้อื่นเพื่อประเมินร่วมกัน",
+          "จดหมายยังสะท้อนความต่างของการฝึกและรูปแบบ รามานุชันมักบันทึกผลอย่างกระชับ ส่วนฮาร์ดีต้องการเหตุผลในรูปที่ใช้ตีพิมพ์และตรวจสอบได้ แต่ความร่วมมือภายหลังไม่ควรถูกลดให้คนหนึ่งมีจินตนาการและอีกคนมีความเข้มงวดทั้งหมด ทั้งสองให้ความเข้าใจคณิตศาสตร์สำคัญ และบทบาทจริงแตกต่างกันตามโจทย์"
+        ]
+      },
+      {
+        "heading": "เครือข่ายที่ทำให้ความสามารถมีโอกาส",
+        "paragraphs": [
+          "ความสนใจของฮาร์ดีช่วยสนับสนุนการจัดการที่นำรามานุชันไปเคมบริดจ์ใน ค.ศ. 1914 ทว่าเรื่องยังมีบุคคลและสถาบันในอินเดียที่ส่งเสริมงาน ช่วยเรื่องอาชีพ หรือเปิดโอกาสค้นคว้า จดหมายดังจึงเป็นสะพานภายในเครือข่ายที่มีอยู่ ไม่ใช่การพบกันระหว่างโลกคณิตศาสตร์กับคนที่ไม่เคยได้รับความช่วยเหลือใดเลย",
+          "บริบทอาณานิคมอังกฤษกำหนดการเข้าถึงการศึกษา งาน การเดินทาง และการยอมรับ การกล่าวถึงบริบทไม่ได้แทนคณิตศาสตร์ด้วยคำอธิบายสังคม แต่ช่วยให้เห็นว่าทำไมจดหมายฉบับหนึ่งและความพร้อมจะอ่านอย่างจริงจังจึงส่งผลใหญ่ต่อโอกาสของนักวิจัย"
+        ]
+      },
+      {
+        "heading": "จุดเปิดของผลงานที่ยังดำเนินต่อ",
+        "paragraphs": [
+          "ความร่วมมือที่ตามมาสร้างงานสำคัญ รวมถึงการศึกษาพาร์ทิชันและฟังก์ชันมอดูลาร์ รามานุชันยังค้นคว้าอิสระ และนักคณิตศาสตร์รุ่นหลังศึกษาข้อความจำนวนมากในเอกสารของเขา จดหมายเดือนมกราคมจึงควรอ่านเป็นการเปิดทาง ไม่ใช่รายการความสำเร็จทั้งหมดที่เสร็จสิ้นแล้ว",
+          "หมุดหมายเน้นทั้งความคิดริเริ่มและเงื่อนไขที่ทำให้ความคิดเดินทาง สูตรต้องถึงมือผู้อ่าน ผู้อ่านต้องเห็นเหตุผลให้ตรวจ และคำอธิบายต้องพัฒนาผ่านการโต้ตอบ จดหมายที่เก็บไว้ทำให้มองกระบวนการนี้ชัดเป็นพิเศษ การค้นพบกับการได้รับการยอมรับเกี่ยวข้องกัน แต่เป็นคนละส่วนของชีวิตวิจัย การรักษาทั้งสองด้านช่วยเห็นผลงานของรามานุชันโดยไม่ลบแรงงานและชุมชนที่อยู่รอบตัวเขา"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Institute of Mathematical Sciences: Historic letter",
+        "url": "https://www.imsc.res.in/~rao/ramanujan/rao/page7.htm"
+      },
+      {
+        "label": "Institute of Mathematical Sciences: Hardy reply",
+        "url": "https://www.imsc.res.in/~rao/ramanujan/newnow/hardyreply.htm"
+      },
+      {
+        "label": "Institute of Mathematical Sciences: March correspondence",
+        "url": "https://www.imsc.res.in/~rao/ramanujan/newnow/hardy2ramletter26.htm"
+      },
+      {
+        "label": "Trinity College: Annual Record 2020",
+        "url": "https://www.trin.cam.ac.uk/wp-content/uploads/TRINITY-2020-AR-WEB.pdf"
+      },
+      {
+        "label": "Royal Society: Revisiting Ramanujan",
+        "url": "https://royalsociety.org/blog/2018/10/revisiting-ramanujan/"
+      },
+      {
+        "label": "Waldschmidt: Ramanujan letter and mathematics",
+        "url": "https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/RamanujanEn.pdf"
+      }
+    ]
+  }
+}

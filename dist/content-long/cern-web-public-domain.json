@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A decision about access, not the first invention",
+        "paragraphs": [
+          "On 30 April 1993 CERN released key World Wide Web software into the public domain. The decision made the code available for others to use and develop without the institution retaining the ordinary proprietary control over those components. It was a major enabling step in the Web’s expansion beyond the scientific community in which it had originated.",
+          "The Web already existed: Tim Berners-Lee’s initial proposal dated from 1989, working software followed in 1990, and outside users had begun participating before the release. The milestone therefore concerns the conditions under which a technology could spread, rather than the moment hyperlinks or the first website were invented."
+        ]
+      },
+      {
+        "heading": "What CERN actually released",
+        "paragraphs": [
+          "The statement concerned three software components: the basic line-mode client, the basic server, and a library of common code. These supplied practical tools for accessing and serving information and for building additional software. Identifying the components prevents the claim from becoming an inaccurate assertion that CERN legally owned and then donated every part of the Internet.",
+          "A client requests and presents information; a server makes resources available; common library code can help developers implement shared functions. Free availability of these building blocks lowered barriers for people and organizations wishing to experiment. The architecture could grow through many implementations rather than through one centrally supplied product alone."
+        ]
+      },
+      {
+        "heading": "Why permission affected technical growth",
+        "paragraphs": [
+          "Adopting a new information system involves uncertainty. An organization may hesitate if future use depends on fees, exclusive rights, or restrictions imposed by a single owner. CERN’s decision helped reassure potential adopters that they could build on the software without facing that particular obstacle.",
+          "The effect was not purely legal or purely technical. More users could create content, more developers could improve tools, and more servers could make the network of information useful. Each contribution could increase the value of others. Open availability helped that process, while hardware access, connectivity, usability, and organizational effort still mattered."
+        ]
+      },
+      {
+        "heading": "Public domain and open licensing are distinct",
+        "paragraphs": [
+          "CERN later released a new version under an open licence. The institution’s historical accounts distinguish this step from the 1993 public-domain statement. The difference matters because a public-domain declaration and a licence are different ways of arranging rights, even when both aim to permit broad use and redistribution.",
+          "The history also separates freely available software from the freedom of every document or service reached through it. A publisher could use Web technology to distribute copyrighted material or charge for a service. The release did not make all online content public property; it concerned foundational software and the conditions for building on it."
+        ]
+      },
+      {
+        "heading": "A foundation for a decentralized information system",
+        "paragraphs": [
+          "Other developments in 1993, including graphical browsers and growing server deployment, helped bring the Web to larger audiences. CERN’s decision was one part of that broader transformation. Its influence depended on researchers, developers, publishers, and users choosing to participate and finding ways to make the system useful.",
+          "The milestone shows how institutional choices can shape a technology’s reach as powerfully as an invention itself. By reducing restrictions around key software, CERN supported an information system that could expand through independent contributions. That decision did not guarantee an equal, safe, or universally accessible Web, but it provided a durable basis for widespread participation and for the continued development of interoperable tools."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "CERN: Licensing the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+      },
+      {
+        "label": "Original CERN software release statement",
+        "url": "https://www.w3.org/History/1993/WWW/Conditions/old/FreeofCharge.html"
+      },
+      {
+        "label": "CERN: Free and open Web anniversary",
+        "url": "https://home.web.cern.ch/30-years-free-and-open-web/"
+      },
+      {
+        "label": "W3C: Thirty years of general-use licensing",
+        "url": "https://www.w3.org/blog/2023/30th-anniversary-of-licensing-the-web-for-general-use-and-at-no-cost/"
+      },
+      {
+        "label": "CERN: Short history of the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+      },
+      {
+        "label": "CERN: Web software public release history",
+        "url": "https://cds.cern.ch/record/2126020/files/History%20of%20the%20CERN%20Web%20Software%20Public%20Releases.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การตัดสินเรื่องการเข้าถึง ไม่ใช่วันประดิษฐ์แรก",
+        "paragraphs": [
+          "วันที่ 30 เมษายน ค.ศ. 1993 เซิร์นปล่อยซอฟต์แวร์สำคัญของเวิลด์ไวด์เว็บสู่สาธารณสมบัติ ทำให้ผู้อื่นใช้และพัฒนารหัสได้โดยสถาบันไม่คงการควบคุมแบบกรรมสิทธิ์ปกติในส่วนเหล่านั้น การตัดสินเป็นขั้นเปิดทางให้เว็บขยายออกจากชุมชนวิทยาศาสตร์ที่ให้กำเนิด",
+          "เว็บมีอยู่ก่อนแล้ว ข้อเสนอแรกของทิม เบอร์เนิร์สลีมาจาก ค.ศ. 1989 ซอฟต์แวร์ทำงานตามมาใน ค.ศ. 1990 และผู้ใช้นอกเซิร์นเริ่มร่วมก่อนวันปล่อย หมุดหมายจึงเกี่ยวกับเงื่อนไขการแพร่เทคโนโลยี ไม่ใช่วันคิดไฮเปอร์ลิงก์หรือเว็บไซต์แรก การรักษาลำดับทำให้เห็นงานและการตัดสินต่างชนิด"
+        ]
+      },
+      {
+        "heading": "สิ่งใดถูกปล่อยจริง",
+        "paragraphs": [
+          "คำประกาศครอบคลุมสามองค์ประกอบ ได้แก่ โปรแกรมลูกข่ายแบบบรรทัดพื้นฐาน เซิร์ฟเวอร์พื้นฐาน และคลังรหัสร่วม เครื่องมือช่วยเข้าถึงกับให้บริการข้อมูล และพัฒนาซอฟต์แวร์เพิ่มเติม การระบุส่วนป้องกันความเข้าใจผิดว่าเซิร์นเป็นเจ้าของอินเทอร์เน็ตทั้งหมดแล้วบริจาคทุกชิ้นให้โลก",
+          "ลูกข่ายร้องขอและแสดงข้อมูล เซิร์ฟเวอร์เปิดทรัพยากรให้ใช้ ส่วนคลังรหัสช่วยผู้พัฒนาสร้างหน้าที่ร่วม การให้ส่วนพื้นฐานเหล่านี้ใช้ฟรีลดอุปสรรคของคนกับองค์กรที่ต้องการทดลอง สถาปัตยกรรมจึงโตผ่านการสร้างหลายแบบ ไม่ต้องอาศัยผลิตภัณฑ์เดียวจากศูนย์กลางเท่านั้น"
+        ]
+      },
+      {
+        "heading": "เหตุใดสิทธิจึงเกี่ยวกับการเติบโตทางเทคนิค",
+        "paragraphs": [
+          "การรับระบบสารสนเทศใหม่มีความไม่แน่นอน องค์กรอาจลังเลหากใช้ต่อขึ้นกับค่าธรรมเนียม สิทธิผูกขาด หรือข้อจำกัดจากเจ้าของเดียว การตัดสินเซิร์นช่วยให้มั่นใจว่าจะต่อยอดซอฟต์แวร์ได้โดยไม่มีอุปสรรคชนิดนั้น และทำให้การลงทุนแรงงานกับข้อมูลดูคุ้มค่าขึ้น",
+          "ผลไม่ใช่เรื่องกฎหมายหรือเทคนิคแยกกัน เมื่อคนสร้างเนื้อหาได้มาก ผู้พัฒนาปรับเครื่องมือได้ และเซิร์ฟเวอร์เพิ่มทรัพยากรได้ เครือข่ายข้อมูลมีประโยชน์ขึ้น ผลงานหนึ่งอาจเพิ่มคุณค่าให้อีกผลงาน ความเปิดช่วยกระบวนการนี้ แต่การเข้าถึงฮาร์ดแวร์ การเชื่อมต่อ ความสะดวกใช้ และแรงงานองค์กรยังจำเป็น"
+        ]
+      },
+      {
+        "heading": "สาธารณสมบัติกับใบอนุญาตเปิดต่างกัน",
+        "paragraphs": [
+          "ภายหลังเซิร์นปล่อยรุ่นใหม่ภายใต้ใบอนุญาตเปิด ประวัติของสถาบันแยกขั้นนี้จากคำประกาศสาธารณสมบัติ ค.ศ. 1993 ความต่างสำคัญ เพราะการสละสิทธิกับการให้สิทธิผ่านใบอนุญาตเป็นการจัดกติกาคนละแบบ แม้ทั้งสองมุ่งเปิดให้ใช้และเผยแพร่กว้าง",
+          "ยังต้องแยกซอฟต์แวร์ใช้ฟรีจากสถานะของเอกสารหรือบริการที่เข้าถึงผ่านมัน ผู้เผยแพร่ใช้เว็บส่งงานมีลิขสิทธิ์หรือคิดค่าบริการได้ การปล่อยไม่ได้ทำให้เนื้อหาออนไลน์ทุกชิ้นเป็นทรัพย์สินสาธารณะ แต่เกี่ยวกับเครื่องมือฐานกับเงื่อนไขการนำไปสร้างต่อ การแยกช่วยให้เข้าใจความเปิดโดยไม่ขยายเกินขอบเขต"
+        ]
+      },
+      {
+        "heading": "ฐานของระบบข้อมูลที่กระจายการมีส่วนร่วม",
+        "paragraphs": [
+          "พัฒนาการอื่นใน ค.ศ. 1993 รวมทั้งเบราว์เซอร์กราฟิกและเซิร์ฟเวอร์ที่เพิ่ม ช่วยนำเว็บสู่คนมากขึ้น การตัดสินของเซิร์นเป็นส่วนของความเปลี่ยนแปลงกว้าง อิทธิพลขึ้นกับนักวิจัย ผู้พัฒนา ผู้เผยแพร่ และผู้ใช้เลือกมีส่วนร่วมและหาวิธีทำให้ระบบเกิดประโยชน์",
+          "หมุดหมายแสดงว่าทางเลือกสถาบันกำหนดระยะของเทคโนโลยีได้พอ ๆ กับการประดิษฐ์ การลดข้อจำกัดซอฟต์แวร์สำคัญสนับสนุนระบบซึ่งขยายผ่านผลงานอิสระ การตัดสินไม่ได้รับประกันเว็บที่เท่าเทียม ปลอดภัย หรือทุกคนเข้าถึง แต่ให้ฐานยืนยาวสำหรับการร่วมอย่างกว้างและการพัฒนาเครื่องมือทำงานร่วมกัน การเห็นทั้งฐานเปิดกับโจทย์สังคมที่ยังเหลือทำให้เข้าใจเหตุการณ์อย่างมีหลักฐานมากกว่าสรุปว่าความเปิดครั้งเดียวแก้ทุกปัญหาแล้ว"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "CERN: Licensing the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+      },
+      {
+        "label": "Original CERN software release statement",
+        "url": "https://www.w3.org/History/1993/WWW/Conditions/old/FreeofCharge.html"
+      },
+      {
+        "label": "CERN: Free and open Web anniversary",
+        "url": "https://home.web.cern.ch/30-years-free-and-open-web/"
+      },
+      {
+        "label": "W3C: Thirty years of general-use licensing",
+        "url": "https://www.w3.org/blog/2023/30th-anniversary-of-licensing-the-web-for-general-use-and-at-no-cost/"
+      },
+      {
+        "label": "CERN: Short history of the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+      },
+      {
+        "label": "CERN: Web software public release history",
+        "url": "https://cds.cern.ch/record/2126020/files/History%20of%20the%20CERN%20Web%20Software%20Public%20Releases.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Recognition at the 2014 congress",
+        "paragraphs": [
+          "Maryam Mirzakhani received a Fields Medal at the International Congress of Mathematicians in Seoul in August 2014. The award recognized her contributions to the dynamics and geometry of Riemann surfaces and their moduli spaces. She became the first woman and the first Iranian to receive the medal, giving the occasion both a precise mathematical meaning and a wider historical significance.",
+          "The prize honored an existing body of research rather than a discovery made at the ceremony. Understanding the milestone therefore requires looking beyond the award itself to the questions she had transformed: how curved surfaces behave, how paths on them can be counted, and how families of related geometrical structures can be studied together."
+        ]
+      },
+      {
+        "heading": "Surfaces and their possible shapes",
+        "paragraphs": [
+          "A surface can be investigated through both topology and geometry. Topology concerns features such as the number of holes, while geometry supplies measurements of distance and angle. Surfaces of the same topological type can carry different geometrical structures, producing a space of possibilities rather than one fixed object.",
+          "A moduli space organizes those possibilities, treating an entire surface as a point in a larger mathematical space. This changes the scale of the question. Instead of asking only about one shape, a mathematician can ask how properties vary across all shapes in an appropriate family, and what measures or dynamics reveal about that family."
+        ]
+      },
+      {
+        "heading": "Counting paths on curved surfaces",
+        "paragraphs": [
+          "A geodesic is a path that is locally straight according to the surface’s geometry. A closed geodesic returns to its starting point, and a simple one does not intersect itself. Counting such paths under a length bound creates a difficult problem, because the geometry and topology interact in ways not visible from an ordinary flat drawing.",
+          "Mirzakhani established major results about the growth of the number of simple closed geodesics on hyperbolic surfaces. Her work connected this counting problem with volumes of moduli spaces. The connection was remarkable because it related objects on an individual surface to a global understanding of an entire family of surfaces."
+        ]
+      },
+      {
+        "heading": "Geometry meets dynamics",
+        "paragraphs": [
+          "Her research also involved dynamics: the study of how structures change under specified actions over time or under repeated transformations. In collaborations with Alex Eskin and, in related work, Amir Mohammadi, she helped establish powerful results concerning orbit closures and invariant measures in moduli-space settings.",
+          "These statements are technically demanding, but their broad significance is that motion through a complicated space can obey much more rigid structure than one might initially expect. The work linked geometric intuition with deep analytic methods. The award citation reflected that combination, rather than identifying her contribution with only a single counting formula."
+        ]
+      },
+      {
+        "heading": "A research legacy and a public milestone",
+        "paragraphs": [
+          "Mirzakhani’s path included study in Iran, doctoral work at Harvard under Curtis McMullen, and later positions including Stanford. Her achievements were grounded in sustained research and collaboration. Accounts of her work often emphasize patient exploration, but the mathematical results, their proofs, and their consequences remain the central evidence of her contribution.",
+          "The first award to a woman was symbolically important within a discipline whose highest-profile recognition had long excluded women in practice. That significance complements the research rather than replacing it. This milestone makes visible both an expansion of mathematical understanding and an expansion of who could be publicly recognized as shaping it, while the problems and methods she developed continue to support further investigation."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "IMU: 2014 award citation",
+        "url": "https://www.mathunion.org/fileadmin/IMU/ICM2014/offline/en/awards/prizes/f4.html"
+      },
+      {
+        "label": "Stanford: Fields Medal announcement",
+        "url": "https://news.stanford.edu/stories/2014/08/stanfords-maryam-mirzakhani-wins-fields-medal"
+      },
+      {
+        "label": "Curtis McMullen: Work of Mirzakhani",
+        "url": "https://people.math.harvard.edu/~ctm/papers/home/text/papers/icm14/icm14.pdf"
+      },
+      {
+        "label": "Simons Foundation: Research and life",
+        "url": "https://www.simonsfoundation.org/news/fields-medalist-maryam-mirzakhani-dies-at-40/"
+      },
+      {
+        "label": "Mathematisches Forschungsinstitut Oberwolfach: Closed geodesics",
+        "url": "https://publications.mfo.de/bitstream/handle/mfo/3998/snapshot-2022-013.pdf"
+      },
+      {
+        "label": "International Science Council: First woman and Iranian",
+        "url": "https://council.science/news/maryam-mirzakhani-first-female-winner-of-fields-medal/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การยกย่องที่สภาคณิตศาสตร์โลก",
+        "paragraphs": [
+          "เดือนสิงหาคม ค.ศ. 2014 มาเรียม มีร์ซาคานีได้รับเหรียญฟิลด์สที่การประชุมนักคณิตศาสตร์นานาชาติในกรุงโซล รางวัลยกย่องผลงานด้านพลวัตและเรขาคณิตของพื้นผิวรีมันน์และปริภูมิมอดูลี เธอเป็นผู้หญิงคนแรกและชาวอิหร่านคนแรกที่ได้รับเหรียญ เหตุการณ์จึงมีทั้งความหมายคณิตศาสตร์เฉพาะและความสำคัญทางประวัติศาสตร์ที่กว้างออกไป",
+          "รางวัลยกย่องงานที่ทำมาแล้ว ไม่ใช่การค้นพบในพิธีวันนั้น การเข้าใจหมุดหมายจึงต้องมองคำถามที่เธอเปลี่ยน ได้แก่ พื้นผิวโค้งมีพฤติกรรมอย่างไร จะนับเส้นทางบนพื้นผิวได้อย่างไร และจะศึกษาครอบครัวโครงสร้างเรขาคณิตที่สัมพันธ์กันพร้อมกันได้ด้วยวิธีใด"
+        ]
+      },
+      {
+        "heading": "พื้นผิวกับความเป็นไปได้ของรูปร่าง",
+        "paragraphs": [
+          "พื้นผิวศึกษาได้ทั้งทางทอพอโลยีและเรขาคณิต ทอพอโลยีสนใจคุณสมบัติอย่างจำนวนช่องหรือหูจับ ส่วนเรขาคณิตเพิ่มการวัดระยะกับมุม พื้นผิวที่เป็นชนิดทอพอโลยีเดียวกันอาจมีโครงสร้างเรขาคณิตต่างกัน จึงเกิดกลุ่มความเป็นไปได้แทนวัตถุคงที่เพียงชิ้นเดียว",
+          "ปริภูมิมอดูลีจัดระเบียบความเป็นไปได้เหล่านี้ โดยมองพื้นผิวทั้งชิ้นเป็นจุดหนึ่งในปริภูมิที่ใหญ่กว่า ระดับคำถามจึงเปลี่ยนไป จากการถามเฉพาะรูปหนึ่งเป็นการถามว่าสมบัติแปรอย่างไรในทุกแบบของครอบครัวที่กำหนด และการวัดหรือพลวัตเปิดเผยอะไรเกี่ยวกับครอบครัวนั้นได้"
+        ]
+      },
+      {
+        "heading": "การนับเส้นทางบนพื้นที่โค้ง",
+        "paragraphs": [
+          "จีโอเดสิกเป็นเส้นทางที่ตรงเฉพาะที่ตามเรขาคณิตของพื้นผิว เส้นทางปิดกลับจุดเริ่ม ส่วนเส้นทางเรียบง่ายไม่ตัดตัวเอง การนับเส้นทางภายใต้ขอบเขตความยาวเป็นปัญหายาก เพราะเรขาคณิตกับทอพอโลยีมีปฏิสัมพันธ์ซึ่งภาพบนกระดาษแบนธรรมดาแสดงไม่ครบ",
+          "มีร์ซาคานีให้ผลสำคัญเรื่องการเติบโตของจำนวนจีโอเดสิกปิดเรียบง่ายบนพื้นผิวไฮเพอร์โบลิก และเชื่อมโจทย์นับกับปริมาตรของปริภูมิมอดูลี ความเชื่อมโยงน่าทึ่งเพราะนำวัตถุบนพื้นผิวเฉพาะชิ้นมาสัมพันธ์กับความเข้าใจภาพรวมของครอบครัวพื้นผิวทั้งหมด ทำให้เครื่องมือจากปัญหาหนึ่งช่วยตอบอีกปัญหาได้"
+        ]
+      },
+      {
+        "heading": "เมื่อเรขาคณิตพบการเปลี่ยนแปลง",
+        "paragraphs": [
+          "งานของเธอยังศึกษาพลวัต คือพฤติกรรมภายใต้การกระทำที่กำหนดหรือการแปลงซ้ำ ในความร่วมมือกับอเล็กซ์ เอสคิน และงานเกี่ยวข้องกับอามีร์ โมฮัมมาดี เธอช่วยสร้างผลทรงพลังเกี่ยวกับส่วนปิดของวงโคจรและมาตราที่คงตัวในบริบทปริภูมิมอดูลี",
+          "ข้อความเหล่านี้มีรายละเอียดเทคนิคมาก แต่ความหมายกว้างคือการเคลื่อนในปริภูมิซับซ้อนอาจมีโครงสร้างเข้มงวดกว่าที่คาด งานเชื่อมสัญชาตญาณเรขาคณิตกับวิธีวิเคราะห์ลึก คำประกาศรางวัลจึงสะท้อนการผสานแขนง ไม่ได้จำกัดผลงานของเธอไว้เพียงสูตรนับสูตรเดียว"
+        ]
+      },
+      {
+        "heading": "มรดกวิจัยกับความหมายสาธารณะ",
+        "paragraphs": [
+          "เส้นทางมีร์ซาคานีผ่านการศึกษาในอิหร่าน ปริญญาเอกที่ฮาร์วาร์ดภายใต้เคอร์ทิส แมกมัลเลน และตำแหน่งวิจัยรวมทั้งสแตนฟอร์ด ความสำเร็จมีฐานจากการทำงานต่อเนื่องและความร่วมมือ เรื่องเล่ามักกล่าวถึงความอดทนในการสำรวจ แต่ผลคณิตศาสตร์ บทพิสูจน์ และผลต่อเนื่องเป็นหลักฐานกลางของคุณูปการ",
+          "การที่ผู้หญิงได้รับรางวัลครั้งแรกมีนัยสัญลักษณ์ในศาสตร์ที่การยกย่องระดับสูงเช่นนี้เคยไม่มีผู้หญิง ความหมายนั้นเสริมผลงาน ไม่ใช่แทนที่ หมุดหมายทำให้เห็นทั้งการขยายความเข้าใจคณิตศาสตร์และการขยายภาพว่าใครได้รับการรับรู้ว่าเป็นผู้สร้างความเข้าใจนั้น ปัญหาและวิธีที่เธอพัฒนายังให้ฐานแก่การค้นคว้าต่อ จึงควรจดจำเหตุการณ์พร้อมเนื้อหาวิจัยและเงื่อนไขการยอมรับไปด้วยกัน"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "IMU: 2014 award citation",
+        "url": "https://www.mathunion.org/fileadmin/IMU/ICM2014/offline/en/awards/prizes/f4.html"
+      },
+      {
+        "label": "Stanford: Fields Medal announcement",
+        "url": "https://news.stanford.edu/stories/2014/08/stanfords-maryam-mirzakhani-wins-fields-medal"
+      },
+      {
+        "label": "Curtis McMullen: Work of Mirzakhani",
+        "url": "https://people.math.harvard.edu/~ctm/papers/home/text/papers/icm14/icm14.pdf"
+      },
+      {
+        "label": "Simons Foundation: Research and life",
+        "url": "https://www.simonsfoundation.org/news/fields-medalist-maryam-mirzakhani-dies-at-40/"
+      },
+      {
+        "label": "Mathematisches Forschungsinstitut Oberwolfach: Closed geodesics",
+        "url": "https://publications.mfo.de/bitstream/handle/mfo/3998/snapshot-2022-013.pdf"
+      },
+      {
+        "label": "International Science Council: First woman and Iranian",
+        "url": "https://council.science/news/maryam-mirzakhani-first-female-winner-of-fields-medal/"
+      }
+    ]
+  }
+}
