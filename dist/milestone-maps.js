@@ -1,3 +1,4 @@
+import { africanLocations } from "./history-africa.js";
 import { southAmericanLocations } from "./history-south-america.js";
 import { northAmericanLocations } from "./history-north-america.js";
 import { chineseDynastyLocations } from "./history-chinese-dynasties.js";
@@ -22,6 +23,7 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  ...africanLocations,
   ...southAmericanLocations,
   ...northAmericanLocations,
   ...chineseDynastyLocations,

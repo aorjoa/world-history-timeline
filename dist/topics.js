@@ -28,6 +28,7 @@ export const topics = {
     stoicism: ["Stoicism", "ปรัชญาสโตอิก"],
   },
   civilizations: {
+    "african-history": ["African history", "ประวัติศาสตร์แอฟริกา"],
     "south-american-history": ["South American history", "ประวัติศาสตร์อเมริกาใต้"],
     "north-american-history": ["North American history", "ประวัติศาสตร์อเมริกาเหนือ"],
     "celtic-europe": ["Early Celtic Europe", "ยุโรปเคลต์ยุคต้น"],

@@ -1,7 +1,7 @@
-import { events, periods } from "./history.js?v=south-america";
-import { phrase } from "./i18n.js?v=south-america";
+import { events, periods } from "./history.js?v=africa";
+import { phrase } from "./i18n.js?v=africa";
 import { yearLabel } from "./dates.js?v=stable-grid";
-import { topics, topicFor } from "./topics.js?v=south-america";
+import { topics, topicFor } from "./topics.js?v=africa";
 import { buddhaLifeEvents } from "./history-buddha-life.js?v=early-egypt";
 
 const featuredGroups = [
@@ -51,6 +51,13 @@ const stories = [
 ];
 
 const phases = {
+  "african-history": [
+    [-4000, 669, "Early African states and cities", "รัฐและเมืองแอฟริกายุคต้น"],
+    [670, 1450, "Trade networks and medieval kingdoms", "เครือข่ายการค้าและอาณาจักรยุคกลาง"],
+    [1451, 1803, "Kingdoms and the Atlantic world", "อาณาจักรกับโลกแอตแลนติก"],
+    [1804, 1955, "State building and colonial expansion", "การสร้างรัฐและการขยายอาณานิคม"],
+    [1956, Infinity, "Independence, rights and African unity", "เอกราช สิทธิ และเอกภาพแอฟริกา"],
+  ],
   "south-american-history": [
     [-4000, 1491, "Early South American societies", "สังคมอเมริกาใต้ยุคต้น"],
     [1492, 1572, "Conquest and Indigenous resistance", "การพิชิตและการต่อต้านของชนพื้นเมือง"],

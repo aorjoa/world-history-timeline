@@ -1,3 +1,4 @@
+import { africanThaiEvents } from "./history-africa.js";
 import { southAmericanThaiEvents } from "./history-south-america.js";
 import { northAmericanThaiEvents } from "./history-north-america.js";
 import { chineseDynastyThaiEvents } from "./history-chinese-dynasties.js";
@@ -27,6 +28,7 @@ import { buddhistThaiEvents } from "./history-buddhism.js?v=unique-illustrations
 const buddhaChronology = "วันที่โดยประมาณเหล่านี้อิงลำดับเวลาตามประเพณีที่ใช้ในมุมมองนี้ ลำดับเวลาแบบอื่นระบุว่าพระพุทธเจ้าทรงมีพระชนม์ชีพในช่วงหลังจากนี้";
 
 export const thaiEvents = {
+  ...africanThaiEvents,
   ...southAmericanThaiEvents,
   ...northAmericanThaiEvents,
   ...chineseDynastyThaiEvents,

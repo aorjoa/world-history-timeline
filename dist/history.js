@@ -1,3 +1,4 @@
+import { africanEvents } from "./history-africa.js";
 import { southAmericanEvents } from "./history-south-america.js";
 import { northAmericanEvents } from "./history-north-america.js";
 import { chineseDynastyEvents } from "./history-chinese-dynasties.js";
@@ -121,6 +122,7 @@ const referenceEvents = [
 export const earliestYear = -4000;
 export const present = new Date().getFullYear();
 export const events = [
+  ...africanEvents,
   ...southAmericanEvents, ...northAmericanEvents, ...chineseDynastyEvents, ...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents, ...asianMathematicsEvents, ...lateEgyptEvents, ...earlyEgyptEvents, ...europeBuddhaEvents, ...thaiKingdomEvents, ...thaiKingdomDetailEvents, ...rattanakosinEvents, ...thonburiEvents, ...empireExpansionEvents, ...maritimeEmpireEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {
