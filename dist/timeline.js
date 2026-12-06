@@ -482,14 +482,45 @@ function markerGroups(list, clusterNearby) {
   return markers;
 }
 
+const columnOrderStorageKey = "world-history-timeline-column-order";
+let columnOrders = {};
+try {
+  const savedOrders = JSON.parse(localStorage.getItem(columnOrderStorageKey) || "{}");
+  if (savedOrders && typeof savedOrders === "object") columnOrders = savedOrders;
+} catch { /* Ignore unavailable or invalid stored column order. */ }
+function saveColumnOrders() {
+  try { localStorage.setItem(columnOrderStorageKey, JSON.stringify(columnOrders)); } catch { /* Ignore storage failures. */ }
+}
+function applyColumnOrder(mode, columns) {
+  const saved = Array.isArray(columnOrders[mode]) ? columnOrders[mode] : null;
+  if (!saved?.length) return columns;
+  const rank = new Map(saved.map((id, index) => [id, index]));
+  return columns
+    .map((column, index) => ({ column, index, order: rank.has(column.id) ? rank.get(column.id) : saved.length + index }))
+    .sort((a, b) => a.order - b.order || a.index - b.index)
+    .map((entry) => entry.column);
+}
+let preserveColumnScrollLeft = false;
+function commitColumnOrder(mode, orderedIds) {
+  columnOrders[mode] = orderedIds;
+  saveColumnOrders();
+  preserveColumnScrollLeft = true;
+  renderTimeline(state.range);
+  preserveColumnScrollLeft = false;
+}
+
 function makeLane({ id, theme, glyph, image }) {
   const lane = document.createElement("section");
   lane.dataset.lane = id;
   lane.className = "lane " + theme;
   lane.setAttribute("aria-labelledby", "heading-" + id);
-  lane.innerHTML = '<div class="lane-heading"><img class="lane-art" src="' + image +
+  lane.innerHTML = '<div class="lane-heading" draggable="true"><img class="lane-art" src="' + image +
     '" alt="" width="640" height="427" loading="lazy" decoding="async" fetchpriority="low">' + icon(glyph) +
-    '<div><h2 id="heading-' + id + '"></h2></div></div>' +
+    '<div><h2 id="heading-' + id + '"></h2></div>' +
+    '<div class="lane-order-controls" role="group">' +
+    '<button type="button" class="lane-move-btn" data-move-column="-1">‹</button>' +
+    '<button type="button" class="lane-move-btn" data-move-column="1">›</button>' +
+    '</div></div>' +
     '<div class="lane-plot"><div class="lane-rail" aria-hidden="true"></div><div class="periods"></div><div class="milestone-groups"></div>' +
     '<div class="selection-line" hidden></div><div class="milestones"></div></div>';
   return lane;
@@ -766,6 +797,8 @@ function renderTimeline(fittedRange = state.range) {
       : "./assets/milestones/" + (list[0]?.image ?? list[0]?.id ?? bars[0].image) + "-480.webp";
     columns.push({ id, title, image, list, bars, theme, glyph });
   }
+  const orderedColumns = applyColumnOrder(mode, columns);
+  columns.splice(0, columns.length, ...orderedColumns);
   clusterEvents = new Map();
   chronology.hidden = !columns.length;
   emptyTimeline.hidden = Boolean(columns.length);
@@ -783,12 +816,28 @@ function renderTimeline(fittedRange = state.range) {
   chronology.style.setProperty("--axis-depth", totalDepth + "px");
 
   const existing = new Map(Array.from(laneContainer.children, (lane) => [lane.dataset.lane, lane]));
-  const columnsChanged = columns.length !== existing.size ||
-    columns.some(({ id }, index) => laneContainer.children[index]?.dataset.lane !== id);
+  const columnsChanged = !preserveColumnScrollLeft && (columns.length !== existing.size ||
+    columns.some(({ id }, index) => laneContainer.children[index]?.dataset.lane !== id));
   const layouts = columns.map((column, index) => {
     const { id } = column;
     const lane = existing.get(id) ?? makeLane(column);
     lane.className = "lane " + column.theme;
+    const header = lane.querySelector(".lane-heading");
+    header.draggable = columns.length > 1;
+    header.title = columns.length > 1 ? t("dragColumn") : "";
+    const controls = lane.querySelector(".lane-order-controls");
+    if (controls) {
+      controls.hidden = columns.length <= 1;
+      const [leftBtn, rightBtn] = controls.children;
+      const leftLabel = t("moveColumnLeft", { title: column.title });
+      const rightLabel = t("moveColumnRight", { title: column.title });
+      leftBtn.disabled = index === 0;
+      leftBtn.setAttribute("aria-label", leftLabel);
+      leftBtn.title = leftLabel;
+      rightBtn.disabled = index === columns.length - 1;
+      rightBtn.setAttribute("aria-label", rightLabel);
+      rightBtn.title = rightLabel;
+    }
     if (laneContainer.children[index] !== lane) laneContainer.insertBefore(lane, laneContainer.children[index] ?? null);
     existing.delete(id);
     return updateLane(lane, column, fittedRange.end - fittedRange.start > 600);
@@ -1504,8 +1553,87 @@ timeline.addEventListener("pointerdown", (event) => {
   if (event.button !== 0 || !event.isPrimary) return;
   rangeMotion.cancel();
   cancelWheelGesture();
-  if (event.pointerType !== "mouse" || !event.target.closest(".chronology") || event.target.closest("button")) return;
+  if (event.pointerType !== "mouse" || !event.target.closest(".chronology") || event.target.closest("button, .lane-heading")) return;
   drag = { id: event.pointerId, y: event.clientY, scrollTop: timelineScroll.scrollTop, started: false };
+});
+
+// Column reordering: drag-and-drop headers or click left/right move buttons.
+let draggedColumnId = null;
+function clearColumnDropMarkers() {
+  for (const lane of laneContainer.querySelectorAll(".is-dragging-column, .is-drop-before, .is-drop-after")) {
+    lane.classList.remove("is-dragging-column", "is-drop-before", "is-drop-after");
+  }
+}
+function currentColumnIds() {
+  return Array.from(laneContainer.children, (lane) => lane.dataset.lane);
+}
+laneContainer.addEventListener("click", (event) => {
+  const moveBtn = event.target.closest("[data-move-column]");
+  if (!moveBtn || moveBtn.disabled) return;
+  const lane = moveBtn.closest(".lane");
+  const mode = chronology.dataset.columnMode;
+  if (!lane || !mode) return;
+  const ids = currentColumnIds();
+  const from = ids.indexOf(lane.dataset.lane);
+  const to = from + Number(moveBtn.dataset.moveColumn);
+  if (from < 0 || to < 0 || to >= ids.length) return;
+  const [moved] = ids.splice(from, 1);
+  ids.splice(to, 0, moved);
+  commitColumnOrder(mode, ids);
+});
+laneContainer.addEventListener("dragstart", (event) => {
+  const heading = event.target.closest(".lane-heading[draggable='true']");
+  if (!heading || event.target.closest("button")) {
+    if (event.target.closest(".lane-heading")) event.preventDefault();
+    return;
+  }
+  const lane = heading.closest(".lane");
+  if (!lane) return;
+  draggedColumnId = lane.dataset.lane;
+  lane.classList.add("is-dragging-column");
+  if (event.dataTransfer) {
+    event.dataTransfer.effectAllowed = "move";
+    event.dataTransfer.setData("text/plain", draggedColumnId);
+  }
+});
+laneContainer.addEventListener("dragover", (event) => {
+  if (!draggedColumnId) return;
+  const targetLane = event.target.closest(".lane");
+  if (!targetLane || targetLane.dataset.lane === draggedColumnId) return;
+  event.preventDefault();
+  if (event.dataTransfer) event.dataTransfer.dropEffect = "move";
+  const rect = targetLane.getBoundingClientRect();
+  const after = event.clientX > rect.left + rect.width / 2;
+  for (const lane of laneContainer.querySelectorAll(".is-drop-before, .is-drop-after")) {
+    if (lane !== targetLane) lane.classList.remove("is-drop-before", "is-drop-after");
+  }
+  targetLane.classList.toggle("is-drop-before", !after);
+  targetLane.classList.toggle("is-drop-after", after);
+});
+laneContainer.addEventListener("drop", (event) => {
+  if (!draggedColumnId) return;
+  const targetLane = event.target.closest(".lane");
+  const mode = chronology.dataset.columnMode;
+  const fromId = draggedColumnId;
+  draggedColumnId = null;
+  clearColumnDropMarkers();
+  if (!targetLane || !mode || targetLane.dataset.lane === fromId) return;
+  event.preventDefault();
+  const rect = targetLane.getBoundingClientRect();
+  const after = event.clientX > rect.left + rect.width / 2;
+  const ids = currentColumnIds();
+  const fromIndex = ids.indexOf(fromId);
+  if (fromIndex < 0) return;
+  ids.splice(fromIndex, 1);
+  let targetIndex = ids.indexOf(targetLane.dataset.lane);
+  if (targetIndex < 0) return;
+  if (after) targetIndex += 1;
+  ids.splice(targetIndex, 0, fromId);
+  commitColumnOrder(mode, ids);
+});
+laneContainer.addEventListener("dragend", () => {
+  draggedColumnId = null;
+  clearColumnDropMarkers();
 });
 timeline.addEventListener("pointermove", (event) => {
   if (drag?.id !== event.pointerId) return;

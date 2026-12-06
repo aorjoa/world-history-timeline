@@ -450,6 +450,31 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 .lane-heading > div { min-width: 0; max-width: 62%; position: relative; z-index: 2; }
 .lane-heading .icon { position: relative; z-index: 2; width: 20px; height: 20px; color: var(--accent); }
 .lane-heading h2 { font: 700 var(--text-body)/1.35 var(--heading-font); text-wrap: balance; overflow-wrap: anywhere; }
+.lane-heading[draggable="true"] { cursor: grab; user-select: none; }
+.lane-heading[draggable="true"]:active { cursor: grabbing; }
+.lane-order-controls {
+  margin-left: auto; flex: 0 0 auto; max-width: none !important;
+  display: inline-flex; align-items: center; gap: 3px;
+  padding: 2px; border-radius: 99px;
+  background: rgb(255 253 249 / 86%); border: 1px solid rgb(11 19 55 / 14%);
+  box-shadow: 0 1px 4px rgb(11 19 55 / 14%);
+  opacity: 0; transition: opacity .15s ease;
+}
+.lane-heading:hover .lane-order-controls,
+.lane-heading:focus-within .lane-order-controls { opacity: 1; }
+@media (hover: none), (pointer: coarse) {
+  .lane-order-controls { opacity: 1; }
+}
+.lane-move-btn {
+  display: grid; place-items: center; width: 24px; height: 24px; padding: 0;
+  border: 0; border-radius: 50%; background: transparent;
+  color: var(--ink); font-size: 16px; font-weight: 700; line-height: 1;
+}
+.lane-move-btn:not(:disabled):hover { background: var(--tint); color: var(--accent); }
+.lane-move-btn:disabled { opacity: .28; }
+.lane.is-dragging-column { opacity: .55; }
+.lane.is-drop-before { box-shadow: inset 4px 0 0 var(--accent); }
+.lane.is-drop-after { box-shadow: inset -4px 0 0 var(--accent); }
 .lane-rail {
   left: var(--pin-x); height: max(var(--axis-depth), var(--card-rail-depth, 0px));
   transform: translateX(-50%); background: color-mix(in srgb, var(--accent) 48%, transparent);
