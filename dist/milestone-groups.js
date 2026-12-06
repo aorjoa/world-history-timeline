@@ -1,7 +1,7 @@
-import { events, periods } from "./history.js?v=north-america";
-import { phrase } from "./i18n.js?v=north-america";
+import { events, periods } from "./history.js?v=south-america";
+import { phrase } from "./i18n.js?v=south-america";
 import { yearLabel } from "./dates.js?v=stable-grid";
-import { topics, topicFor } from "./topics.js?v=north-america";
+import { topics, topicFor } from "./topics.js?v=south-america";
 import { buddhaLifeEvents } from "./history-buddha-life.js?v=early-egypt";
 
 const featuredGroups = [
@@ -51,6 +51,13 @@ const stories = [
 ];
 
 const phases = {
+  "south-american-history": [
+    [-4000, 1491, "Early South American societies", "สังคมอเมริกาใต้ยุคต้น"],
+    [1492, 1572, "Conquest and Indigenous resistance", "การพิชิตและการต่อต้านของชนพื้นเมือง"],
+    [1573, 1809, "Colonial societies and rebellions", "สังคมอาณานิคมและการลุกฮือ"],
+    [1810, 1828, "South American independence", "การต่อสู้เพื่อเอกราชในอเมริกาใต้"],
+    [1829, Infinity, "States, rights and modernization", "รัฐ สิทธิ และการเปลี่ยนสู่สมัยใหม่"],
+  ],
   "north-american-history": [
     [1, 1491, "Early North American societies", "สังคมอเมริกาเหนือยุคต้น"],
     [1492, 1762, "Colonial North America", "อเมริกาเหนือยุคอาณานิคม"],

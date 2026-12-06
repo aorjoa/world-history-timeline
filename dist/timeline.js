@@ -1,18 +1,18 @@
-import { milestoneGroup, milestoneGroupById, milestoneGroupDates, milestoneGroupPanels } from "./milestone-groups.js?v=north-america";
+import { milestoneGroup, milestoneGroupById, milestoneGroupDates, milestoneGroupPanels } from "./milestone-groups.js?v=south-america";
 import { migrateLegacySpaceView } from "./view-migrations.js?v=maritime-empires";
-import { events, groups, lanes, present, earliestYear } from "./history.js?v=north-america";
+import { events, groups, lanes, present, earliestYear } from "./history.js?v=south-america";
 import { eras } from "./eras.js?v=era-details";
-import { topics, topicFor } from "./topics.js?v=north-america";
+import { topics, topicFor } from "./topics.js?v=south-america";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=maritime-empires";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=north-america";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=south-america";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=expanded-groups";
-import { milestoneMap } from "./milestone-maps.js?v=north-america";
+import { milestoneMap } from "./milestone-maps.js?v=south-america";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
-import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=north-america";
+import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=south-america";
 
 const fontStorageKey = "world-history-timeline-font-size";
 let fontSize = 100;
