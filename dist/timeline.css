@@ -124,6 +124,7 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 .search-option, .event-list button {
   display: flex; width: 100%; gap: 14px; align-items: center; justify-content: space-between;
   text-align: left; background: transparent; border: 0; border-radius: 9px; padding: 10px; font-weight: 700;
+  cursor: pointer;
 }
 .search-option[aria-selected="true"], .search-option:hover, .event-list button:hover { background: #eaf4ff; }
 .search-option small, .event-list small { flex: 0 0 auto; color: var(--muted); font-weight: 600; }
