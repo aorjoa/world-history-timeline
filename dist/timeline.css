@@ -538,6 +538,7 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
   min-height: 44px; padding: 0; border: 1px solid rgb(20 28 54 / 18%);
   border-radius: 9px; overflow: hidden; background: var(--pale); color: var(--ink);
   text-align: left; font-size: var(--text-sm); font-weight: 600; line-height: 1.4; pointer-events: auto;
+  contain: layout style;
 }
 .event-button:hover { border-color: var(--accent); }
 .event-button:focus-visible { outline: 2px solid #1266c3; outline-offset: 2px; }
@@ -586,7 +587,7 @@ html::-webkit-scrollbar-thumb:hover, .timeline-scroll::-webkit-scrollbar-thumb:h
 .expanded-reading { margin: 26px auto 12px; padding-top: 22px; border-top: 1px solid #dfd1bc; max-width: 68ch; text-align: start; }
 .expanded-reading[hidden] { display: none; }
 .detail .expanded-reading-title { margin: 0 0 22px; font: 700 1.35rem/1.45 var(--heading-font); color: var(--blue); }
-.reading-section { margin-block: 0 26px; }
+.reading-section { margin-block: 0 26px; content-visibility: auto; contain-intrinsic-size: auto 240px; }
 .reading-section h4, .reading-references h4 { margin: 0 0 10px; font: 600 1.1rem/1.5 var(--heading-font); color: var(--ink); }
 .reading-section p { margin: 0 0 1.15em; font-size: max(var(--text-body), 16px); line-height: 1.85; overflow-wrap: break-word; }
 :lang(th) .reading-section p { line-height: 1.95; }
@@ -887,6 +888,7 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
   .group-toggle, .zoom button, .pan-controls button, .detail-route-toolbar button { min-width: 44px; }
   .filter-field .select-wrap select, .filter-field .range-pill { min-height: 44px; }
   .filter-field > .filter-label { top: 5px; }
+  .period-band[aria-pressed="true"]::before { animation: none; }
 }
 
 /* Region chooser: compact trigger, grouped geographic cards. */

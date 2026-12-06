@@ -487,7 +487,7 @@ function makeLane({ id, theme, glyph, image }) {
   lane.className = "lane " + theme;
   lane.setAttribute("aria-labelledby", "heading-" + id);
   lane.innerHTML = '<div class="lane-heading"><img class="lane-art" src="' + image +
-    '" alt="" width="640" height="427" loading="lazy" decoding="async">' + icon(glyph) +
+    '" alt="" width="640" height="427" loading="lazy" decoding="async" fetchpriority="low">' + icon(glyph) +
     '<div><h2 id="heading-' + id + '"></h2></div></div>' +
     '<div class="lane-plot"><div class="lane-rail" aria-hidden="true"></div><div class="periods"></div><div class="milestone-groups"></div>' +
     '<div class="selection-line" hidden></div><div class="milestones"></div></div>';
@@ -536,7 +536,7 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
       } else {
         button.dataset.event = event.id;
         button.innerHTML = '<span class="milestone-media"><img src="./assets/milestones/' + (event.image ?? event.id) +
-          '-thumb.webp" alt="" width="40" height="40" loading="lazy" decoding="async"></span>' +
+          '-thumb.webp" alt="" width="40" height="40" loading="lazy" decoding="async" fetchpriority="low"></span>' +
           '<span class="milestone-copy"></span>';
       }
       point.appendChild(button);
@@ -625,19 +625,37 @@ function positionMilestones(points) {
 
 function updateSelection() {
   const selected = currentSelection();
-  for (const button of laneContainer.querySelectorAll("[data-era]")) {
-    button.setAttribute("aria-pressed", String(selected?.id === button.dataset.era));
+  for (const prevEra of laneContainer.querySelectorAll('[data-era][aria-pressed="true"]')) {
+    if (selected?.id !== prevEra.dataset.era) prevEra.setAttribute("aria-pressed", "false");
+  }
+  if (selected?.kind === "era") {
+    const nextEra = laneContainer.querySelector('[data-era="' + CSS.escape(selected.id) + '"]');
+    if (nextEra) nextEra.setAttribute("aria-pressed", "true");
+  }
+  for (const prevPoint of laneContainer.querySelectorAll(".event-point.has-selection")) {
+    prevPoint.classList.remove("has-selection");
+    const prevBtn = prevPoint.firstElementChild;
+    if (prevBtn.dataset.event) prevBtn.setAttribute("aria-pressed", "false");
+    else prevBtn.removeAttribute("aria-description");
   }
   let center;
-  for (const button of laneContainer.querySelectorAll(".event-button")) {
-    const isSelected = Boolean(selected && (button.dataset.event === selected.id ||
-      clusterEvents.get(button.dataset.cluster)?.some((event) => event.id === selected.id)));
-    const point = button.parentElement;
-    point.classList.toggle("has-selection", isSelected);
-    if (isSelected) center = point.style.getPropertyValue("--event-y");
-    if (button.dataset.event) button.setAttribute("aria-pressed", String(isSelected));
-    else if (isSelected) button.setAttribute("aria-description", t("selectedEvent", { title: selected.title }));
-    else button.removeAttribute("aria-description");
+  if (selected && selected.kind !== "era") {
+    let targetButton = laneContainer.querySelector('.event-button[data-event="' + CSS.escape(selected.id) + '"]');
+    if (!targetButton && clusterEvents.size) {
+      for (const [clusterKey, members] of clusterEvents) {
+        if (members.some((event) => event.id === selected.id)) {
+          targetButton = laneContainer.querySelector('.event-button[data-cluster="' + CSS.escape(clusterKey) + '"]');
+          break;
+        }
+      }
+    }
+    if (targetButton) {
+      const point = targetButton.parentElement;
+      point.classList.add("has-selection");
+      center = point.style.getPropertyValue("--event-y");
+      if (targetButton.dataset.event) targetButton.setAttribute("aria-pressed", "true");
+      else targetButton.setAttribute("aria-description", t("selectedEvent", { title: selected.title }));
+    }
   }
 
   const date = ruler.querySelector(".ruler-selection");
@@ -929,7 +947,7 @@ function renderDetail() {
     '</span>' + icon("chevron-down") + '</button><div class="detail-body" id="event-details-body">' +
     '<div class="detail-hero ' + chosen.lane + '">' +
     '<img class="milestone-image" src="./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp" srcset="./assets/milestones/' + (chosen.image ?? chosen.id) + '-480.webp 480w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '-768.webp 768w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp 1200w" sizes="' + contentImageSizes() + '" alt="' +
-    escape(illustrationLabel) + '" width="1200" height="800" decoding="async">' +
+    escape(illustrationLabel) + '" width="1200" height="800" decoding="async" fetchpriority="high">' +
     '<a class="google-search hero-google" href="' + escape(googleSearch.href) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
     escape(searchLabel) + '" title="' + escape(searchLabel) + '">' +
     '<svg class="google-logo" viewBox="0 0 24 24" aria-hidden="true">' +
@@ -1068,12 +1086,18 @@ function normalize(text) {
   return text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().replace(/[’']/g, "");
 }
 
-const searchable = events.map((event) => {
-  const thai = localizeEvent(event, "th");
-  const group = milestoneGroup(event);
-  return { event, title: normalize(event.title + " " + thai.title),
-    keywords: normalize([event.title, thai.title, group?.title.en, group?.title.th, event.names, event.place, thai.place, event.region, phrase(event.region, "th"), englishEventDate(event), localizeDate(englishEventDate(event), "th"), headingAt(event.lane, event.year, "en")[1], headingAt(event.lane, event.year, "th")[1]].join(" ")) };
-});
+let searchableCache;
+function getSearchable() {
+  if (!searchableCache) {
+    searchableCache = events.map((event) => {
+      const thai = localizeEvent(event, "th");
+      const group = milestoneGroup(event);
+      return { event, title: normalize(event.title + " " + thai.title),
+        keywords: normalize([event.title, thai.title, group?.title.en, group?.title.th, event.names, event.place, thai.place, event.region, phrase(event.region, "th"), englishEventDate(event), localizeDate(englishEventDate(event), "th"), headingAt(event.lane, event.year, "en")[1], headingAt(event.lane, event.year, "th")[1]].join(" ")) };
+    });
+  }
+  return searchableCache;
+}
 
 function renderMatches() {
   const query = normalize(search.value.trim());
@@ -1082,7 +1106,7 @@ function renderMatches() {
     return;
   }
   const tokens = query.split(/\s+/);
-  matches = searchable.filter((entry) => tokens.every((token) => entry.keywords.includes(token)))
+  matches = getSearchable().filter((entry) => tokens.every((token) => entry.keywords.includes(token)))
     .sort((a, b) => Number(b.title.includes(query)) - Number(a.title.includes(query)))
     .slice(0, 12).map((entry) => localizeEvent(entry.event, language));
   activeMatch = -1;
@@ -1343,7 +1367,11 @@ regionOptions.addEventListener("keydown", (event) => {
   }
 });
 
-search.addEventListener("input", renderMatches);
+let searchInputTimer = 0;
+search.addEventListener("input", () => {
+  clearTimeout(searchInputTimer);
+  searchInputTimer = setTimeout(renderMatches, 60);
+});
 search.addEventListener("focus", () => { if (search.value.trim()) renderMatches(); });
 search.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
