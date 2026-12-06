@@ -95,12 +95,13 @@ let viewSaveTimer = 0;
 let lastSavedView = "";
 let detailExpanded = false;
 let contentWide = false;
+let contentWidthChanging = false;
+let contentWidthTimer;
 function renderContentWidthToggle() {
   const label = t(contentWide ? "restoreContentWidth" : "expandContentWidth");
   contentWidthToggle.setAttribute("aria-expanded", String(contentWide));
   contentWidthToggle.setAttribute("aria-label", label);
   contentWidthToggle.title = label;
-  contentWidthToggle.firstElementChild.textContent = contentWide ? "»" : "«";
   const image = detail.querySelector(".milestone-image");
   if (image) image.sizes = contentImageSizes();
 }
@@ -110,9 +111,20 @@ function contentImageSizes() {
     : "(max-width: 680px) calc(100vw - 32px), (max-width: 1080px) 278px, 356px";
 }
 contentWidthToggle.addEventListener("click", () => {
+  contentWidthChanging = !reducedMotion.matches && !compactDetail.matches;
+  clearTimeout(contentWidthTimer);
   contentWide = !contentWide;
   $("#history").classList.toggle("content-wide", contentWide);
   renderContentWidthToggle();
+  contentWidthTimer = setTimeout(finishContentWidthChange, contentWidthChanging ? 560 : 0);
+});
+function finishContentWidthChange() {
+  clearTimeout(contentWidthTimer);
+  contentWidthChanging = false;
+  scheduleRender();
+}
+$("#history").addEventListener("transitionend", (event) => {
+  if (event.target.id === "history" && event.propertyName === "grid-template-columns") finishContentWidthChange();
 });
 let frame = 0;
 let toastTimer = 0;
@@ -1649,7 +1661,9 @@ $("#share").addEventListener("click", async () => {
   }
 });
 
-new ResizeObserver(scheduleRender).observe(timelineScroll);
+new ResizeObserver(() => {
+  if (!contentWidthChanging) scheduleRender();
+}).observe(timelineScroll);
 if (!rememberedView && (!initialParams.has("from") || !initialParams.has("to"))) {
   if (state.optimizeSpace) startAtFirstMilestone();
   else fitReligionComparison();

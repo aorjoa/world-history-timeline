@@ -276,15 +276,13 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 }
 .content-width-toggle:hover { background: #f5e7d2; }
 .content-width-toggle:active { background: #ecd7b7; }
+.content-width-toggle svg { display: block; width: 22px; height: 22px; transition: transform 520ms cubic-bezier(.4, 0, .2, 1); }
+.content-width-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
 .workspace > .timeline { grid-column: 1; grid-row: 1; }
 .workspace > .detail { grid-column: 2; grid-row: 1; }
 @media (min-width: 681px) {
-  .workspace { transition: grid-template-columns 360ms cubic-bezier(.22, 1, .36, 1); }
-  .detail-body { container-type: inline-size; }
-  .detail-hero { transition: height 360ms cubic-bezier(.22, 1, .36, 1); }
+  .workspace { transition: grid-template-columns 520ms cubic-bezier(.4, 0, .2, 1); }
   .workspace.content-wide { grid-template-columns: minmax(0, 1fr) minmax(0, 44%); }
-  .content-wide .detail-hero { height: calc(100cqw * 2 / 3); }
-  .content-wide .milestone-image { object-fit: contain; }
 }
 @media (max-width: 680px) {
   .content-width-toggle { display: none; }
@@ -784,6 +782,8 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
 .language-option:focus-visible { outline-offset: 0; }
 .flag-icon { display: block; width: 28px; height: 19px; overflow: hidden; border-radius: 2px; box-shadow: 0 0 0 1px #0b13371a; }
 .milestone-image { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+/* A single ratio follows the panel width throughout the transition at every breakpoint. */
+.detail .detail-hero { height: auto; aspect-ratio: 16 / 9; }
 :lang(th) :is(.wordmark h1, .tagline, .lane-heading h2, .detail h2, .significance h3, .period-band span) { letter-spacing: 0; }
 :lang(th) .wordmark h1 { font-size: clamp(1.125rem, 1.6vw, 1.5rem); line-height: 1.4; }
 :lang(th) .tagline { line-height: 1.5; }
