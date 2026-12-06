@@ -597,7 +597,7 @@ html::-webkit-scrollbar-thumb, .timeline-scroll::-webkit-scrollbar-thumb, .detai
   border: 2px solid #f1e6d8; border-radius: 10px; background: #9b866e;
 }
 html::-webkit-scrollbar-thumb:hover, .timeline-scroll::-webkit-scrollbar-thumb:hover, .detail-body::-webkit-scrollbar-thumb:hover { background: #78634e; }
-.detail-hero { position: relative; overflow: hidden; flex: none; border-radius: 9px; height: clamp(110px, min(10vw, 20dvh), 160px); background: var(--tint, #ffefcd); }
+.detail-hero { position: relative; overflow: hidden; flex: none; border-radius: 9px; height: clamp(110px, min(10vw, 20dvh), 160px); background: var(--tint, #ffefcd); contain: layout style paint; }
 .detail-art { position: absolute; }
 .portrait .detail-art { --crop-x: 1269; --crop-y: 164; --crop-w: 325; --crop-h: 192; inset: 0; }
 .detail-hero:not(.portrait) .detail-art {

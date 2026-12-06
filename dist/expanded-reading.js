@@ -30,10 +30,23 @@ export function renderArticle(article, labels) {
 
 // Only fetch the selected article when its panel is expanded; cancel stale selections.
 export function createExpandedReading({ container, selection, language, expanded, labels }) {
+  const MAX_CACHE = 24;
   const cache = new Map();
   let controller;
   let revision = 0;
   function cancel() { revision++; controller?.abort(); controller = undefined; }
+  function cacheGet(id) {
+    if (!cache.has(id)) return undefined;
+    const value = cache.get(id);
+    cache.delete(id);
+    cache.set(id, value);
+    return value;
+  }
+  function cacheSet(id, value) {
+    if (cache.has(id)) cache.delete(id);
+    else if (cache.size >= MAX_CACHE) cache.delete(cache.keys().next().value);
+    cache.set(id, value);
+  }
   async function update() {
     cancel();
     const target = container.querySelector(".expanded-reading");
@@ -45,20 +58,23 @@ export function createExpandedReading({ container, selection, language, expanded
     const lang = language();
     const text = labels();
     target.setAttribute("lang", lang);
+    const cached = cacheGet(chosen.id);
+    if (cached) {
+      target.removeAttribute("aria-busy");
+      target.innerHTML = renderArticle(cached[lang], text);
+      return;
+    }
     target.setAttribute("aria-busy", "true");
     target.innerHTML = '<p class="reading-status" role="status">' + escape(text.loading) + '</p>';
     controller = new AbortController();
     try {
-      let entry = cache.get(chosen.id);
-      if (!entry) {
-        const url = new URL('./content-long/' + encodeURIComponent(chosen.id) + '.json', import.meta.url);
-        const response = await fetch(url, { signal: controller.signal });
-        if (!response.ok) throw new Error("Article unavailable");
-        entry = await response.json();
-        validateArticle(entry.en, "en");
-        validateArticle(entry.th, "th");
-        cache.set(chosen.id, entry);
-      }
+      const url = new URL('./content-long/' + encodeURIComponent(chosen.id) + '.json', import.meta.url);
+      const response = await fetch(url, { signal: controller.signal });
+      if (!response.ok) throw new Error("Article unavailable");
+      const entry = await response.json();
+      validateArticle(entry.en, "en");
+      validateArticle(entry.th, "th");
+      cacheSet(chosen.id, entry);
       if (currentRevision !== revision) return;
       target.innerHTML = renderArticle(entry[lang], text);
     } catch (error) {
