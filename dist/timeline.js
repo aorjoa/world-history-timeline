@@ -95,7 +95,8 @@ let renderedScrollTop;
 let viewSaveTimer = 0;
 let lastSavedView = "";
 let detailExpanded = false;
-let contentWide = false;
+let contentWide = true;
+$("#history").classList.toggle("content-wide", contentWide);
 let contentWidthChanging = false;
 let contentWidthTimer;
 function renderContentWidthToggle() {

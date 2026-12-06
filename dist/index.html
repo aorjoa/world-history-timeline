@@ -8,9 +8,9 @@
   <link rel="icon" href="data:,">
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="modulepreload" href="./timeline.bundle.js?v=perf">
-  <link rel="stylesheet" href="./timeline.min.css?v=perf">
-  <script type="module" src="./timeline.bundle.js?v=perf"></script>
+  <link rel="modulepreload" href="./timeline.bundle.js?v=perf2">
+  <link rel="stylesheet" href="./timeline.min.css?v=perf2">
+  <script type="module" src="./timeline.bundle.js?v=perf2"></script>
 </head>
 <body>
   <a class="skip-link" href="#history" data-i18n="skip">ข้ามไปยังเส้นเวลา</a>
@@ -81,7 +81,7 @@
     </div>
   </header>
 
-  <main class="workspace" id="history">
+  <main class="workspace content-wide" id="history">
     <section class="timeline" id="timeline" aria-label="Interactive world history timeline" data-i18n-aria-label="timeline" aria-describedby="timeline-instructions" tabindex="0">
       <div class="ruler">
         <div class="ruler-art" aria-hidden="true"></div>
@@ -110,7 +110,7 @@
         <div id="timeline-empty" class="empty-timeline" hidden></div>
       </div>
     </section>
-    <button class="content-width-toggle" id="content-width-toggle" type="button" aria-controls="detail" aria-expanded="false" aria-label="Expand content panel" title="Expand content panel"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10 6-6 6 6 6m10-12-6 6 6 6"/></svg></button>
+    <button class="content-width-toggle" id="content-width-toggle" type="button" aria-controls="detail" aria-expanded="true" aria-label="Restore content panel width" title="Restore content panel width"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10 6-6 6 6 6m10-12-6 6 6 6"/></svg></button>
     <aside class="detail" id="detail" aria-label="Event details" data-i18n-aria-label="details"></aside>
   </main>
 
