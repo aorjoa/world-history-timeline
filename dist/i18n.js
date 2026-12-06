@@ -1,6 +1,7 @@
 import { thaiEvents } from "./events-th.js?v=africa";
 
 const en = {
+  expandContentWidth: "Expand content panel", restoreContentWidth: "Restore content panel width",
   openMilestoneGroup: "View milestones in {title}",
   openThreeKingdomsMap: "Open the Three Kingdoms map", closeThreeKingdomsMap: "Close the map",
   threeKingdomsMapTitle: "Three Kingdoms Map",
@@ -45,6 +46,7 @@ const en = {
 };
 const th = {
   openMilestoneGroup: "ดูเหตุการณ์ในกลุ่ม {title}",
+  expandContentWidth: "ขยายพื้นที่เนื้อหา", restoreContentWidth: "คืนความกว้างพื้นที่เนื้อหา",
   openThreeKingdomsMap: "เปิดแผนที่ยุคสามก๊ก", closeThreeKingdomsMap: "ปิดแผนที่",
   threeKingdomsMapTitle: "แผนที่ยุคสามก๊ก",
   threeKingdomsReferenceView: "แสดงแผนที่อ้างอิง ค.ศ. 262",

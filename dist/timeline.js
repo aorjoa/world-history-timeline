@@ -5,7 +5,7 @@ import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=africa";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=maritime-empires";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=africa";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=content-width";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=expanded-groups";
@@ -47,6 +47,7 @@ const timelineScroll = $("#timeline-scroll");
 const chronology = $("#chronology");
 const emptyTimeline = $("#timeline-empty");
 const detail = $("#detail");
+const contentWidthToggle = $("#content-width-toggle");
 const search = $("#event-search");
 const searchResults = $("#search-results");
 const groupControls = $("#groups");
@@ -93,6 +94,19 @@ let renderedScrollTop;
 let viewSaveTimer = 0;
 let lastSavedView = "";
 let detailExpanded = false;
+let contentWide = false;
+function renderContentWidthToggle() {
+  const label = t(contentWide ? "restoreContentWidth" : "expandContentWidth");
+  contentWidthToggle.setAttribute("aria-expanded", String(contentWide));
+  contentWidthToggle.setAttribute("aria-label", label);
+  contentWidthToggle.title = label;
+  contentWidthToggle.firstElementChild.textContent = contentWide ? "»" : "«";
+}
+contentWidthToggle.addEventListener("click", () => {
+  contentWide = !contentWide;
+  $("#history").classList.toggle("content-wide", contentWide);
+  renderContentWidthToggle();
+});
 let frame = 0;
 let toastTimer = 0;
 let matches = [];
@@ -123,6 +137,7 @@ function updateSearchPlaceholder() {
   search.placeholder = t(compactToolbar.matches ? "searchCompact" : "searchPlaceholder");
 }
 function applyLanguage() {
+  renderContentWidthToggle();
   document.documentElement.lang = language;
   document.title = t("appTitle");
   document.querySelector('meta[name="description"]').content = t("description");

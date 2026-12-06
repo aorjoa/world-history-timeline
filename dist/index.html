@@ -11,8 +11,8 @@
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Medium.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/atlas-art.webp" as="image" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="./timeline.css?v=column-group-colors">
-  <script type="module" src="./timeline.js?v=africa"></script>
+  <link rel="stylesheet" href="./timeline.css?v=content-width">
+  <script type="module" src="./timeline.js?v=content-width"></script>
 </head>
 <body>
   <a class="skip-link" href="#history" data-i18n="skip">ข้ามไปยังเส้นเวลา</a>
@@ -112,6 +112,7 @@
         <div id="timeline-empty" class="empty-timeline" hidden></div>
       </div>
     </section>
+    <button class="content-width-toggle" id="content-width-toggle" type="button" aria-controls="detail" aria-expanded="false" aria-label="Expand content panel" title="Expand content panel"><span aria-hidden="true">«</span></button>
     <aside class="detail" id="detail" aria-label="Event details" data-i18n-aria-label="details"></aside>
   </main>
 

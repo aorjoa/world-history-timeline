@@ -266,6 +266,26 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
   isolation: isolate; overflow: clip; border: 1px solid #d6bd9b; border-radius: 14px;
   background: #faf1e3; box-shadow: 0 5px 16px #98633a20;
 }
+.content-width-toggle {
+  grid-column: 2; grid-row: 1; align-self: center; justify-self: start;
+  z-index: 5; transform: translateX(calc(-50% - 5px));
+  display: grid; place-items: center; width: 44px; height: 44px; padding: 0;
+  border: 1px solid #d6bd9b; border-radius: 50%;
+  background: #fffaf3; color: #173d62; box-shadow: 0 2px 8px #98633a30;
+  font-size: 1.65rem; line-height: 1;
+}
+.content-width-toggle:hover { background: #f5e7d2; }
+.content-width-toggle:active { background: #ecd7b7; }
+.workspace > .timeline { grid-column: 1; grid-row: 1; }
+.workspace > .detail { grid-column: 2; grid-row: 1; }
+@media (min-width: 681px) {
+  .workspace.content-wide { grid-template-columns: minmax(0, 1fr) minmax(0, 44%); }
+  .content-wide .detail-hero { height: clamp(160px, 22vw, 300px); }
+}
+@media (max-width: 680px) {
+  .content-width-toggle { display: none; }
+  .workspace > .detail { grid-column: 1; grid-row: 2; }
+}
 .ruler { position: relative; flex: none; overflow: hidden; background: #063b64; color: #fff; }
 .ruler-art, .detail-art, .detail-landscape {
   background-image: url("./assets/atlas-art.webp");
