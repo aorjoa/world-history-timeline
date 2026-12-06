@@ -1,3 +1,4 @@
+import { northAmericanLocations } from "./history-north-america.js";
 import { chineseDynastyLocations } from "./history-chinese-dynasties.js";
 // Regional basemaps use Natural Earth 1:110m country boundaries.
 // The lunar map and landing coordinates come from NASA's CGI Moon Kit and NSSDCA.
@@ -20,6 +21,7 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+ ...northAmericanLocations,
   ...chineseDynastyLocations,
   "english-east-india-charter": [51.515, -0.092, "europe", "London, United Kingdom", true],
   "jamestown-colony-founded": [37.208, -76.777, "north-america", "Historic Jamestowne, Virginia, United States", true],

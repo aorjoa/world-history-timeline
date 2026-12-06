@@ -1,7 +1,7 @@
-import { events, periods } from "./history.js?v=unique-illustrations";
-import { phrase } from "./i18n.js?v=unique-illustrations";
+import { events, periods } from "./history.js?v=north-america";
+import { phrase } from "./i18n.js?v=north-america";
 import { yearLabel } from "./dates.js?v=stable-grid";
-import { topics, topicFor } from "./topics.js?v=maritime-empires";
+import { topics, topicFor } from "./topics.js?v=north-america";
 import { buddhaLifeEvents } from "./history-buddha-life.js?v=early-egypt";
 
 const featuredGroups = [
@@ -51,6 +51,13 @@ const stories = [
 ];
 
 const phases = {
+  "north-american-history": [
+    [1, 1491, "Early North American societies", "สังคมอเมริกาเหนือยุคต้น"],
+    [1492, 1762, "Colonial North America", "อเมริกาเหนือยุคอาณานิคม"],
+    [1763, 1791, "American Revolution and the republic", "การปฏิวัติอเมริกาและการตั้งสาธารณรัฐ"],
+    [1792, 1860, "Expansion, independence and displacement", "การขยายดินแดน เอกราช และการบังคับย้ายถิ่น"],
+    [1861, Infinity, "War, federation and rights", "สงคราม สหพันธรัฐ และสิทธิพลเมือง"],
+  ],
   egypt: [
     [-3500, -3000, "Origins of the Egyptian state", "การก่อตัวของรัฐอียิปต์"],
     [-2700, -2500, "Egypt’s pyramid builders", "ยุคสร้างพีระมิดอียิปต์"],

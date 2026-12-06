@@ -1,4 +1,4 @@
-import { thaiEvents } from "./events-th.js?v=unique-illustrations";
+import { thaiEvents } from "./events-th.js?v=north-america";
 
 const en = {
   openMilestoneGroup: "View milestones in {title}",
@@ -87,6 +87,7 @@ const th = {
   google: "ค้นหา {title} ด้วย Google (เปิดในแท็บใหม่)", noResults: "ไม่พบเหตุการณ์ ลองค้นหาชื่อ สถานที่ หรือปี", rangeError: "กรอกปีเริ่มต้นก่อนปีสิ้นสุด โดยอยู่ระหว่าง 4000 ปีก่อน ค.ศ. ถึง ค.ศ. {year}", copied: "คัดลอกลิงก์มุมมองนี้แล้ว", cultureExample: " (เช่น วัฒนธรรม)", illustration: "ภาพประกอบเหตุการณ์ {title}",
 };
 export const phrases = {
+  "North American societies": "สังคมอเมริกาเหนือ",
   "English overseas expansion": "การขยายอำนาจอังกฤษก่อนบริเตนใหญ่",
   "British Empire": "จักรวรรดิอังกฤษ",
   "French Empire": "จักรวรรดิฝรั่งเศส",
