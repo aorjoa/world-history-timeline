@@ -101,6 +101,13 @@ function renderContentWidthToggle() {
   contentWidthToggle.setAttribute("aria-label", label);
   contentWidthToggle.title = label;
   contentWidthToggle.firstElementChild.textContent = contentWide ? "»" : "«";
+  const image = detail.querySelector(".milestone-image");
+  if (image) image.sizes = contentImageSizes();
+}
+function contentImageSizes() {
+  return contentWide
+    ? "(max-width: 680px) calc(100vw - 32px), 44vw"
+    : "(max-width: 680px) calc(100vw - 32px), (max-width: 1080px) 278px, 356px";
 }
 contentWidthToggle.addEventListener("click", () => {
   contentWide = !contentWide;
@@ -898,7 +905,7 @@ function renderDetail() {
     '<span class="detail-toggle-title">' + escape(chosen.title) + '</span><span class="detail-toggle-date">' + escape(eventDate(chosen)) +
     '</span>' + icon("chevron-down") + '</button><div class="detail-body" id="event-details-body">' +
     '<div class="detail-hero ' + chosen.lane + '">' +
-    '<img class="milestone-image" src="./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp" srcset="./assets/milestones/' + (chosen.image ?? chosen.id) + '-480.webp 480w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '-768.webp 768w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp 1200w" sizes="(max-width: 680px) calc(100vw - 32px), (max-width: 1080px) 278px, 356px" alt="' +
+    '<img class="milestone-image" src="./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp" srcset="./assets/milestones/' + (chosen.image ?? chosen.id) + '-480.webp 480w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '-768.webp 768w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp 1200w" sizes="' + contentImageSizes() + '" alt="' +
     escape(illustrationLabel) + '" width="1200" height="800" decoding="async">' +
     '<a class="google-search hero-google" href="' + escape(googleSearch.href) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
     escape(searchLabel) + '" title="' + escape(searchLabel) + '"><span aria-hidden="true">G</span></a></div>' +

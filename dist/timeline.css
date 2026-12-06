@@ -256,7 +256,7 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 
 .workspace {
   --board-height: 100%;
-  display: grid; grid-template-columns: minmax(0, 1fr) clamp(300px, 26vw, 380px); grid-template-rows: minmax(0, 1fr);
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, clamp(300px, 26vw, 380px)); grid-template-rows: minmax(0, 1fr);
   min-height: 0; align-items: start; gap: 10px; padding: 0 clamp(12px, 1vw, 20px) 10px;
   margin-top: 10px;
 }
@@ -279,8 +279,12 @@ button.pill:hover, .zoom button:hover, .group-button:hover { background: #fff; }
 .workspace > .timeline { grid-column: 1; grid-row: 1; }
 .workspace > .detail { grid-column: 2; grid-row: 1; }
 @media (min-width: 681px) {
+  .workspace { transition: grid-template-columns 360ms cubic-bezier(.22, 1, .36, 1); }
+  .detail-body { container-type: inline-size; }
+  .detail-hero { transition: height 360ms cubic-bezier(.22, 1, .36, 1); }
   .workspace.content-wide { grid-template-columns: minmax(0, 1fr) minmax(0, 44%); }
-  .content-wide .detail-hero { height: clamp(160px, 22vw, 300px); }
+  .content-wide .detail-hero { height: calc(100cqw * 2 / 3); }
+  .content-wide .milestone-image { object-fit: contain; }
 }
 @media (max-width: 680px) {
   .content-width-toggle { display: none; }
@@ -670,7 +674,7 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
   .range-filters { border-left: 0; border-top: 1px solid #e7dcd0; padding: 6px 0 0; }
 }
 @media (max-width: 1080px) {
-  .workspace { grid-template-columns: minmax(0, 1fr) 290px; }
+  .workspace { grid-template-columns: minmax(0, 1fr) minmax(0, 290px); }
   .guide-selection { display: none; }
 }
 @media (max-width: 790px) {
@@ -680,7 +684,7 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
   .filter-bar { gap: 6px; }
   .groups { width: 100%; }
   .range-pill { min-width: 0; }
-  .workspace { grid-template-columns: minmax(0, 1fr) 260px; gap: 8px; }
+  .workspace { grid-template-columns: minmax(0, 1fr) minmax(0, 260px); gap: 8px; }
   .detail { padding: 6px; }
   .detail-hero { height: clamp(97px, 13dvh, 126px); }
   .detail-content { padding-inline: 6px; }
