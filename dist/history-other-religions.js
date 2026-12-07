@@ -1,6 +1,30 @@
 // Additional religious milestones. Notes distinguish belief, tradition and approximate chronology.
 export const otherReligionEvents = [
   {
+    "id": "bodhidharma-in-china",
+    "year": 500,
+    "date": "c. 500 CE",
+    "title": "Bodhidharma teaches in China",
+    "group": "religions",
+    "topic": "buddhism",
+    "lane": "china",
+    "region": "East Asia",
+    "context": "Chan Buddhism",
+    "place": "Luoyang area, Henan, China",
+    "names": "Bodhidharma Damo Daruma 菩提達摩 พระโพธิธรรม ตั๊กม้อ",
+    "summary": "Early sources associate Bodhidharma with Buddhist meditation in China. Later Chan tradition honors him as its first patriarch in China.",
+    "significance": [
+      "Teachings associated with his circle describe two ways of entering the Buddhist path: through principle and through practice."
+    ],
+    "note": "The year places his activity approximately around the turn of the sixth century. The map marks Luoyang as a reference point from an early account.",
+    "source": [
+      "Stanford Encyclopedia of Philosophy · Chan Buddhism",
+      "https://plato.stanford.edu/archives/spr2019/entries/buddhism-chan/"
+    ],
+    "image": "bodhidharma-in-china-scene",
+    "imageCaption": "Illustrated reconstruction of Bodhidharma visiting a monastery in northern China"
+  },
+  {
     "id": "huineng-dies",
     "year": 713,
     "title": "Huineng and the Chan lineage",
@@ -303,6 +327,16 @@ export const otherReligionEvents = [
 ];
 
 export const otherReligionThaiEvents = {
+  "bodhidharma-in-china": {
+    "title": "พระโพธิธรรม (ตั๊กม้อ) สอนในจีน",
+    "place": "บริเวณเมืองลั่วหยาง มณฑลเหอหนาน ประเทศจีน",
+    "summary": "หลักฐานยุคต้นกล่าวถึงพระโพธิธรรมในฐานะผู้สอนการภาวนาในจีน ประเพณีฉานยุคหลังยกย่องท่านเป็นพระสังฆปริณายกองค์แรกในจีน",
+    "significance": [
+      "คำสอนที่เชื่อมโยงกับกลุ่มศิษย์ของท่านอธิบายทางเข้าสู่พุทธธรรมสองทาง คือเข้าทางหลักธรรมและเข้าทางการปฏิบัติ"
+    ],
+    "note": "ปีบนไทม์ไลน์เป็นค่าประมาณของช่วงที่ท่านสอนในจีน หมุดลั่วหยางอ้างถึงเมืองที่ปรากฏในบันทึกยุคต้น",
+    "imageCaption": "ภาพวาดจำลองพระโพธิธรรมเยือนวัดในจีนตอนเหนือ"
+  },
   "huineng-dies": {
     "imageCaption": "ภาพวาดจำลองเว่ยหลางกำลังสอนศิษย์",
     "title": "เว่ยหลาง (ฮุ่ยเหนิง) กับสายธรรมฉาน",

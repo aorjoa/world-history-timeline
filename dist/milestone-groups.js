@@ -6,6 +6,12 @@ import { buddhaLifeEvents } from "./history-buddha-life.js?v=early-egypt";
 
 const featuredGroups = [
   {
+    id: "chan-buddhism", featured: true,
+    title: { en: "Chan Buddhism (Zen)", th: "พุทธศาสนาฉาน (เซน)" },
+    dates: { en: "c. 500–857 CE", th: "ราว ค.ศ. 500–857" },
+    members: ["bodhidharma-in-china", "huineng-dies", "huangbo-teachings-recorded"],
+  },
+  {
     id: "buddha-lifetime", featured: true,
     title: { en: "Life of the Buddha", th: "ช่วงชีวิตพระพุทธเจ้า" },
     dates: { en: "c. 563–483 BCE", th: "ราว 563–483 ปีก่อน ค.ศ." },
