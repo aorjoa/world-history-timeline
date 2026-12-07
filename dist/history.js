@@ -1,3 +1,6 @@
+import { ancientWonderEvents } from "./history-wonders-ancient.js";
+import { medievalWonderEvents } from "./history-wonders-medieval.js";
+import { modernWonderEvents } from "./history-wonders-modern.js";
 import { newPhysicsEvents } from "./history-science-physics-new.js";
 import { newLifeEvents } from "./history-science-life-new.js";
 import { newEarthEvents } from "./history-science-earth-new.js";
@@ -126,7 +129,7 @@ export const earliestYear = -4000;
 export const present = new Date().getFullYear();
 export const events = [
   ...africanEvents,
-  ...southAmericanEvents, ...northAmericanEvents, ...chineseDynastyEvents, ...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...newPhysicsEvents, ...newLifeEvents, ...newEarthEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents, ...asianMathematicsEvents, ...lateEgyptEvents, ...earlyEgyptEvents, ...europeBuddhaEvents, ...thaiKingdomEvents, ...thaiKingdomDetailEvents, ...rattanakosinEvents, ...thonburiEvents, ...empireExpansionEvents, ...maritimeEmpireEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
+  ...southAmericanEvents, ...northAmericanEvents, ...chineseDynastyEvents, ...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...ancientWonderEvents, ...medievalWonderEvents, ...modernWonderEvents, ...newPhysicsEvents, ...newLifeEvents, ...newEarthEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents, ...asianMathematicsEvents, ...lateEgyptEvents, ...earlyEgyptEvents, ...europeBuddhaEvents, ...thaiKingdomEvents, ...thaiKingdomDetailEvents, ...rattanakosinEvents, ...thonburiEvents, ...empireExpansionEvents, ...maritimeEmpireEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {
   empires: { label: "Empires", singular: "Empire", icon: "crown", color: "#e69b00" },

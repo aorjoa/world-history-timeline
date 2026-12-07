@@ -1,3 +1,6 @@
+import { ancientWonderThaiEvents } from "./history-wonders-ancient.js";
+import { medievalWonderThaiEvents } from "./history-wonders-medieval.js";
+import { modernWonderThaiEvents } from "./history-wonders-modern.js";
 import { newPhysicsThaiEvents } from "./history-science-physics-new.js";
 import { newLifeThaiEvents } from "./history-science-life-new.js";
 import { newEarthThaiEvents } from "./history-science-earth-new.js";
@@ -49,7 +52,10 @@ export const thaiEvents = {
   ...modernMathematicsThaiEvents,
   ...mathematicsMastersThaiEvents,
   ...mathematicsScienceThaiEvents,
-  ...scienceDiscoveryThaiEvents, ...newPhysicsThaiEvents, ...newLifeThaiEvents, ...newEarthThaiEvents,
+  ...scienceDiscoveryThaiEvents,
+  ...ancientWonderThaiEvents,
+  ...medievalWonderThaiEvents,
+  ...modernWonderThaiEvents, ...newPhysicsThaiEvents, ...newLifeThaiEvents, ...newEarthThaiEvents,
   ...digitalThaiEvents,
   ...expandedScienceThaiEvents,
   ...buddhistThaiEvents,
