@@ -1,3 +1,6 @@
+import { newPhysicsThaiEvents } from "./history-science-physics-new.js";
+import { newLifeThaiEvents } from "./history-science-life-new.js";
+import { newEarthThaiEvents } from "./history-science-earth-new.js";
 import { africanThaiEvents } from "./history-africa.js";
 import { southAmericanThaiEvents } from "./history-south-america.js";
 import { northAmericanThaiEvents } from "./history-north-america.js";
@@ -46,7 +49,7 @@ export const thaiEvents = {
   ...modernMathematicsThaiEvents,
   ...mathematicsMastersThaiEvents,
   ...mathematicsScienceThaiEvents,
-  ...scienceDiscoveryThaiEvents,
+  ...scienceDiscoveryThaiEvents, ...newPhysicsThaiEvents, ...newLifeThaiEvents, ...newEarthThaiEvents,
   ...digitalThaiEvents,
   ...expandedScienceThaiEvents,
   ...buddhistThaiEvents,

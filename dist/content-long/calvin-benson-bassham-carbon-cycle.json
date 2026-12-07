@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A hidden route from air to biomass",
+        "paragraphs": [
+          "A plant can take in carbon dioxide and produce organic material. By the middle of the twentieth century, the broad importance of that exchange was well recognized. It was less clear how carbon moved from a molecule in the air into the network of compounds that makes up a living organism. Simply measuring carbon dioxide uptake could give a total without showing which products appeared first. Observing the path required a way to distinguish new carbon from all the carbon that was already present in the cells."
+        ]
+      },
+      {
+        "heading": "A label makes movement visible",
+        "paragraphs": [
+          "At Berkeley, researchers including Melvin Calvin, Andrew Benson and James Bassham used carbon-14 as a label to follow carbon through photosynthesis. When a carbon atom is labeled, it can retain that label as it becomes part of different molecules. The investigators examined products from successive moments and separated compounds so that the radioactive label could reveal where recent carbon had gone. Early appearances in certain compounds suggested which reactions occurred near the start. Later appearances provided evidence of the branches and connections that followed.",
+          "The team’s interpretation relied on comparisons across many observations. Finding label in a molecule did not by itself prove that it was the next stop in a simple chain. The label could travel through branches or appear in compounds made from the same precursor. The timing and relative pattern had to be interpreted alongside chemical identifications. Repeated observations helped turn a number of transient products into a proposed network of reactions rather than an unordered collection of spots."
+        ]
+      },
+      {
+        "heading": "A carbon acceptor returns",
+        "paragraphs": [
+          "An important part of the result was the idea that an acceptor for carbon dioxide is restored through a series of reactions. Some of the organic material generated can feed the formation of other carbohydrates or other compounds. Meanwhile, another portion is rearranged to regenerate the acceptor. This accounts for why a plant can continue to fix carbon without consuming a new stock of the acceptor for every turn. The cycle uses the chemical energy and reducing power supplied by the light reactions.",
+          "A 1954 paper on cyclic regeneration of the acceptor provides a specific point to mark on the timeline. It was one installment in a long series on the path of carbon in photosynthesis. The overall finding is often referred to now as the Calvin cycle. Names that also include Benson and Bassham make the collaborative authorship easier to see. Calvin received the Nobel Prize in Chemistry in 1961. Contributions also came from collaborators who performed experiments, analyzed patterns and helped connect the pathway with wider questions in plant physiology."
+        ]
+      },
+      {
+        "heading": "What the pathway explains",
+        "paragraphs": [
+          "The proposed cycle linked processes that had often been described at different scales. At the scale of an organism, a plant builds mass while taking in carbon dioxide. At the molecular scale, enzymes transfer and rearrange carbon while investing chemical energy generated through the capture of light. That connection became fundamental to the study of plant productivity and carbon exchange. The pathway’s history also illustrates the value of a tracer: a signal small enough to follow can show movement within a system whose overall chemical inventory already contains many of the same substances."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Chemical Society · Cyclic Regeneration of Carbon Dioxide Acceptor",
+        "url": "https://pubs.acs.org/doi/10.1021/ja01636a012"
+      },
+      {
+        "label": "Berkeley Lab · The Calvin Cycle, Continued",
+        "url": "https://biosciences.lbl.gov/biosciences-area-history/calvin-cycle-continued/"
+      },
+      {
+        "label": "Nobel Prize · Melvin Calvin’s Lecture",
+        "url": "https://www.nobelprize.org/uploads/2017/03/calvin-lecture.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "เส้นทางจากอากาศสู่เนื้อเยื่อพืช",
+        "paragraphs": [
+          "พืชรับคาร์บอนไดออกไซด์จากอากาศและนำคาร์บอนไปสร้างสารอินทรีย์ นักวิทยาศาสตร์เข้าใจความสำคัญของการแลกเปลี่ยนนี้ก่อนกลางคริสต์ศตวรรษที่ยี่สิบแล้ว แต่ยังอธิบายได้ไม่ครบว่าคาร์บอนจากอากาศผ่านเข้าไปเป็นส่วนหนึ่งของโมเลกุลในเซลล์ตามลำดับใด การวัดว่าพืชดูดก๊าซไปมากเท่าไหร่ให้ตัวเลขรวมโดยไม่ได้บอกผลผลิตช่วงแรก นักวิจัยจึงต้องหาวิธีแยกคาร์บอนที่เพิ่งเข้ามาใหม่จากคาร์บอนที่มีอยู่ในเซลล์ก่อนหน้า"
+        ]
+      },
+      {
+        "heading": "ติดตามคาร์บอนด้วยเครื่องหมาย",
+        "paragraphs": [
+          "ทีมที่เบิร์กลีย์ซึ่งมีเมลวิน แคลวิน แอนดรูว์ เบนสัน และเจมส์ บาสแชม ใช้คาร์บอนสิบสี่เป็นตัวติดตามในการศึกษาการสังเคราะห์ด้วยแสง เมื่อคาร์บอนที่มีเครื่องหมายกลายเป็นส่วนหนึ่งของโมเลกุลใหม่ นักวิจัยยังตรวจพบเครื่องหมายเดิมได้ พวกเขาเปรียบเทียบผลผลิตจากช่วงเวลาต่างกันและตรวจว่าเครื่องหมายไปปรากฏในสารใด การปรากฏเร็วในสารบางชนิดให้เบาะแสว่าปฏิกิริยานั้นอยู่ใกล้จุดเริ่ม ส่วนสัญญาณที่เกิดภายหลังช่วยบอกเส้นทางที่แยกออกไปและปฏิกิริยาที่เชื่อมกัน",
+          "การตีความต้องอาศัยข้อสังเกตหลายชุด เมื่อตรวจพบเครื่องหมายในสารหนึ่งยังสรุปไม่ได้ทันทีว่าสารนั้นเป็นขั้นต่อมาในเส้นทางตรง คาร์บอนอาจเคลื่อนผ่านทางแยก หรือเข้ามาจากสารตั้งต้นร่วม การเปรียบเทียบระยะเวลา ตำแหน่งสัญญาณ และเอกลักษณ์ของสารช่วยให้นักวิจัยค่อย ๆ เปลี่ยนร่องรอยที่กระจัดกระจายเป็นแผนภาพความสัมพันธ์ของปฏิกิริยา"
+        ]
+      },
+      {
+        "heading": "สารรับคาร์บอนกลับมาพร้อมใช้",
+        "paragraphs": [
+          "ส่วนสำคัญของข้อเสนอคือการสร้างสารรับคาร์บอนไดออกไซด์กลับมาใหม่จากปฏิกิริยาหลายขั้น สารอินทรีย์ที่ได้บางส่วนออกจากวัฏจักรเพื่อเป็นวัตถุดิบสร้างคาร์โบไฮเดรตหรือสารอื่น อีกส่วนเปลี่ยนโครงสร้างเพื่อคืนสารรับ กระบวนการนี้ช่วยอธิบายว่าพืชตรึงคาร์บอนได้ต่อเนื่องอย่างไรโดยไม่ต้องมีสารรับตั้งต้นชุดใหม่จากภายนอกทุกครั้ง พลังงานและความสามารถในการถ่ายโอนอิเล็กตรอนที่ใช้ในวัฏจักรมาจากปฏิกิริยาที่อาศัยแสง",
+          "งานตีพิมพ์ปี ค.ศ. 1954 ว่าด้วยการสร้างสารรับกลับคืนเป็นหมุดหมายหนึ่งในงานหลายฉบับเกี่ยวกับเส้นทางคาร์บอนในการสังเคราะห์ด้วยแสง ชื่อวัฏจักรแคลวินเป็นชื่อที่พบได้ทั่วไป ชื่อที่รวมเบนสันและบาสแชมช่วยให้เห็นลักษณะงานร่วมกันชัดขึ้น แคลวินได้รับรางวัลโนเบลสาขาเคมีใน ค.ศ. 1961 ส่วนการทดลอง การวิเคราะห์ และการเชื่อมคำอธิบายเข้าสู่สรีรวิทยาพืชเกิดจากงานของนักวิทยาศาสตร์หลายคน"
+        ]
+      },
+      {
+        "heading": "ความสำคัญของคำอธิบาย",
+        "paragraphs": [
+          "ผลที่ได้เชื่อมเหตุการณ์สองระดับเข้าด้วยกัน ในระดับสิ่งมีชีวิต พืชรับคาร์บอนไดออกไซด์และเพิ่มมวล ในระดับโมเลกุล เอนไซม์ช่วยให้คาร์บอนเข้าไปอยู่ในสารอินทรีย์และเปลี่ยนตำแหน่งผ่านปฏิกิริยาที่ลงทุนพลังงานจากแสง ความเชื่อมโยงนี้เป็นพื้นฐานของการศึกษาผลผลิตพืชและการแลกเปลี่ยนคาร์บอน อีกบทเรียนมาจากการใช้ตัวติดตาม เมื่ออ่านสัญญาณจากอะตอมที่ติดป้ายได้ นักวิทยาศาสตร์ก็ศึกษาการเคลื่อนของสารในระบบซึ่งมีสารหน้าตาเหมือนกันอยู่แล้วจำนวนมาก"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Chemical Society · Cyclic Regeneration of Carbon Dioxide Acceptor",
+        "url": "https://pubs.acs.org/doi/10.1021/ja01636a012"
+      },
+      {
+        "label": "Berkeley Lab · The Calvin Cycle, Continued",
+        "url": "https://biosciences.lbl.gov/biosciences-area-history/calvin-cycle-continued/"
+      },
+      {
+        "label": "Nobel Prize · Melvin Calvin’s Lecture",
+        "url": "https://www.nobelprize.org/uploads/2017/03/calvin-lecture.pdf"
+      }
+    ]
+  }
+}

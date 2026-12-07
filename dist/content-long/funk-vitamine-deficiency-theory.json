@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A diet could look adequate and still fail",
+        "paragraphs": [
+          "At the beginning of the twentieth century, enough food was often understood mainly in terms of calories and substantial nutrients such as protein, fat and carbohydrate. Yet some people developed characteristic illnesses while eating diets that kept hunger at bay. The problem was particularly striking when a change in the processing of a staple food accompanied a change in illness. A scientific explanation had to deal with the possibility that nutrition depended on small components not counted in ordinary assessments of diet."
+        ]
+      },
+      {
+        "heading": "Beriberi helped change the question",
+        "paragraphs": [
+          "Researchers studying beriberi and related effects had noticed a link with diets relying heavily on polished rice. Christiaan Eijkman and others worked on the relationship between diet and disease, and later investigators considered whether part of the unpolished grain offered protection. At the same time, research on animal growth by Frederick Gowland Hopkins and other nutrition scientists suggested that purified diets needed additional factors. Those inquiries came from different settings and did not all begin with the same interpretation. Together they opened a question about what food had to contain in addition to fuel and building material."
+        ]
+      },
+      {
+        "heading": "What Funk proposed in 1912",
+        "paragraphs": [
+          "Casimir Funk investigated the protective factor associated with rice bran and proposed a broader category of dietary substances. He called them vitamines, a name suggesting that vital factors belonged to the chemical class of amines. The label made disparate observations easier to discuss under a common hypothesis: under certain circumstances an illness might arise because an essential substance was missing. In an era when germ theory had successfully explained many diseases, recognizing that explanation as a separate possibility changed what investigators looked for.",
+          "Funk’s proposal was bold partly because it went beyond what could then be isolated and characterized. His work on a bran extract did not furnish a modern collection of purified vitamins. The initial chemical premise also proved too narrow. Some vitamins are not amines, and the spelling was subsequently shortened. The evidence that a nutrient was needed, finding it in a food, determining its structure, and learning its role in the body were separate achievements that took many teams and years."
+        ]
+      },
+      {
+        "heading": "What the idea made possible",
+        "paragraphs": [
+          "Once researchers could ask what was missing from a diet, they could bring separate observations into a chain of evidence. Investigators compared patterns of illness, assessed whether a dietary change improved outcomes, separated complex extracts and looked for chemical identities. The eventual identification of thiamine, now called vitamin B1, clarified an important part of the beriberi story. Other vitamins proved to be chemically diverse and to serve different functions. Their shared name survives primarily because humans require these nutrients in limited quantities and cannot always obtain enough from their own metabolism.",
+          "The historical result was practical as well as conceptual. Better understanding of nutrient needs informed changes in food policy and later helped explain the consequences of food processing. The kinds of nutrients people need and the causes of particular illnesses still have to be evaluated individually. On the timeline, 1912 marks Funk’s useful general proposal. It sits between earlier clinical and experimental observations and the later chemistry that established specific nutrients and explained how they operate."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Chemical Society · The Vitamin B Complex",
+        "url": "https://www.acs.org/education/whatischemistry/landmarks/vitamin-b-complex.html"
+      },
+      {
+        "label": "The Journal of Nutrition · Funk and Vitamin Nomenclature",
+        "url": "https://jn.nutrition.org/article/S0022-3166%2822%2901231-7/fulltext"
+      },
+      {
+        "label": "Annals of Nutrition and Metabolism · The Discovery of the Vitamins",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23798048/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "อาหารดูเพียงพอแต่ยังขาดบางสิ่ง",
+        "paragraphs": [
+          "ช่วงต้นคริสต์ศตวรรษที่ยี่สิบ การประเมินว่าอาหารเพียงพอมักมุ่งที่พลังงานและสารหลักอย่างโปรตีน ไขมัน และคาร์โบไฮเดรต แต่บางคนยังป่วยด้วยอาการที่มีแบบแผน แม้กินอาหารมากพอจะไม่หิว ปัญหานี้ชัดขึ้นเมื่อวิธีแปรรูปอาหารหลักเปลี่ยนแล้วความเจ็บป่วยเปลี่ยนตาม หากอาหารให้พลังงานและวัตถุดิบสำหรับสร้างเนื้อเยื่อได้ดี แต่อาการยังเกิดซ้ำ นักวิจัยต้องพิจารณาว่าอาหารอาจมีองค์ประกอบในปริมาณน้อยที่การประเมินแบบเดิมไม่ได้นับรวม"
+        ]
+      },
+      {
+        "heading": "โรคเหน็บชากับการเปลี่ยนคำถาม",
+        "paragraphs": [
+          "งานศึกษาโรคเหน็บชาและความผิดปกติใกล้เคียงพบความสัมพันธ์กับอาหารที่พึ่งข้าวขัดสีเป็นหลัก คริสเตียน ไอก์มันและนักวิจัยคนอื่นศึกษาความสัมพันธ์ระหว่างอาหารกับโรค ผู้ทำงานต่อมาพิจารณาว่าส่วนที่หลุดออกจากเมล็ดระหว่างการขัดสีอาจมีสารป้องกันอยู่ ในระยะใกล้กัน เฟรเดอริก เกาลันด์ ฮอปกินส์และนักวิทยาศาสตร์กลุ่มอื่นพบเบาะแสจากการศึกษาการเจริญเติบโตของสัตว์ ว่าอาหารที่ประกอบด้วยสารบริสุทธิ์ตามความรู้ในขณะนั้นอาจยังขาดปัจจัยบางอย่าง งานเหล่านี้เริ่มจากปัญหาต่างกัน แต่ช่วยตั้งคำถามร่วมว่าอาหารต้องมีอะไรเพิ่มเติมจากเชื้อเพลิงและวัตถุดิบ"
+        ]
+      },
+      {
+        "heading": "ข้อเสนอของฟุงก์ใน ค.ศ. 1912",
+        "paragraphs": [
+          "คาซิเมียร์ ฟุงก์ศึกษาปัจจัยในรำข้าวที่สัมพันธ์กับการป้องกันโรค แล้วเสนอให้มองความผิดปกติหลายชนิดผ่านกรอบเดียวกัน เขาเรียกกลุ่มสารที่คาดว่าเกี่ยวข้องว่าวิตามิน ชื่อภาษาอังกฤษเดิมมีตัวอีท้ายและสื่อถึงสมมติฐานว่าสารสำคัญต่อชีวิตเหล่านี้เป็นเอมีน แนวคิดที่ตามมาคือโรคบางอย่างอาจเกิดเพราะร่างกายไม่ได้รับสารจำเป็น ในช่วงที่ทฤษฎีเชื้อโรคอธิบายความเจ็บป่วยได้มาก การนำความเป็นไปได้เรื่องการขาดสารอาหารมาวางร่วมกันช่วยเปลี่ยนทิศทางการวิจัย",
+          "ข้อเสนอของฟุงก์กว้างกว่าขอบเขตที่นักเคมีสามารถแยกและระบุสารได้ในเวลานั้น สารสกัดจากรำข้าวยังมีส่วนประกอบหลายอย่าง ผลการศึกษาภายหลังยังพบว่าวิตามินไม่ได้เป็นเอมีนทั้งหมด จึงตัดตัวอีท้ายจากชื่อในภาษาอังกฤษ การพิสูจน์ว่าสารชนิดหนึ่งจำเป็น การพบแหล่งอาหารที่มีสารนั้น การระบุโครงสร้าง และการอธิบายหน้าที่ในร่างกายต่างเป็นงานคนละขั้น หลายทีมใช้เวลาอีกหลายปีจึงแยกคำถามเหล่านี้ได้ชัดเจนขึ้น"
+        ]
+      },
+      {
+        "heading": "จากแนวคิดสู่การแก้ปัญหา",
+        "paragraphs": [
+          "เมื่อเริ่มถามว่าร่างกายขาดสารใด นักวิจัยจึงนำข้อสังเกตหลายชนิดมาประกอบกันได้ พวกเขาศึกษารูปแบบของการเจ็บป่วย เปรียบเทียบผลจากการเปลี่ยนอาหาร แยกส่วนประกอบในสารสกัด และตรวจหาเอกลักษณ์ทางเคมี การระบุไทอามีนหรือวิตามินบีหนึ่งช่วยอธิบายโรคเหน็บชาได้ส่วนสำคัญ วิตามินชนิดอื่นมีโครงสร้างและหน้าที่ต่างกัน แต่รวมอยู่ในกลุ่มเดียวกันเพราะร่างกายต้องการในปริมาณจำกัด และเมแทบอลิซึมของมนุษย์ไม่สามารถสร้างให้พอได้ทุกชนิด",
+          "ผลที่เกิดตามมามีทั้งด้านทฤษฎีและการดูแลสุขภาพ ความเข้าใจเรื่องสารอาหารช่วยอธิบายผลของการแปรรูปและสนับสนุนการปรับอาหารในระดับประชากร การระบุว่าอาการหนึ่งเกิดจากการขาดสารชนิดใดยังคงต้องใช้หลักฐานเฉพาะกรณี หมุดหมายปี ค.ศ. 1912 จึงเป็นช่วงที่ฟุงก์นำผลการศึกษาคนละแนวมาตั้งเป็นข้อเสนอทั่วไป อยู่ระหว่างการสังเกตผู้ป่วยและสัตว์ก่อนหน้านั้นกับงานเคมีภายหลังที่ช่วยยืนยันว่าสารใดทำหน้าที่อะไร"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Chemical Society · The Vitamin B Complex",
+        "url": "https://www.acs.org/education/whatischemistry/landmarks/vitamin-b-complex.html"
+      },
+      {
+        "label": "The Journal of Nutrition · Funk and Vitamin Nomenclature",
+        "url": "https://jn.nutrition.org/article/S0022-3166%2822%2901231-7/fulltext"
+      },
+      {
+        "label": "Annals of Nutrition and Metabolism · The Discovery of the Vitamins",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23798048/"
+      }
+    ]
+  }
+}

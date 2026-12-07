@@ -1,0 +1,92 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A survey in Bath",
+        "paragraphs": [
+          "On the evening of 13 March 1781, William Herschel scrutinized a field of stars with a telescope in Bath, England. He was surveying the sky, not following a published prediction about where to find an additional planet. One point caught his attention because it seemed appreciably larger than its neighbors. That small discrepancy gave him a reason to record the position and return to the same field on later nights. What looked like a difference in appearance soon became a question about motion and distance.",
+          "The instrument mattered because distant stars remain extremely small in a telescope. Their visible spots are influenced by the optics and the atmosphere, while a planet can show a measurable disk. Changing magnification and comparing objects under the same conditions helped Herschel decide the unusual point deserved further investigation. A disk alone did not establish the body’s orbit. The evidence became persuasive as observations accumulated over a span of nights."
+        ]
+      },
+      {
+        "heading": "From suspected comet to planet",
+        "paragraphs": [
+          "Herschel initially described the newcomer as a comet. That was a reasonable provisional name for a moving object whose path was unknown. A comet and a planet can both move against the background of stars. A distant comet may also be faint, so the absence of a striking tail provides limited information by itself. Other astronomers measured the body and investigated possible orbits. The nearly circular orbit beyond Saturn fit the accumulating positions and made a planetary interpretation much more convincing.",
+          "The date in the timeline marks Herschel’s recognition of the unusual object. The search for an orbit and the decision to classify the body took longer. Looking back through older observing records also yielded previous sightings. Earlier observers had registered the same point without identifying it as a planet. The distinction helps explain the credit given to Herschel. His observations and follow-up brought an object that had looked like an ordinary star into the collective work of planetary astronomy."
+        ]
+      },
+      {
+        "heading": "A solar system with a new scale",
+        "paragraphs": [
+          "The six planets then recognized, counting Earth, roughly set the scale for ordinary descriptions of the solar system. Saturn was its known outermost planet. Uranus moved that boundary and showed that a survey with a sufficiently effective telescope could discover a body that had escaped recognition for generations. Its slow apparent motion also explains why an isolated observation was unlikely to settle its identity. Tracking an outer body over intervals long enough to measure the change in position was part of the discovery.",
+          "Modern readers may know Uranus as an ice giant with an unusually tilted rotation axis, a ring system and numerous moons. These properties are the result of much later investigation. Herschel’s initial achievement lay in recognizing that the body differed from the other points in the field and following the difference until it could be tested. The object and the scientific picture of it developed on very different timescales."
+        ]
+      },
+      {
+        "heading": "The next discovery linked to this one",
+        "paragraphs": [
+          "The long record of positions eventually sharpened a new problem. Uranus did not follow calculated positions perfectly under the assumptions then used. An additional planet’s pull was one explanation, and mathematicians in France and England worked to locate a hypothetical perturber. The search guided by Urbain Le Verrier’s prediction found Neptune near the predicted position in 1846. Seen together, the two discoveries illustrate distinct paths to new knowledge: an unexpected sighting in a wide survey and a search directed by a quantitative prediction."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA JPL · Planetary Discovery Circumstances",
+        "url": "https://ssd.jpl.nasa.gov/planets/discovery.html"
+      },
+      {
+        "label": "NASA · Astronomers Discover Neptune",
+        "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/"
+      },
+      {
+        "label": "NASA Science · Uranus Facts",
+        "url": "https://science.nasa.gov/uranus/facts/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การสำรวจท้องฟ้าที่เมืองบาธ",
+        "paragraphs": [
+          "คืนวันที่ 13 มีนาคม ค.ศ. 1781 วิลเลียม เฮอร์เชลใช้กล้องโทรทรรศน์สำรวจบริเวณหนึ่งของท้องฟ้าจากเมืองบาธในอังกฤษ เขากำลังสำรวจตำแหน่งดาวตามแผนงานของตน ระหว่างนั้นวัตถุจุดหนึ่งดูมีขนาดปรากฏใหญ่กว่าดาวที่อยู่ใกล้กัน ความแตกต่างเล็กน้อยนี้ทำให้เขาจดตำแหน่งและกลับไปตรวจท้องฟ้าบริเวณเดิมในคืนถัดมา สิ่งที่เริ่มต้นจากรูปลักษณ์ผิดสังเกตจึงกลายเป็นคำถามว่าวัตถุเคลื่อนผ่านฉากหลังอย่างไร และอยู่ห่างจากโลกเพียงใด",
+          "กล้องโทรทรรศน์มีความสำคัญต่อคำถามนี้ เพราะดาวฤกษ์ที่อยู่ไกลมากมักปรากฏเป็นจุดเล็ก ขนาดของจุดขึ้นกับระบบเลนส์และสภาพอากาศด้วย ส่วนดาวเคราะห์อาจเห็นเป็นแผ่นกลมที่วัดขนาดปรากฏได้ การเปรียบเทียบวัตถุในสภาพใกล้เคียงกันและการเปลี่ยนกำลังขยายช่วยให้เฮอร์เชลเห็นว่าควรติดตามวัตถุนี้ต่อ การเห็นแผ่นกลมให้ข้อมูลเพียงส่วนหนึ่ง ส่วนการหาวงโคจรต้องอาศัยการจดตำแหน่งต่อเนื่องหลายคืน"
+        ]
+      },
+      {
+        "heading": "จากรายงานดาวหางสู่การยืนยันว่าเป็นดาวเคราะห์",
+        "paragraphs": [
+          "ทีแรกเฮอร์เชลรายงานว่าวัตถุใหม่อาจเป็นดาวหาง นั่นเป็นข้อสันนิษฐานสมเหตุสมผลสำหรับวัตถุที่เลื่อนเทียบกับดาวฤกษ์แต่ยังไม่ทราบเส้นทาง ดาวหางและดาวเคราะห์ต่างเปลี่ยนตำแหน่งปรากฏได้ หากดาวหางอยู่ไกลหรือสว่างน้อย การมองไม่เห็นหางเด่นชัดก็ให้ข้อมูลจำกัด นักดาราศาสตร์คนอื่นวัดตำแหน่งเพิ่มเติมและทดลองคำนวณเส้นทางหลายรูปแบบ เมื่อมีข้อมูลเพิ่มขึ้น วงโคจรเกือบกลมนอกวงโคจรของดาวเสาร์อธิบายตำแหน่งได้ดีและทำให้ข้อเสนอว่าเป็นดาวเคราะห์มีน้ำหนัก",
+          "ปีบนไทม์ไลน์จึงบอกช่วงที่เฮอร์เชลสังเกตความผิดปกติ ส่วนการคำนวณและการจัดประเภทใช้เวลานานกว่าการพบครั้งแรก เมื่อย้อนดูบันทึกเก่า นักดาราศาสตร์ยังพบว่าผู้สังเกตในอดีตเคยลงตำแหน่งวัตถุดวงเดียวกันไว้แล้ว โดยจัดรวมกับดาวฤกษ์บนแผนที่ การได้รับเครดิตของเฮอร์เชลจึงเกี่ยวกับการติดตามหลักฐานและชวนผู้อื่นตรวจต่อ จนวัตถุที่เคยถูกบันทึกเป็นเพียงจุดแสงกลายเป็นดาวเคราะห์ที่ระบุตัวได้"
+        ]
+      },
+      {
+        "heading": "ขนาดของระบบสุริยะที่ต้องปรับความเข้าใจ",
+        "paragraphs": [
+          "ก่อนการค้นพบนี้ นักดาราศาสตร์รู้จักดาวเคราะห์หกดวงเมื่อนับโลก และดาวเสาร์เป็นดาวเคราะห์ดวงนอกสุดที่รู้จัก การเพิ่มดาวยูเรนัสทำให้ขอบเขตของระบบดาวเคราะห์ที่สังเกตเห็นขยายออกไป อีกทั้งแสดงว่าการสำรวจด้วยกล้องที่มีกำลังพอสามารถพบวัตถุที่ผู้สังเกตหลายรุ่นเคยมองผ่าน การเคลื่อนที่ช้าของดาวยูเรนัสเมื่อเทียบกับดาวพื้นหลังช่วยอธิบายว่าทำไมการจดตำแหน่งเพียงคืนเดียวจึงไม่พอ ช่วงเวลาระหว่างการสังเกตต้องยาวพอให้การเปลี่ยนตำแหน่งชัดเจนกว่าความคลาดเคลื่อนในการวัด",
+          "ปัจจุบันทราบว่าดาวยูเรนัสเป็นดาวเคราะห์ยักษ์น้ำแข็ง มีแกนหมุนเอียงมากและมีวงแหวนกับดวงจันทร์หลายดวง คุณสมบัติเหล่านี้มาจากการศึกษาในเวลาต่อมา ตั้งแต่การสังเกตด้วยกล้องที่ดีขึ้นจนถึงภารกิจอวกาศ ความสำเร็จของเฮอร์เชลอยู่ที่การออกแบบวิธีสังเกตที่ทำให้ความผิดปกติปรากฏชัด และบันทึกข้อมูลพอให้คนอื่นกลับมาตรวจได้ การพบตัววัตถุกับการอธิบายรายละเอียดทางกายภาพจึงเป็นคนละช่วงของงานวิจัย"
+        ]
+      },
+      {
+        "heading": "จากดาวยูเรนัสไปสู่การพบดาวเนปจูน",
+        "paragraphs": [
+          "เมื่อบันทึกตำแหน่งสะสมนานขึ้น นักดาราศาสตร์เห็นว่าวงโคจรของดาวยูเรนัสคลาดจากค่าคำนวณบางส่วน แรงดึงดูดจากดาวเคราะห์ที่ยังมองไม่เห็นเป็นคำอธิบายหนึ่งที่ตรวจสอบได้ นักคณิตศาสตร์ในฝรั่งเศสและอังกฤษจึงลองคำนวณว่าดาวเคราะห์สมมุติควรอยู่ที่ใด การค้นหาตามคำทำนายของอูร์แบ็ง เลอ แวรีเยพบดาวเนปจูนใกล้ตำแหน่งที่เสนอใน ค.ศ. 1846 เหตุการณ์สองครั้งแสดงเส้นทางต่างกันของการค้นพบ ครั้งหนึ่งเริ่มจากจุดผิดสังเกตระหว่างสำรวจ อีกครั้งเริ่มจากข้อสังเกตที่ดูไม่ลงตัวกับแบบจำลอง แล้วใช้ตัวเลขระบุบริเวณที่จะส่องกล้อง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA JPL · Planetary Discovery Circumstances",
+        "url": "https://ssd.jpl.nasa.gov/planets/discovery.html"
+      },
+      {
+        "label": "NASA · Astronomers Discover Neptune",
+        "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/"
+      },
+      {
+        "label": "NASA Science · Uranus Facts",
+        "url": "https://science.nasa.gov/uranus/facts/"
+      }
+    ]
+  }
+}

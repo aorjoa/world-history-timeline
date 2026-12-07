@@ -1,0 +1,98 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "The question behind the measurements",
+        "paragraphs": [
+          "Carbon dioxide enters the air through combustion, respiration, and other processes, while plants and oceans exchange carbon with the atmosphere. In the middle twentieth century, scientists wanted a precise record showing how much of the gas remained in the air over time. A single measurement from a town could be hard to interpret because local emissions and changing winds affect what reaches an instrument. For Charles David Keeling, the challenge was to measure the background atmosphere repeatedly with enough precision that small changes could be compared across samples and across years. An observatory far from major industrial sources offered a place to begin looking for a broader pattern."
+        ]
+      },
+      {
+        "heading": "A record begins on Hawaiʻi",
+        "paragraphs": [
+          "Keeling’s group at Scripps worked with the United States Weather Bureau at the new observatory on Mauna Loa. Measurements there began in 1958. A high site in the Pacific provided opportunities to sample well mixed air, although local weather, the movement of air up the mountain, and occasional volcanic influence still had to be taken into account. Researchers used reference gases to check whether the instrument itself was drifting. Field staff and laboratory staff both contributed to keeping measurements consistent. The partnership mattered because the importance of the series increased as it grew longer. A device gathering precise numbers for one season could not reveal the behavior of the atmosphere over decades."
+        ]
+      },
+      {
+        "heading": "Two patterns in one graph",
+        "paragraphs": [
+          "The results showed an annual rise and fall superimposed on an upward trend. Much of the seasonal swing reflects the exchange of carbon dioxide with plants, particularly across the extensive land areas of the Northern Hemisphere. During the growing season, plants take up carbon dioxide as they build tissues; respiration and decomposition release it. The balance changes with the seasons and air circulation carries the signal to the observing station. On the familiar graph, a spring peak does not by itself establish a new long-term trend. Comparing complete years or separating the seasonal signal from the underlying change makes the continuing rise clearer."
+        ]
+      },
+      {
+        "heading": "Why additional stations matter",
+        "paragraphs": [
+          "Mauna Loa is a particular place and its measurements have a specific geographic context. Observations at the South Pole and other places help assess which features are shared across the planet and which vary between regions. A network also lets researchers distinguish an interruption at a site from a change in the air across a much larger area. The history of the record is closely tied to decisions about calibration and continuity. When better techniques become available, the older measurements remain valuable if researchers can explain how the scales fit together. Documentation allows users to compare values that came from different instruments and different generations of technicians."
+        ]
+      },
+      {
+        "heading": "What the curve established",
+        "paragraphs": [
+          "The series gave climate science a direct, long-running measure of carbon dioxide concentration, expressed as a fraction of air molecules. A concentration measurement alone does not identify every source or determine how quickly each ocean basin absorbs carbon. Those questions require additional evidence such as fuel records, isotope measurements, ocean observations, and models. The Keeling Curve provides an observational target for that work: any successful explanation of the carbon cycle must account for the changing amount that remains in the atmosphere. The year 1958 therefore marks the start of a scientific record whose major discoveries became apparent as observations accumulated."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Scripps · Primary Mauna Loa CO₂ record",
+        "url": "https://www.scrippsco2.ucsd.edu/data/atmospheric_co2/primary_mlo_co2_record.html"
+      },
+      {
+        "label": "American Chemical Society · The Keeling Curve",
+        "url": "https://www.acs.org/education/whatischemistry/landmarks/keeling-curve.html"
+      },
+      {
+        "label": "NOAA · Mauna Loa measurement program",
+        "url": "https://noaa.gov/node/2961"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "คำถามก่อนเริ่มตรวจวัด",
+        "paragraphs": [
+          "การเผาไหม้ การหายใจ และกระบวนการหลายอย่างเพิ่มคาร์บอนไดออกไซด์ในอากาศ ขณะที่พืชและมหาสมุทรแลกเปลี่ยนคาร์บอนกับบรรยากาศ กลางคริสต์ศตวรรษที่ยี่สิบ นักวิทยาศาสตร์ต้องการรู้ว่าก๊าซชนิดนี้สะสมอยู่ในอากาศเท่าใดเมื่อเวลาผ่านไป ค่าที่วัดในเมืองเพียงครั้งเดียวตีความยาก เพราะแหล่งกำเนิดใกล้เครื่องมือและทิศทางลมอาจเปลี่ยนผล ชาร์ลส์ เดวิด คีลิงต้องการวัดอากาศพื้นหลังซ้ำด้วยความละเอียดที่พอจะเปรียบเทียบทั้งระหว่างตัวอย่างและข้ามปี สถานีไกลจากแหล่งอุตสาหกรรมขนาดใหญ่จึงช่วยเปิดโอกาสให้ตรวจรูปแบบในพื้นที่กว้างขึ้น"
+        ]
+      },
+      {
+        "heading": "การเริ่มต้นที่ฮาวาย",
+        "paragraphs": [
+          "กลุ่มของคีลิงจากสถาบันสมุทรศาสตร์สคริปส์ทำงานร่วมกับหน่วยงานอุตุนิยมวิทยาสหรัฐฯ ที่สถานีใหม่บนเมานาโลอา การวัดที่นั่นเริ่มใน ค.ศ. 1958 สถานีตั้งสูงบนภูเขากลางมหาสมุทรแปซิฟิก จึงมีช่วงที่เก็บตัวอย่างอากาศซึ่งผสมจากบริเวณกว้างได้ อย่างไรก็ดี ยังต้องพิจารณาสภาพอากาศเฉพาะที่ ลมที่พัดขึ้นตามลาดเขา และผลจากภูเขาไฟในบางเวลา นักวิจัยตรวจเครื่องมือกับก๊าซอ้างอิงเพื่อดูว่าค่าที่เปลี่ยนเกิดจากเครื่องหรือเกิดในบรรยากาศ เจ้าหน้าที่สถานีและห้องปฏิบัติการต้องรักษาการวัดให้ต่อเนื่อง ผลละเอียดในฤดูเดียวบอกแนวโน้มหลายทศวรรษไม่ได้"
+        ]
+      },
+      {
+        "heading": "รูปแบบสองอย่างบนกราฟเส้นเดียว",
+        "paragraphs": [
+          "กราฟแสดงการขึ้นลงทุกปีซ้อนอยู่บนแนวโน้มสูงขึ้นระยะยาว ส่วนสำคัญของวัฏจักรเกิดจากการแลกเปลี่ยนคาร์บอนไดออกไซด์กับพืช โดยเฉพาะในซีกโลกเหนือที่มีแผ่นดินกว้าง เมื่อพืชเติบโตก็ใช้คาร์บอนไดออกไซด์สร้างเนื้อเยื่อ ขณะที่การหายใจและการย่อยสลายปล่อยก๊าซกลับสู่อากาศ สมดุลของกระบวนการเหล่านี้เปลี่ยนตามฤดูและการไหลเวียนของอากาศพาสัญญาณมาถึงสถานี ยอดสูงในปีหนึ่งจึงต้องอ่านร่วมกับช่วงอื่น การเปรียบเทียบค่าเฉลี่ยเต็มปีหรือแยกรูปแบบฤดูกาลออกช่วยให้เห็นว่าปริมาณพื้นฐานเปลี่ยนไปในทิศทางใด"
+        ]
+      },
+      {
+        "heading": "เหตุใดจึงต้องมีสถานีมากกว่าหนึ่งแห่ง",
+        "paragraphs": [
+          "ค่าที่เมานาโลอามาจากสถานที่เฉพาะ การวัดที่ขั้วโลกใต้และสถานีอื่นช่วยแยกว่าลักษณะใดเกิดทั่วโลกและลักษณะใดต่างกันตามภูมิภาค ถ้าเครื่องมือหยุดทำงานที่จุดหนึ่ง สถานีอื่นยังช่วยดูได้ว่าบรรยากาศในพื้นที่กว้างกำลังเปลี่ยนแบบเดียวกันหรือไม่ เมื่อมีวิธีตรวจวัดใหม่ ข้อมูลเก่ายังใช้เทียบได้ตราบใดที่มีการอธิบายความสัมพันธ์ระหว่างมาตรวัดเดิมกับมาตรวัดใหม่ การทำเอกสารเรื่องวิธีเทียบค่าเป็นส่วนหนึ่งของการรักษาข้อมูลให้ตีความได้ข้ามช่วงอายุของเครื่องมือและข้ามรุ่นของผู้ปฏิบัติงาน"
+        ]
+      },
+      {
+        "heading": "สิ่งที่เส้นกราฟทำให้รู้",
+        "paragraphs": [
+          "ข้อมูลชุดนี้ให้ค่าความเข้มข้นของคาร์บอนไดออกไซด์จากการวัดอากาศโดยตรงต่อเนื่องเป็นเวลานาน ความเข้มข้นเพียงอย่างเดียวไม่บอกแหล่งปล่อยแต่ละแห่งหรืออัตราที่มหาสมุทรแต่ละส่วนดูดคาร์บอนไป การตอบคำถามเหล่านั้นต้องใช้ประวัติการใช้เชื้อเพลิง การวัดไอโซโทป การสำรวจทะเล และแบบจำลองประกอบ เส้นโค้งคีลิงช่วยกำหนดสิ่งที่คำอธิบายต้องตอบให้ได้ คือเหตุใดสัดส่วนคาร์บอนไดออกไซด์ที่คงอยู่ในอากาศจึงเปลี่ยนตามเวลา ค.ศ. 1958 จึงเป็นปีเริ่มต้นของบันทึก ส่วนการค้นพบรูปแบบระยะยาวชัดขึ้นเมื่อมีข้อมูลเพิ่มทีละปี"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Scripps · Primary Mauna Loa CO₂ record",
+        "url": "https://www.scrippsco2.ucsd.edu/data/atmospheric_co2/primary_mlo_co2_record.html"
+      },
+      {
+        "label": "American Chemical Society · The Keeling Curve",
+        "url": "https://www.acs.org/education/whatischemistry/landmarks/keeling-curve.html"
+      },
+      {
+        "label": "NOAA · Mauna Loa measurement program",
+        "url": "https://noaa.gov/node/2961"
+      }
+    ]
+  }
+}

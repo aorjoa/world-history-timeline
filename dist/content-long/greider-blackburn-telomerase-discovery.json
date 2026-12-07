@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Why a chromosome end needs protection",
+        "paragraphs": [
+          "A chromosome is a physical strand of material as well as a store of genetic information. This creates a problem for a cell with linear chromosomes. A natural end can resemble a broken molecule, which the cell would usually need to repair. In addition, conventional DNA copying has limitations at the ends of linear DNA. If cells had no means of maintaining chromosome tips, losses could accumulate as chromosomes were copied. Understanding the structure and upkeep of those tips therefore required an explanation beyond the ordinary account of DNA replication."
+        ]
+      },
+      {
+        "heading": "Telomeres before telomerase",
+        "paragraphs": [
+          "Telomeres are complexes of DNA and associated proteins at chromosome ends. Their DNA often contains short repeated sequences. Earlier work by Elizabeth Blackburn identified a repeated end sequence in the single-celled ciliate Tetrahymena. Experiments by Blackburn and Jack Szostak further showed that chromosome end sequences from one organism could have a protective role in another experimental setting. These results suggested that the repeated regions had a function and raised the question of how that unusual DNA was made. Discovering a protective structure and identifying the mechanism that generates it required different evidence."
+        ]
+      },
+      {
+        "heading": "The 1985 report",
+        "paragraphs": [
+          "Carol Greider and Blackburn reported that cell extracts from Tetrahymena contained an activity that could add characteristic telomeric repeats to a DNA end. Greider had detected the activity in 1984, and the scientific report followed in 1985. The observed products showed a sequence pattern linked to known telomeric repeats. The work pointed to a dedicated process for extending chromosome ends. Later studies clarified that telomerase contains RNA as well as protein and that part of its RNA serves as a template for addition of the repeats.",
+          "A useful distinction is between what the enzyme adds and what a protected chromosome end needs to do. Extending telomeric DNA helps offset sequence loss, while an assembly of proteins and DNA helps regulate how the end is treated. Those processes are connected without being identical. In a cell, the enzyme’s access to telomeres can be regulated, and the need for extension differs among cell types. The simple image of a cap on the end of a string can introduce the problem, but it leaves out the ways the arrangement is rebuilt and managed."
+        ]
+      },
+      {
+        "heading": "What it changed and what it left open",
+        "paragraphs": [
+          "Telomere length and telomerase activity became important subjects in studies of cell proliferation. Many dividing cell lineages regulate telomere maintenance, and some cancers use mechanisms that keep chromosome ends sufficiently stable for continued growth. Telomere biology also matters for specific inherited disorders. These links do not turn telomere length into a universal measure of someone’s age or settle the reasons a particular tissue changes over time. They establish how chromosome maintenance can influence a cell’s capacity to divide in particular contexts.",
+          "The Nobel Prize in 2009 recognized Blackburn, Greider and Szostak for discoveries about the protection of chromosomes by telomeres and telomerase. The earlier publication is a milestone because it supplied a mechanism for an important structural property: cells could add repeats to replace material that would otherwise be difficult to maintain at the tips of linear chromosomes."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cell · Original Telomerase Activity Paper",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3907856/"
+      },
+      {
+        "label": "Nobel Prize · Telomeres and Telomerase",
+        "url": "https://www.nobelprize.org/prizes/medicine/2009/press-release/"
+      },
+      {
+        "label": "Oncogene · Telomeres and Telomerase Nobel Context",
+        "url": "https://www.nature.com/articles/onc201015"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "เหตุใดปลายโครโมโซมต้องได้รับการดูแล",
+        "paragraphs": [
+          "โครโมโซมเป็นทั้งที่เก็บข้อมูลพันธุกรรมและวัตถุทางกายภาพ เซลล์ที่มีโครโมโซมเป็นเส้นจึงพบปัญหาตรงส่วนปลาย ปลายตามธรรมชาติอาจคล้ายปลายโมเลกุลที่เสียหายและควรได้รับการซ่อม อีกทั้งระบบคัดลอกดีเอ็นเอทั่วไปมีข้อจำกัดในการคัดลอกบริเวณปลายสาย หากไม่มีวิธีดูแลส่วนนี้ การสูญเสียลำดับอาจสะสมขณะเซลล์แบ่งตัว การอธิบายระบบคงสภาพโครโมโซมจึงต้องพิจารณาทั้งโครงสร้างที่ป้องกันส่วนปลายและกลไกที่ช่วยคงลำดับดีเอ็นเอ"
+        ]
+      },
+      {
+        "heading": "เทโลเมียร์ก่อนพบเทโลเมอเรส",
+        "paragraphs": [
+          "เทโลเมียร์ประกอบด้วยดีเอ็นเอและโปรตีนที่อยู่บริเวณปลายโครโมโซม ดีเอ็นเอในบริเวณนี้มักมีลำดับสั้น ๆ ซ้ำกัน งานก่อนหน้าของเอลิซาเบธ แบล็กเบิร์นพบลำดับซ้ำที่ปลายดีเอ็นเอของเททราไฮมีนา ซึ่งเป็นสิ่งมีชีวิตเซลล์เดียว ต่อมาเธอร่วมงานกับแจ็ก โซสตักและได้หลักฐานว่าลำดับส่วนปลายจากสิ่งมีชีวิตหนึ่งช่วยป้องกันปลายโครโมโซมได้ในอีกระบบทดลอง ผลนี้ทำให้ชัดว่าลำดับซ้ำมีหน้าที่ แต่ยังไม่ตอบว่าเซลล์สร้างมันขึ้นมาอย่างไร การระบุโครงสร้างกับการค้นหากลไกจึงเป็นคนละขั้น"
+        ]
+      },
+      {
+        "heading": "รายงานใน ค.ศ. 1985",
+        "paragraphs": [
+          "แครอล ไกรเดอร์กับแบล็กเบิร์นรายงานว่าสารจากเซลล์เททราไฮมีนามีฤทธิ์เติมลำดับซ้ำที่เข้าลักษณะเทโลเมียร์ให้แก่ปลายดีเอ็นเอ ไกรเดอร์พบฤทธิ์ดังกล่าวใน ค.ศ. 1984 และทั้งสองตีพิมพ์ผลในปีถัดมา ลำดับของผลิตภัณฑ์สัมพันธ์กับลำดับเทโลเมียร์ที่รู้จักอยู่แล้ว จึงชี้ถึงกลไกเฉพาะสำหรับต่อปลายโครโมโซม งานภายหลังอธิบายว่าเทโลเมอเรสประกอบด้วยทั้งส่วนโปรตีนและอาร์เอ็นเอ โดยส่วนหนึ่งของอาร์เอ็นเอเป็นแม่แบบให้เติมลำดับซ้ำ",
+          "การเติมดีเอ็นเอกับการป้องกันปลายโครโมโซมเป็นกระบวนการที่เชื่อมกัน การเติมลำดับซ้ำช่วยชดเชยสิ่งที่อาจสูญเสีย ขณะที่โครงสร้างดีเอ็นเอและโปรตีนมีส่วนกำหนดว่าเซลล์จะจัดการส่วนปลายแบบใด การเข้าถึงปลายดีเอ็นเอของเทโลเมอเรสยังถูกควบคุม และความจำเป็นในการต่อปลายต่างกันตามชนิดของเซลล์ ภาพเปรียบเทียบว่าเทโลเมียร์เหมือนหัวหุ้มปลายเชือกช่วยให้เริ่มเข้าใจหน้าที่ป้องกัน แต่เซลล์มีระบบคอยสร้างและจัดการโครงสร้างนี้เมื่อเวลาผ่านไป"
+        ]
+      },
+      {
+        "heading": "สิ่งที่การค้นพบช่วยอธิบาย",
+        "paragraphs": [
+          "ความยาวเทโลเมียร์และระดับการทำงานของเทโลเมอเรสกลายเป็นประเด็นสำคัญในการศึกษาการเพิ่มจำนวนของเซลล์ มะเร็งบางชนิดมีกลไกที่ช่วยให้ปลายโครโมโซมเสถียรพอสำหรับการแบ่งตัวต่อเนื่อง ส่วนโรคทางพันธุกรรมบางกลุ่มเกี่ยวข้องกับข้อบกพร่องของระบบเทโลเมียร์ ความเชื่อมโยงเหล่านี้อธิบายปัจจัยหนึ่งที่มีผลต่อความสามารถแบ่งตัวของเซลล์ในบริบทเฉพาะ ความยาวเทโลเมียร์เพียงค่าเดียวจึงยังบอกอายุหรือสาเหตุทั้งหมดที่เนื้อเยื่อเปลี่ยนแปลงไม่ได้",
+          "รางวัลโนเบล ค.ศ. 2009 ยกย่องแบล็กเบิร์น ไกรเดอร์ และโซสตัก สำหรับงานที่อธิบายการปกป้องโครโมโซมโดยเทโลเมียร์และเทโลเมอเรส หมุดหมายนี้ระบุรายงานฉบับก่อนหน้า เพราะมันแสดงว่าร่างกายเซลล์มีเครื่องมือเติมลำดับซ้ำ เพื่อช่วยรักษาบริเวณปลายของโครโมโซมเส้นตรงซึ่งการคัดลอกดีเอ็นเอทั่วไปจัดการได้ยาก"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cell · Original Telomerase Activity Paper",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3907856/"
+      },
+      {
+        "label": "Nobel Prize · Telomeres and Telomerase",
+        "url": "https://www.nobelprize.org/prizes/medicine/2009/press-release/"
+      },
+      {
+        "label": "Oncogene · Telomeres and Telomerase Nobel Context",
+        "url": "https://www.nature.com/articles/onc201015"
+      }
+    ]
+  }
+}

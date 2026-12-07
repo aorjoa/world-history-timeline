@@ -1,0 +1,100 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Searching a small patch of sky",
+        "paragraphs": [
+          "On 23 September 1846, Johann Gottfried Galle turned a telescope at the Berlin Observatory toward a region named in a letter from the French astronomer Urbain Le Verrier. Working with Heinrich d’Arrest, he compared the objects in the telescope’s field with the stars marked on a chart. A candidate appeared close to the predicted position but was missing from the chart. Additional observation confirmed that it moved against the background. The team had located the planet now called Neptune.",
+          "The missing mark and the measured movement were distinct clues. Star charts can omit faint objects, and instruments can show artifacts, so a single mismatch can have several explanations. A real body near the predicted position that changed its position again on a subsequent observation was a considerably stronger case. With the region narrowed to a small patch, the observers could spend their effort on careful comparison and verification."
+        ]
+      },
+      {
+        "heading": "Turning an orbital error into a prediction",
+        "paragraphs": [
+          "The search began with Uranus, whose motion had been tracked with telescopes since William Herschel recognized it as a new planet in 1781. Astronomers estimated its path using Newtonian gravitation and the pulls of the known planets. The calculated and measured positions did not agree in all details. Observations made at earlier dates gave additional pieces of the puzzle. One possibility was that a more distant planet tugged on Uranus, shifting its measured position slightly over time.",
+          "Most orbital calculations start by specifying which bodies exist and then predict where they will go. Le Verrier worked backward from the residual differences to estimate properties of an unseen body. John Couch Adams in England made an independent attempt. A solution to an inverse problem of this sort is sensitive to assumptions, especially when the observations cover only part of a long orbit. But the search prediction was strong enough to specify a region where an observatory could test it."
+        ]
+      },
+      {
+        "heading": "The work of observers and chart makers",
+        "paragraphs": [
+          "Le Verrier’s calculations supplied the direction for the Berlin search. The observatory supplied a telescope, observers and a chart detailed enough for a comparison. The absence of a candidate on that chart made the first sweep effective, and additional measurement checked its motion. Calling the result a triumph of mathematics captures an important part of the discovery, but the evidence came together through a chain of practical work. The quality of the final observation depended on both the calculations and the ability to distinguish the candidate from neighboring stars.",
+          "Credit also involves different acts. The mathematical prediction, optical identification and decision to circulate and test a result happened in more than one country. Giving Adams credit for independent calculation does not make him one of the Berlin observers. Naming the date of the observation preserves the distinction between a promising theory and the moment the predicted object was actually recognized in the sky."
+        ]
+      },
+      {
+        "heading": "How discovery continued after 1846",
+        "paragraphs": [
+          "Finding Neptune was the start of another program of observation. William Lassell discovered Triton within a few weeks, adding a way to study the gravity of the newly recognized planet. Later observations refined Neptune’s orbit and established details about its atmosphere, moons and rings. A search position close to the planet on one particular night can be an impressive result even when other estimates are revised. The enduring lesson is to use discrepancies productively: a small but persistent error can become evidence for a body that has yet to be observed."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA · Astronomers Discover Neptune",
+        "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/"
+      },
+      {
+        "label": "NASA JPL · Planetary Discovery Circumstances",
+        "url": "https://ssd.jpl.nasa.gov/planets/discovery.html"
+      },
+      {
+        "label": "NASA Science · Hubble’s Neptune Anniversary Pictures",
+        "url": "https://science.nasa.gov/missions/hubble/hubbles-neptune-anniversary-pictures/"
+      },
+      {
+        "label": "NASA Science · Neptune facts",
+        "url": "https://science.nasa.gov/neptune/neptune-facts/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การค้นหาในบริเวณท้องฟ้าที่กำหนดไว้",
+        "paragraphs": [
+          "วันที่ 23 กันยายน ค.ศ. 1846 โยฮันน์ กอทท์ฟรีด กัลเลอหันกล้องของหอดูดาวเบอร์ลินไปยังบริเวณที่อูร์แบ็ง เลอ แวรีเย นักดาราศาสตร์ชาวฝรั่งเศสระบุไว้ในจดหมาย เขากับไฮน์ริช ดาร์เรสต์เปรียบเทียบจุดสว่างที่เห็นผ่านกล้องกับตำแหน่งดาวที่ทำเครื่องหมายไว้ในแผนที่ พบจุดหนึ่งใกล้ตำแหน่งทำนายที่ไม่มีในแผนที่ การสังเกตเพิ่มเติมยืนยันว่าจุดนั้นเคลื่อนเทียบกับดาวพื้นหลัง ทั้งสองจึงระบุตัวดาวเคราะห์ที่ปัจจุบันเรียกว่าดาวเนปจูนได้",
+          "เครื่องหมายที่หายไปจากแผนที่และการวัดการเคลื่อนไหวเป็นหลักฐานคนละอย่าง แผนที่ดาวอาจลงดาวจางไม่ครบ และเครื่องมืออาจทำให้เห็นจุดที่ไม่ได้มาจากวัตถุจริง การพบตำแหน่งไม่ตรงเพียงครั้งเดียวจึงอธิบายได้หลายแบบ กรณีนี้มีวัตถุที่เห็นซ้ำใกล้ตำแหน่งทำนายและเปลี่ยนตำแหน่งเมื่อกลับมาวัด การระบุบริเวณแคบล่วงหน้าช่วยให้ผู้สังเกตมีเวลามุ่งเปรียบเทียบและตรวจยืนยันอย่างละเอียด"
+        ]
+      },
+      {
+        "heading": "เปลี่ยนความคลาดเคลื่อนให้เป็นตำแหน่งทำนาย",
+        "paragraphs": [
+          "โจทย์เริ่มจากดาวยูเรนัส ซึ่งมีการติดตามด้วยกล้องโทรทรรศน์ตั้งแต่วิลเลียม เฮอร์เชลสังเกตเห็นใน ค.ศ. 1781 นักดาราศาสตร์คำนวณเส้นทางโดยใช้กฎแรงโน้มถ่วงของนิวตันและแรงดึงดูดจากดาวเคราะห์ที่รู้จัก แต่ตำแหน่งที่ทำนายกับตำแหน่งที่วัดไม่ได้ตรงกันทุกช่วง บันทึกการสังเกตก่อนการค้นพบช่วยเพิ่มข้อมูลย้อนหลัง แนวอธิบายหนึ่งคือมีดาวเคราะห์เลยวงโคจรดาวยูเรนัสออกไปและแรงดึงดูดของมันทำให้ตำแหน่งค่อย ๆ เบี่ยงจากที่คำนวณไว้",
+          "งานคำนวณวงโคจรทั่วไปเริ่มจากระบุวัตถุที่มีอยู่ แล้วคาดว่าพวกมันจะเคลื่อนอย่างไร เลอ แวรีเยย้อนจากความคลาดที่เหลือเพื่อประเมินคุณสมบัติและทิศของวัตถุที่ยังไม่เห็น จอห์น เคาช์ แอดัมส์ในอังกฤษคำนวณแยกกันเช่นกัน การย้อนหาสาเหตุแบบนี้ไวต่อสมมุติฐาน โดยเฉพาะเมื่อช่วงข้อมูลสั้นกว่าคาบโคจรจริง แต่ผลทำนายแม่นพอให้หอดูดาวไปตรวจบนท้องฟ้าบริเวณที่กำหนดได้"
+        ]
+      },
+      {
+        "heading": "บทบาทของผู้คำนวณ ผู้สังเกต และแผนที่ดาว",
+        "paragraphs": [
+          "การคำนวณของเลอ แวรีเยให้ทิศทางค้นหา ส่วนหอดูดาวในเบอร์ลินมีกล้อง ผู้สังเกต และแผนที่ดาวละเอียดพอให้ใช้เปรียบเทียบ วัตถุที่ไม่มีชื่อในแผนที่ทำให้การสำรวจครั้งแรกมีจุดเริ่มชัดเจน การวัดเพิ่มเติมจึงใช้ตรวจว่ามันเคลื่อนจริงหรือไม่ ความสำเร็จขึ้นกับเครื่องมือและทักษะการแยกจุดสว่างพอ ๆ กับทิศที่คำนวณได้",
+          "การให้เครดิตต้องแยกบทบาทแต่ละส่วน การคำนวณ การระบุตัวด้วยกล้อง และการสื่อสารผลเกิดขึ้นในหลายประเทศ แอดัมส์มีบทบาทคำนวณโดยอิสระ ขณะที่กัลเลอกับดาร์เรสต์เป็นผู้ระบุตัวจากการสังเกตที่เบอร์ลิน การใช้วันที่สังเกตเป็นหมุดช่วยให้เห็นช่วงที่สมมุติฐานได้รับหลักฐานจากท้องฟ้าจริง เมื่ออ่านประกอบกับประวัติการคำนวณจึงเห็นว่าการค้นพบอาศัยงานหลายชนิดในเวลาต่างกัน"
+        ]
+      },
+      {
+        "heading": "สิ่งที่เกิดขึ้นหลังจากระบุตัวดาวเคราะห์",
+        "paragraphs": [
+          "เมื่อพบดาวเนปจูนแล้วก็มีงานสังเกตชุดต่อไป ภายในไม่กี่สัปดาห์ วิลเลียม ลาสเซลล์พบดวงจันทร์ไทรทัน ทำให้มีช่องทางใช้การโคจรของบริวารช่วยศึกษาแรงโน้มถ่วงของดาวเคราะห์ นักดาราศาสตร์รุ่นหลังปรับค่าของวงโคจรเองและศึกษาบรรยากาศ ดวงจันทร์ดวงอื่น และวงแหวน การทำนายตำแหน่งได้ใกล้เคียงในคืนหนึ่งเป็นผลงานที่วัดผลได้ แม้ต้องปรับค่าประมาณอื่นภายหลัง กรณีนี้แสดงคุณค่าของการติดตามความคลาดเคลื่อนที่เหลืออย่างต่อเนื่อง เพราะมันอาจเผยอิทธิพลจากวัตถุที่ยังไม่เคยถูกระบุ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA · Astronomers Discover Neptune",
+        "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/"
+      },
+      {
+        "label": "NASA JPL · Planetary Discovery Circumstances",
+        "url": "https://ssd.jpl.nasa.gov/planets/discovery.html"
+      },
+      {
+        "label": "NASA Science · Hubble’s Neptune Anniversary Pictures",
+        "url": "https://science.nasa.gov/missions/hubble/hubbles-neptune-anniversary-pictures/"
+      },
+      {
+        "label": "NASA Science · Neptune facts",
+        "url": "https://science.nasa.gov/neptune/neptune-facts/"
+      }
+    ]
+  }
+}

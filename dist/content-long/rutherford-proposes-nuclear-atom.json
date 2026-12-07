@@ -1,0 +1,92 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Probing atoms with moving particles",
+        "paragraphs": [
+          "By the first decade of the twentieth century, physicists knew that atoms contained electrons and were electrically neutral overall. What remained uncertain was how charge and mass were arranged. Some models spread the positive charge over a relatively large volume. Ernest Rutherford’s Manchester group studied what happened when fast alpha particles passed through thin material. A measurement of where a particle emerged after crossing the material offered indirect evidence of the electrical forces encountered inside.",
+          "An alpha particle is relatively massive compared with an electron and carries positive charge. When it passes through a region of electric field, its direction can change. Repeated slight encounters can make a beam spread, so a small shift in angle is compatible with several pictures of the interior of an atom. A very large shift in angle is a different challenge. It requires the researcher to explain how a particle moving forward at high speed could receive a strong enough sideways or backward impulse."
+        ]
+      },
+      {
+        "heading": "Why the rare events mattered",
+        "paragraphs": [
+          "Hans Geiger and Ernest Marsden investigated the direction of scattered particles and reported that a small fraction were deflected through large angles. This observation appeared in 1909. Most incoming particles did not undergo that kind of deflection. Yet the rare events were particularly informative because they were difficult to reproduce with a model relying only on many small, diffuse forces. Rutherford took the event distribution seriously enough to test whether a single, close encounter with a strong central field would account for it.",
+          "The details matter more than a famous simplified picture of particles rebounding from foil. The sample contained many atoms, and the vast majority of particles did not strike a region where the field could send them far from their original path. The scattering angle depended on how close the particle passed to the center and on its energy. A mathematical theory could predict how often particular angles would occur, giving experimenters a new check beyond the fact that some particles had turned back."
+        ]
+      },
+      {
+        "heading": "The proposal published in 1911",
+        "paragraphs": [
+          "Rutherford’s May 1911 paper analyzed scattering in a model with concentrated central charge. Placing the charge in a region much smaller than the atom made very strong interactions possible on the occasional path that passed close enough. The picture clarified why the same specimen could transmit many particles with little change in direction while sending a few through surprisingly large angles. It placed the central region of the atom at the focus of subsequent work.",
+          "The 1911 article did not describe a complete modern atom. Explaining electron arrangements and the characteristic light emitted by atoms took further theoretical and experimental work. Niels Bohr developed a quantum model in 1913, while Henry Moseley connected elemental ordering with measurements of characteristic X-rays. Later discoveries clarified the nature and composition of nuclei themselves. These milestones build on each other even though they answer different questions."
+        ]
+      },
+      {
+        "heading": "A durable way to investigate unseen structure",
+        "paragraphs": [
+          "The discovery also established the power of scattering experiments as a method. Researchers can vary what they send into a sample and measure what comes out even when the structure is too small for a direct image. The rare part of the distribution can provide the clearest test because competing models make different predictions there. The historical case encompasses Geiger and Marsden’s observations and Rutherford’s interpretation, with more measurements needed to confirm the proposed relationship between angles and counts. Marking 1911 recognizes the interpretation that gave their unusual measurements a new meaning."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Institute of Physics · Alpha particles and the atom",
+        "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html"
+      },
+      {
+        "label": "University of Manchester · Rutherford Building",
+        "url": "https://www.manchester.ac.uk/about/history-heritage/history/buildings/rutherford/"
+      },
+      {
+        "label": "Rutherford’s 1911 paper · University of Toronto teaching archive",
+        "url": "https://www.physics.utoronto.ca/~phy326/cc/Rutherford1911.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ใช้อนุภาคที่กำลังเคลื่อนที่สำรวจอะตอม",
+        "paragraphs": [
+          "ในทศวรรษแรกของคริสต์ศตวรรษที่ยี่สิบ นักฟิสิกส์รู้ว่าอะตอมมีอิเล็กตรอน และอะตอมโดยรวมอาจเป็นกลางทางไฟฟ้า แต่ยังไม่ทราบว่ามวลกับประจุจัดวางตัวอย่างไร แบบจำลองบางชนิดให้ประจุบวกแผ่เต็มบริเวณกว้าง คณะของเออร์เนสต์ รัทเทอร์ฟอร์ดที่แมนเชสเตอร์ศึกษาว่าอนุภาคแอลฟาที่เคลื่อนที่เร็วทำอย่างไรเมื่อผ่านวัสดุแผ่นบาง ทิศทางที่อนุภาคออกจากแผ่นให้ข้อมูลทางอ้อมเรื่องแรงไฟฟ้าที่อนุภาคพบระหว่างทาง",
+          "อนุภาคแอลฟามีมวลมากกว่าอิเล็กตรอนและมีประจุบวก เมื่อผ่านสนามไฟฟ้าทิศทางอาจเปลี่ยน การพบแรงอ่อนหลายครั้งอาจทำให้ลำอนุภาคกว้างขึ้น การเบี่ยงมุมเล็กจึงเข้ากับภาพโครงสร้างอะตอมได้หลายแบบ แต่การเบี่ยงมุมกว้างเป็นโจทย์อีกชนิดหนึ่ง นักฟิสิกส์ต้องอธิบายว่ามีแรงแบบใดที่ทำให้อนุภาคซึ่งพุ่งไปข้างหน้าเร็วมากหันออกด้านข้างหรือย้อนกลับได้"
+        ]
+      },
+      {
+        "heading": "เหตุใดเหตุการณ์ที่พบได้น้อยจึงสำคัญ",
+        "paragraphs": [
+          "ฮันส์ ไกเกอร์และเออร์เนสต์ มาร์สเดนตรวจอนุภาคที่กระเจิงและรายงานใน ค.ศ. 1909 ว่าส่วนน้อยเบี่ยงผ่านมุมกว้าง อนุภาคส่วนใหญ่ไม่เบี่ยงไปมากขนาดนั้น แต่ผลที่พบได้น้อยแยกแบบจำลองได้ดี เพราะอธิบายยากหากสมมุติว่าเกิดจากแรงอ่อนที่กระจายอยู่และสะสมจากหลายครั้ง รัทเทอร์ฟอร์ดจึงลองคำนวณว่าการผ่านใกล้ตำแหน่งที่มีสนามเข้มเพียงครั้งเดียวอธิบายผลได้หรือไม่",
+          "ภาพเปรียบเทียบว่าอนุภาคชนแผ่นแล้วกระดอนช่วยจำเรื่องได้ แต่แผ่นมีอะตอมจำนวนมากและวิถีส่วนใหญ่ไม่ได้เข้าใกล้บริเวณที่จะหักทิศทางอย่างแรง มุมที่เปลี่ยนขึ้นกับทั้งความใกล้ศูนย์กลางและพลังงานของอนุภาค แบบจำลองทางคณิตศาสตร์บอกได้ว่าควรพบอนุภาคที่แต่ละมุมบ่อยเท่าใด นักทดลองจึงเทียบการกระจายของจำนวนที่นับได้กับค่าทำนาย แทนการพิจารณาเพียงว่ามีอนุภาคย้อนกลับหรือไม่"
+        ]
+      },
+      {
+        "heading": "ข้อเสนอที่ตีพิมพ์ใน ค.ศ. 1911",
+        "paragraphs": [
+          "บทความของรัทเทอร์ฟอร์ดในเดือนพฤษภาคม ค.ศ. 1911 วิเคราะห์การกระเจิงภายใต้แบบจำลองที่ให้ประจุกระจุกใกล้ศูนย์กลาง เมื่อบริเวณนั้นเล็กกว่าอะตอมมาก วิถีที่ผ่านใกล้พอจึงมีโอกาสเบี่ยงอย่างแรง แม้เส้นทางส่วนใหญ่ผ่านแผ่นได้โดยเปลี่ยนทิศเพียงเล็กน้อย ภาพนี้ช่วยให้เข้าใจว่าผลสองแบบอยู่ร่วมกันได้ และทำให้ส่วนกลางของอะตอมกลายเป็นเป้าหมายของการทดลอง",
+          "บทความยังไม่ได้อธิบายอะตอมสมัยใหม่ครบทุกส่วน การเรียงตัวของอิเล็กตรอนและเส้นแสงลักษณะเฉพาะของแต่ละธาตุต้องอาศัยการทดลองและทฤษฎีเพิ่มเติม นีลส์ โบร์พัฒนาแบบจำลองควอนตัมใน ค.ศ. 1913 ส่วนเฮนรี โมสลีย์เชื่อมการเรียงลำดับธาตุกับการวัดรังสีเอกซ์ลักษณะเฉพาะ การทดลองระยะหลังยังช่วยอธิบายองค์ประกอบของนิวเคลียสแต่ละชนิด งานเหล่านี้จึงตอบคำถามที่เกี่ยวข้องกันในคนละระดับ"
+        ]
+      },
+      {
+        "heading": "วิธีศึกษาส่วนที่เล็กเกินจะเห็นโดยตรง",
+        "paragraphs": [
+          "การกระเจิงเป็นวิธีตรวจโครงสร้างได้แม้เป้าหมายเล็กเกินถ่ายภาพโดยตรง นักวิจัยปรับสิ่งที่ส่งเข้าไปในตัวอย่างแล้ววัดสิ่งที่ออกมา กรณีนี้ส่วนที่พบยากของการกระจายให้ข้อมูลสำคัญ เพราะแบบจำลองต่างกันให้ค่าทำนายต่างกันมากในช่วงนั้น ประวัติการค้นพบรวมทั้งการวัดของไกเกอร์กับมาร์สเดนและการตีความของรัทเทอร์ฟอร์ด จากนั้นยังต้องวัดเพิ่มเพื่อทดสอบความสัมพันธ์ระหว่างมุมกับจำนวนที่นับได้ ปี ค.ศ. 1911 จึงระบุช่วงที่ข้ออธิบายเชิงโครงสร้างช่วยให้ผลผิดปกตินี้มีความหมาย"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Institute of Physics · Alpha particles and the atom",
+        "url": "https://history.aip.org/exhibits/rutherford/sections/alpha-particles-atom.html"
+      },
+      {
+        "label": "University of Manchester · Rutherford Building",
+        "url": "https://www.manchester.ac.uk/about/history-heritage/history/buildings/rutherford/"
+      },
+      {
+        "label": "Rutherford’s 1911 paper · University of Toronto teaching archive",
+        "url": "https://www.physics.utoronto.ca/~phy326/cc/Rutherford1911.pdf"
+      }
+    ]
+  }
+}

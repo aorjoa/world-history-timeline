@@ -1,0 +1,98 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A question prompted by X-rays",
+        "paragraphs": [
+          "The first reports of X-rays in late 1895 prompted physicists to examine other materials and instruments for invisible radiation. In Paris, Henri Becquerel drew on his experience with materials that glow after illumination. Some uranium salts phosphoresce after exposure to light, so he asked whether substances that glow could also emit something like the penetrating rays Wilhelm Röntgen had reported. The question was reasonable in the context of the time. The eventual answer showed that the visible glow and the penetrating radiation had different causes.",
+          "Photographic plates provided a means of detection. A plate could be shielded from ordinary light and subsequently developed to see whether an image had formed. If a uranium compound produced a pattern on the protected plate, the result indicated that something capable of penetrating the cover had acted on it. The plate did not identify the agent or its source on its own. Establishing a cause required comparing samples and varying the circumstances before development."
+        ]
+      },
+      {
+        "heading": "Observations without illumination",
+        "paragraphs": [
+          "The familiar story describes dark weather interrupting the planned exposure of the uranium material to sunlight. Becquerel stored the preparation under conditions that kept it away from strong illumination and later developed the plate. The plate still showed a pronounced effect. This result mattered because a model that required prior exposure to sunlight predicted a greatly diminished or absent response. A strong trace in its absence gave Becquerel a reason to continue testing how long the effect persisted and which substances showed it.",
+          "The choice to develop the plate was more consequential than the weather. Without a well-defined original expectation the dark marks would have been difficult to interpret, and without follow-up trials they could have remained a curious accident. The milestone date belongs to a sequence of communications in 1896. In the earliest report Becquerel was still considering a connection with phosphorescence. Follow-up work changed what he could conclude about the role of illumination and about uranium itself."
+        ]
+      },
+      {
+        "heading": "A property of the material",
+        "paragraphs": [
+          "Phosphorescence is the release of light after a material absorbs energy, and its intensity typically decays after illumination stops. The persistent action of uranium on plates under dark conditions suggested that the emission did not rely on the same process. Later studies clarified that radioactivity arises when unstable atomic nuclei transform. That explanation uses knowledge of atomic structure and nuclear decay unavailable when Becquerel first made his observations. His experimental result was narrower and directly testable: radiation from uranium-containing materials could be detected without the sunlight required by his initial hypothesis."
+        ]
+      },
+      {
+        "heading": "The work that followed",
+        "paragraphs": [
+          "Marie Curie brought quantitative measurements to the study of the phenomenon. Comparing materials by the effects their radiation produced, she and Pierre Curie investigated minerals that appeared more active than their uranium content alone would suggest. Separate discoveries of additional radioactive elements followed. Laboratories also developed tools to distinguish types of radiation and examine their interactions with matter. Such work converted a blackened photographic plate into a wider research program with measurable quantities and competing explanations. Becquerel’s experiments remain a valuable example of why an observation that contradicts a prediction deserves study, especially when the experimental design lets investigators vary the disputed factor."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Physical Society · Becquerel discovers radioactivity",
+        "url": "https://www.aps.org/apsnews/2008/02/becquerel-discovers-radioactivity"
+      },
+      {
+        "label": "Institute of Physics · Henri Becquerel discovers radioactivity",
+        "url": "https://spark.iop.org/henri-becquerel-discovers-radioactivity"
+      },
+      {
+        "label": "BibNum · Historical analysis of Becquerel’s reports",
+        "url": "https://doi.org/10.4000/bibnum.848"
+      },
+      {
+        "label": "Royal Society of Chemistry · Discovery of radioactivity",
+        "url": "https://www.rsc.org/images/1%20Discovery%20of%20Radioactivity_tcm18-17763.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "คำถามที่เกิดขึ้นหลังการพบรังสีเอกซ์",
+        "paragraphs": [
+          "รายงานรังสีเอกซ์ปลาย ค.ศ. 1895 กระตุ้นให้นักฟิสิกส์ค้นหารังสีที่มองไม่เห็นจากเครื่องมือและวัสดุชนิดอื่น ที่ปารีส อ็องรี แบ็กเกอแรลใช้ความชำนาญเรื่องวัสดุที่เรืองแสงหลังถูกส่องสว่างมาช่วยตั้งคำถาม เกลือยูเรเนียมบางชนิดเรืองแสงค้างได้หลังจากรับแสง จึงน่าสงสัยว่าวัสดุชนิดนี้อาจปล่อยรังสีที่ทะลุผ่านสิ่งกีดขวางทำนองเดียวกับที่วิลเฮล์ม เรินต์เกนรายงาน ผลที่ติดตามมาช่วยแยกแสงที่มองเห็นออกจากรังสีที่ทำให้แผ่นถ่ายภาพเกิดรอย",
+          "เขาใช้แผ่นถ่ายภาพเป็นตัวตรวจจับ โดยหุ้มไว้เพื่อกันแสงธรรมดาแล้วนำไปล้างดูภาพ หากสารยูเรเนียมทำให้เกิดรอยบนแผ่นที่หุ้มอยู่ ผลแสดงว่ามีสิ่งที่ทะลุวัสดุหุ้มได้ไปกระทบแผ่น แต่แผ่นถ่ายภาพอย่างเดียวบอกที่มาและชนิดของรังสีไม่ได้ ต้องเปรียบเทียบตัวอย่าง รวมทั้งเปลี่ยนสภาพแวดล้อมก่อนการล้างแผ่นเพื่อหาว่าปัจจัยใดจำเป็นต่อการเกิดรอย"
+        ]
+      },
+      {
+        "heading": "เมื่อแผ่นเกิดรอยแม้ไม่ส่องแสง",
+        "paragraphs": [
+          "เรื่องเล่าที่รู้จักกันดีเริ่มจากท้องฟ้ามืดครึ้มทำให้การทดลองที่อาศัยแสงอาทิตย์ล่าช้า แบ็กเกอแรลเก็บชุดทดลองไว้โดยไม่ได้ให้สารรับแสงจ้า แล้วนำแผ่นไปล้างภายหลัง กลับพบรอยชัดเจน หากผลขึ้นกับแสงอาทิตย์ก่อนการทดลองจริง รอยน่าจะอ่อนลงมากหรือไม่เกิดเลย การเห็นรอยชัดภายใต้เงื่อนไขดังกล่าวทำให้เขาทดลองต่อว่าผลอยู่ได้นานเท่าใดและตัวอย่างชนิดใดให้ผลเช่นเดียวกัน",
+          "สิ่งที่เปลี่ยนเรื่องเล่าให้เป็นหลักฐานคือการตัดสินใจล้างแผ่นและการทดลองยืนยันต่อเนื่อง หากไม่รู้ว่าคาดผลอะไรไว้ก่อน จุดดำก็ตีความยาก หากไม่ได้ทำซ้ำก็ยากจะแยกจากความผิดพลาดของแผ่น ปี ค.ศ. 1896 ครอบคลุมรายงานหลายครั้ง รายงานช่วงแรกยังพิจารณาความเกี่ยวข้องกับการเรืองแสงค้าง ส่วนการตรวจในระยะถัดมาเปลี่ยนความเข้าใจเรื่องแสงและบทบาทของยูเรเนียม"
+        ]
+      },
+      {
+        "heading": "สมบัติของตัววัสดุ",
+        "paragraphs": [
+          "การเรืองแสงค้างเกิดจากวัสดุปล่อยแสงหลังดูดพลังงาน และความสว่างมักลดลงเมื่อหยุดส่องแสง แต่ยูเรเนียมยังทำให้แผ่นถ่ายภาพเกิดรอยได้ในที่มืดต่อเนื่อง จึงมีเหตุผลให้หากลไกอีกแบบหนึ่ง ต่อมาความรู้เรื่องนิวเคลียสอธิบายว่าอะตอมบางชนิดมีนิวเคลียสไม่เสถียรและปล่อยรังสีขณะเปลี่ยนสภาพ นักทดลองใน ค.ศ. 1896 ยังไม่มีกรอบอธิบายนี้ ข้อสรุปที่วัดได้ในเวลานั้นคือวัสดุที่มียูเรเนียมส่งผลต่อแผ่นรับรังสีแม้ไม่มีแสงอาทิตย์ตามสมมุติฐานเดิม"
+        ]
+      },
+      {
+        "heading": "การวัดและการค้นพบที่ตามมา",
+        "paragraphs": [
+          "มารี กูรีพัฒนาการศึกษาเชิงปริมาณ โดยเทียบวัสดุต่างชนิดจากผลของรังสีที่วัดได้ มารีและปีแยร์ กูรีตรวจแร่ที่ให้ค่ากัมมันตภาพสูงกว่าที่จะคาดจากยูเรเนียมเพียงอย่างเดียว และมีการค้นพบธาตุกัมมันตรังสีอื่นตามมา ห้องทดลองอีกหลายแห่งพัฒนาเครื่องมือสำหรับแยกชนิดรังสีและดูว่ารังสีมีปฏิกิริยากับสสารอย่างไร งานเหล่านี้ทำให้รอยคล้ำบนแผ่นถ่ายภาพกลายเป็นจุดเริ่มของการวัดเชิงระบบ เหตุการณ์นี้แสดงว่าผลที่ขัดกับคำทำนายเดิมมีคุณค่าเมื่อผู้ทดลองรู้ว่าต้องเปลี่ยนปัจจัยใดเพื่อแยกคำอธิบายต่าง ๆ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Physical Society · Becquerel discovers radioactivity",
+        "url": "https://www.aps.org/apsnews/2008/02/becquerel-discovers-radioactivity"
+      },
+      {
+        "label": "Institute of Physics · Henri Becquerel discovers radioactivity",
+        "url": "https://spark.iop.org/henri-becquerel-discovers-radioactivity"
+      },
+      {
+        "label": "BibNum · Historical analysis of Becquerel’s reports",
+        "url": "https://doi.org/10.4000/bibnum.848"
+      },
+      {
+        "label": "Royal Society of Chemistry · Discovery of radioactivity",
+        "url": "https://www.rsc.org/images/1%20Discovery%20of%20Radioactivity_tcm18-17763.pdf"
+      }
+    ]
+  }
+}

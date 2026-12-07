@@ -1,0 +1,98 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Searching for a moving star",
+        "paragraphs": [
+          "Michel Mayor and Didier Queloz used the ELODIE spectrograph at the Observatoire de Haute-Provence in France to search for small changes in the motions of nearby stars along the line of sight. A star and an orbiting companion both respond to each other’s gravity. Viewed over time, the stellar spectrum can shift first toward shorter wavelengths and then toward longer ones as the star moves toward and away from the observer. This is the Doppler effect. The shift can reveal a companion that contributes little or no light of its own to the spectrum.",
+          "Precision is essential because the regular change may be small compared with a star’s overall motion. A spectrograph has to compare the wavelengths of numerous spectral features across repeated observations. The observers also need to account for the motion of Earth and monitor variations of the instrument. Once the measurements can be placed on a common scale, a repeated pattern in velocity provides a clue that can be tested against additional observations and other explanations for a changing spectrum."
+        ]
+      },
+      {
+        "heading": "A large planet with a very short year",
+        "paragraphs": [
+          "The signal from 51 Pegasi repeated about once every four days. The scale of the stellar motion indicated a companion with a minimum mass comparable to that of a giant planet. A period that short around a Sun-like star puts the orbit much closer to the star than Mercury is to the Sun. Researchers had often used the Solar System as a guide, which made it natural to expect giant planets farther out. A close giant therefore presented a striking example of a configuration that existing searches and formation theories had to accommodate.",
+          "In the simplest interpretation, a measured velocity is only the component directed toward or away from us. If the orbit is seen at an inclination, some of the star’s motion lies across the sky and is absent from the measured radial velocity. The inferred minimum mass can accordingly differ from the true mass. This qualification leaves the repeated period and the basic evidence for a close companion in place. Other observations and independent teams can test for explanations involving the star itself."
+        ]
+      },
+      {
+        "heading": "The announcement in 1995",
+        "paragraphs": [
+          "Mayor and Queloz announced the discovery in October 1995, and their paper appeared in Nature the following month. Independent measurements quickly supported the result. The discovery is conventionally described as the first confirmed exoplanet around a Sun-like star. Planets orbiting a pulsar had already been identified. The narrower wording accurately reflects the difference between finding companions of a stellar remnant and finding one in a system with an ordinary Sun-like host."
+        ]
+      },
+      {
+        "heading": "A broader view of planetary systems",
+        "paragraphs": [
+          "The discovery gave momentum to surveys using precise radial velocities and stimulated new questions about how giant planets form and change orbits. Later observations revealed a diverse population of planets, and complementary methods such as transit measurements provided evidence about planetary sizes and atmospheres for some systems. The first measurements of 51 Pegasi focused on its star’s velocity. Their importance was that a well-calibrated, repeatable motion opened a way to test assumptions drawn from the one planetary system astronomers had known best."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Science · Nobel winners and exoplanets",
+        "url": "https://science.nasa.gov/universe/exoplanets/nobel-winners-changed-our-understanding-with-exoplanet-discovery/"
+      },
+      {
+        "label": "University of Geneva · Michel Mayor and Didier Queloz",
+        "url": "https://www.unige.ch/sciences/astro/en/news/michel-mayor-et-didier-queloz-laureats-du-prix-nobel-de-physique"
+      },
+      {
+        "label": "Michel Mayor · Nobel lecture",
+        "url": "https://www.nobelprize.org/uploads/2019/10/mayor-lecture.pdf"
+      },
+      {
+        "label": "Physics Today · Exoplanet trailblazers",
+        "url": "https://doi.org/10.1063/PT.3.4358"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ค้นหาดาวฤกษ์ที่เคลื่อนสลับทิศ",
+        "paragraphs": [
+          "มีแชล มายอร์และดีดีเย เกโลใช้เครื่องวัดสเปกตรัมเอโลดีที่หอดูดาวโอตพรอว็องส์ในฝรั่งเศส เพื่อตรวจการเปลี่ยนความเร็วแนวเล็งของดาวฤกษ์ใกล้เคียง ดาวฤกษ์กับวัตถุบริวารต่างตอบสนองต่อแรงโน้มถ่วงของอีกฝ่าย เมื่อวัดหลายครั้ง เส้นสเปกตรัมของดาวอาจสลับเลื่อนไปทางความยาวคลื่นสั้นและยาวตามการเคลื่อนเข้าหาหรือออกจากผู้สังเกต นี่คือปรากฏการณ์ดอปเพลอร์ การเลื่อนช่วยชี้ว่ามีบริวารได้แม้แสงของบริวารอ่อนเกินแยกจากแสงดาวโดยตรง",
+          "ความเที่ยงของการวัดมีความสำคัญ เพราะความเร็วที่เปลี่ยนตามคาบอาจมีขนาดเล็กเมื่อเทียบกับการเคลื่อนโดยรวมของดาว เครื่องวัดต้องเปรียบเทียบเส้นสเปกตรัมหลายตำแหน่งจากการสังเกตแต่ละครั้ง ผู้สังเกตยังต้องหักผลจากการเคลื่อนที่ของโลกและเฝ้าติดตามความเปลี่ยนแปลงของเครื่องมือ เมื่อนำค่าที่ได้มาอยู่บนมาตรฐานเดียวกัน รูปแบบที่เกิดซ้ำจึงใช้เป็นเบาะแสเพื่อทดสอบกับการวัดเพิ่มและคำอธิบายทางเลือก"
+        ]
+      },
+      {
+        "heading": "ดาวเคราะห์ยักษ์ที่มีหนึ่งปีเพียงไม่กี่วัน",
+        "paragraphs": [
+          "สัญญาณจากดาว 51 เพกาซีเกิดซ้ำราวสี่วัน การเคลื่อนของดาวบ่งชี้ว่าบริวารมีมวลขั้นต่ำใกล้กับดาวเคราะห์ยักษ์ คาบสั้นเช่นนั้นรอบดาวคล้ายดวงอาทิตย์หมายถึงวงโคจรอยู่ใกล้ดาวแม่มากกว่าที่ดาวพุธอยู่ใกล้ดวงอาทิตย์ นักวิจัยเคยใช้ระบบสุริยะเป็นกรณีตัวอย่างและคาดว่าจะพบดาวเคราะห์ยักษ์ในระยะไกล การพบดาวเคราะห์ยักษ์ที่โคจรชิดดาวแม่จึงเป็นตัวอย่างใหม่ที่การสำรวจและทฤษฎีการก่อตัวต้องอธิบาย",
+          "ความเร็วแนวเล็งคือองค์ประกอบที่พุ่งเข้าหาหรือออกจากผู้สังเกต หากระนาบวงโคจรเอียง การเคลื่อนส่วนหนึ่งอยู่ในระนาบท้องฟ้าและไม่รวมอยู่ในค่าที่วัด มวลขั้นต่ำที่คำนวณจึงอาจต่างจากมวลจริง ข้อจำกัดนี้ไม่ได้ลบคาบที่เกิดซ้ำหรือหลักฐานเบื้องต้นของบริวารวงโคจรใกล้ ผู้วิจัยคนอื่นสามารถตรวจจากเครื่องมือของตนและเปรียบเทียบกับคำอธิบายที่อาศัยสมบัติของดาวฤกษ์เอง"
+        ]
+      },
+      {
+        "heading": "การประกาศใน ค.ศ. 1995",
+        "paragraphs": [
+          "มายอร์กับเกโลประกาศผลในเดือนตุลาคม ค.ศ. 1995 และบทความตีพิมพ์ในวารสาร Nature ในเดือนถัดมา การวัดของทีมอื่นสนับสนุนผลในเวลาไม่นาน ปกติเรียกผลงานนี้ว่าการยืนยันดาวเคราะห์นอกระบบดวงแรกที่โคจรรอบดาวคล้ายดวงอาทิตย์ ก่อนหน้านั้นมีการระบุดาวเคราะห์ที่โคจรรอบพัลซาร์แล้ว การระบุชนิดดาวแม่จึงช่วยแยกประวัติการพบบริวารของซากดาวออกจากการพบบริวารรอบดาวฤกษ์คล้ายดวงอาทิตย์"
+        ]
+      },
+      {
+        "heading": "ความหลากหลายของระบบดาวเคราะห์",
+        "paragraphs": [
+          "การค้นพบส่งแรงให้โครงการสำรวจด้วยการวัดความเร็วแนวเล็งอย่างละเอียดและทำให้เกิดคำถามใหม่ว่าดาวเคราะห์ยักษ์ก่อตัวและเปลี่ยนวงโคจรอย่างไร การสังเกตภายหลังพบดาวเคราะห์หลายรูปแบบ วิธีอื่นอย่างการวัดแสงดาวที่ลดลงเมื่อดาวเคราะห์เคลื่อนผ่านหน้า ยังช่วยเพิ่มข้อมูลเรื่องขนาดและบรรยากาศในบางระบบ หลักฐานแรกของ 51 เพกาซี บี มาจากการวัดความเร็วของดาวแม่ จุดเปลี่ยนอยู่ที่การวัดการเคลื่อนซ้ำอย่างเที่ยงตรง ทำให้นักดาราศาสตร์ใช้ระบบอื่นตรวจสอบข้อสันนิษฐานที่ตั้งจากระบบสุริยะได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Science · Nobel winners and exoplanets",
+        "url": "https://science.nasa.gov/universe/exoplanets/nobel-winners-changed-our-understanding-with-exoplanet-discovery/"
+      },
+      {
+        "label": "University of Geneva · Michel Mayor and Didier Queloz",
+        "url": "https://www.unige.ch/sciences/astro/en/news/michel-mayor-et-didier-queloz-laureats-du-prix-nobel-de-physique"
+      },
+      {
+        "label": "Michel Mayor · Nobel lecture",
+        "url": "https://www.nobelprize.org/uploads/2019/10/mayor-lecture.pdf"
+      },
+      {
+        "label": "Physics Today · Exoplanet trailblazers",
+        "url": "https://doi.org/10.1063/PT.3.4358"
+      }
+    ]
+  }
+}

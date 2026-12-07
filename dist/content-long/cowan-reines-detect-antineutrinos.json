@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A particle inferred from missing energy",
+        "paragraphs": [
+          "Measurements of beta decay presented a difficult question. Electrons emitted by a given decay could leave with a range of energies. If a decay had only the products then identified, sharing energy and momentum among them could not readily account for the observed range. Wolfgang Pauli proposed in 1930 that an additional electrically neutral particle carried away some energy and momentum. Enrico Fermi subsequently incorporated the idea into a quantitative theory of beta decay. The particle’s interaction with ordinary material was expected to be very weak, however, which made a laboratory detection unusually demanding.",
+          "The early proposal was an inference from features of other particles. To confirm it with a new experiment, physicists needed an abundant source of the proposed particle and a reaction that would leave detectable products. The question was whether the particle could arrive from outside the detector and interact there, producing a characteristic signature. That test would provide a different sort of evidence from the electron spectra that originally motivated the idea."
+        ]
+      },
+      {
+        "heading": "A reactor and a distinctive sequence of signals",
+        "paragraphs": [
+          "Clyde Cowan, Frederick Reines and their colleagues used a reactor at the Savannah River site in South Carolina as their source. Beta decays following fission released numerous particles now classified as electron antineutrinos. Occasionally an antineutrino interacted with a proton, producing a positron and a neutron. The positron soon annihilated with an electron and produced a prompt signal. The neutron took longer to slow and be captured, creating a second signal after a short delay.",
+          "The purpose of registering both signals was to reduce false identifications. An unrelated event can generate a burst of light in a detector. Two signals in an expected sequence, with the timing and other properties consistent with the predicted reaction, provide a more specific signature. The team also examined how the rate changed with reactor operation, providing an independent way to judge whether the excess events came from the source. The experiment depended on statistical evidence from the whole dataset as well as the physical characteristics of individual candidate events."
+        ]
+      },
+      {
+        "heading": "From tentative evidence to the 1956 report",
+        "paragraphs": [
+          "The group conducted an earlier trial at Hanford in 1953. That experiment left uncertainty about how convincingly the result could be distinguished from background events. The later apparatus at Savannah River improved their ability to identify the prompt and delayed signals. Cowan, Reines and colleagues published the confirmation in 1956 and notified Pauli. The date on the timeline marks that confirmation. The original prediction, trial measurements and final report were separated by years of development."
+        ]
+      },
+      {
+        "heading": "Why the discovery opened a new field",
+        "paragraphs": [
+          "The result showed that an exceptionally weak interaction could be observed through an indirect but repeatable signature. Subsequent experiments distinguished other types of neutrinos and measured their behavior from the Sun, the atmosphere, accelerators and reactors. Work on neutrino oscillations later established that the particle types produced and detected by interactions can change as neutrinos travel, evidence that neutrinos have nonzero masses. These later observations addressed questions different from the Savannah River test. The 1956 milestone supplied the experimental starting point for treating neutrinos as messengers from specific sources and as subjects of precision measurements in their own right."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science · Detection of the Free Neutrino, 1956",
+        "url": "https://www.nssp.uni-saarland.de/lehre/Vorlesung/Kernphysik_SS19/History/Papers/Cowan_Reines.pdf"
+      },
+      {
+        "label": "Nature · The Neutrino",
+        "url": "https://www.nature.com/articles/178446a0"
+      },
+      {
+        "label": "Nobel Prize · Scientific background on neutrino oscillations",
+        "url": "https://www.nobelprize.org/uploads/2017/09/advanced-physicsprize2015.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "อนุภาคที่อนุมานจากพลังงานที่ดูเหมือนหายไป",
+        "paragraphs": [
+          "การวัดการสลายแบบบีตาพบว่าอิเล็กตรอนที่ออกจากการสลายชนิดหนึ่งมีพลังงานได้หลายค่า หากมีเพียงผลิตผลที่รู้จักในขณะนั้น การแบ่งพลังงานกับโมเมนตัมระหว่างผลิตผลเหล่านั้นอธิบายช่วงค่าที่พบได้ยาก ใน ค.ศ. 1930 ว็อล์ฟกัง เพาลีเสนอว่ามีอนุภาคเป็นกลางทางไฟฟ้าอีกชนิดพาพลังงานกับโมเมนตัมบางส่วนไป ต่อมาเอนรีโก แฟร์มีนำแนวคิดนี้เข้าไว้ในทฤษฎีการสลายแบบบีตาที่ใช้คำนวณได้ นักฟิสิกส์คาดว่าอนุภาคชนิดนี้เกิดปฏิสัมพันธ์กับสสารได้ยากมาก การออกแบบวิธีตรวจจึงเป็นโจทย์ท้าทาย",
+          "ข้อเสนอเดิมมาจากการอนุมานจากพฤติกรรมของอนุภาคอื่น การทดลองยืนยันต้องอาศัยแหล่งที่ให้อนุภาคจำนวนมากและปฏิกิริยาที่มีผลผลิตตรวจจับได้ คำถามคืออนุภาคจะเดินทางจากภายนอกตัวตรวจแล้วเกิดปฏิกิริยาในตัวตรวจได้หรือไม่ หากพบลายสัญญาณที่กำหนดไว้ได้ ก็จะมีหลักฐานอีกแบบหนึ่งเพิ่มจากช่วงพลังงานของอิเล็กตรอน"
+        ]
+      },
+      {
+        "heading": "เครื่องปฏิกรณ์และคู่สัญญาณที่เกิดตามลำดับ",
+        "paragraphs": [
+          "ไคลด์ โคแวน เฟรเดอริก ไรน์ส และคณะใช้เครื่องปฏิกรณ์ที่ซาวันนาห์ริเวอร์ในรัฐเซาท์แคโรไลนาเป็นแหล่งอนุภาค การสลายแบบบีตาที่เกิดตามหลังฟิชชันปล่อยอนุภาคที่ปัจจุบันเรียกว่าแอนตินิวทริโนอิเล็กตรอนจำนวนมาก บางครั้งแอนตินิวทริโนทำปฏิกิริยากับโปรตอนและให้โพซิตรอนกับนิวตรอน โพซิตรอนทำลายล้างกับอิเล็กตรอนในเวลาไม่นานและให้สัญญาณช่วงแรก ส่วนนิวตรอนต้องใช้เวลาชะลอตัวก่อนถูกจับและสร้างสัญญาณที่สอง",
+          "จุดประสงค์ของการตรวจสองช่วงคือช่วยลดโอกาสเข้าใจผิด เหตุการณ์ที่ไม่เกี่ยวกันอาจทำให้เกิดแสงวาบเพียงครั้งเดียว แต่สัญญาณสองช่วงที่มีเวลาและลักษณะตรงกับปฏิกิริยาที่ทำนายไว้ช่วยชี้ต้นเหตุได้เจาะจงกว่า คณะยังเปรียบเทียบว่าอัตราเหตุการณ์เปลี่ยนอย่างไรระหว่างเดินและหยุดเครื่องปฏิกรณ์ เพื่อทดสอบว่าจำนวนเหตุการณ์ส่วนเกินมาจากแหล่งนั้น การทดลองจึงใช้ทั้งสถิติหลายเหตุการณ์และลักษณะเฉพาะของสัญญาณคู่ที่ตรวจพบ"
+        ]
+      },
+      {
+        "heading": "จากผลเบื้องต้นสู่รายงาน ค.ศ. 1956",
+        "paragraphs": [
+          "กลุ่มทดลองที่แฮนฟอร์ดมาก่อนใน ค.ศ. 1953 แต่ผลระยะแรกยังมีความไม่แน่นอนในการแยกจากสัญญาณพื้นหลัง อุปกรณ์ระยะถัดมาที่ซาวันนาห์ริเวอร์ช่วยให้ตรวจการจับคู่สัญญาณทันทีและสัญญาณล่าช้าได้ดีขึ้น โคแวน ไรน์ส และเพื่อนร่วมงานตีพิมพ์ผลยืนยันใน ค.ศ. 1956 และแจ้งผลให้เพาลีทราบ ปีบนไทม์ไลน์อ้างถึงรายงานยืนยันหลังผ่านการพัฒนาเครื่องมือและการทดลองหลายรอบ"
+        ]
+      },
+      {
+        "heading": "จุดเริ่มต้นของฟิสิกส์นิวทริโนเชิงทดลอง",
+        "paragraphs": [
+          "ผลยืนยันแสดงว่าปฏิสัมพันธ์ที่เกิดยากมากยังตรวจได้ด้วยสัญญาณทางอ้อมที่ทำซ้ำได้ ทีมรุ่นหลังแยกชนิดนิวทริโนเพิ่มเติม และวัดอนุภาคจากดวงอาทิตย์ บรรยากาศ เครื่องเร่ง และเครื่องปฏิกรณ์ งานเรื่องการสั่นของนิวทริโนพบว่าชนิดที่ตรวจได้เปลี่ยนเมื่ออนุภาคเดินทาง และเป็นหลักฐานว่านิวทริโนมีมวลที่ไม่เป็นศูนย์ งานต่อยอดเหล่านี้ตอบคำถามต่างจากการทดลองที่ซาวันนาห์ริเวอร์ หมุดหมาย ค.ศ. 1956 เป็นจุดเริ่มของการนำนิวทริโนมาใช้ศึกษาต้นกำเนิดของอนุภาค ตลอดจนวัดสมบัติของอนุภาคเอง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Science · Detection of the Free Neutrino, 1956",
+        "url": "https://www.nssp.uni-saarland.de/lehre/Vorlesung/Kernphysik_SS19/History/Papers/Cowan_Reines.pdf"
+      },
+      {
+        "label": "Nature · The Neutrino",
+        "url": "https://www.nature.com/articles/178446a0"
+      },
+      {
+        "label": "Nobel Prize · Scientific background on neutrino oscillations",
+        "url": "https://www.nobelprize.org/uploads/2017/09/advanced-physicsprize2015.pdf"
+      }
+    ]
+  }
+}

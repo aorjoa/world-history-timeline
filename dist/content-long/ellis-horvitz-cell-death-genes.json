@@ -1,0 +1,91 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Development removes cells as well as making them",
+        "paragraphs": [
+          "The development of an animal depends on the right cells forming in the right places. It can also depend on some cells disappearing at predictable times. The death of such a cell might at first seem like an occasional accident caused by its surroundings. A different explanation was that the animal’s developmental processes included organized means for particular cells to die. Evidence for that interpretation required a way to track individual cells and see whether specific changes in the organism altered its usual pattern of deaths."
+        ]
+      },
+      {
+        "heading": "A worm with a reproducible cell lineage",
+        "paragraphs": [
+          "The small transparent nematode Caenorhabditis elegans became a model for studying development through the work of Sydney Brenner and others. John Sulston and colleagues followed individual cells as they divided, differentiated or disappeared. Their observations produced a lineage map in which recurring deaths could be recognized. Researchers could then ask a more precise question than whether worms sometimes lost cells. They could identify which cells typically died, at which point they disappeared, and whether those same cells persisted when the animal carried a particular genetic change.",
+          "Hilary Ellis and Robert Horvitz published a genetic study in 1986. In worms with mutations in genes designated ced-3 or ced-4, many cells that normally die during development survived. The result showed that destruction of those cells required the action of specific genes. Other changes affected the treatment of dead cells or changed which cells died, helping to separate execution of cell death from recognition and removal of the remains. The distinction mattered because two animals with unusual observations under a microscope might have defects at quite different stages of the process."
+        ]
+      },
+      {
+        "heading": "A conserved mechanism, with differences",
+        "paragraphs": [
+          "Further studies connected the genes with molecular functions and identified related components in other animals. Mammalian cells have protein families that take part in signaling and carrying out forms of programmed cell death. The parallels gave the worm experiments significance beyond one laboratory species. They also illustrate why the results cannot be reduced to the idea of one universal switch. Different organisms and tissues use related molecular machinery with different controls, and cells can die through more than one process.",
+          "Programmed cell death can shape structures as an organism develops and can contribute to tissue homeostasis later in life. If the balance between the production and removal of cells changes, there may be consequences for disease. The genetic experiments supplied a framework for investigating those conditions, not an immediate explanation of every tissue injury or a simple medical intervention. They demonstrated that death can be triggered through normal biological mechanisms as part of the life of a multicellular organism."
+        ]
+      },
+      {
+        "heading": "Where this milestone fits",
+        "paragraphs": [
+          "Brenner, Horvitz and Sulston shared the Nobel Prize in 2002 for discoveries concerning genetic regulation of organ development and programmed cell death. The timeline marks the 1986 study because it offered the critical comparison between a predictable developmental pattern and specific inherited changes that altered it. Observations mapped the event first. Genetics then established that the cells’ fate was subject to a mechanism that could be studied experimentally.",
+          "By identifying animals in which the expected deaths failed, the investigators could study death as a reproducible feature of development rather than simply count damaged tissue."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cell · Genetic Control of Programmed Cell Death",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3955651/"
+      },
+      {
+        "label": "Nobel Prize · Cell Development and Programmed Cell Death",
+        "url": "https://www.nobelprize.org/prizes/medicine/2002/press-release/"
+      },
+      {
+        "label": "Caltech · Full Text of Ellis and Horvitz’s Paper",
+        "url": "https://www.its.caltech.edu/~bich113/PDFs/Section%20papers/Ellis_Horowitz_1986.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "การพัฒนาต้องสร้างและนำเซลล์ออก",
+        "paragraphs": [
+          "การพัฒนาของสัตว์ต้องสร้างเซลล์ที่เหมาะสมในตำแหน่งและเวลาที่เหมาะสม และบางช่วงยังต้องให้เซลล์บางกลุ่มหายไปตามแบบแผน การตายของเซลล์อาจดูเหมือนเหตุบังเอิญจากสภาพรอบตัว แต่อีกคำอธิบายหนึ่งคือสิ่งมีชีวิตมีกระบวนการจัดการให้เซลล์เฉพาะตายเมื่อถึงเวลา นักวิจัยจะประเมินคำอธิบายนี้ได้ต่อเมื่อสามารถติดตามเซลล์แต่ละตัว และดูว่าการเปลี่ยนแปลงเฉพาะภายในสิ่งมีชีวิตทำให้ลำดับการตายผิดจากแบบปกติหรือไม่"
+        ]
+      },
+      {
+        "heading": "หนอนตัวกลมที่ติดตามสายเซลล์ได้",
+        "paragraphs": [
+          "หนอนตัวกลมขนาดเล็กและโปร่งใสชื่อซีเอเลแกนส์กลายเป็นแบบจำลองสำหรับศึกษาพัฒนาการจากงานของซิดนีย์ เบรนเนอร์และนักวิจัยคนอื่น จอห์น ซัลสตันและคณะติดตามเซลล์ขณะแบ่งตัว เปลี่ยนหน้าที่ หรือหายไป ข้อสังเกตนี้ให้แผนผังสายเซลล์ซึ่งเห็นการตายซ้ำในตำแหน่งและช่วงเวลาเดิม นักวิจัยจึงถามได้ละเอียดขึ้นว่าเซลล์ใดตายตามปกติ เมื่อใด และหากหนอนมียีนที่เปลี่ยนไป เซลล์ตัวเดียวกันยังคงอยู่หรือไม่",
+          "ฮิลารี เอลลิสและโรเบิร์ต ฮอร์วิตซ์ตีพิมพ์งานพันธุศาสตร์ใน ค.ศ. 1986 พวกเขาพบว่าในหนอนที่มียีน ced-3 หรือ ced-4 กลายพันธุ์ เซลล์จำนวนมากที่ควรตายระหว่างการพัฒนากลับอยู่รอด ผลนี้แสดงว่าการกำจัดเซลล์ดังกล่าวต้องอาศัยการทำงานของยีนเฉพาะ การเปลี่ยนแปลงแบบอื่นส่งผลต่อการจัดการซากหรือเปลี่ยนว่าเซลล์ใดตาย จึงช่วยแยกการทำให้เซลล์ตายออกจากการตรวจจับและเก็บซาก หากเห็นภาพผิดปกติคล้ายกันผ่านกล้องจุลทรรศน์ สาเหตุอาจอยู่คนละขั้นของกระบวนการ"
+        ]
+      },
+      {
+        "heading": "กลไกที่พบร่วมกันและความแตกต่าง",
+        "paragraphs": [
+          "งานต่อมาเชื่อมยีนเหล่านี้กับหน้าที่ระดับโมเลกุลและพบองค์ประกอบที่มีความสัมพันธ์กันในสัตว์อื่น เซลล์สัตว์เลี้ยงลูกด้วยนมมีกลุ่มโปรตีนที่มีส่วนรับส่งสัญญาณและดำเนินการตายของเซลล์บางแบบ ความคล้ายนี้ทำให้งานในหนอนมีความหมายต่อชีววิทยาของสัตว์กว้างขึ้น แต่สิ่งมีชีวิตและเนื้อเยื่อแต่ละชนิดควบคุมเครื่องมือที่คล้ายกันต่างกัน การตายของเซลล์ยังเกิดได้หลายกระบวนการ จึงต้องพิจารณาหลักฐานของระบบนั้นเมื่อจะใช้คำอธิบายจากแบบจำลอง",
+          "การตายของเซลล์ตามโปรแกรมช่วยจัดรูปร่างเนื้อเยื่อระหว่างการพัฒนาและรักษาสมดุลของเนื้อเยื่อเมื่อโตแล้ว หากสมดุลระหว่างการสร้างกับการกำจัดเซลล์เปลี่ยนไป อาจมีผลต่อโรค งานพันธุศาสตร์ให้กรอบตั้งคำถามเกี่ยวกับภาวะเหล่านั้น และแสดงว่าการตายของเซลล์บางส่วนสามารถเป็นหน้าที่ปกติในชีวิตของสิ่งมีชีวิตหลายเซลล์ รายละเอียดของการบาดเจ็บหรือความผิดปกติแต่ละแบบต้องใช้หลักฐานทางชีววิทยาของภาวะนั้นเพิ่มเติม"
+        ]
+      },
+      {
+        "heading": "ตำแหน่งของงานในไทม์ไลน์",
+        "paragraphs": [
+          "เบรนเนอร์ ฮอร์วิตซ์ และซัลสตันได้รับรางวัลโนเบลร่วมกันใน ค.ศ. 2002 สำหรับการค้นพบเรื่องการควบคุมพัฒนาการของอวัยวะและการตายของเซลล์ตามโปรแกรม ไทม์ไลน์ใช้ปี ค.ศ. 1986 เพราะงานชิ้นนั้นเปรียบเทียบแบบแผนการพัฒนาที่เกิดซ้ำกับความเปลี่ยนแปลงของยีนที่ทำให้ผลต่างออกไป การสังเกตช่วยบอกก่อนว่าเซลล์ใดหายไป ต่อมาพันธุศาสตร์แสดงว่าชะตาของเซลล์เหล่านั้นอยู่ภายใต้กลไกที่ทดสอบได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cell · Genetic Control of Programmed Cell Death",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3955651/"
+      },
+      {
+        "label": "Nobel Prize · Cell Development and Programmed Cell Death",
+        "url": "https://www.nobelprize.org/prizes/medicine/2002/press-release/"
+      },
+      {
+        "label": "Caltech · Full Text of Ellis and Horvitz’s Paper",
+        "url": "https://www.its.caltech.edu/~bich113/PDFs/Section%20papers/Ellis_Horowitz_1986.pdf"
+      }
+    ]
+  }
+}

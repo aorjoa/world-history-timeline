@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A small discrepancy with a consistent sign",
+        "paragraphs": [
+          "In the early 1890s Lord Rayleigh compared the density of nitrogen taken from the atmosphere with that of nitrogen prepared from chemical compounds. The atmospheric sample was slightly denser. Since both samples were expected to contain the same substance, the repeatable difference called for an explanation. It mattered that repeated measurements did not merely scatter near the same value. The result changed with the source of the gas. A plausible possibility was that one sample still contained something that ordinary preparation had left behind. Before making that argument, a researcher had to check for ordinary sources of error in producing, cleaning, and weighing the gases."
+        ]
+      },
+      {
+        "heading": "What was hiding in the air",
+        "paragraphs": [
+          "Rayleigh and the chemist William Ramsay took different approaches to removing nitrogen from air. After expected components had been eliminated, a residual gas remained. A comparable residual fraction could not be obtained in the same way from the chemical nitrogen sample. The residue was heavier than nitrogen and unusually reluctant to react. If atmospheric nitrogen carried a little of this heavier material, its density would be higher than the density of nitrogen taken from compounds. This gave a unified explanation for a measurement that had seemed very narrow. The new gas also displayed its own spectrum, giving an independent way to recognize it by the light it emitted under excitation."
+        ]
+      },
+      {
+        "heading": "The date and the name",
+        "paragraphs": [
+          "The year 1894 marks the discovery, and Rayleigh and Ramsay presented their full joint account to the Royal Society in 1895. They named the gas argon, invoking its apparent inactivity. Naming followed characterization: a trace of unidentified residue alone could have been an impurity picked up from a container or handling. Comparing measurements and finding repeated distinctive behavior made a claim about a new atmospheric constituent credible. That sequence is one reason why the event appears in the history of both chemistry and physics. The density anomaly, the chemical work that separated the residue, and the physical measurements of that residue belong to the same investigation."
+        ]
+      },
+      {
+        "heading": "An extra place in the periodic table",
+        "paragraphs": [
+          "The periodic system arranged elements by a pattern of relationships. Argon presented a classification problem because the gas resisted reactions that might have placed it alongside familiar families. During the rest of the decade Ramsay and collaborators identified additional gases that had similar chemical behavior. Once a family could be recognized, it was possible to add a group to the table. In the modern table argon belongs in group 18, the noble gases. Their occupied outer electron shells provide an explanation for their low chemical reactivity that the investigators of 1894 did not yet have. The revised table admitted a new class while retaining the organizing pattern."
+        ]
+      },
+      {
+        "heading": "Why a residual fraction mattered",
+        "paragraphs": [
+          "Argon constitutes just under one percent of dry air. Even this small amount is sufficient to shift the density of a sample from which oxygen and other constituents have been removed. Its reluctance to react, useful in applications that need a protective atmosphere, also explains why it could escape detection by experiments that searched mainly for reaction products. The episode shows how a property that hides a substance in one kind of experiment can expose it in another. Rayleigh’s balance and Ramsay’s separation work brought the same overlooked gas into view through different routes."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Society of Chemistry · Development of the periodic table",
+        "url": "https://periodic-table.rsc.org/history/about"
+      },
+      {
+        "label": "J. M. Thomas · Rayleigh and Ramsay",
+        "url": "https://www.chem.pmf.unizg.hr/_download/repository/12_Thomas_Rayleigh_Ramsay.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ความต่างเล็กน้อยที่เกิดซ้ำ",
+        "paragraphs": [
+          "ต้นทศวรรษ 1890 ลอร์ดเรย์ลีเปรียบเทียบความหนาแน่นของไนโตรเจนที่ได้จากบรรยากาศกับก๊าซไนโตรเจนที่เตรียมจากสารประกอบ ตัวอย่างจากอากาศมีความหนาแน่นสูงกว่าเล็กน้อย ทั้งสองควรเป็นสารเดียวกัน การพบความต่างซ้ำและไปในทิศทางเดียวกันจึงตั้งคำถามว่าตัวอย่างอาจมีองค์ประกอบไม่เหมือนกัน ก่อนสรุปว่าพบสารที่ไม่รู้จัก นักทดลองต้องพิจารณาความคลาดเคลื่อนจากเครื่องชั่ง ภาชนะ วิธีเตรียม และการกำจัดสารปนอยู่ ความต่างที่ยังปรากฏตามแหล่งของตัวอย่างแม้ตรวจซ้ำแล้วมีน้ำหนักมากกว่าค่าที่วัดได้เพียงครั้งเดียว"
+        ]
+      },
+      {
+        "heading": "สิ่งที่หลงเหลือในอากาศ",
+        "paragraphs": [
+          "เรย์ลีและวิลเลียม แรมซีย์ใช้วิธีต่างกันในการกำจัดไนโตรเจนจากอากาศ เมื่อเอาก๊าซที่คาดว่ามีอยู่เดิมออกแล้ว ยังมีก๊าซส่วนหนึ่งเหลืออยู่ ทำแบบเดียวกันกับไนโตรเจนที่เตรียมจากสารประกอบแล้วไม่พบส่วนตกค้างในสัดส่วนเช่นนั้น ก๊าซที่เหลือหนักกว่าไนโตรเจนและทำปฏิกิริยาเคมีได้ยาก หากมันปะปนอยู่กับไนโตรเจนจากอากาศเพียงเล็กน้อย ค่าความหนาแน่นของตัวอย่างจากอากาศก็จะสูงขึ้นได้ นักวิจัยยังตรวจลักษณะของแสงที่ก๊าซปล่อยออกมาเมื่อได้รับพลังงาน เส้นสเปกตรัมเฉพาะตัวทำให้มีวิธีบ่งชี้ชนิดของก๊าซที่ไม่ต้องอาศัยการชั่งน้ำหนักเพียงทางเดียว"
+        ]
+      },
+      {
+        "heading": "จากก๊าซตกค้างเป็นธาตุที่มีชื่อ",
+        "paragraphs": [
+          "ไทม์ไลน์ใช้ ค.ศ. 1894 เป็นปีที่ค้นพบ ส่วนรายงานร่วมฉบับเต็มนำเสนอต่อราชสมาคมใน ค.ศ. 1895 ชื่ออาร์กอนสื่อถึงความไม่ว่องไว ก๊าซที่เหลือในภาชนะอาจเป็นสารเจือปนจากการเตรียมตัวอย่างได้ การระบุว่าเป็นองค์ประกอบของอากาศจึงต้องมีหลักฐานหลายด้านประกอบกัน ทั้งการพบซ้ำ ความสัมพันธ์กับแหล่งอากาศ และสมบัติต่างจากธาตุที่รู้จัก งานนี้เกิดขึ้นตรงจุดบรรจบระหว่างเคมีกับฟิสิกส์ เพราะต้องใช้ทั้งการแยกวัสดุด้วยการทดสอบสมบัติและการวัดเชิงปริมาณให้ละเอียดพอจะเห็นความต่างที่มีขนาดเล็ก"
+        ]
+      },
+      {
+        "heading": "ที่ว่างในตารางธาตุ",
+        "paragraphs": [
+          "ตารางธาตุรวบรวมธาตุตามแบบแผนของสมบัติ อาร์กอนจัดเข้ากลุ่มเดิมได้ยาก เพราะแทบไม่เกิดปฏิกิริยาแบบที่ใช้เทียบธาตุอื่น ในช่วงต่อมาของทศวรรษเดียวกัน แรมซีย์กับผู้ร่วมงานพบก๊าซอื่นที่มีพฤติกรรมคล้ายกัน ความคล้ายนี้ช่วยให้ยอมรับว่าก๊าซเหล่านั้นจัดเป็นครอบครัวอีกกลุ่มหนึ่ง ปัจจุบันอาร์กอนอยู่ในหมู่ 18 หรือกลุ่มก๊าซมีตระกูล การอธิบายว่าชั้นอิเล็กตรอนวงนอกอยู่ในสภาพที่ทำให้เกิดปฏิกิริยาได้ยากเป็นความรู้ที่มาทีหลัง นักวิจัยในคริสต์ศตวรรษที่สิบเก้าต้องจัดระบบจากหลักฐานที่สังเกตได้ในเวลานั้น"
+        ]
+      },
+      {
+        "heading": "สิ่งที่การทดลองต่างชนิดช่วยกันเปิดเผย",
+        "paragraphs": [
+          "อาร์กอนมีปริมาณต่ำกว่าร้อยละหนึ่งเล็กน้อยในอากาศแห้ง ปริมาณเท่านี้ทำให้ความหนาแน่นของส่วนที่เหลือหลังเอาองค์ประกอบสำคัญอื่นออกเปลี่ยนไปได้ ความไม่ว่องไวต่อปฏิกิริยา ซึ่งภายหลังมีประโยชน์เมื่อจำเป็นต้องมีบรรยากาศป้องกัน ยังอธิบายได้ว่าทำไมการทดลองที่มองหาผลิตผลจากปฏิกิริยาจึงอาจไม่พบมัน เครื่องชั่งและการแยกก๊าซเผยสารเดียวกันด้วยหลักฐานคนละชนิด กรณีนี้เป็นตัวอย่างของการตรวจสอบผลต่างเล็ก ๆ ที่เกิดซ้ำ และแสดงว่าสมบัติที่ทำให้สารหนึ่งถูกมองข้ามด้วยวิธีแรกอาจกลายเป็นจุดสังเกตเมื่อใช้วิธีที่สอง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal Society of Chemistry · Development of the periodic table",
+        "url": "https://periodic-table.rsc.org/history/about"
+      },
+      {
+        "label": "J. M. Thomas · Rayleigh and Ramsay",
+        "url": "https://www.chem.pmf.unizg.hr/_download/repository/12_Thomas_Rayleigh_Ramsay.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "An unexpected glow",
+        "paragraphs": [
+          "In November 1895, Wilhelm Conrad Röntgen was studying electrical discharges in a glass tube in Würzburg. Work on such tubes was already part of an active field of research. When a voltage was applied, the tube could produce visible effects, and experimenters studied how those effects changed with their apparatus. In Röntgen’s experiment, something affected a fluorescent screen outside the covered tube. The screen glowed even with ordinary visible light from the tube blocked. This result suggested that an invisible influence could travel away from the apparatus and interact with other materials.",
+          "Röntgen investigated what stood between the tube and the screen. Some objects cast stronger shadows than others, and the effect could register on a photographic plate. The photographic plates were especially useful because they preserved a pattern after the experiment ended. Colleagues could inspect an image independently instead of relying on a description of a brief glow. The letter X indicated that the nature of the radiation was still unknown. The name captured a stage of inquiry in which the effect was repeatable before its underlying physics was settled."
+        ]
+      },
+      {
+        "heading": "Why a hand could cast a revealing shadow",
+        "paragraphs": [
+          "A radiograph depends on differences in how much radiation reaches the detector. The beam can enter a hand, but its intensity is reduced differently by the tissues, bones and any metal it encounters. A ring and the bones therefore stand out in a projection. The familiar early image of a hand with a ring made the reach of the discovery apparent to people outside physics. A surface view ordinarily conceals the relationship between bones and soft tissue, whereas the new image allowed the outline of the bones to be examined while the hand stayed intact.",
+          "A projection collapses depth into a flat picture. Two objects at different distances can overlap in the finished image, and the arrangement of source, object and detector influences magnification and sharpness. Those constraints help explain why a radiograph must be interpreted rather than simply looked through like a transparent window. Later instruments gave physicians more control over image geometry and contrast. Computed tomography would eventually recover information about depth by combining measurements taken at multiple angles."
+        ]
+      },
+      {
+        "heading": "A form of electromagnetic radiation",
+        "paragraphs": [
+          "Subsequent experiments established that X-rays are electromagnetic radiation with wavelengths shorter than those of visible light. Their development illuminates how scientists connect a new effect with familiar theory. The first experiments established penetration, fluorescence and photographic effects. They did not measure every property that a modern account includes. Later work on diffraction and scattering provided ways to measure wavelengths, probe crystal structure and explore the quantum properties of radiation."
+        ]
+      },
+      {
+        "heading": "From the experiment to the clinic and laboratory",
+        "paragraphs": [
+          "The discovery spread quickly, and early radiographs were made to examine fractures and locate objects hidden in a body. The medical community also had to learn about exposure and the possibility of injury. Diagnostic practices evolved through changes in detector sensitivity, shielding and control of exposure. X-rays similarly became a tool outside medicine. The fact that their wavelengths are comparable to distances between atoms allows researchers to work out arrangements in crystals from their diffraction patterns. The connection between the Würzburg experiment and later structural science lies in a general discovery with specific observable effects, which researchers in several fields could measure and put to work."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · The discovery of X-rays",
+        "url": "https://educationalgames-staging.nobelprize.org/educational/physics/x-rays/history.php"
+      },
+      {
+        "label": "Nobel Prize · X-rays, what are they?",
+        "url": "https://educationalgames-staging.nobelprize.org/educational/physics/x-rays/what.html"
+      },
+      {
+        "label": "Japan Atomic Energy Agency · Historical review",
+        "url": "https://jopss.jaea.go.jp/pdfdata/JAEA-Review-2014-044.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "แสงเรืองที่เกิดนอกหลอด",
+        "paragraphs": [
+          "ในเดือนพฤศจิกายน ค.ศ. 1895 วิลเฮล์ม คอนราด เรินต์เกนกำลังศึกษาการปล่อยประจุไฟฟ้าในหลอดแก้วที่เมืองเวือร์ซบวร์ก งานวิจัยเกี่ยวกับหลอดประเภทนี้กำลังพัฒนา นักทดลองจ่ายความต่างศักย์และเฝ้าดูว่าการเรืองแสงกับผลอื่นเปลี่ยนไปอย่างไรตามลักษณะเครื่องมือ ในการทดลองครั้งนี้เรินต์เกนพบว่าฉากเรืองแสงนอกหลอดยังสว่างขึ้นเมื่อคลุมส่วนที่ปล่อยแสงจากหลอดไว้แล้ว ผลดังกล่าวทำให้เขาตรวจต่อว่ามีสิ่งที่ตามองไม่เห็นเดินทางออกจากหลอดและส่งผลต่อวัสดุภายนอกหรือไม่",
+          "เขาทดลองเปลี่ยนสิ่งที่คั่นระหว่างหลอดกับฉาก วัสดุบางอย่างทำให้เงาปรากฏชัดกว่าวัสดุอื่น ทั้งยังบันทึกเงาลงบนแผ่นถ่ายภาพได้ แผ่นถ่ายภาพสำคัญเพราะรักษาลวดลายไว้หลังจบการทดลอง เพื่อนร่วมงานจึงตรวจรายละเอียดในภาพเองได้โดยไม่ต้องอาศัยคำบรรยายแสงวาบที่เห็นเพียงชั่วครู่ อักษรเอกซ์ในชื่อรังสีหมายถึงสิ่งที่ยังไม่ทราบลักษณะ งานระยะแรกยืนยันผลที่ทำซ้ำได้ก่อนจะอธิบายกลไกทางฟิสิกส์ครบถ้วน"
+        ]
+      },
+      {
+        "heading": "เหตุใดจึงเห็นกระดูกมือในภาพ",
+        "paragraphs": [
+          "ภาพรังสีเกิดจากปริมาณรังสีที่ไปถึงตัวรับไม่เท่ากันในแต่ละจุด ลำรังสีผ่านเข้าไปในมือได้ แต่เนื้อเยื่ออ่อน กระดูก และโลหะลดความเข้มได้ต่างกัน แหวนกับกระดูกจึงเห็นชัดในเงาฉาย ภาพมือสวมแหวนในยุคแรกช่วยให้คนที่ไม่ได้ทำงานด้านฟิสิกส์เห็นประโยชน์ของรังสีชนิดใหม่ การมองจากผิวหนังไม่เผยความสัมพันธ์ระหว่างกระดูกกับเนื้อเยื่อโดยตรง แต่ภาพทำให้ตรวจแนวกระดูกได้โดยไม่ต้องเปิดผิวหนัง",
+          "ภาพฉายรวมข้อมูลความลึกลงบนพื้นผิวเรียบ วัตถุคนละระยะจึงอาจซ้อนกัน และตำแหน่งของต้นกำเนิดรังสี วัตถุ กับตัวรับส่งผลต่อขนาดและความคมชัด ผู้อ่านภาพต้องคำนึงถึงระยะและมุมที่ถ่ายเพื่อแปลความหมาย เครื่องมือในเวลาต่อมาช่วยควบคุมเรขาคณิตของภาพและความต่างระดับความเข้ม ส่วนการถ่ายภาพตัดขวางด้วยคอมพิวเตอร์อาศัยการวัดจากหลายมุมเพื่อคำนวณกลับเป็นข้อมูลความลึก"
+        ]
+      },
+      {
+        "heading": "ตำแหน่งในสเปกตรัมแม่เหล็กไฟฟ้า",
+        "paragraphs": [
+          "การทดลองภายหลังแสดงว่ารังสีเอกซ์เป็นคลื่นแม่เหล็กไฟฟ้าที่มีความยาวคลื่นสั้นกว่าแสงที่มองเห็น งานระยะแรกยืนยันการทะลุผ่าน การเรืองแสง และการเกิดภาพบนแผ่นไวแสง ส่วนเทคนิคการเลี้ยวเบนและการกระเจิงที่พัฒนาภายหลังทำให้วัดความยาวคลื่น ศึกษาการจัดเรียงในผลึก และทดสอบคุณสมบัติควอนตัมของรังสีได้ การจัดรังสีเอกซ์เข้ากับทฤษฎีจึงเกิดจากหลักฐานหลายชุดที่ตอบคำถามคนละด้าน"
+        ]
+      },
+      {
+        "heading": "จากห้องทดลองสู่การรักษาและการศึกษาสสาร",
+        "paragraphs": [
+          "ความรู้แพร่กระจายอย่างรวดเร็ว มีการนำภาพรังสีไปตรวจแนวกระดูกหักและหาวัตถุที่ซ่อนในร่างกาย ขณะเดียวกันวงการแพทย์ค่อย ๆ ศึกษาผลจากการรับรังสีและความเสี่ยงของการบาดเจ็บ วิธีถ่ายภาพจึงเปลี่ยนไปตามความไวของตัวรับ การกำบัง และการควบคุมระยะเวลาที่ได้รับรังสี นอกวงการแพทย์ ความยาวคลื่นที่ใกล้กับระยะห่างระหว่างอะตอมทำให้นักวิจัยอ่านรูปแบบการเลี้ยวเบนเพื่อศึกษาโครงสร้างผลึกได้ การทดลองในเวือร์ซบวร์กจึงนำไปสู่เครื่องมือหลายชนิด เพราะให้ผลที่สังเกต วัด และนำไปปรับใช้กับโจทย์ใหม่ได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · The discovery of X-rays",
+        "url": "https://educationalgames-staging.nobelprize.org/educational/physics/x-rays/history.php"
+      },
+      {
+        "label": "Nobel Prize · X-rays, what are they?",
+        "url": "https://educationalgames-staging.nobelprize.org/educational/physics/x-rays/what.html"
+      },
+      {
+        "label": "Japan Atomic Energy Agency · Historical review",
+        "url": "https://jopss.jaea.go.jp/pdfdata/JAEA-Review-2014-044.pdf"
+      }
+    ]
+  }
+}

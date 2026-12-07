@@ -1,0 +1,98 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "An anomaly in a long chart",
+        "paragraphs": [
+          "In 1967, Cambridge postgraduate student Jocelyn Bell, later Jocelyn Bell Burnell, was examining records from a radio array at the Mullard Radio Astronomy Observatory. The large array was built to study how compact radio sources appear to fluctuate as their signals pass through the solar wind. Bell had helped build the instrument. She also spent substantial time reviewing the output, acquiring enough familiarity with the records to notice marks that did not fit the usual patterns of the survey. One recurring mark seemed particularly worth pursuing.",
+          "The survey made traces on long paper charts. An unusual feature at ordinary recording speed could look like one short patch of noise even if it contained faster variations. The team arranged faster recording to resolve the feature. The new trace showed distinct pulses spaced by a little over one second. Radio interference from electronics can recur at regular intervals too, so regularity alone was a reason to investigate rather than a sufficient identification of a new astronomical object."
+        ]
+      },
+      {
+        "heading": "Testing whether the sky carried the signal",
+        "paragraphs": [
+          "A terrestrial source and a distant radio source move differently in an observational record as Earth rotates. The recurrence of the feature at the appropriate sky position gave the Cambridge researchers a means to test this distinction. They checked possible interference and instrumental explanations. Bell eventually found more sources with related properties at other sky positions, making it clear that they were dealing with a new class of objects rather than an isolated disturbance.",
+          "Work on the first signal occurred in 1967, the year marked in the timeline. Antony Hewish, Bell and their coauthors published the first report in Nature in February 1968. The observations established a periodically pulsing astronomical radio source. Determining the underlying object and mechanism was additional work. The sequence makes clear why a date for detection can differ from a date for publication and from a date for explaining a physical process."
+        ]
+      },
+      {
+        "heading": "The rotating star explanation",
+        "paragraphs": [
+          "The accepted explanation connects pulsars to rotating neutron stars. Such stars have strong magnetic fields, and emission can emerge in preferred directions. The rotation axis and the beam direction need not line up. If a beam sweeps across Earth as the star turns, a telescope registers a pulse on each pass, like a lighthouse seen from a distance. The star can emit between the pulses we record. A periodic arrival at a particular telescope does not require the whole object to switch on and off. Which beams are visible therefore depends partly on the orientation of the object relative to our own line of sight."
+        ]
+      },
+      {
+        "heading": "What the records made possible",
+        "paragraphs": [
+          "The discovery gave astronomers a way to investigate compact stars through precise measurements of their timing and changes in rotation. Later observations of pulsars in binary systems let researchers use the regular pulses to study orbital motion, and specially selected pulsars are now used in wide-area timing studies. Such uses follow from repeatability, the same feature that made the first source difficult to dismiss after it was confirmed. The episode also brings a routine but important part of observational science into view. Bell’s review of many ordinary charts made her capable of recognizing and then testing the extraordinary one."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of Cambridge · Journeys of discovery",
+        "url": "https://www.cam.ac.uk/stories/journeysofdiscovery-pulsars"
+      },
+      {
+        "label": "Nature · Observation of a Rapidly Pulsating Radio Source",
+        "url": "https://www.nature.com/articles/217709a0"
+      },
+      {
+        "label": "American Physical Society · February 1968 announcement",
+        "url": "https://www.aps.org/apsnews/2006/02/this-month-in-physics-history"
+      },
+      {
+        "label": "University of Cambridge · Bell Burnell’s pulsar chart",
+        "url": "https://www.cam.ac.uk/stories/discovery-bell-burnell-pulsar-chart"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "รอยผิดปกติบนกระดาษบันทึก",
+        "paragraphs": [
+          "ใน ค.ศ. 1967 โจเซลิน เบลล์ นักศึกษาบัณฑิตศึกษาที่เคมบริดจ์ ซึ่งต่อมาใช้ชื่อเบลล์ เบอร์เนลล์ กำลังตรวจบันทึกจากแผงเสาอากาศวิทยุของหอดูดาวมัลลาร์ด เครื่องมือนี้สร้างเพื่อศึกษาว่าสัญญาณจากแหล่งวิทยุขนาดปรากฏเล็กแปรผันอย่างไรเมื่อผ่านลมสุริยะ เบลล์ช่วยสร้างเครื่องมือและใช้เวลาตรวจผลจำนวนมากจนคุ้นเคยกับลักษณะปกติของข้อมูล เมื่อเห็นรอยผิดแบบขึ้นซ้ำจึงแยกออกจากลายพื้นฐานของการสำรวจและเลือกติดตามต่อ",
+          "เครื่องมือบันทึกเส้นลงบนกระดาษยาว ที่ความเร็วการบันทึกปกติ กลุ่มการเปลี่ยนแปลงรวดเร็วอาจกลืนกันคล้ายรอยรบกวนสั้น ๆ ทีมจึงบันทึกเร็วขึ้นเพื่อแยกโครงสร้างในรอยนั้น ผลแสดงพัลส์ชัดเจนที่ห่างกันราวหนึ่งวินาทีเศษ สัญญาณจากอุปกรณ์ไฟฟ้าบนโลกก็เกิดซ้ำเป็นจังหวะได้ ความสม่ำเสมอจึงช่วยตั้งคำถามให้ตรวจต่อ แต่ยังไม่เพียงพอที่จะยืนยันว่าเป็นวัตถุท้องฟ้าชนิดใหม่"
+        ]
+      },
+      {
+        "heading": "พิสูจน์ว่ามาจากท้องฟ้า",
+        "paragraphs": [
+          "เมื่อโลกหมุน แหล่งกำเนิดบนพื้นโลกและแหล่งวิทยุจากท้องฟ้าจะปรากฏในบันทึกต่างกัน การกลับมาของรอยในตำแหน่งท้องฟ้าที่สัมพันธ์กันช่วยให้ทีมเคมบริดจ์หาทางแยกสองกรณี พวกเขาตรวจสาเหตุที่อาจมาจากเครื่องมือและสัญญาณรบกวน เมื่อเบลล์พบแหล่งลักษณะคล้ายกันในตำแหน่งท้องฟ้าอื่นด้วย หลักฐานจึงสนับสนุนว่ากำลังพบวัตถุชนิดหนึ่ง มากกว่าเหตุขัดข้องเฉพาะครั้ง",
+          "ไทม์ไลน์ใช้ ค.ศ. 1967 ตามช่วงที่ตรวจพบแหล่งแรก แอนโทนี ฮิววิช เบลล์ และผู้ร่วมวิจัยตีพิมพ์รายงานฉบับแรกในวารสาร Nature เดือนกุมภาพันธ์ ค.ศ. 1968 ผลรายงานแสดงแหล่งวิทยุทางดาราศาสตร์ที่ให้พัลส์ตามคาบ ส่วนการหาว่าวัตถุคืออะไรและทำงานอย่างไรเป็นงานในเวลาต่อมา ประวัตินี้จึงมีวันตรวจพบ วันเผยแพร่ และช่วงพัฒนาคำอธิบายที่แยกออกจากกัน"
+        ]
+      },
+      {
+        "heading": "คำอธิบายด้วยดาวนิวตรอนที่หมุน",
+        "paragraphs": [
+          "คำอธิบายที่ยอมรับกันเชื่อมพัลซาร์กับดาวนิวตรอนที่หมุนรอบตัวเอง ดาวชนิดนี้มีสนามแม่เหล็กแรงและให้รังสีออกมาเด่นในบางทิศ แกนหมุนกับแนวลำรังสีอาจทำมุมกัน เมื่อดาวหมุนจนลำรังสีปาดผ่านโลก กล้องจะรับพัลส์ในแต่ละรอบ คล้ายเห็นแสงประภาคารเป็นจังหวะจากระยะไกล ระหว่างพัลส์ที่เราวัด ดาวอาจยังส่งรังสีไปในทิศอื่นได้ สัญญาณที่เกิดตามคาบที่เครื่องรับจึงอธิบายได้ด้วยเรขาคณิตของการหมุน"
+        ]
+      },
+      {
+        "heading": "สิ่งที่การติดตามจังหวะทำให้ศึกษาได้",
+        "paragraphs": [
+          "การค้นพบทำให้นักดาราศาสตร์ตรวจสมบัติของดาวอัดแน่นด้วยการวัดเวลามาถึงของพัลส์และการเปลี่ยนแปลงของการหมุน งานต่อมาที่ศึกษาพัลซาร์ในระบบดาวคู่ใช้จังหวะพัลส์บอกการเคลื่อนที่ในวงโคจร และมีการเลือกพัลซาร์บางดวงไปใช้กับโครงการวัดเวลาจากหลายทิศ ความสามารถในการให้สัญญาณซ้ำยังเป็นสมบัติเดียวกับที่ทำให้ทีมยุคแรกทดสอบแหล่งผิดปกติได้ เหตุการณ์นี้ยังแสดงคุณค่าของงานประจำอย่างการตรวจแผนภูมิจำนวนมาก เพราะความคุ้นเคยกับรอยปกติช่วยให้เบลล์สังเกตและวางแผนทดสอบรอยที่ต่างออกไป"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "University of Cambridge · Journeys of discovery",
+        "url": "https://www.cam.ac.uk/stories/journeysofdiscovery-pulsars"
+      },
+      {
+        "label": "Nature · Observation of a Rapidly Pulsating Radio Source",
+        "url": "https://www.nature.com/articles/217709a0"
+      },
+      {
+        "label": "American Physical Society · February 1968 announcement",
+        "url": "https://www.aps.org/apsnews/2006/02/this-month-in-physics-history"
+      },
+      {
+        "label": "University of Cambridge · Bell Burnell’s pulsar chart",
+        "url": "https://www.cam.ac.uk/stories/discovery-bell-burnell-pulsar-chart"
+      }
+    ]
+  }
+}

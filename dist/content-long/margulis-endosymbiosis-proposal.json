@@ -1,0 +1,91 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A puzzle about the inside of cells",
+        "paragraphs": [
+          "Cells with nuclei contain specialized structures that can seem as though they were designed as permanent parts of a whole. Certain organelles, however, have features that suggest a different kind of history. Mitochondria and the plastids of plants and algae possess DNA of their own and reproduce within the cells that contain them. These features prompted a question about whether the organelles had entered the ancestors of those cells as independent organisms. The answer required scientists to consider how units that once reproduced separately could become integrated over evolutionary time."
+        ]
+      },
+      {
+        "heading": "A synthesis with a long prehistory",
+        "paragraphs": [
+          "In 1967 Lynn Margulis, publishing under the name Lynn Sagan, brought together lines of evidence in a paper on the origin of cells that divide by mitosis. The notion that specific structures might be descendants of partners living inside another cell had older advocates. Konstantin Mereschkowsky and Ivan Wallin had developed related proposals in earlier decades. Margulis gave this perspective a prominent new formulation and connected the idea with then recent findings about organelles, cellular organization and microbial biology.",
+          "In an endosymbiotic scenario, a microorganism lives inside a host rather than merely alongside it. Over generations, the combination of partners can develop shared dependencies. A descendant of the incorporated organism may lose functions now provided by the host, and some genes can end up in the host cell’s nuclear genome. Molecular products from the nucleus can in turn be sent to the organelle. The result is an intimate partnership that reflects the history of two populations as well as the subsequent evolution of their combined descendants."
+        ]
+      },
+      {
+        "heading": "Testing the components of a proposed history",
+        "paragraphs": [
+          "Evidence developed unevenly for the different parts of Margulis’s original proposal. Sequence comparisons supported bacterial origins for mitochondria, with relationships to alphaproteobacteria, and for primary plastids, which are connected to cyanobacteria. Additional details about the position of the original partners, their metabolism and the sequence of early events have remained subjects of investigation. Certain other suggestions in the paper, including a spirochete origin for the motile structures of eukaryotic cells, lacked comparable support and did not become part of the modern consensus.",
+          "This distinction between components is important. Even a strong body of evidence for a broad theory does not confer the same confidence on every detail. Two organelles can have bacterial ancestors while having been acquired in different episodes and under different ecological conditions. Primary plastids, for example, became established after the mitochondrial acquisition in the ancestry of the relevant eukaryotic lineages. Some eukaryotes later acquired plastids through further symbioses involving algae. Those histories cannot all be represented by one merger."
+        ]
+      },
+      {
+        "heading": "Why a 1967 paper is a milestone",
+        "paragraphs": [
+          "Modern evidence relies heavily on comparisons unavailable to earlier advocates of symbiosis. The 1967 paper matters because it assembled earlier clues into hypotheses that more detailed evidence could support, revise or reject. It also broadened the way researchers imagined major transitions. The origin of a new cellular structure could involve descent and change within a lineage as well as the merger and integration of lineages that initially evolved apart.",
+          "An account of this kind can explain both the striking independence of organelle genomes and the fact that organelles today cannot ordinarily live apart from their cells. Those properties describe different parts of a long evolutionary history."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lynn Sagan · On the Origin of Mitosing Cells",
+        "url": "https://courses.seas.harvard.edu/climate/eli/Courses/EPS281r/Sources/Origin-of-life/Lynn-Margulis-Sagan-1967.pdf"
+      },
+      {
+        "label": "Arizona State University · Embryo Project Encyclopedia",
+        "url": "https://embryo.asu.edu/pages/origin-mitosing-cells-1967-lynn-sagan"
+      },
+      {
+        "label": "Journal of Theoretical Biology · Fifty Years Later",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5426843/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ปริศนาภายในเซลล์",
+        "paragraphs": [
+          "เซลล์ที่มีนิวเคลียสประกอบด้วยโครงสร้างเฉพาะหน้าที่ซึ่งดูเหมือนเป็นส่วนถาวรของระบบเดียวกัน แต่โครงสร้างบางชนิดทิ้งร่องรอยของประวัติอีกแบบไว้ ไมโทคอนเดรียและพลาสติดในพืชกับสาหร่ายมีดีเอ็นเอของตนเอง และเพิ่มจำนวนภายในเซลล์ที่บรรจุอยู่ นักวิทยาศาสตร์จึงถามว่าออร์แกเนลล์เหล่านี้อาจมีบรรพบุรุษที่เคยดำรงชีวิตเป็นอิสระก่อนเข้าไปอยู่ในเซลล์อื่นหรือไม่ คำอธิบายต้องแสดงให้เห็นว่าหน่วยซึ่งเคยเพิ่มจำนวนแยกกันค่อย ๆ พัฒนาความสัมพันธ์จนกลายเป็นส่วนของสิ่งมีชีวิตเดียวกันได้อย่างไร"
+        ]
+      },
+      {
+        "heading": "แนวคิดที่ผ่านการสังเคราะห์ใหม่",
+        "paragraphs": [
+          "ใน ค.ศ. 1967 ลินน์ มาร์กูลิสตีพิมพ์บทความเรื่องกำเนิดเซลล์ที่แบ่งตัวแบบไมโทซิส โดยใช้ชื่อลินน์ เซแกน แนวคิดที่ว่าโครงสร้างบางส่วนมาจากสิ่งมีชีวิตที่เข้าไปอาศัยในเซลล์อื่นมีผู้เสนอก่อนหน้านั้นแล้ว เช่น คอนสแตนติน เมเรชคอฟสกีและไอแวน วอลลิน มาร์กูลิสนำแนวนี้มาจัดวางใหม่และเชื่อมเข้ากับผลการศึกษาที่ร่วมสมัยเกี่ยวกับออร์แกเนลล์ การจัดระบบของเซลล์ และชีววิทยาของจุลชีพ",
+          "ภาวะพึ่งพาภายในเซลล์เกิดเมื่อสิ่งมีชีวิตหนึ่งอาศัยข้างในอีกสิ่งมีชีวิตหนึ่ง เมื่อดำเนินไปหลายรุ่น ทั้งสองฝ่ายอาจเริ่มต้องอาศัยหน้าที่ของอีกฝ่าย ลูกหลานของผู้เข้าอาศัยอาจสูญเสียหน้าที่บางอย่างซึ่งเจ้าบ้านทำแทนได้ ยีนบางส่วนอาจย้ายไปอยู่ในจีโนมนิวเคลียสของเจ้าบ้าน และผลิตภัณฑ์ที่สร้างจากยีนในนิวเคลียสอาจถูกส่งกลับเข้าไปในออร์แกเนลล์ ความสัมพันธ์ที่แนบแน่นเช่นนี้จึงมีประวัติทั้งจากสายวิวัฒนาการเดิมสองสายและการเปลี่ยนแปลงหลังเริ่มอยู่ร่วมกัน"
+        ]
+      },
+      {
+        "heading": "หลักฐานสนับสนุนเป็นรายข้อ",
+        "paragraphs": [
+          "ข้อเสนอย่อยในบทความเดิมได้รับการสนับสนุนไม่เท่ากัน การเปรียบเทียบลำดับพันธุกรรมช่วยชี้ว่าไมโทคอนเดรียมีบรรพบุรุษที่สัมพันธ์กับแบคทีเรียกลุ่มแอลฟาโพรทีโอแบคทีเรีย และพลาสติดปฐมภูมิสัมพันธ์กับไซยาโนแบคทีเรีย ส่วนตำแหน่งที่แน่นอนของบรรพบุรุษในแผนภูมิเครือญาติ ลักษณะเมแทบอลิซึม และลำดับของเหตุการณ์ระยะแรกยังเป็นเรื่องที่นักวิจัยศึกษา ข้อเสนออีกส่วนที่ว่าโครงสร้างช่วยการเคลื่อนไหวของเซลล์ยูแคริโอตสืบมาจากแบคทีเรียกลุ่มสไปโรคีตไม่มีหลักฐานทัดเทียมกันและไม่เป็นข้อสรุปที่ยอมรับทั่วไป",
+          "แม้ออร์แกเนลล์สองชนิดจะมีที่มาจากแบคทีเรีย แต่เหตุการณ์ที่ทำให้เกิดออร์แกเนลล์เหล่านั้นอาจเกิดต่างช่วงและต่างสภาพแวดล้อม พลาสติดปฐมภูมิเกิดหลังไมโทคอนเดรียในสายบรรพบุรุษของกลุ่มที่เกี่ยวข้อง ต่อมายูแคริโอตบางกลุ่มได้รับพลาสติดผ่านการอยู่ร่วมกับสาหร่ายอีกทอดหนึ่ง การศึกษาประวัติเหล่านี้จึงต้องแยกเส้นทางที่ต่างกันและตรวจหลักฐานของแต่ละเหตุการณ์"
+        ]
+      },
+      {
+        "heading": "ความสำคัญของงานปี ค.ศ. 1967",
+        "paragraphs": [
+          "เครื่องมือเปรียบเทียบพันธุกรรมสมัยใหม่เปิดให้ทดสอบสิ่งที่นักวิจัยยุคแรกยังเข้าไม่ถึง คุณค่าของบทความปี ค.ศ. 1967 อยู่ที่การนำเบาะแสเดิมมาจัดเป็นข้อเสนอที่หลักฐานใหม่ยืนยัน ปรับ หรือหักล้างได้ ผลงานยังขยายมุมมองต่อความเปลี่ยนแปลงครั้งใหญ่ในวิวัฒนาการ เพราะนอกจากการสะสมความเปลี่ยนแปลงภายในแต่ละสายสืบทอดแล้ว โครงสร้างใหม่ยังอาจเกิดจากการผสานสายที่เคยวิวัฒน์แยกจากกันและปรับตัวเมื่อกลายเป็นระบบเดียว"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lynn Sagan · On the Origin of Mitosing Cells",
+        "url": "https://courses.seas.harvard.edu/climate/eli/Courses/EPS281r/Sources/Origin-of-life/Lynn-Margulis-Sagan-1967.pdf"
+      },
+      {
+        "label": "Arizona State University · Embryo Project Encyclopedia",
+        "url": "https://embryo.asu.edu/pages/origin-mitosing-cells-1967-lynn-sagan"
+      },
+      {
+        "label": "Journal of Theoretical Biology · Fifty Years Later",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5426843/"
+      }
+    ]
+  }
+}

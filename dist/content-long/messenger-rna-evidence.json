@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "The problem of matching instructions with products",
+        "paragraphs": [
+          "The existence of genetic material raised a further question about how it guides the making of proteins. The order of amino acids in a protein must somehow reflect information in the cell’s genetic sequences. Early ideas did not clearly separate the machinery where proteins were made from the instructions that the machinery used. One possibility was that an individual ribosome embodied the instructions for a particular protein. Another was that existing ribosomes could make different proteins by reading instructions brought to them temporarily. These alternatives made different predictions about what would happen when a new protein began to be produced."
+        ]
+      },
+      {
+        "heading": "Separating machines from messages",
+        "paragraphs": [
+          "In 1961 Sydney Brenner, François Jacob and Matthew Meselson published findings in Nature supporting an unstable intermediate. Their work showed that existing ribosomes could become associated with newly made RNA when a cell received a new set of genetic instructions. This accounted for the rapid appearance of different protein products without assuming that each product first required the construction of a new dedicated ribosome. In a neighboring paper, François Gros and collaborators described evidence of a rapidly labeled, short-lived RNA in bacterial cells.",
+          "The two reports reached the question by different routes. One made the distinction between existing machinery and new instructions easier to test. The other showed the transient component could be detected and characterized in the course of ordinary cellular activity. Taken together, they made the proposed messenger more than an appealing abstraction. Because this RNA could turn over quickly, its signal would be difficult to distinguish if one looked only at the most abundant RNA present over a long period."
+        ]
+      },
+      {
+        "heading": "The relationship to transcription and translation",
+        "paragraphs": [
+          "In current terminology, transcription produces an RNA copy associated with a gene. A ribosome uses the sequence of messenger RNA in translation to assemble a protein. The RNA is chemically distinct from DNA and has its own life history inside the cell. Its presence and lifetime can contribute to how much protein is made and for how long. Different cell types and organisms regulate those steps in different ways. In eukaryotes, for example, processing and transport of an RNA message add steps between its production and its use.",
+          "Messenger RNA is one kind of RNA with a particular function. Ribosomal RNA forms a major part of a ribosome and transfer RNAs participate in interpreting the message. Other RNAs act in regulation or chemical reactions. Making those distinctions prevents the historical discovery from being confused with a discovery of all RNA, which was known well before the 1961 papers. The milestone is about identifying a specific intermediate and explaining its relation to reusable molecular machinery."
+        ]
+      },
+      {
+        "heading": "A distributed discovery",
+        "paragraphs": [
+          "Later developments in gene regulation, sequencing and medicine used the distinction between a stored gene and an expressed message in new ways. Those applications depended on many later steps. The earlier breakthrough came from scientists turning a disagreement about the organization of protein synthesis into an experimentally tractable question. Researchers at different institutions combined ideas and observations, and publication of the companion articles made that cooperation visible. The year 1961 marks when complementary evidence gave the messenger hypothesis a much clearer experimental basis."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nature · Brenner, Jacob and Meselson’s Paper",
+        "url": "https://www.nature.com/articles/190576a0"
+      },
+      {
+        "label": "Institut Pasteur · Discovery of Messenger RNA in 1961",
+        "url": "https://www.pasteur.fr/en/whats-new/latest-news/news/discovery-messenger-rna-1961"
+      },
+      {
+        "label": "NCCR RNA & Disease · The Two 1961 Publications",
+        "url": "https://nccr-rna-and-disease.ch/news/articles/60th-anniversary-of-two-seminal-mrna-publications"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "โจทย์ว่าข้อมูลกลายเป็นโปรตีนอย่างไร",
+        "paragraphs": [
+          "เมื่อรู้ว่าสารพันธุกรรมมีข้อมูล นักชีววิทยายังต้องอธิบายว่าข้อมูลนั้นกำหนดการสร้างโปรตีนได้อย่างไร ลำดับกรดอะมิโนในโปรตีนต้องสัมพันธ์กับลำดับสารพันธุกรรมผ่านกลไกบางอย่าง ในระยะแรกยังไม่ชัดว่าเครื่องมือสร้างโปรตีนกับคำสั่งที่เครื่องมือใช้อยู่เป็นส่วนเดียวกันหรือแยกจากกัน แนวหนึ่งเสนอว่าไรโบโซมแต่ละชนิดอาจมีข้อมูลเฉพาะโปรตีนของตน อีกแนวเสนอว่าไรโบโซมเดิมอ่านข้อมูลชั่วคราวหลายชุดได้ หากโปรตีนชนิดใหม่เริ่มถูกสร้างขึ้น สองแนวคิดนี้ย่อมให้คำทำนายคนละอย่าง"
+        ]
+      },
+      {
+        "heading": "แยกเครื่องมือจากข้อความ",
+        "paragraphs": [
+          "ใน ค.ศ. 1961 ซิดนีย์ เบรนเนอร์ ฟรองซัวส์ ฌากอบ และแมทธิว มีเซลสันตีพิมพ์ผลการทดลองในวารสารเนเจอร์เพื่อสนับสนุนว่ามีสารตัวกลางอายุสั้น งานของพวกเขาพบว่าไรโบโซมที่มีอยู่แล้วจับกับอาร์เอ็นเอที่เพิ่งสร้างขึ้นได้เมื่อเซลล์ได้รับข้อมูลพันธุกรรมชุดใหม่ ผลนี้ช่วยอธิบายว่าทำไมเซลล์จึงเริ่มสร้างโปรตีนชนิดอื่นได้เร็วโดยไม่ต้องสร้างไรโบโซมเฉพาะโปรตีนแต่ละชนิดขึ้นก่อน ในบทความที่ตีพิมพ์ควบกัน ฟรองซัวส์ โกรส์และคณะเสนอหลักฐานของอาร์เอ็นเอที่รับเครื่องหมายเร็วและคงอยู่ช่วงสั้นในเซลล์แบคทีเรีย",
+          "งานสองชิ้นเข้าหาปัญหาคนละด้าน งานหนึ่งช่วยทดสอบว่าเครื่องมือเดิมแยกจากข้อมูลใหม่ได้ ส่วนอีกงานหนึ่งช่วยตรวจพบองค์ประกอบชั่วคราวในกิจกรรมของเซลล์ เมื่อพิจารณาร่วมกัน ข้อเสนอว่ามีผู้ส่งสารจึงมีหลักฐานรองรับชัดขึ้น การที่อาร์เอ็นเอชนิดนี้ถูกสร้างและสลายเร็วช่วยอธิบายว่าทำไมการตรวจเฉพาะสารที่มีปริมาณมากและเก็บตัวอย่างเป็นเวลานานจึงอาจมองข้ามมัน"
+        ]
+      },
+      {
+        "heading": "จากการถอดรหัสสู่การแปลรหัส",
+        "paragraphs": [
+          "ในคำอธิบายปัจจุบัน การถอดรหัสสร้างอาร์เอ็นเอที่สัมพันธ์กับลำดับของยีน ส่วนไรโบโซมใช้ลำดับอาร์เอ็นเอส่งสารเป็นข้อมูลในการแปลรหัสเพื่อสร้างโปรตีน อาร์เอ็นเอต่างจากดีเอ็นเอทางเคมีและมีช่วงเวลาการเปลี่ยนแปลงของตนเองในเซลล์ ปริมาณและอายุของข้อความมีส่วนกำหนดว่าจะสร้างโปรตีนมากเพียงใดและนานเท่าไร สิ่งมีชีวิตและเซลล์ต่างชนิดควบคุมกระบวนการเหล่านี้ต่างกัน ในยูแคริโอต การปรับแต่งและการเคลื่อนย้ายอาร์เอ็นเอเพิ่มขั้นตอนระหว่างการสร้างกับการอ่านสาร",
+          "อาร์เอ็นเอส่งสารเป็นอาร์เอ็นเอประเภทหนึ่ง ไรโบโซมมีอาร์เอ็นเออีกชนิดเป็นองค์ประกอบหลัก และอาร์เอ็นเอถ่ายโอนมีส่วนในการอ่านรหัส อาร์เอ็นเอประเภทอื่นยังอาจควบคุมการทำงานของยีนหรือมีบทบาทในปฏิกิริยาเคมี การแยกบทบาทเหล่านี้ช่วยให้เข้าใจว่าหมุดหมายนี้ระบุการค้นพบตัวกลางชนิดเฉพาะ อาร์เอ็นเอโดยรวมเป็นที่รู้จักอยู่ก่อนงาน ค.ศ. 1961 แล้ว"
+        ]
+      },
+      {
+        "heading": "การค้นพบจากหลายห้องทดลอง",
+        "paragraphs": [
+          "การศึกษาการควบคุมยีน การอ่านลำดับ และการแพทย์ในเวลาต่อมานำความแตกต่างระหว่างข้อมูลที่เก็บอยู่กับข้อความที่กำลังถูกอ่านไปใช้ในรูปแบบใหม่ การประยุกต์เหล่านั้นเกิดหลังความก้าวหน้าอีกหลายขั้น ส่วนผลงานระยะแรกมีความสำคัญเพราะนักวิทยาศาสตร์เปลี่ยนความเห็นต่างเรื่องการสร้างโปรตีนให้เป็นคำถามที่ทดสอบได้ การตีพิมพ์บทความเสริมกันจากหลายคณะทำให้เห็นบทบาทร่วมของแบบจำลองและการทดลอง ค.ศ. 1961 เป็นปีที่หลักฐานสองทางมาประกอบเป็นคำอธิบายที่ชัดขึ้น"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nature · Brenner, Jacob and Meselson’s Paper",
+        "url": "https://www.nature.com/articles/190576a0"
+      },
+      {
+        "label": "Institut Pasteur · Discovery of Messenger RNA in 1961",
+        "url": "https://www.pasteur.fr/en/whats-new/latest-news/news/discovery-messenger-rna-1961"
+      },
+      {
+        "label": "NCCR RNA & Disease · The Two 1961 Publications",
+        "url": "https://nccr-rna-and-disease.ch/news/articles/60th-anniversary-of-two-seminal-mrna-publications"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "How small steps make respiration possible",
+        "paragraphs": [
+          "A living tissue can take in oxygen and release carbon dioxide as nutrients are broken down. Those observations describe what goes in and comes out, but they do not reveal the intermediate events. In the 1930s, biochemical work had clarified several processes by which cells break down sugars in the absence of oxygen. Researchers were still working out the reactions underlying much of aerobic metabolism. They had identified several acids that appeared in cells or could affect oxygen consumption. The question was how to put those compounds in order and explain their relationships."
+        ]
+      },
+      {
+        "heading": "A cycle rather than a chain",
+        "paragraphs": [
+          "In 1937 Hans Krebs and William Arthur Johnson, working in Sheffield, proposed that citric acid belonged to a sequence in which an acceptor compound was regenerated. This made it possible to explain how a relatively small amount of one intermediate could support the processing of much larger amounts of material. The proposal connected observations about several substances instead of treating each as a separate reaction. Evidence from animal tissue supported the idea that changes associated with oxygen use could be interpreted as successive parts of a common process.",
+          "A useful way to grasp the proposal is to follow the role of a compound that returns at the end. An incoming carbon unit joins a molecule already in the cycle, forming citrate. Subsequent steps transfer electrons and release carbon dioxide. Rearrangements eventually restore the acceptor so that another incoming unit can enter. The regenerated molecule is continually used and reformed, while carbon enters and leaves. The pattern resembles reusing an instrument at a workstation: the instrument can process many pieces because it becomes ready again at the end of each operation."
+        ]
+      },
+      {
+        "heading": "How the explanation developed",
+        "paragraphs": [
+          "The 1937 sequence and a current textbook diagram are different stages in the development of the same explanation. Subsequent researchers identified roles for specific enzymes, recognized how acetyl coenzyme A carries the incoming unit, and connected the process with electron transport. In animals, many of the steps take place in mitochondria. The reactions supply carriers such as NADH that can transfer electrons to machinery that helps drive ATP formation. In that broader system, oxygen is used at the end of an electron transfer chain, so the cycle can depend on oxygen being available indirectly.",
+          "Several parts of the cycle also supply material for making other cellular molecules. Whenever an intermediate is withdrawn for another purpose, metabolism has to replenish it to sustain the cycle. Its place at the intersection of breakdown and synthesis helps explain why it appears in so many discussions of biology. It links the metabolism of different classes of nutrients to shared intermediates and to the machinery that conserves some of the energy released."
+        ]
+      },
+      {
+        "heading": "What the date represents",
+        "paragraphs": [
+          "The Nobel Prize recognized Krebs for the citric acid cycle in 1953. The milestone here is based on the 1937 work by Krebs and Johnson, an earlier step when the cycle offered an account that could be tested and refined. Its enduring contribution was to explain a familiar biological exchange with a molecular pattern: oxygen consumption and carbon dioxide release are tied to a network of reactions in which essential intermediates can return to their previous forms even as fresh nutrients pass through."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · Krebs’s Lecture on the Citric Acid Cycle",
+        "url": "https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf"
+      },
+      {
+        "label": "University of Cambridge · Hans Adolf Krebs",
+        "url": "https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/hans-adolf-krebs"
+      },
+      {
+        "label": "Centre for Scientific Archives · Krebs Papers",
+        "url": "https://centreforscientificarchives.co.uk/catalogues/hans-adolf-krebs/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "จากการหายใจสู่ปฏิกิริยาที่มองไม่เห็น",
+        "paragraphs": [
+          "เนื้อเยื่อมีชีวิตใช้ออกซิเจนและปล่อยคาร์บอนไดออกไซด์ขณะสลายสารอาหาร สิ่งที่เข้าและออกบอกผลรวมของกระบวนการ แต่ไม่ได้เผยปฏิกิริยาระหว่างทาง ในทศวรรษ 1930 นักชีวเคมีอธิบายบางขั้นตอนของการสลายน้ำตาลโดยไม่ใช้ออกซิเจนได้แล้ว ส่วนการเผาผลาญแบบใช้ออกซิเจนยังมีช่องว่าง พวกเขารู้จักกรดหลายชนิดซึ่งพบในเซลล์หรือเปลี่ยนการใช้ออกซิเจนของเนื้อเยื่อ คำถามคือสารเหล่านั้นสัมพันธ์กันอย่างไร และควรจัดให้เหตุการณ์ใดมาก่อนหรือหลัง"
+        ]
+      },
+      {
+        "heading": "ข้อเสนอว่าปฏิกิริยาวนกลับ",
+        "paragraphs": [
+          "ฮันส์ เครบส์และวิลเลียม อาร์เทอร์ จอห์นสันทำงานในเชฟฟีลด์ และใน ค.ศ. 1937 เสนอว่ากรดซิตริกเป็นส่วนหนึ่งของลำดับที่สร้างสารรับกลับขึ้นมาได้ แนวคิดนี้อธิบายว่าทำไมสารตัวกลางปริมาณน้อยจึงช่วยให้เนื้อเยื่อจัดการสารตั้งต้นปริมาณมากกว่า ผลสังเกตจากเนื้อเยื่อสัตว์สนับสนุนการมองปฏิกิริยาที่เกี่ยวกับการใช้ออกซิเจนเป็นช่วงต่อเนื่องของกระบวนการเดียวกัน สารที่รู้จักอยู่แล้วจึงเริ่มมีตำแหน่งร่วมในแผนภาพทางชีวเคมี",
+          "วิธีเข้าใจวงจรคือพิจารณาบทบาทของสารที่กลับมาใช้ได้ในตอนท้าย หน่วยคาร์บอนใหม่รวมกับโมเลกุลที่อยู่ในวงจรแล้ว เกิดเป็นซิเตรต ปฏิกิริยาถัดมาถ่ายโอนอิเล็กตรอนและปล่อยคาร์บอนไดออกไซด์ จากนั้นการเปลี่ยนโครงสร้างหลายครั้งทำให้สารรับกลับมาอยู่ในรูปที่รับหน่วยถัดไปได้ คาร์บอนหมุนเวียนเข้าและออก ขณะที่สารรับถูกใช้และสร้างใหม่ คล้ายอุปกรณ์บนโต๊ะทำงานที่ทำงานกับวัสดุได้หลายชิ้นเพราะแต่ละรอบจบลงด้วยการคืนอุปกรณ์สู่สภาพพร้อมใช้"
+        ]
+      },
+      {
+        "heading": "คำอธิบายได้รับการเติมรายละเอียด",
+        "paragraphs": [
+          "วงจรที่ตีพิมพ์ใน ค.ศ. 1937 กับแผนภาพในตำราปัจจุบันสะท้อนความรู้คนละช่วง งานต่อมาชี้บทบาทของเอนไซม์หลายตัว อธิบายว่าแอซีทิลโคเอนไซม์เอนำหน่วยคาร์บอนเข้ามาอย่างไร และเชื่อมวงจรกับการส่งต่ออิเล็กตรอน ในสัตว์ ปฏิกิริยาหลายขั้นเกิดในไมโทคอนเดรีย วงจรให้ตัวพาอย่างเอ็นเอดีเอชซึ่งส่งอิเล็กตรอนต่อไปสู่กลไกที่ช่วยสร้างเอทีพี ออกซิเจนถูกใช้ที่ปลายระบบส่งอิเล็กตรอน วงจรจึงสัมพันธ์กับการมีออกซิเจนผ่านการทำงานของระบบที่เชื่อมกัน",
+          "สารตัวกลางในวงจรยังเป็นวัตถุดิบสำหรับสร้างโมเลกุลอื่น เมื่อเซลล์ดึงสารตัวกลางออกไปใช้ ต้องมีปฏิกิริยาเติมกลับเพื่อให้วงจรทำงานต่อได้ จุดนี้ทำให้วงจรกรดซิตริกมีบทบาททั้งในการสลายสารและการสร้างสารภายในเซลล์ อีกทั้งเชื่อมการใช้สารอาหารหลายประเภทเข้ากับสารตัวกลางร่วมและกลไกที่เก็บพลังงานส่วนหนึ่งจากปฏิกิริยาไว้ใช้ต่อ"
+        ]
+      },
+      {
+        "heading": "เหตุใดใช้ปี ค.ศ. 1937",
+        "paragraphs": [
+          "รางวัลโนเบลยกย่องเครบส์สำหรับวงจรกรดซิตริกใน ค.ศ. 1953 แต่หมุดหมายนี้ใช้ปีที่งานของเครบส์และจอห์นสันเสนอวงจรให้ทดสอบและปรับปรุงได้ ความสำคัญของงานอยู่ที่การเชื่อมสิ่งที่เคยวัดได้ภายนอก เช่น การใช้ออกซิเจนและการปล่อยคาร์บอนไดออกไซด์ กับรูปแบบของปฏิกิริยาในระดับโมเลกุล แนวคิดเรื่องสารตัวกลางที่กลับสู่รูปเดิมเปิดทางให้อธิบายว่าเซลล์ประมวลสารอาหารต่อเนื่องอย่างไรโดยมีส่วนประกอบของวงจรพร้อมรับสารใหม่"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · Krebs’s Lecture on the Citric Acid Cycle",
+        "url": "https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf"
+      },
+      {
+        "label": "University of Cambridge · Hans Adolf Krebs",
+        "url": "https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/hans-adolf-krebs"
+      },
+      {
+        "label": "Centre for Scientific Archives · Krebs Papers",
+        "url": "https://centreforscientificarchives.co.uk/catalogues/hans-adolf-krebs/"
+      }
+    ]
+  }
+}

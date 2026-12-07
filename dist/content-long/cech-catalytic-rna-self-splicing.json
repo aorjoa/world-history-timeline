@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A question about processing RNA",
+        "paragraphs": [
+          "RNA had come to be associated with the transmission and use of genetic information. Many researchers understood enzymes primarily as proteins whose structures allowed them to speed chemical reactions. In the late twentieth century, evidence that genetic information could contain intervening sequences sharpened the question of how RNA is processed. When an intervening segment, or intron, is removed, the neighboring segments must be joined. Researchers had to identify what supplied the machinery for that reaction. Proteins appeared to be a natural candidate, but the assumptions behind that expectation were testable."
+        ]
+      },
+      {
+        "heading": "Self-splicing in a ciliate",
+        "paragraphs": [
+          "Thomas Cech and colleagues explored the processing of RNA from the ciliate Tetrahymena. Their research showed that the RNA could undergo a specific splicing reaction even when the expected protein enzyme was absent. The result depended on the properties of the RNA and on its surroundings. The molecule was able to fold so that groups needed for the reaction were held in positions that favored chemical change. This differed from an interpretation in which RNA supplied only the material on which a separate protein performed the chemistry.",
+          "This evidence required careful reasoning about what a preparation contained. Showing that a reaction occurred was a starting point rather than proof of the identity of the catalyst. A trace of protein could have provided an alternative explanation. The argument therefore depended on observations that could discriminate between a protected protein enzyme and a reaction enabled by the RNA itself. Cech and his collaborators made that distinction experimentally, providing a specific example of chemistry performed by a folded nucleic acid."
+        ]
+      },
+      {
+        "heading": "Independent evidence from a different question",
+        "paragraphs": [
+          "At about the same time, Sidney Altman’s group studied RNase P, a complex that processes precursor transfer RNAs. Their research showed that its RNA component could have catalytic activity under suitable conditions, with no protein required for the demonstration. While the Tetrahymena example involved a splicing reaction in the same RNA, RNase P acts on a separate RNA substrate. The two examples therefore extended the conclusion beyond one unusual mode of reaction. A substrate handled by RNA and an RNA that helps process itself both illustrated catalytic capacity."
+        ]
+      },
+      {
+        "heading": "Why catalytic RNA changed biology",
+        "paragraphs": [
+          "Catalytic RNAs are called ribozymes. Their recognition showed that the genetic material and the reaction machinery of a system need not be assigned to wholly separate classes of molecule. Later research established the central chemical role of ribosomal RNA in peptide bond formation. The finding also made ideas about an early period in which RNA served as both information carrier and catalyst easier to discuss. Modern examples give evidence of what the molecule can do, even though they do not establish the exact sequence by which life arose.",
+          "The 1989 Nobel Prize in Chemistry went to Altman and Cech for the discovery of catalytic properties of RNA. The timeline marks the earlier demonstration of self-splicing in 1982, and the related RNase P work followed separately. The value of these studies was to identify a physical role for RNA that had been attributed to proteins by default, then support the wider conclusion with experimental evidence from more than one biological system."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · Thomas Cech’s Lecture",
+        "url": "https://www.nobelprize.org/uploads/2018/06/cech-lecture.pdf"
+      },
+      {
+        "label": "Nature · Self-splicing RNA",
+        "url": "https://www.nature.com/articles/300400a0"
+      },
+      {
+        "label": "RNA · Sidney Altman and Catalytic RNA",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3498233/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "คำถามเรื่องการปรับแต่งอาร์เอ็นเอ",
+        "paragraphs": [
+          "อาร์เอ็นเอเป็นที่รู้จักในฐานะโมเลกุลที่ช่วยส่งต่อและใช้ข้อมูลพันธุกรรม ขณะที่เอนไซม์ที่รู้จักกันมากในเวลานั้นเป็นโปรตีนซึ่งพับเป็นโครงสร้างที่ช่วยให้ปฏิกิริยาเกิดเร็วขึ้น เมื่อค้นพบว่าข้อมูลพันธุกรรมบางส่วนมีลำดับที่แทรกอยู่ นักวิทยาศาสตร์ต้องอธิบายว่าลำดับส่วนแทรกหรืออินทรอนถูกเอาออกอย่างไร และส่วนที่อยู่ข้างกันเชื่อมต่อกันด้วยอะไร โปรตีนเป็นผู้ต้องสงสัยตามความรู้เดิม แต่ข้อสันนิษฐานนี้ยังต้องผ่านการทดสอบกับโมเลกุลที่กำลังศึกษา"
+        ]
+      },
+      {
+        "heading": "การตัดต่อในสิ่งมีชีวิตเซลล์เดียว",
+        "paragraphs": [
+          "โทมัส เช็กและคณะศึกษาอาร์เอ็นเอของเททราไฮมีนา ซึ่งเป็นสิ่งมีชีวิตเซลล์เดียวที่มีซิเลีย ผลงานแสดงว่าอาร์เอ็นเอผ่านปฏิกิริยาตัดต่ออย่างจำเพาะได้แม้ไม่มีเอนไซม์โปรตีนที่คาดไว้ การเกิดปฏิกิริยาขึ้นอยู่กับคุณสมบัติของอาร์เอ็นเอและสภาพรอบตัว โมเลกุลพับเป็นรูปร่างที่จัดส่วนสำคัญให้อยู่ในตำแหน่งเอื้อต่อการเปลี่ยนแปลงทางเคมี อาร์เอ็นเอจึงมีบทบาทมากกว่าการเป็นวัสดุให้เอนไซม์ตัวอื่นเข้ามาตัดต่อ",
+          "การพบว่าปฏิกิริยาเกิดขึ้นเป็นเพียงขั้นเริ่มต้นในการระบุตัวเร่ง หากยังมีโปรตีนหลงเหลืออยู่เล็กน้อย โปรตีนอาจเป็นคำอธิบายอีกแบบ นักวิจัยจึงต้องเปรียบเทียบหลักฐานที่แยกได้ว่ากิจกรรมเกิดจากเอนไซม์โปรตีนหรือจากคุณสมบัติของอาร์เอ็นเอ เมื่อแยกสาเหตุได้ ผลงานจึงให้ตัวอย่างที่ชัดเจนว่ากรดนิวคลีอิกซึ่งพับเป็นโครงสร้างสามมิติมีส่วนเร่งปฏิกิริยาได้"
+        ]
+      },
+      {
+        "heading": "หลักฐานจากโจทย์อีกแบบ",
+        "paragraphs": [
+          "ช่วงเวลาใกล้กัน กลุ่มของซิดนีย์ อัลต์แมนศึกษา RNase P ซึ่งเป็นกลุ่มโมเลกุลที่ปรับแต่งอาร์เอ็นเอถ่ายโอนก่อนโตเต็มที่ งานของพวกเขาแสดงว่าองค์ประกอบที่เป็นอาร์เอ็นเอมีฤทธิ์เร่งปฏิกิริยาได้ในสภาวะที่เหมาะสม โดยไม่ต้องมีโปรตีนในการสาธิต กรณีเททราไฮมีนาเกี่ยวข้องกับการตัดต่อภายในโมเลกุลอาร์เอ็นเอเดียว ส่วน RNase P ทำงานกับอาร์เอ็นเออีกโมเลกุลหนึ่ง หลักฐานสองทางจึงขยายความเข้าใจจากปฏิกิริยาที่ผิดสังเกตเพียงตัวอย่างเดียวไปสู่บทบาทที่กว้างขึ้น"
+        ]
+      },
+      {
+        "heading": "ผลต่อความเข้าใจชีววิทยา",
+        "paragraphs": [
+          "อาร์เอ็นเอที่เร่งปฏิกิริยาได้เรียกว่าไรโบไซม์ การยืนยันว่ามีโมเลกุลชนิดนี้ช่วยให้เห็นว่าบทบาทของผู้เก็บข้อมูลกับผู้ทำให้ปฏิกิริยาเกิดไม่จำเป็นต้องแยกอยู่ในสารคนละประเภทเสมอ งานภายหลังแสดงบทบาททางเคมีของอาร์เอ็นเอในไรโบโซมต่อการสร้างพันธะในโปรตีน ตัวอย่างอาร์เอ็นเอที่ทำได้ทั้งถือข้อมูลและเร่งปฏิกิริยายังช่วยให้ตั้งสมมติฐานเรื่องระยะแรกของชีวิตได้ชัดขึ้น แม้ตัวอย่างในสิ่งมีชีวิตปัจจุบันจะไม่ได้บอกลำดับเหตุการณ์กำเนิดชีวิตโดยตรง",
+          "รางวัลโนเบลสาขาเคมี ค.ศ. 1989 มอบให้อัลต์แมนและเช็กสำหรับการค้นพบคุณสมบัติเร่งปฏิกิริยาของอาร์เอ็นเอ หมุดหมายนี้ระบุงานตัดต่อด้วยตนเองที่เผยแพร่ใน ค.ศ. 1982 ส่วนผลเกี่ยวกับ RNase P ตามมาแยกกัน ประเด็นร่วมของทั้งสองงานคือการยืนยันบทบาททางกายภาพของอาร์เอ็นเอในงานเคมี ซึ่งเดิมนักวิทยาศาสตร์มักนึกถึงโปรตีนก่อน และการใช้หลักฐานจากระบบชีวภาพมากกว่าหนึ่งระบบช่วยให้ข้อสรุปน่าเชื่อถือขึ้น"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · Thomas Cech’s Lecture",
+        "url": "https://www.nobelprize.org/uploads/2018/06/cech-lecture.pdf"
+      },
+      {
+        "label": "Nature · Self-splicing RNA",
+        "url": "https://www.nature.com/articles/300400a0"
+      },
+      {
+        "label": "RNA · Sidney Altman and Catalytic RNA",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3498233/"
+      }
+    ]
+  }
+}

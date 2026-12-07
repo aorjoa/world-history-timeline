@@ -1,0 +1,92 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A noise that remained in the receiver",
+        "paragraphs": [
+          "Arno Penzias and Robert Wilson were using the horn antenna at Bell Laboratories in Holmdel, New Jersey. The instrument had been developed for work on satellite communications, and the researchers used its sensitivity to make measurements of microwave radiation. Their receiver registered more background noise than their accounting of known sources could explain. If that excess came entirely from the receiver or environment, it would limit the accuracy of the observations they hoped to make."
+        ]
+      },
+      {
+        "heading": "Why eliminating alternatives mattered",
+        "paragraphs": [
+          "A radio antenna records everything that contributes power in its receiving band. Known sources include radiation picked up from the ground, the atmosphere, the equipment itself and astronomical objects. The investigators calculated or measured contributions they could identify and checked the apparatus for possible faults. The excess remained. Within the precision and coverage of their measurements, it did not behave like a strong source confined to one direction in the sky.",
+          "This makes the discovery an example of measurement by subtraction. A detector output becomes evidence of something new only if the contributions expected from familiar sources have been dealt with adequately. There was no image of the early universe emerging from the first antenna measurement. What the Bell team could report was an unexpectedly high background at its observing frequency, with properties that could be compared with competing interpretations."
+        ]
+      },
+      {
+        "heading": "A possible relic of a hot early universe",
+        "paragraphs": [
+          "A team at Princeton led by Robert Dicke was considering searches for radiation left over from a hotter, denser phase of the universe. Earlier theoretical work by Ralph Alpher and Robert Herman, with related work by George Gamow, had also explored relic radiation. If the universe once contained hot matter and abundant radiation, cosmic expansion would stretch those wavelengths and lower their effective temperature. A once energetic radiation field could still permeate space at microwave wavelengths by the time of the observation.",
+          "The nearby Princeton work supplied a physical interpretation for the Bell Labs result. In 1965 the Astrophysical Journal published companion papers, one describing the measurement and the other explaining its possible cosmological meaning. Keeping those contributions distinct makes the event easier to understand. The measured background was a feature of instrument data, while the relic interpretation connected that feature to a prediction about cosmic history. The match made the signal useful to a much wider community of researchers."
+        ]
+      },
+      {
+        "heading": "From a background signal to a map of early conditions",
+        "paragraphs": [
+          "The discovery gave strong observational support to models in which the universe evolved from a hot early state. Measurements at other frequencies were needed to establish the characteristic thermal spectrum, and later space instruments measured extremely small variations across the sky. These variations contain information about the distribution of matter and the initial conditions that eventually allowed galaxies and larger structures to develop. The modern microwave background maps and the original Holmdel result thus belong to different stages of investigation.",
+          "The date in the timeline marks the published 1965 report and its immediate cosmological interpretation. It does not pretend that a single observing frequency answered every question about cosmology. The power of the finding came from bringing together a measurable excess and a prediction with specific implications. Further instruments could measure the spectrum, check its origin and ask more detailed questions that the original experiment could not have settled."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · Arno Penzias’s Nobel lecture",
+        "url": "https://www.nobelprize.org/uploads/2018/06/penzias-lecture.pdf"
+      },
+      {
+        "label": "Cambridge University Press · The Cosmic Microwave Background",
+        "url": "https://www.cambridge.org/core/books/abs/star-noise-discovering-the-radio-universe/cosmic-microwave-background/956D7D62C759A7DAA6E6AA60498E2193"
+      },
+      {
+        "label": "NASA · COBE science",
+        "url": "https://science.nasa.gov/mission/cobe/science/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "สัญญาณรบกวนที่เครื่องรับยังตรวจพบ",
+        "paragraphs": [
+          "อาร์โน เพนเซียสและโรเบิร์ต วิลสันใช้เสาอากาศปากแตรของห้องปฏิบัติการเบลล์ที่โฮล์มเดล รัฐนิวเจอร์ซีย์ เครื่องมือพัฒนาขึ้นเพื่องานสื่อสารผ่านดาวเทียม นักวิจัยนำความไวของมันมาใช้วัดรังสีในย่านไมโครเวฟ เครื่องรับตรวจพบสัญญาณพื้นหลังมากกว่าที่จะอธิบายได้จากสาเหตุที่รู้จัก หากสัญญาณส่วนเกินทั้งหมดมาจากเครื่องรับหรือสิ่งแวดล้อมรอบเครื่อง ก็จะเป็นข้อจำกัดต่อความแม่นของการวัดที่ทั้งคู่ต้องการทำ"
+        ]
+      },
+      {
+        "heading": "การแยกผลจากสาเหตุอื่น",
+        "paragraphs": [
+          "เสาอากาศวัดกำลังจากหลายแหล่งที่เข้ามาในย่านความถี่เดียวกัน อาจรับรังสีจากพื้นดิน ชั้นบรรยากาศ อุปกรณ์ภายใน และวัตถุท้องฟ้า นักวิจัยคำนวณหรือวัดส่วนที่ระบุที่มาได้ แล้วตรวจหาเหตุขัดข้องของเครื่อง ผลส่วนเกินยังคงอยู่ เมื่อพิจารณาตามความละเอียดและบริเวณท้องฟ้าที่วัด สัญญาณไม่เปลี่ยนตามทิศในลักษณะของแหล่งสว่างเฉพาะจุด",
+          "การค้นพบนี้แสดงวิธีวัดด้วยการแยกผลของตัวแปรที่รู้จัก ค่าจากตัวรับจะบอกสิ่งใหม่ได้เมื่อผู้ทดลองตรวจและหักส่วนที่คาดไว้เพียงพอแล้ว การวัดครั้งแรกยังไม่ได้สร้างแผนที่เอกภพยุคต้น สิ่งที่ทีมเบลล์รายงานได้คือสัญญาณพื้นหลังสูงผิดคาดที่ความถี่หนึ่ง และสมบัติของมันพอให้คนอื่นนำไปเทียบกับคำอธิบายหลายแบบ"
+        ]
+      },
+      {
+        "heading": "รังสีตกค้างจากเอกภพที่เคยร้อน",
+        "paragraphs": [
+          "ที่มหาวิทยาลัยพรินซ์ตัน ทีมของโรเบิร์ต ดิกกีกำลังพิจารณาหาวิธีตรวจรังสีที่อาจเหลือจากช่วงที่เอกภพร้อนและหนาแน่นกว่าเดิม งานทฤษฎีก่อนหน้าของราล์ฟ แอลเฟอร์กับโรเบิร์ต เฮอร์แมน และงานที่เกี่ยวข้องของจอร์จ กามอฟ เคยศึกษาความเป็นไปได้นี้ หากเอกภพครั้งหนึ่งเต็มไปด้วยสสารร้อนกับรังสี การขยายตัวจะยืดความยาวคลื่นและลดอุณหภูมิสมมูลลง รังสีที่เคยมีพลังงานสูงจึงอาจเหลือให้ตรวจได้ในย่านไมโครเวฟ",
+          "งานของทีมพรินซ์ตันให้คำอธิบายทางกายภาพแก่การวัดของทีมเบลล์ ใน ค.ศ. 1965 วารสาร Astrophysical Journal ลงบทความคู่กัน บทความหนึ่งรายงานสิ่งที่เครื่องมือวัด อีกบทความเสนอความหมายเมื่ออ่านผลผ่านแบบจำลองจักรวาล งานทั้งสองส่วนตอบคำถามคนละอย่าง ค่าพื้นหลังเป็นรูปแบบในข้อมูล ส่วนการอธิบายว่าเป็นรังสีตกค้างเชื่อมข้อมูลนั้นกับประวัติเอกภพ ความสอดคล้องนี้ทำให้นักวิจัยสาขาอื่นนำผลไปทดสอบต่อได้"
+        ]
+      },
+      {
+        "heading": "จากสัญญาณส่วนเกินสู่แผนที่โครงสร้างเริ่มต้น",
+        "paragraphs": [
+          "การค้นพบให้หลักฐานสังเกตการณ์ที่สำคัญต่อแบบจำลองเอกภพยุคต้นที่ร้อน การแสดงว่าสเปกตรัมมีรูปแบบการแผ่รังสีความร้อนต้องวัดเพิ่มที่ความถี่อื่น ต่อมาเครื่องมือบนดาวเทียมวัดความแตกต่างขนาดเล็กมากในแต่ละทิศได้ ความต่างเหล่านี้บอกข้อมูลเรื่องการกระจายตัวของสสารและเงื่อนไขยุคแรกที่เอื้อให้เกิดกาแล็กซีหรือโครงสร้างใหญ่ขึ้น แผนที่สมัยใหม่กับผลเดิมจากโฮล์มเดลจึงเป็นคนละช่วงของการค้นคว้า",
+          "ปีบนไทม์ไลน์หมายถึงรายงาน ค.ศ. 1965 และคำอธิบายทางจักรวาลวิทยาทันทีหลังการวัด ความสำคัญอยู่ที่การเชื่อมค่าที่ตรวจได้กับข้อทำนายที่มีผลตรวจตามมา เครื่องมือรุ่นหลังจึงวัดสเปกตรัม ตรวจต้นกำเนิด และตั้งคำถามละเอียดกว่าที่การทดลองแรกจะตอบได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · Arno Penzias’s Nobel lecture",
+        "url": "https://www.nobelprize.org/uploads/2018/06/penzias-lecture.pdf"
+      },
+      {
+        "label": "Cambridge University Press · The Cosmic Microwave Background",
+        "url": "https://www.cambridge.org/core/books/abs/star-noise-discovering-the-radio-universe/cosmic-microwave-background/956D7D62C759A7DAA6E6AA60498E2193"
+      },
+      {
+        "label": "NASA · COBE science",
+        "url": "https://science.nasa.gov/mission/cobe/science/"
+      }
+    ]
+  }
+}

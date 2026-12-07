@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "An earthquake makes the underground measurable",
+        "paragraphs": [
+          "An earthquake in Croatia in 1909 sent disturbances through material that no observer could inspect directly. When the disturbances reached monitoring stations, they changed the motion of the ground in ways that instruments could record. Andrija Mohorovičić used records at different distances from the earthquake to ask how the waves had traveled. Seismologists already distinguished different kinds of waves on a recording. The useful surprise was that some arrivals of the same general kind could be explained by two routes. At nearby stations the most direct route was shorter. Farther away, a route that went down into faster material and returned to the surface could make up for its greater length."
+        ]
+      },
+      {
+        "heading": "A fast detour can finish first",
+        "paragraphs": [
+          "Think of two travelers who set out at the same time. One stays on a slow local road. Another spends time getting to a fast road, uses that road for much of the trip, and then leaves it near the destination. On a very short trip the detour rarely pays. If the distance increases, it can become the earlier arrival. Seismic travel time is more complex than a road trip, but the analogy explains why the first signal need not follow the geometrically shortest route. A change in the slope of travel time plotted against distance can indicate a change in which route wins. That pattern carries information about subsurface wave speeds."
+        ]
+      },
+      {
+        "heading": "The boundary inferred from the curves",
+        "paragraphs": [
+          "Mohorovičić interpreted the differences as evidence for an interface between a shallower layer and faster material below it. Sudden changes in wave speed bend wave paths and can generate arrivals that have spent part of their journey along the deeper side. An explanation based on two layers could account for multiple branches on the observed travel time diagram. The contact at the bottom of the crust is now called the Mohorovičić discontinuity, often shortened to Moho. The word discontinuity refers to a change in measured wave behavior. It does not require every rock type or every physical condition to change at a perfectly thin surface everywhere."
+        ]
+      },
+      {
+        "heading": "The Moho on different parts of the planet",
+        "paragraphs": [
+          "Modern surveys find that the depth of the boundary varies. Under ocean basins the crust is generally thinner than under continents, while major mountain regions can have thicker crust. A map of crustal thickness therefore asks the same kind of question as the historical study on a much larger scale. Researchers compare the timing and character of waves, and where possible use independent evidence about rock composition and regional structure. There is also a distinction between the crust and mantle, which is a division between kinds of material, and the lithosphere and the softer region beneath it, which describes mechanical strength. The two boundaries need not coincide."
+        ]
+      },
+      {
+        "heading": "Why the earthquake year anchors the timeline",
+        "paragraphs": [
+          "The Croatian earthquake supplied the field event that made this analysis possible, and the scientific result came from examining its records. A historian may distinguish the date of the earthquake from the circulation or publication of the interpretation. The milestone illustrates an important way of making discoveries about inaccessible places. An instrument measures movement at a station, but the question concerns material many kilometers away from that station. By comparing several records and asking whether one model can explain their differences together, a seismologist converts a fleeting ground motion into evidence about the planet’s structure."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS · The Interior of the Earth",
+        "url": "https://pubs.usgs.gov/gip/interior/index.html"
+      },
+      {
+        "label": "FEMA · Seismic Sleuths",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-FEM1-PURL-LPS117707/pdf/GOVPUB-FEM1-PURL-LPS117707.pdf"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "แผ่นดินไหวให้ข้อมูลเกี่ยวกับสิ่งที่อยู่ใต้ดิน",
+        "paragraphs": [
+          "แผ่นดินไหวในโครเอเชียเมื่อ ค.ศ. 1909 ทำให้การสั่นสะเทือนเดินทางผ่านหินที่ไม่มีใครลงไปตรวจได้โดยตรง เมื่อคลื่นมาถึงสถานี เครื่องมือตรวจวัดบันทึกการเคลื่อนไหวของพื้นดินไว้ อันดรียา โมโฮโรวิชิชนำบันทึกจากสถานีที่อยู่ห่างจากเหตุการณ์ไม่เท่ากันมาเปรียบเทียบ เพื่อหาว่าคลื่นใช้เส้นทางใด นักแผ่นดินไหววิทยารู้จักแยกคลื่นบางชนิดจากร่องรอยบนแผ่นบันทึกอยู่ก่อนแล้ว ข้อสังเกตสำคัญคือคลื่นชนิดเดียวกันบางส่วนอาจเดินทางตามเส้นทางต่างกัน จึงมาถึงสถานีในเวลาที่ไม่เป็นไปตามแบบจำลองชั้นเดียวที่คาดไว้"
+        ]
+      },
+      {
+        "heading": "อ้อมไกลแต่เดินทางได้เร็วกว่า",
+        "paragraphs": [
+          "ลองนึกถึงคนสองคนออกเดินทางพร้อมกัน คนแรกเลือกถนนท้องถิ่นที่ไปได้ช้าแต่มีระยะทางสั้น อีกคนเสียเวลาออกไปหาถนนที่ทำความเร็วได้สูงกว่า แล้วค่อยออกจากถนนนั้นเมื่อใกล้ถึงปลายทาง ในระยะใกล้การอ้อมอาจเสียเวลา แต่หากระยะทางยาวขึ้น คนที่อ้อมอาจกลับถึงก่อน คลื่นแผ่นดินไหวซับซ้อนกว่าการขับรถ ตัวอย่างนี้ช่วยอธิบายว่าคลื่นแรกที่มาถึงไม่จำเป็นต้องเลือกเส้นที่สั้นที่สุด หากความชันบนกราฟระยะทางกับเวลาเดินทางของคลื่นเปลี่ยนไป ก็มีเหตุให้ทดสอบว่าคลื่นกำลังผ่านวัสดุที่มีความเร็วต่างกันหรือไม่"
+        ]
+      },
+      {
+        "heading": "รอยต่อในแบบจำลองของโลก",
+        "paragraphs": [
+          "โมโฮโรวิชิชอธิบายเวลาที่ต่างกันด้วยชั้นตื้นและชั้นที่ลึกลงไปซึ่งส่งคลื่นเร็วกว่า เมื่อความเร็วคลื่นเปลี่ยน เส้นทางคลื่นอาจเบนและบางส่วนเดินทางไปในชั้นด้านล่างก่อนกลับมาถึงพื้นผิว แบบจำลองที่มีสองชั้นอธิบายแนวข้อมูลเวลาเดินทางที่มากกว่าหนึ่งแนวได้ รอยต่อด้านล่างของเปลือกโลกปัจจุบันเรียกว่ารอยต่อโมโฮโรวิชิช หรือเรียกสั้น ๆ ว่าโมโฮ คำว่ารอยต่อไม่ต่อเนื่องหมายถึงการเปลี่ยนพฤติกรรมของคลื่นอย่างชัดเจน ไม่ได้บอกว่าใต้พื้นที่ทุกแห่งมีเส้นแบ่งที่บางและคมเท่ากันหมด"
+        ]
+      },
+      {
+        "heading": "ความลึกที่ต่างกันในแต่ละภูมิภาค",
+        "paragraphs": [
+          "ผลสำรวจสมัยใหม่พบว่าโมโฮอยู่ลึกไม่เท่ากัน เปลือกโลกใต้แอ่งมหาสมุทรโดยทั่วไปบางกว่าใต้ทวีป และบริเวณเทือกเขาใหญ่บางแห่งมีเปลือกโลกหนามาก นักวิจัยประเมินความลึกโดยเทียบลักษณะและเวลาที่คลื่นมาถึง แล้วใช้ข้อมูลเรื่องหินและโครงสร้างภูมิภาคประกอบเมื่อหาได้ นอกจากนี้ การแบ่งเปลือกโลกออกจากเนื้อโลกพิจารณาความแตกต่างของวัสดุ ส่วนการแบ่งธรณีภาคออกจากชั้นที่อ่อนกว่าด้านล่างเน้นสมบัติเชิงกล แนวแบ่งทั้งสองจึงไม่จำเป็นต้องอยู่ในตำแหน่งเดียวกัน การอ่านภาพชั้นโลกควรดูว่าภาพกำลังแสดงเส้นแบ่งตามสมบัติชนิดใด"
+        ]
+      },
+      {
+        "heading": "ปีเหตุการณ์กับเวลาที่ใช้วิเคราะห์",
+        "paragraphs": [
+          "ปี ค.ศ. 1909 ใช้ระบุแผ่นดินไหวที่ให้ข้อมูลสำคัญ การค้นพบทางวิทยาศาสตร์เกิดขึ้นจากการนำบันทึกนั้นมาวิเคราะห์ ผู้สนใจประวัติศาสตร์จึงแยกวันเกิดแผ่นดินไหวออกจากวันสื่อสารหรือพิมพ์ข้อเสนอได้ เหตุการณ์นี้แสดงวิธีศึกษาสถานที่ที่เข้าไปสำรวจโดยตรงไม่ได้ เครื่องมือแต่ละเครื่องวัดการเคลื่อนที่ที่สถานี ขณะที่คำถามเกี่ยวกับหินลึกลงไปหลายกิโลเมตร การนำผลจากหลายตำแหน่งมาทดสอบพร้อมกันว่าแบบจำลองเดียวอธิบายได้หรือไม่ ทำให้รอยสั่นบนบันทึกกลายเป็นหลักฐานเกี่ยวกับโครงสร้างของดาวเคราะห์ทั้งดวง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS · The Interior of the Earth",
+        "url": "https://pubs.usgs.gov/gip/interior/index.html"
+      },
+      {
+        "label": "FEMA · Seismic Sleuths",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-FEM1-PURL-LPS117707/pdf/GOVPUB-FEM1-PURL-LPS117707.pdf"
+      }
+    ]
+  }
+}

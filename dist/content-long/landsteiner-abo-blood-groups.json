@@ -1,0 +1,92 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A puzzle in transfusion",
+        "paragraphs": [
+          "Doctors had attempted to transfer blood long before the biological differences among donors became clear. Some procedures appeared to help, while others produced a rapid and dangerous reaction. Experience alone gave little guidance about whose blood would be suitable. A general explanation had to account for both outcomes, including the possibility that healthy individuals could differ in an important way without showing any signs of illness. Karl Landsteiner approached this question through immunology and careful comparisons rather than assuming that every adverse reaction arose from a disease affecting the recipient."
+        ]
+      },
+      {
+        "heading": "A pattern among healthy people",
+        "paragraphs": [
+          "Working in Vienna, Landsteiner examined what happened when the fluid portion of one person’s blood was brought into contact with red cells from another. Certain combinations produced visible clumping, known as agglutination. Others did not. By comparing multiple individuals, he showed that the differences formed consistent categories. The key observation was relational: a cell sample that reacted with serum from one person could behave differently with serum from another. Repeating the comparisons made it possible to see an underlying pattern where earlier observers might have seen unpredictable exceptions.",
+          "Landsteiner mentioned an early observation in 1900 and published a fuller account in 1901. He described three groups corresponding to what came to be called A, B and O. Alfred von Decastello and Adriano Sturli described the fourth pattern, later known as AB, in 1902. Modern labels make these findings easy to teach, but the names and boundaries of the system took shape over several publications. The milestone marks the foundation of classification, not the moment when every part of modern terminology appeared."
+        ]
+      },
+      {
+        "heading": "An explanation on the scale of cells",
+        "paragraphs": [
+          "In modern terms, the ABO system reflects differences in molecular features on red blood cells and in antibodies circulating in plasma. People usually carry antibodies against the A or B antigen they lack. Incompatible combinations can therefore provoke a reaction because antibodies recognize features on the introduced cells. The marks are related to inherited differences, and the population contains several stable forms. This helped establish a practical principle: visible resemblance and general health give no reliable indication that two blood samples will be compatible.",
+          "The discovery was also an illustration of how laboratory observations and bedside outcomes can clarify each other. A visible reaction in a small sample made the categories measurable. Earlier clinical accidents showed why the categories mattered. Neither line of evidence would have had the same force on its own. Once a predictable difference was recognized, blood groups became a subject of study in their own right, including in genetics and population research."
+        ]
+      },
+      {
+        "heading": "From knowledge to infrastructure",
+        "paragraphs": [
+          "Safer transfusion required further developments. Staff needed systems for collecting and storing blood, compatible equipment, reliable records, and a clinical workflow that could keep a blood unit associated with its intended recipient. The ABO groups also represent only one of several blood group systems. Other antigens and antibodies explain why a match in this single system is insufficient to account for all reactions. Blood banking grew as an institution as laboratories learned to characterize these other differences and hospitals found ways to organize supplies.",
+          "The 1930 Nobel Prize honored Landsteiner’s discovery of human blood groups. His work remains a strong example of a discovery whose practical force came from recognizing diversity within an apparently uniform material. The transition from risky improvisation to organized transfusion care depended on dozens of later contributions. Vienna in 1901 marks a decisive step because the experiment made an explanation testable and showed that an outcome could be anticipated before a transfusion took place."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · Blood Groups, Blood Typing and Blood Transfusions",
+        "url": "https://educationalgames.nobelprize.org/educational/medicine/landsteiner/readmore.html"
+      },
+      {
+        "label": "NCBI Bookshelf · The ABO Blood Group",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK2267/"
+      },
+      {
+        "label": "Nobel Prize · Karl Landsteiner",
+        "url": "https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ปัญหาที่แพทย์ยังอธิบายไม่ได้",
+        "paragraphs": [
+          "แพทย์พยายามถ่ายเลือดมานานก่อนเข้าใจว่าผู้ให้และผู้รับอาจมีความแตกต่างทางชีววิทยาที่มองด้วยตาเปล่าไม่เห็น บางครั้งผู้ป่วยดูเหมือนดีขึ้น แต่บางครั้งเกิดปฏิกิริยารุนแรงในเวลาอันสั้น ประสบการณ์จากผู้ป่วยเพียงรายเดียวจึงบอกได้จำกัดว่าเลือดของใครจะใช้กับใคร การอธิบายปรากฏการณ์นี้ต้องครอบคลุมทั้งผลดีและผลเสีย อีกทั้งต้องพิจารณาความแตกต่างระหว่างคนสุขภาพดี คาร์ล ลันด์ชไตเนอร์หันมาศึกษาปัญหาผ่านการเปรียบเทียบและความรู้เรื่องภูมิคุ้มกัน เพื่อหาว่าความไม่เข้ากันมีแบบแผนที่ตรวจซ้ำได้หรือไม่"
+        ]
+      },
+      {
+        "heading": "ปฏิกิริยาระหว่างซีรัมกับเม็ดเลือดแดง",
+        "paragraphs": [
+          "ขณะทำงานในกรุงเวียนนา ลันด์ชไตเนอร์เปรียบเทียบเม็ดเลือดแดงของคนหนึ่งกับซีรัมของอีกคน ซีรัมคือส่วนของเหลวที่เหลือภายหลังเลือดจับเป็นลิ่ม บางคู่ทำให้เซลล์เกาะกันเป็นกลุ่มที่เห็นได้ชัด ส่วนอีกหลายคู่ไม่เกิดการเปลี่ยนแปลงในลักษณะเดียวกัน เมื่อทดสอบตัวอย่างจากหลายคน เขาพบรูปแบบที่เกิดซ้ำ ตัวอย่างเม็ดเลือดเดียวกันอาจทำปฏิกิริยากับซีรัมของคนหนึ่ง แต่ไม่ทำปฏิกิริยากับซีรัมอีกคน การจัดกลุ่มจึงอาศัยความสัมพันธ์ระหว่างตัวอย่าง ไม่ได้อาศัยเพียงรูปร่างของเซลล์หรือสุขภาพของเจ้าของเลือด",
+          "ลันด์ชไตเนอร์กล่าวถึงข้อสังเกตเบื้องต้นใน ค.ศ. 1900 แล้วตีพิมพ์รายงานที่ละเอียดกว่าใน ค.ศ. 1901 กลุ่มที่เขาจำแนกได้สอดคล้องกับหมู่เอ บี และโอในเวลาต่อมา อัลเฟรด ฟอน เดคาสเตลโลและอาเดรียโน สตูร์ลี รายงานรูปแบบที่ต่อมาเรียกว่าหมู่เอบีใน ค.ศ. 1902 คำเรียกสมัยใหม่ทำให้เรื่องนี้เล่าได้ง่าย แต่ชื่อและขอบเขตการจำแนกเกิดจากงานหลายฉบับ หมุดหมายปี ค.ศ. 1901 จึงระบุการเผยแพร่หลักฐานสำคัญในเวียนนา"
+        ]
+      },
+      {
+        "heading": "มองปฏิกิริยาในระดับโมเลกุล",
+        "paragraphs": [
+          "ในคำอธิบายปัจจุบัน หมู่เลือดเอบีโอต่างกันที่โครงสร้างโมเลกุลบนผิวเม็ดเลือดแดง และชนิดของแอนติบอดีที่อยู่ในพลาสมา เมื่อแอนติบอดีพบโครงสร้างเป้าหมายบนเซลล์จากบุคคลอื่น อาจเกิดปฏิกิริยาที่ทำให้เซลล์เกาะกันหรือถูกทำลาย การจับกลุ่มที่เห็นในห้องทดลองจึงสัมพันธ์กับความเสี่ยงที่เคยปรากฏในผู้ป่วย ความแตกต่างบนผิวเซลล์ถ่ายทอดทางพันธุกรรม และคนที่อยู่ในกลุ่มเดียวกันก็ยังอาจแตกต่างกันในระบบหมู่เลือดอื่น ความรู้ต่อมาจึงขยายออกไปไกลกว่าการแบ่งเพียงสี่หมู่",
+          "ตัวอย่างนี้ยังเผยวิธีที่การสังเกตในห้องทดลองกับประสบการณ์ในโรงพยาบาลช่วยอธิบายกัน การเห็นเซลล์จับกลุ่มเปิดทางให้วัดและจำแนก ส่วนเหตุการณ์ไม่พึงประสงค์ในผู้ป่วยทำให้เห็นเหตุผลว่าทำไมความแตกต่างเล็กน้อยที่ผิวเซลล์จึงมีความสำคัญ เมื่อมีคำอธิบายที่ตรวจสอบได้ นักวิจัยจึงศึกษาการถ่ายทอดหมู่เลือดและความหลากหลายของประชากรได้อย่างเป็นระบบมากขึ้น"
+        ]
+      },
+      {
+        "heading": "สิ่งที่ต้องทำต่อจากการค้นพบ",
+        "paragraphs": [
+          "การให้เลือดที่ปลอดภัยขึ้นต้องอาศัยความก้าวหน้าอีกหลายด้าน โรงพยาบาลต้องมีวิธีเก็บรักษาและขนส่งเลือด มีบันทึกที่เชื่อมเลือดแต่ละหน่วยกับผู้รับ และรู้จักตรวจความแตกต่างในระบบอื่นนอกเหนือจากเอบีโอ ความรู้เรื่องหมู่เลือดให้หลักการสำหรับตัดสินใจ แต่การทำงานประจำวันต้องพึ่งการจัดระบบ คลังเลือด บุคลากร และการยืนยันตัวอย่างอย่างแม่นยำ ท้ายที่สุดเทคนิคใหม่จึงพัฒนาควบคู่กับสถาบันที่ทำให้เทคนิคเหล่านั้นนำไปใช้ได้ในวงกว้าง",
+          "รางวัลโนเบลสาขาสรีรวิทยาหรือการแพทย์ ค.ศ. 1930 ยกย่องการค้นพบหมู่เลือดมนุษย์ของลันด์ชไตเนอร์ ส่วนบทเรียนที่ยังใช้ได้กว้างคือ สิ่งที่ดูเหมือนเป็นวัสดุชนิดเดียวกันอาจมีความแตกต่างภายในที่กำหนดผลทางคลินิกได้ เมื่อการเปรียบเทียบทำให้ความแตกต่างนั้นวัดได้ แพทย์ก็เริ่มคาดการณ์ความเข้ากันได้ก่อนการถ่ายเลือด แทนที่จะเรียนรู้จากผลที่เกิดขึ้นกับผู้ป่วยแล้วเท่านั้น"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nobel Prize · Blood Groups, Blood Typing and Blood Transfusions",
+        "url": "https://educationalgames.nobelprize.org/educational/medicine/landsteiner/readmore.html"
+      },
+      {
+        "label": "NCBI Bookshelf · The ABO Blood Group",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK2267/"
+      },
+      {
+        "label": "Nobel Prize · Karl Landsteiner",
+        "url": "https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts/"
+      }
+    ]
+  }
+}

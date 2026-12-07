@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "A beam that changes after scattering",
+        "paragraphs": [
+          "An X-ray beam sent into a material can emerge in directions other than the original direction. By the early twentieth century, investigators could measure the spectrum of that scattered radiation. Arthur Holly Compton found an important detail: some of the scattered X-rays had longer wavelengths than the radiation sent into the sample. The change also depended on how far the direction of scattering departed from the incident beam. These features gave physicists more information than the observation that an object had weakened or redirected a beam.",
+          "One conventional picture treated a passing electromagnetic wave as driving an electron into oscillation. The electron then radiated at the frequency with which it was driven under the classical idealization. That mechanism accounts for important kinds of scattering, but it left the newly measured shift unexplained. The task was to give an account that predicted the change in wavelength quantitatively and explained the relationship between that change and the angle at which the outgoing radiation was measured."
+        ]
+      },
+      {
+        "heading": "An exchange of energy and momentum",
+        "paragraphs": [
+          "Compton treated each relevant scattering event as an interaction between a quantum of radiation and an electron. The incident quantum carried both energy and momentum. After the encounter, the outgoing quantum carried momentum in a different direction, while the recoiling electron accounted for the difference. The electron gained energy, and the radiation emerging from the event had less energy. Because the energy of a quantum is proportional to its frequency, this reduction corresponds to a lower frequency and a longer wavelength.",
+          "The simplest calculation treats the electron as initially at rest and sufficiently free for binding effects to be neglected. Joint conservation of energy and momentum then gives a wavelength shift that increases as the scattering angle increases from straight ahead to backward. Different angles give different shifts even when the input beam has the same wavelength. Matching a whole pattern of shifts is a stronger check on the theory than fitting one observation with an adjustable parameter."
+        ]
+      },
+      {
+        "heading": "The date on the timeline",
+        "paragraphs": [
+          "Compton had been investigating X-ray scattering for several years before submitting his theory late in 1922. The milestone uses 1923, when Physical Review published the paper comparing the explanation with experiment. The author set out a model that related observed wavelengths to variables a laboratory could control or measure. The evidence accumulated through the behavior of scattered radiation. It did not require a claim that every observation of light should be explained using an everyday picture of tiny hard particles."
+        ]
+      },
+      {
+        "heading": "What the experiment added to quantum physics",
+        "paragraphs": [
+          "The capacity of light to produce diffraction and interference remained evident, and the wavelength itself was essential to the measurement. The Compton effect added a specific new result: the interaction of radiation with matter could transfer momentum in amounts associated with individual quanta. This sharply strengthened the developing quantum accounts of light alongside the evidence from thermal radiation and the photoelectric effect. It also gave researchers a tool for understanding how energetic radiation loses energy in materials. A spectrum showing both shifted and unshifted features can reveal different physical processes rather than a need to discard one of the observations. The historical importance of the experiment lies in what it let scientists compare: a calculation of exchange at specified angles and an independently measurable change in the spectrum."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Physical Review · Compton’s 1923 paper",
+        "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.21.483"
+      },
+      {
+        "label": "American Physical Society · Compton Laboratory",
+        "url": "https://www.aps.org/funding-recognition/historic-sites/compton-laboratory"
+      },
+      {
+        "label": "Physics · Quantum milestones, 1923",
+        "url": "https://physics.aps.org/articles/v18/18"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "ลำรังสีที่เปลี่ยนความยาวคลื่นเมื่อกระเจิง",
+        "paragraphs": [
+          "เมื่อลำรังสีเอกซ์ผ่านเข้าไปในวัสดุ รังสีบางส่วนอาจออกมาในทิศที่ต่างจากทิศเดิม ช่วงต้นคริสต์ศตวรรษที่ยี่สิบมีเครื่องมือที่ช่วยแยกสเปกตรัมของรังสีที่กระเจิงได้ อาร์เทอร์ คอมป์ตันพบรายละเอียดสำคัญว่ารังสีส่วนหนึ่งที่ออกมามีความยาวคลื่นยาวกว่ารังสีที่ส่งเข้าไป ปริมาณที่เปลี่ยนยังขึ้นกับว่ารังสีออกห่างจากแนวเดิมผ่านมุมเท่าใด การวัดนี้ให้ข้อมูลมากกว่าการพบว่าวัสดุทำให้ความเข้มของรังสีลดลงหรือทำให้รังสีเบี่ยงทิศ",
+          "ภาพอธิบายแบบคลาสสิกแบบหนึ่งให้คลื่นแม่เหล็กไฟฟ้ากระตุ้นอิเล็กตรอนให้สั่น แล้วอิเล็กตรอนปล่อยรังสีที่ความถี่เดียวกับแรงกระตุ้นภายใต้ข้อสมมุติอย่างง่าย ภาพดังกล่าวอธิบายการกระเจิงบางชนิดได้ แต่ยังไม่ตอบว่าความยาวคลื่นที่วัดได้เปลี่ยนอย่างไร โจทย์ใหม่จึงต้องมีคำอธิบายที่คำนวณปริมาณการเปลี่ยนได้ และต้องเชื่อมปริมาณนั้นกับมุมที่ใช้วัดรังสีจากตัวอย่าง"
+        ]
+      },
+      {
+        "heading": "การถ่ายโอนพลังงานและโมเมนตัม",
+        "paragraphs": [
+          "คอมป์ตันอธิบายเหตุการณ์ที่เกี่ยวข้องเป็นปฏิสัมพันธ์ระหว่างควอนตัมของรังสีกับอิเล็กตรอน ควอนตัมก่อนกระเจิงมีทั้งพลังงานและโมเมนตัม หลังปฏิสัมพันธ์ควอนตัมที่ออกมาเคลื่อนอีกทิศ ส่วนอิเล็กตรอนถอยด้วยโมเมนตัมที่รับไป อิเล็กตรอนได้พลังงานเพิ่มและรังสีที่ออกมามีพลังงานลดลง เพราะพลังงานของควอนตัมแปรตามความถี่ พลังงานที่ลดจึงหมายถึงความถี่ต่ำลงและความยาวคลื่นเพิ่มขึ้น",
+          "การคำนวณอย่างง่ายสมมุติว่าอิเล็กตรอนเริ่มนิ่งและหลวมพอที่จะละผลของการยึดเหนี่ยวได้ การอนุรักษ์พลังงานกับโมเมนตัมร่วมกันให้ผลว่าความยาวคลื่นจะเลื่อนมากขึ้นเมื่อเปลี่ยนจากแนวตรงไปทางย้อน แหล่งกำเนิดเดิมจึงให้ค่าการเลื่อนต่างกันเมื่อหมุนไปวัดคนละมุม หากผลทั้งชุดตรงตามความสัมพันธ์ที่คำนวณ ความสอดคล้องนั้นทดสอบแบบจำลองได้ดีกว่าตัวเลขเพียงค่าเดียว"
+        ]
+      },
+      {
+        "heading": "ปีที่เผยแพร่คำอธิบาย",
+        "paragraphs": [
+          "คอมป์ตันศึกษาการกระเจิงของรังสีเอกซ์มาหลายปีก่อนส่งทฤษฎีให้วารสารในปลาย ค.ศ. 1922 หมุดหมายใช้ ค.ศ. 1923 ตามปีที่วารสาร Physical Review ตีพิมพ์บทความเทียบคำอธิบายกับการทดลอง งานนี้เสนอแบบจำลองที่เชื่อมความยาวคลื่นที่วัดกับตัวแปรที่ผู้ทดลองกำหนดได้ หลักฐานสะสมจากรูปแบบการเปลี่ยนสเปกตรัมที่วัดซ้ำได้"
+        ]
+      },
+      {
+        "heading": "ความหมายต่อฟิสิกส์ควอนตัม",
+        "paragraphs": [
+          "การเลี้ยวเบนและการแทรกสอดยังเป็นสมบัติของแสงที่สังเกตได้ และการวัดความยาวคลื่นมีบทบาทตั้งแต่ต้น ผลคอมป์ตันเพิ่มข้อค้นพบที่เจาะจงว่ารังสีถ่ายโมเมนตัมให้สสารได้ในระดับที่สัมพันธ์กับควอนตัมแต่ละหน่วย ผลนี้ช่วยสนับสนุนฟิสิกส์ควอนตัมของแสงควบคู่กับหลักฐานเรื่องการแผ่รังสีความร้อนและปรากฏการณ์โฟโตอิเล็กทริก อีกทั้งให้แนวทางศึกษาเหตุที่รังสีพลังงานสูงเสียพลังงานเมื่อผ่านวัสดุ สเปกตรัมที่เห็นทั้งส่วนเลื่อนและส่วนไม่เลื่อนอาจสะท้อนกระบวนการหลายชนิด คุณค่าของการค้นพบอยู่ที่นักทดลองสามารถเทียบการแลกเปลี่ยนที่คำนวณสำหรับมุมต่าง ๆ กับการเปลี่ยนสเปกตรัมที่วัดได้โดยอิสระ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Physical Review · Compton’s 1923 paper",
+        "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.21.483"
+      },
+      {
+        "label": "American Physical Society · Compton Laboratory",
+        "url": "https://www.aps.org/funding-recognition/historic-sites/compton-laboratory"
+      },
+      {
+        "label": "Physics · Quantum milestones, 1923",
+        "url": "https://physics.aps.org/articles/v18/18"
+      }
+    ]
+  }
+}

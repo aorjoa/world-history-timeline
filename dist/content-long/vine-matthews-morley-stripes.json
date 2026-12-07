@@ -1,0 +1,90 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "What a ship can measure",
+        "paragraphs": [
+          "A ship surveying the ocean can measure changes in the magnetic field as it sails over buried and exposed rock. Comparing the measured field with a reference produces a map of magnetic anomalies, departures that reveal differences in material below. Surveys found long parallel belts of stronger and weaker magnetic readings near some ridges. A striking feature was that a sequence on one side often had a counterpart on the other. The pattern was hard to explain as a random assortment of volcanic rocks. Ocean basins were already known to contain extensive ridges, but the stripe patterns offered something more specific: an arrangement that a theory of moving crust should be able to predict."
+        ]
+      },
+      {
+        "heading": "How cooling rock preserves a direction",
+        "paragraphs": [
+          "As volcanic rock cools, magnetic minerals can preserve an orientation linked to the local magnetic field at the time. After the rock has cooled, this remanent magnetism contributes to the field measured above it. Earth’s magnetic field has shifted in direction and has repeatedly reversed its dominant polarity across geological time. Rocks formed during a reversed interval can contribute differently to a modern reading from rocks formed during an interval of normal polarity. Thus the stripes do not measure a continuous change in the amount of metal on the seabed. A sequence of mostly parallel magnetic signals can record successive changes in the direction of a field."
+        ]
+      },
+      {
+        "heading": "Two ideas combine in 1963",
+        "paragraphs": [
+          "Frederick Vine and Drummond Matthews published an interpretation combining seafloor spreading and magnetic reversals. Lawrence Morley independently reached the same explanation. If hot material becomes new crust near the ridge axis and then moves away on both sides, the two parts created at the same time retain the same polarity. When the field reverses, the rock produced afterward carries the new direction and leaves another pair of belts. Over many intervals a roughly symmetrical pattern builds up. The explanation supported proposals that oceanic crust was created at ridges and moved outward. It also suggested a way to test the idea with measurements from places apart from the original survey."
+        ]
+      },
+      {
+        "heading": "Checking the magnetic clock",
+        "paragraphs": [
+          "Dating volcanic rocks on land helped establish when field reversals occurred. Comparison with the seabed pattern strengthened the test because the timing was estimated from independent evidence. If a ridge spread outward at a steady rate, the distance between boundaries of magnetic stripes should relate to the duration of the corresponding intervals. Where the pattern fit a known sequence of reversals, it became possible to estimate spreading rates or identify disturbances that made the pattern less simple. Variations in spelling of authors’ names and terminology in historical sources can obscure the intellectual sequence, but the crucial result was that the pattern could be compared quantitatively."
+        ]
+      },
+      {
+        "heading": "An observation becomes a prediction",
+        "paragraphs": [
+          "The 1963 hypothesis explained observations that ocean surveys had already made. Subsequent tests mattered because a proposed interpretation can look persuasive when it is fitted to data already in hand. Spreading and reversals jointly predict comparable relationships at other ridges, and they connect with the ages of rocks and the distribution of seismic activity. The magnetic stripes became a major part of the evidence that made plate tectonics persuasive. They also show why exploring the seabed changed geology: rocks hidden beneath water recorded a history that observations from the continents alone could not readily reconstruct."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS · Magnetic stripes and isotopic clocks",
+        "url": "https://pubs.usgs.gov/gip/dynamic/stripes.html"
+      },
+      {
+        "label": "The Geological Society · Vine and Matthews",
+        "url": "https://www.geolsoc.org.uk/Plate-Tectonics/Chap1-Pioneers-of-Plate-Tectonics/Vine-and-Matthews.html"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "สิ่งที่เครื่องวัดบนเรือบอกได้",
+        "paragraphs": [
+          "เรือสำรวจสามารถใช้เครื่องวัดสนามแม่เหล็กตรวจความเปลี่ยนแปลงระหว่างแล่นเหนือหินใต้ทะเล นักวิจัยเทียบค่าที่วัดกับสนามแม่เหล็กอ้างอิงเพื่อทำแผนที่ค่าผิดปกติ ค่าที่สูงและต่ำสลับกันเป็นแถบยาวใกล้สันเขากลางมหาสมุทรบางแห่ง ที่น่าสังเกตคือลำดับแถบฝั่งหนึ่งมีคู่คล้ายกันอีกฝั่ง รูปแบบเช่นนี้อธิบายด้วยการกระจายหินภูเขาไฟแบบสุ่มได้ยาก นักธรณีวิทยารู้จักสันเขากลางสมุทรอยู่ก่อน แต่แถบค่าผิดปกติเปิดโอกาสให้ตรวจว่าแบบจำลองการเคลื่อนตัวของพื้นมหาสมุทรทำนายรูปแบบเดียวกับที่เรือสำรวจวัดได้หรือไม่"
+        ]
+      },
+      {
+        "heading": "หินที่เย็นตัวเก็บร่องรอยของสนามแม่เหล็ก",
+        "paragraphs": [
+          "เมื่อหินภูเขาไฟเย็นลง แร่แม่เหล็กบางชนิดเก็บแนวที่สัมพันธ์กับสนามแม่เหล็กในเวลาที่หินก่อตัว เมื่อเย็นแล้ว แม่เหล็กตกค้างนี้ส่งผลต่อค่าที่วัดเหนือหิน สนามแม่เหล็กโลกเคยกลับขั้วหลักหลายครั้ง หินที่เกิดในช่วงขั้วกลับจึงให้สัญญาณต่างจากหินที่เกิดในช่วงขั้วปกติ แถบสลับไม่ได้หมายความว่าปริมาณโลหะที่พื้นทะเลเพิ่มและลดแบบเดียวกันทุกแห่ง หากแถบเกิดขึ้นต่อเนื่องจากจุดสร้างหินใหม่ รูปแบบด้านข้างอาจเก็บประวัติทิศสนามแม่เหล็กหลายช่วงได้โดยที่ไม่ต้องเข้าถึงหินทุกชิ้นโดยตรง"
+        ]
+      },
+      {
+        "heading": "สองแนวคิดมาบรรจบกันใน ค.ศ. 1963",
+        "paragraphs": [
+          "เฟรเดอริก ไวน์และดรัมมอนด์ แมตทิวส์เผยแพร่คำอธิบายที่รวมการแผ่พื้นสมุทรกับการกลับขั้ว ลอว์เรนซ์ มอร์ลีย์เสนอคำอธิบายเดียวกันโดยอิสระ ถ้าเปลือกโลกใหม่เกิดใกล้แนวสันเขาแล้วเคลื่อนไปสองข้าง หินคู่หนึ่งที่เกิดเวลาเดียวกันจะเก็บแนวแม่เหล็กแบบเดียวกัน หลังสนามเปลี่ยนทิศ หินใหม่ในช่วงถัดไปจึงเกิดเป็นแถบคู่ที่มีสัญญาณต่างจากคู่ก่อนหน้า เมื่อผ่านหลายช่วงจะได้ลายที่สมมาตรโดยประมาณ คำอธิบายนี้ช่วยทดสอบข้อเสนอว่ามีการสร้างพื้นสมุทรที่สันเขาแล้วเกิดการเคลื่อนตัวออกไป โดยอาศัยข้อมูลที่วัดได้ภาคสนาม"
+        ]
+      },
+      {
+        "heading": "การเทียบกับหลักฐานเรื่องอายุ",
+        "paragraphs": [
+          "นักวิจัยหาอายุหินภูเขาไฟบนบกและตรวจแนวแม่เหล็กเพื่อประมาณเวลาที่สนามโลกกลับขั้ว การนำลำดับนั้นมาเทียบกับแถบใต้ทะเลช่วยให้ทดสอบแบบจำลองด้วยหลักฐานอิสระ ถ้าพื้นสมุทรเคลื่อนออกด้วยอัตราคงที่โดยประมาณ ระยะห่างระหว่างขอบแถบย่อมสัมพันธ์กับเวลาของช่วงสนามแต่ละแบบ หากจับคู่ลำดับได้ ก็ประมาณอัตราการแผ่หรือค้นหาบริเวณที่การเคลื่อนตัวซับซ้อนขึ้นได้ ความสำคัญของแผนที่แม่เหล็กจึงอยู่ที่การเทียบค่าจริงกับลำดับและระยะที่อธิบายอย่างเป็นปริมาณ ไม่ได้อยู่ที่ความคล้ายของรูปเพียงอย่างเดียว"
+        ]
+      },
+      {
+        "heading": "จากคำอธิบายไปสู่การทำนาย",
+        "paragraphs": [
+          "ข้อเสนอ ค.ศ. 1963 เริ่มจากการอธิบายเส้นที่เห็นอยู่ในข้อมูล การทดสอบครั้งต่อมาจำเป็นเพราะคำอธิบายที่สร้างจากแผนที่ชุดหนึ่งอาจพอดีกับแผนที่นั้นโดยบังเอิญ การกลับขั้วร่วมกับการแผ่พื้นสมุทรทำนายว่าจะพบรูปแบบที่เปรียบเทียบกันได้ตามสันเขาอื่น และเชื่อมกับอายุหินและการกระจายแผ่นดินไหวด้วย แถบแม่เหล็กจึงกลายเป็นหลักฐานหลักส่วนหนึ่งของธรณีแปรสัณฐาน เหตุการณ์นี้ยังแสดงว่าการออกสำรวจทะเลเพิ่มข้อมูลคนละชนิดกับที่หาได้บนทวีป โดยใช้สนามแม่เหล็กติดตามหินที่ซ่อนจากสายตาอยู่ใต้น้ำ"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "USGS · Magnetic stripes and isotopic clocks",
+        "url": "https://pubs.usgs.gov/gip/dynamic/stripes.html"
+      },
+      {
+        "label": "The Geological Society · Vine and Matthews",
+        "url": "https://www.geolsoc.org.uk/Plate-Tectonics/Chap1-Pioneers-of-Plate-Tectonics/Vine-and-Matthews.html"
+      }
+    ]
+  }
+}
