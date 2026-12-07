@@ -2,6 +2,7 @@ import { africanLocations } from "./history-africa.js";
 import { southAmericanLocations } from "./history-south-america.js";
 import { northAmericanLocations } from "./history-north-america.js";
 import { chineseDynastyLocations } from "./history-chinese-dynasties.js";
+import { scienceDiscoveryLocations } from "./science-discovery-locations.js";
 // Regional basemaps use Natural Earth 1:110m country boundaries.
 // The lunar map and landing coordinates come from NASA's CGI Moon Kit and NSSDCA.
 const frames = {
@@ -10,6 +11,7 @@ const frames = {
   europe: { name: "Europe", bounds: [-18, 52, 31, 73] },
   africa: { name: "Africa", bounds: [-25, 61, -39, 39] },
   "south-america": { name: "South America", bounds: [-92, -28, -59, 16] },
+  antarctica: { name: "Antarctica", bounds: [-180, 180, -90, -58] },
   moon: { name: "Moon", bounds: [-180, 180, -90, 90], height: 360 },
 };
 
@@ -23,6 +25,7 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
+  ...scienceDiscoveryLocations,
   ...africanLocations,
   ...southAmericanLocations,
   ...northAmericanLocations,
@@ -501,15 +504,15 @@ const locations = {
 export function milestoneMap(id) {
   const location = locations[id];
   if (!location) return null;
-  const [lat, lon, region, query, representative] = location;
+  const [lat, lon, region, query, representative, pin] = location;
   const { name, bounds: [west, east, south, north], height = 424 } = frames[region];
   const url = region === "moon"
     ? new URL("https://www.google.com/maps/space/moon/@" + lat + "," + lon + ",900000m/data=!3m1!1e3")
     : new URL("https://www.google.com/maps/search/");
   if (query) {
     url.searchParams.set("api", "1");
-    url.searchParams.set("query", query);
+    url.searchParams.set("query", pin ? lat + "," + lon : query);
   }
-  return { region, name, query, representative, height, url,
+  return { region, name, query, representative, height, url, pin,
     x: (lon - west) / (east - west) * 100, y: (north - lat) / (north - south) * 100 };
 }

@@ -945,28 +945,31 @@ function renderMilestoneMap(event) {
   if (route) return renderJourneyMap(route);
   const map = milestoneMap(event.id);
   if (!map) return "";
-  const continent = phrase(map.name, language);
+  const continent = map.region === "antarctica" ? t("antarcticMapName") : phrase(map.name, language);
   const isLumbiniBirth = event.id === "birth-of-siddhartha-gautama";
-  const place = isLumbiniBirth ? t("lumbiniMapPlace") : event.place;
+  const place = isLumbiniBirth ? t("lumbiniMapPlace") : map.pin ? (language === "th" ? map.pin.th : map.query) : event.place;
   const alt = isLumbiniBirth ? t("lumbiniMapAlt") : t("milestoneMapAlt", { continent, place });
-  const image = isLumbiniBirth ? "./assets/lumbini-asia.webp" : "./assets/maps/" + map.region + ".webp";
+  const image = isLumbiniBirth ? "./assets/lumbini-asia.webp" : "./assets/maps/" + map.region + (map.region === "antarctica" ? ".svg" : ".webp");
   const marker = isLumbiniBirth
     ? '<span class="detail-map-india" aria-hidden="true">' + phrase("India", language) +
       '</span><span class="detail-map-china" aria-hidden="true">' + phrase("China", language) + '</span>'
     : '<span class="detail-map-pin" aria-hidden="true" style="left:' + map.x + '%;top:' + map.y + '%">' + icon("pin") + '</span>';
-  const note = [map.representative ? t("representativeLocation", { place: map.query ?? t("sampleCollectionSite") }) : "",
-    t(map.region === "moon" ? "lunarMapCredit" : "presentDayBorders")].filter(Boolean).join(" · ");
+  const note = [map.representative ? t("representativeLocation", { place: map.pin ? place : (map.query ?? t("sampleCollectionSite")) }) : "",
+    t(map.region === "moon" ? "lunarMapCredit" : map.region === "antarctica" ? "naturalEarthCredit" : "presentDayBorders")].filter(Boolean).join(" · ");
   const link = ' href="' + escape(map.url.href) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
     escape(t("openPlaceInMaps", { place })) + '"';
   const graphic = '<a class="detail-map-surface-link" draggable="false"' + link +
     '><img src="' + image + '" width="720" height="' + map.height + '" loading="lazy" decoding="async" alt="' +
     escape(alt) + '"><span class="detail-map-continent" aria-hidden="true">' + escape(continent) + '</span>' +
     marker + '</a>';
+  const pinSource = map.pin?.source ?? (map.pin ? event.source?.[1] : undefined);
+  const sourceLink = pinSource
+    ? '<a class="detail-map-action" href="' + escape(pinSource) + '" target="_blank" rel="noopener noreferrer">' + t("pinSource") + '</a>' : "";
   return '<figure class="detail-map detail-map-interactive">' +
     mapViewport({ label: alt, height: map.height, graphic, focus: map }) +
-    '<figcaption><strong>' + escape(event.place) + '</strong><small>' + escape(note) + '</small>' +
+    '<figcaption><strong>' + escape(map.pin ? place : event.place) + '</strong><small>' + escape(note) + '</small>' +
     '<small id="minimap-help">' + t("minimapHelp") + '</small>' +
-    '<a class="detail-map-action"' + link + '>' + t("openInMaps") + '</a></figcaption></figure>';
+    '<a class="detail-map-action"' + link + '>' + t("openInMaps") + '</a>' + sourceLink + '</figcaption></figure>';
 }
 
 function renderDetail() {
