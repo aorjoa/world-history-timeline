@@ -421,6 +421,8 @@ const locations = {
   "pali-canon-written": [7.497, 80.621, "asia", "Aluvihare Rock Temple, Matale, Sri Lanka"],
   "mogao-caves-founded": [40.04, 94.804, "asia", "Mogao Caves, Dunhuang, China"],
   "nalanda-monastic-learning": [25.136, 85.443, "asia", "Nalanda Mahavihara, India"],
+  "huineng-dies": [24.81, 113.60, "asia", "Shaoguan area, Guangdong, China", true],
+  "huangbo-teachings-recorded": [28.42, 115.38, "asia", "Gao’an area, Jiangxi, China", true],
   "buddhism-japan-introduction": [34.471, 135.82, "asia", "Asuka, Nara, Japan", true],
   "diamond-sutra-printed": [40.04, 94.804, "asia", "Mogao Caves, Dunhuang, China", true],
   "tripitaka-koreana-carved": [35.802, 128.098, "asia", "Haeinsa Temple, South Korea", true],

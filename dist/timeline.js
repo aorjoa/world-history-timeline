@@ -567,8 +567,8 @@ function updateLane(lane, { title, image, list, bars }, clusterNearby) {
         button.dataset.cluster = key;
       } else {
         button.dataset.event = event.id;
-        button.innerHTML = '<span class="milestone-media"><img src="./assets/milestones/' + (event.image ?? event.id) +
-          '-thumb.webp" alt="" width="40" height="40" loading="lazy" decoding="async" fetchpriority="low"></span>' +
+        button.innerHTML = (event.noImage ? '' : '<span class="milestone-media"><img src="./assets/milestones/' + (event.image ?? event.id) +
+          '-thumb.webp" alt="" width="40" height="40" loading="lazy" decoding="async" fetchpriority="low"></span>') +
           '<span class="milestone-copy"></span>';
       }
       point.appendChild(button);
@@ -996,8 +996,8 @@ function renderDetail() {
     '<span class="detail-toggle-title">' + escape(chosen.title) + '</span><span class="detail-toggle-date">' + escape(eventDate(chosen)) +
     '</span>' + icon("chevron-down") + '</button><div class="detail-body" id="event-details-body">' +
     '<div class="detail-hero ' + chosen.lane + '">' +
-    '<img class="milestone-image" src="./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp" srcset="./assets/milestones/' + (chosen.image ?? chosen.id) + '-480.webp 480w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '-768.webp 768w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp 1200w" sizes="' + contentImageSizes() + '" alt="' +
-    escape(illustrationLabel) + '" width="1200" height="800" decoding="async" fetchpriority="high">' +
+    (chosen.noImage ? '' : '<img class="milestone-image" src="./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp" srcset="./assets/milestones/' + (chosen.image ?? chosen.id) + '-480.webp 480w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '-768.webp 768w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp 1200w" sizes="' + contentImageSizes() + '" alt="' +
+    escape(illustrationLabel) + '" width="1200" height="800" decoding="async" fetchpriority="high">') +
     '<a class="google-search hero-google" href="' + escape(googleSearch.href) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
     escape(searchLabel) + '" title="' + escape(searchLabel) + '">' +
     '<svg class="google-logo" viewBox="0 0 24 24" aria-hidden="true">' +

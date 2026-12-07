@@ -1,5 +1,49 @@
-// Additional Christian and Islamic milestones. Notes distinguish belief, tradition and approximate chronology.
+// Additional religious milestones. Notes distinguish belief, tradition and approximate chronology.
 export const otherReligionEvents = [
+  {
+    "id": "huineng-dies",
+    "year": 713,
+    "title": "Huineng and the Chan lineage",
+    "place": "Shaoguan, Guangdong",
+    "summary": "Chan tradition dates the death of Huineng, its Sixth Patriarch, to 713. The Platform Sutra presents teachings in his name.",
+    "note": "The surviving sutra was compiled after Huineng’s lifetime.",
+    "source": [
+      "Internet Encyclopedia of Philosophy · Huineng",
+      "https://iep.utm.edu/huineng/"
+    ],
+    "names": "慧能 Hui-neng เว่ยหลาง ฮุ่ยเหนิง",
+    "topic": "buddhism",
+    "lane": "china",
+    "group": "religions",
+    "region": "East Asia",
+    "context": "Chan Buddhism",
+    "significance": [
+      "The Platform Sutra shaped later understandings of Chan awakening and lineage."
+    ],
+    "noImage": true
+  },
+  {
+    "id": "huangbo-teachings-recorded",
+    "year": 857,
+    "title": "Pei Xiu records Huangbo’s teachings",
+    "place": "Gao’an, Jiangxi",
+    "summary": "In a preface dated 857, Pei Xiu explains how he collected and passed on teachings from the Chan master Huangbo Xiyun.",
+    "note": "857 dates the preface. The pin marks the approximate area of Huangbo’s community.",
+    "source": [
+      "BDK · Essentials of the Transmission of Mind",
+      "https://bdk.or.jp/document/dgtl-dl/dBET_ZenTexts_2005.pdf"
+    ],
+    "names": "黃檗希運 Huang Po Xiyun ฮวงโป หวงป๋อ",
+    "topic": "buddhism",
+    "lane": "china",
+    "group": "religions",
+    "region": "East Asia",
+    "context": "Chan Buddhism",
+    "significance": [
+      "The record became influential for its presentation of the One Mind."
+    ],
+    "noImage": true
+  },
   {
     "id": "nativity-of-jesus",
     "topic": "christianity",
@@ -257,6 +301,24 @@ export const otherReligionEvents = [
 ];
 
 export const otherReligionThaiEvents = {
+  "huineng-dies": {
+    "title": "เว่ยหลาง (ฮุ่ยเหนิง) กับสายธรรมฉาน",
+    "place": "เสากวน มณฑลกวางตุ้ง",
+    "summary": "ตามประเพณีฉาน เว่ยหลางหรือฮุ่ยเหนิง พระสังฆปริณายกองค์ที่หก มรณภาพใน ค.ศ. 713 คัมภีร์สูตรของเว่ยหลางถ่ายทอดคำสอนในนามของท่าน",
+    "note": "ตัวบทคัมภีร์ที่สืบมาจัดทำขึ้นภายหลังสมัยของท่าน",
+    "significance": [
+      "คัมภีร์มีอิทธิพลต่อความเข้าใจเรื่องการรู้แจ้งและการสืบสายธรรมฉาน"
+    ]
+  },
+  "huangbo-teachings-recorded": {
+    "title": "เผยซิวบันทึกคำสอนของฮวงโป",
+    "place": "เกาอัน มณฑลเจียงซี",
+    "summary": "เผยซิวเล่าในคำนำลงวันที่ ค.ศ. 857 ว่าเขารวบรวมและส่งต่อคำสอนของพระอาจารย์ฉานฮวงโปซีอวิ้นอย่างไร",
+    "note": "ค.ศ. 857 เป็นปีของคำนำ หมุดแสดงบริเวณโดยประมาณของชุมชนฮวงโป",
+    "significance": [
+      "บันทึกนี้มีอิทธิพลต่อการศึกษาคำสอนเรื่องจิตหนึ่ง"
+    ]
+  },
   "nativity-of-jesus": {
     "title": "พระเยซูประสูติ",
     "shortTitle": "พระเยซูประสูติ",
