@@ -20,7 +20,8 @@ export const otherReligionEvents = [
     "significance": [
       "The Platform Sutra shaped later understandings of Chan awakening and lineage."
     ],
-    "noImage": true
+    "image": "huineng-dies-scene",
+    "imageCaption": "Illustrated reconstruction of Huineng teaching his disciples"
   },
   {
     "id": "huangbo-teachings-recorded",
@@ -42,7 +43,8 @@ export const otherReligionEvents = [
     "significance": [
       "The record became influential for its presentation of the One Mind."
     ],
-    "noImage": true
+    "image": "huangbo-teachings-recorded-scene",
+    "imageCaption": "Illustrated reconstruction of Pei Xiu compiling Huangbo’s teachings"
   },
   {
     "id": "nativity-of-jesus",
@@ -302,6 +304,7 @@ export const otherReligionEvents = [
 
 export const otherReligionThaiEvents = {
   "huineng-dies": {
+    "imageCaption": "ภาพวาดจำลองเว่ยหลางกำลังสอนศิษย์",
     "title": "เว่ยหลาง (ฮุ่ยเหนิง) กับสายธรรมฉาน",
     "place": "เสากวน มณฑลกวางตุ้ง",
     "summary": "ตามประเพณีฉาน เว่ยหลางหรือฮุ่ยเหนิง พระสังฆปริณายกองค์ที่หก มรณภาพใน ค.ศ. 713 คัมภีร์สูตรของเว่ยหลางถ่ายทอดคำสอนในนามของท่าน",
@@ -311,6 +314,7 @@ export const otherReligionThaiEvents = {
     ]
   },
   "huangbo-teachings-recorded": {
+    "imageCaption": "ภาพวาดจำลองเผยซิวรวบรวมคำสอนของฮวงโป",
     "title": "เผยซิวบันทึกคำสอนของฮวงโป",
     "place": "เกาอัน มณฑลเจียงซี",
     "summary": "เผยซิวเล่าในคำนำลงวันที่ ค.ศ. 857 ว่าเขารวบรวมและส่งต่อคำสอนของพระอาจารย์ฉานฮวงโปซีอวิ้นอย่างไร",
