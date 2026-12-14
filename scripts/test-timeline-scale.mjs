@@ -83,7 +83,8 @@ for (const event of events) {
 }
 assert.equal(milestoneGroupById("three-kingdoms").members.length, 5);
 const life = milestoneGroupById("buddha-lifetime").members;
-assert.equal(life.length, 30);
+assert.equal(life.length, 40);
+for (const id of ["vassakara-vajji", "pataligama-crossing", "ananda-water", "malla-families", "subhadda-disciple", "sigala-directions", "upali-nalanda", "vasettha-birth", "rahula-mirror", "kasi-plough"]) assert(life.includes(id));
 for (const id of ["pukkusati-potter", "assalayana-yona", "anatha-first-meeting", "pasenadi-young", "licchavi-mango", "ambapali-grove", "pukkusa-cloth"]) assert(life.includes(id));
 const linear = createTimelineScale(limits);
 near(linear.toUnits(700) - linear.toUnits(600), 100);

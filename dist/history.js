@@ -1,3 +1,4 @@
+import { eastEvents } from "./history-east.js";
 import { crossroadsEvents } from "./history-crossroads.js";
 import { antiquityEvents } from "./history-antiquity.js";
 import { ancientWonderEvents } from "./history-wonders-ancient.js";
@@ -59,11 +60,11 @@ const referenceEvents = [
   {
     id: "buddhas-enlightenment", image: "buddhas-enlightenment-scene", imageCaption: "Illustrated reconstruction", sequence: 10, lane: "buddhism", year: -528, date: "c. 528 BCE",
     title: "Enlightenment of the Buddha", shortTitle: "Enlightenment", group: "religions", region: "South Asia",
-    place: "Bodh Gayā, India", names: "Buddha Siddhartha Gautama Bodhi tree awakening",
-    summary: "According to Buddhist tradition, Siddhartha attained supreme awakening at age 35 beneath the Bodhi tree at Uruvela near the Neranjara River, in the Bodh Gaya area. Thai Theravada tradition commemorates this on the full moon of the sixth lunar month.",
-    note: "Lunar dates and ages follow Thai Theravada tradition, not a conversion from a securely dated contemporary record. The approximate plotting years follow this timeline’s chronology; other chronologies differ.",
-    significance: ["Bodh Gayā became one of Buddhism’s most important pilgrimage sites.", "The awakening is central to the account of how Siddhartha became the Buddha."],
-    source: buddhaSource,
+    place: "Bodh Gayā, India", names: "Buddha Siddhartha Gautama Bodhi tree awakening Four Noble Truths Noble Eightfold Path อริยสัจ 4 อริยสัจสี่ ตัณหา มรรคมีองค์แปด",
+    summary: "According to Buddhist tradition, beneath the Bodhi tree at Bodh Gaya, Siddhartha saw how suffering arises and how it can end. When craving leads us to cling to what we love, change brings distress. He realised that craving can cease and discovered a practice leading to freedom, the Noble Eightfold Path.",
+    note: "Thai Theravada tradition places the awakening at age 35 on the full moon of the sixth lunar month. The year is approximate and varies by chronology.",
+    significance: ["The Four Noble Truths describe suffering, its origin, its cessation and the way to its cessation.", "Having realised liberation himself, the Buddha later taught this path to five ascetics in the Deer Park at Isipatana."],
+    source: ["SN 56.11 · Dhammacakkappavattana Sutta", "https://www.dhammatalks.org/suttas/SN/SN56_11.html"],
   },
   {
     id: "buddhas-parinirvana", image: "buddhas-parinirvana-scene", imageCaption: "Illustrated reconstruction", sequence: 30, lane: "buddhism", year: -483, date: "c. 483 BCE",
@@ -131,7 +132,7 @@ export const earliestYear = -4000;
 export const present = new Date().getFullYear();
 export const events = [
   ...africanEvents,
-  ...southAmericanEvents, ...northAmericanEvents, ...chineseDynastyEvents, ...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...crossroadsEvents, ...antiquityEvents,
+  ...southAmericanEvents, ...northAmericanEvents, ...chineseDynastyEvents, ...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...eastEvents, ...crossroadsEvents, ...antiquityEvents,
   ...ancientWonderEvents, ...medievalWonderEvents, ...modernWonderEvents, ...newPhysicsEvents, ...newLifeEvents, ...newEarthEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents, ...asianMathematicsEvents, ...lateEgyptEvents, ...earlyEgyptEvents, ...europeBuddhaEvents, ...thaiKingdomEvents, ...thaiKingdomDetailEvents, ...rattanakosinEvents, ...thonburiEvents, ...empireExpansionEvents, ...maritimeEmpireEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {

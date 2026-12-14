@@ -1,3 +1,4 @@
+import { eastThaiEvents } from "./history-east.js";
 import { crossroadsThaiEvents } from "./history-crossroads.js";
 import { antiquityThaiEvents } from "./history-antiquity.js";
 import { ancientWonderThaiEvents } from "./history-wonders-ancient.js";
@@ -55,7 +56,7 @@ export const thaiEvents = {
   ...mathematicsMastersThaiEvents,
   ...mathematicsScienceThaiEvents,
   ...scienceDiscoveryThaiEvents,
-  ...crossroadsThaiEvents, ...antiquityThaiEvents,
+  ...eastThaiEvents, ...crossroadsThaiEvents, ...antiquityThaiEvents,
   ...ancientWonderThaiEvents,
   ...medievalWonderThaiEvents,
   ...modernWonderThaiEvents, ...newPhysicsThaiEvents, ...newLifeThaiEvents, ...newEarthThaiEvents,
@@ -144,9 +145,9 @@ export const thaiEvents = {
   "buddhas-enlightenment": {
     imageCaption: "ภาพวาดจำลองเหตุการณ์",
     title: "พระพุทธเจ้าตรัสรู้", shortTitle: "ตรัสรู้", place: "พุทธคยา บริเวณอุรุเวลาใกล้แม่น้ำเนรัญชรา อินเดีย",
-    summary: "ตามพุทธประวัติ พระองค์ตรัสรู้อนุตตรสัมมาสัมโพธิญาณเป็นพระสัมมาสัมพุทธเจ้าเมื่อพระชนมายุ 35 พรรษา ใต้ต้นพระศรีมหาโพธิ์ ณ อุรุเวลา ริมฝั่งแม่น้ำเนรัญชรา ปัจจุบันคือบริเวณพุทธคยา ในวันขึ้น 15 ค่ำ เดือน 6",
-    note: "วันจันทรคติและพระชนมายุเป็นไปตามพุทธประวัติและประเพณีเถรวาทที่ใช้ในประเทศไทย มิใช่การแปลงวันจากหลักฐานร่วมสมัย ปีบนเส้นเวลาเป็นปีโดยประมาณตามลำดับเวลาของเว็บไซต์ ซึ่งแตกต่างได้ในลำดับเวลาแบบอื่น",
-    significance: ["พุทธคยากลายเป็นสถานที่แสวงบุญสำคัญที่สุดแห่งหนึ่งของชาวพุทธ", "การตรัสรู้เป็นหัวใจของพุทธประวัติที่อธิบายการบรรลุเป็นพระพุทธเจ้า"],
+    summary: "ตามพุทธประวัติ เมื่อประทับใต้ต้นโพธิ์ที่พุทธคยา พระสิทธัตถะทรงรู้แจ้งอริยสัจ 4 ทรงเห็นว่าความอยากที่เรียกว่าตัณหาทำให้ใจยึดมั่นและเป็นเหตุให้เกิดทุกข์ เมื่อละตัณหาได้สิ้นเชิง ทุกข์ก็ดับ พระองค์ทรงค้นพบและปฏิบัติตามหนทางสู่ความดับทุกข์จนจิตหลุดพ้น",
+    note: "ตามประเพณีเถรวาทในไทย พระองค์ตรัสรู้เมื่อพระชนมายุ 35 พรรษา ในวันขึ้น 15 ค่ำ เดือน 6 ปีที่แสดงเป็นค่าประมาณตามลำดับเวลาที่เว็บไซต์ใช้",
+    significance: ["อริยสัจแต่ละข้อบอกสิ่งที่ควรทำ เราควรเข้าใจทุกข์ ละเหตุที่ทำให้ทุกข์เกิด รู้แจ้งความดับทุกข์ และฝึกหนทางที่นำไปสู่ความดับทุกข์", "หนทางนี้เรียกว่า มรรคมีองค์แปด ครอบคลุมการใช้ปัญญา การประพฤติตน และการฝึกจิต ต่อมาพระพุทธเจ้าทรงสอนหนทางนี้แก่ปัญจวัคคีย์ใกล้เมืองพาราณสี"],
   },
   "founding-of-the-roman-republic": {
     title: "สถาปนาสาธารณรัฐโรมัน", place: "โรม อิตาลี",

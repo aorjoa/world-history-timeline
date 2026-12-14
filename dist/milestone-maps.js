@@ -1,3 +1,4 @@
+import { eastLocations } from "./history-east.js";
 import { crossroadsLocations } from "./history-crossroads.js";
 import { antiquityLocations } from "./history-antiquity.js";
 import { ancientWonderLocations } from "./history-wonders-ancient.js";
@@ -31,7 +32,7 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
   ...scienceDiscoveryLocations,
-  ...crossroadsLocations, ...antiquityLocations,
+  ...eastLocations, ...crossroadsLocations, ...antiquityLocations,
   ...ancientWonderLocations,
   ...medievalWonderLocations,
   ...modernWonderLocations,

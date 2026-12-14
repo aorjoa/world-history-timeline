@@ -22,6 +22,8 @@ const featuredGroups = [
       "buddha-first-sermon",
       "pukkusati-potter", "assalayana-yona", "anatha-first-meeting", "pasenadi-young",
       "licchavi-mango", "ambapali-grove", "pukkusa-cloth",
+      "sigala-directions", "upali-nalanda", "vasettha-birth", "rahula-mirror", "kasi-plough",
+      "vassakara-vajji", "pataligama-crossing", "ananda-water", "malla-families", "subhadda-disciple",
       "buddhas-parinirvana",
       ...buddhaLifeEvents.filter(({ id }) => id !== "buddha-cremation").map(({ id }) => id),
     ],
@@ -42,6 +44,12 @@ const featuredGroups = [
 
 // Use across-category stories when the event IDs establish a direct connection.
 const stories = [
+  ["east-music", "Music and diplomacy", "ดนตรีกับการทูตในยุคชุนชิว", ["jin-musical-gifts", "kuang-ruler", "jizha-music", "jizha-zichan", "zhou-wuyi"]],
+  ["east-zheng", "Zichan and government in Zheng", "จื่อฉ่านกับการปกครองแคว้นเจิ้ง", ["zichan-tribute", "zichan-fields", "zichan-school", "zichan-lodging", "zichan-boyou", "zheng-fire"]],
+  ["east-qi", "Advisers and scribes of Qi", "ที่ปรึกษาและอาลักษณ์แคว้นฉี", ["qi-scribes", "yan-grain", "yan-soup"]],
+  ["east-chu", "Diplomacy between Jin and Chu", "การทูตระหว่างจิ้นกับฉู่", ["guo-covenant", "chu-shen", "jin-chu-marriage"]],
+  ["east-lu", "Power in the state of Lu", "การแย่งอำนาจในแคว้นหลู่", ["lu-jin-rites", "lu-zhao-exile", "lu-bi"]],
+  ["east-chu-return", "The restoration of Chu", "การกู้แคว้นฉู่", ["shen-baoxu", "chu-restored"]],
   ["indus-persia", "The Indus and the Persian court", "ลุ่มสินธุกับราชสำนักเปอร์เซีย", [
     "gandara-foundation", "scylax-indus", "hindush-darius", "indus-gold", "susa-ivory",
     "susa-gandara-wood", "darius-throne-bearers", "apadana-gandara", "apadana-hindush",
@@ -64,8 +72,8 @@ const stories = [
     "doriscus-review", "mardonius-indian-units",
   ]],
   ["last-babylonian-king", "The reign of Nabonidus", "รัชกาลนาโบนิดัส", ["nabonidus-accession", "ennigaldi-ur", "nabonidus-tayma", "harran-ehulhul"]],
-  ["wu-yue", "Wu and Yue", "รัฐอู๋และเยว่", ["wu-suzhou-capital", "wu-captures-ying", "goujian-kuaiji", "wu-han-canal", "yue-annexes-wu"]],
-  ["confucius-life", "Life of Confucius", "ช่วงชีวิตขงจื๊อ", ["birth-of-confucius", "confucius-leaves-lu", "confucius-returns-lu", "confucius-burial"]],
+  ["wu-yue", "Wu and Yue", "รัฐอู๋และเยว่", ["wu-helu", "wu-zuili", "wu-huangchi", "wu-suzhou-capital", "wu-captures-ying", "goujian-kuaiji", "wu-han-canal", "yue-annexes-wu"]],
+  ["confucius-life", "Life of Confucius", "ช่วงชีวิตขงจื๊อ", ["birth-of-confucius", "kong-ritual", "kong-jiagu", "kong-strings", "kong-shao", "kong-qi-government", "kong-kuang", "kong-song-tree", "kong-zheng-gate", "kong-chen-cai", "kong-yan-hui", "confucius-leaves-lu", "confucius-returns-lu", "confucius-burial"]],
   ["early-magadha", "The rise of Magadha", "การขยายอำนาจของแคว้นมคธ", ["magadha-annexes-anga", "ajatasattu-accession", "pataligrama-fortification"]],
   ["lydia-sardis", "Lydia and its coinage", "ลีเดียและการผลิตเหรียญ", ["lydia-coins", "lydia-media-eclipse", "croesus-bimetallic", "sardis-cyrus"]],
   ["new-kingdom-egypt", "Egypt’s New Kingdom", "อียิปต์ยุคอาณาจักรใหม่", ["ahmose-avaris", "punt-voyage", "amarna-capital", "tutankhamun-burial", "egypt-hatti-treaty", "abu-simbel-temples"]],
