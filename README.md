@@ -8,7 +8,7 @@ An interactive bilingual (**Thai / English**) world history timeline for explori
 
 ## Highlights
 
-- **608 illustrated milestones** spanning 4000 BCE to the present across 7 categories: Empires, Religions, Philosophy, Civilizations, Science, Technology, and Space Exploration.
+- **756 illustrated milestones** spanning 4000 BCE to the present across 7 categories: Empires, Religions, Philosophy, Civilizations, Science, Technology, and Space Exploration.
 - **Complete bilingual deep-dive reading**: Every milestone includes an expanded article in both English and Thai (500+ words per language) with curated HTTPS references.
 - **Multi-column comparative layout**: Group columns automatically or switch perspectives by region, category, or topic, with synchronized chronological scaling and optional space optimization.
 - **Search, filtering & sharing**: Instant bilingual search across titles, people, places, and dates; regional/time-range filters; adjustable font sizing; and shareable view links.
@@ -35,6 +35,7 @@ bun scripts/build-assets.mjs
 # Run timeline scale, expanded reading, and bilingual content checks
 bun scripts/test-timeline-scale.mjs
 bun scripts/test-expanded-reading.mjs
+bun scripts/test-antiquity.mjs
 bun scripts/validate-long-content.mjs
 ```
 

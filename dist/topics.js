@@ -19,6 +19,7 @@ export const topics = {
     islam: ["Islam", "ศาสนาอิสลาม"],
     hinduism: ["Hinduism", "ศาสนาฮินดู"],
     judaism: ["Judaism", "ศาสนายิว"],
+    jainism: ["Jainism", "ศาสนาเชน"],
     sikhism: ["Sikhism", "ศาสนาซิกข์"],
   },
   philosophies: {
@@ -28,6 +29,9 @@ export const topics = {
     stoicism: ["Stoicism", "ปรัชญาสโตอิก"],
   },
   civilizations: {
+    "ancient-levant": ["Anatolia and the Levant", "อานาโตเลียและเลแวนต์"],
+    "ancient-southeast": ["Early Southeast Asia", "เอเชียตะวันออกเฉียงใต้ยุคต้น"],
+    "ancient-northeast": ["Early Korea and Japan", "เกาหลีและญี่ปุ่นยุคต้น"],
     "african-history": ["African history", "ประวัติศาสตร์แอฟริกา"],
     "south-american-history": ["South American history", "ประวัติศาสตร์อเมริกาใต้"],
     "north-american-history": ["North American history", "ประวัติศาสตร์อเมริกาเหนือ"],
@@ -100,6 +104,9 @@ export const continents = {
 };
 
 export const topicBanners = {
+  "ancient-levant": "hattusa-gates",
+  "ancient-southeast": "ban-chiang-bronze",
+  "ancient-northeast": "ganghwa-dolmens",
   "earth-sciences": "wegener-continental-drift-book",
   computing: "eniac-public-unveiling", internet: "arpanet-first-message", ai: "alphago-lee-sedol-match",
   mathematics: "plimpton-322-mathematics", astronomy: "copernicus-heliocentric-book", medicine: "fleming-penicillin-observation", "transport-navigation": "wright-first-powered-flight",
@@ -115,6 +122,7 @@ export const topicBanners = {
   islam: "mansa-musa-pilgrimage",
   hinduism: "brihadisvara-temple-consecrated",
   judaism: "second-temple-completed",
+  jainism: "mahavira-renounces",
   sikhism: "adi-granth-installed",
   confucianism: "birth-of-confucius",
   "greek-philosophy": "aristotle-lyceum",

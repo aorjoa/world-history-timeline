@@ -8,6 +8,7 @@ const religionStyles = {
   islam: { theme: "connections", glyph: "crescent" },
   hinduism: { theme: "buddhism", glyph: "temple" },
   judaism: { theme: "persia", glyph: "menorah" },
+  jainism: { theme: "buddhism", glyph: "temple" },
   sikhism: { theme: "china", glyph: "khanda" },
 };
 

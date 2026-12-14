@@ -40,7 +40,14 @@ const featuredGroups = [
 
 // Use across-category stories when the event IDs establish a direct connection.
 const stories = [
-  ["persian-wars", "Greco-Persian Wars", "สงครามกรีก–เปอร์เซีย", ["battle-of-marathon", "battle-of-salamis"]],
+  ["last-babylonian-king", "The reign of Nabonidus", "รัชกาลนาโบนิดัส", ["nabonidus-accession", "ennigaldi-ur", "nabonidus-tayma", "harran-ehulhul"]],
+  ["wu-yue", "Wu and Yue", "รัฐอู๋และเยว่", ["wu-suzhou-capital", "wu-captures-ying", "goujian-kuaiji", "wu-han-canal", "yue-annexes-wu"]],
+  ["confucius-life", "Life of Confucius", "ช่วงชีวิตขงจื๊อ", ["birth-of-confucius", "confucius-leaves-lu", "confucius-returns-lu", "confucius-burial"]],
+  ["early-magadha", "The rise of Magadha", "การขยายอำนาจของแคว้นมคธ", ["magadha-annexes-anga", "ajatasattu-accession", "pataligrama-fortification"]],
+  ["lydia-sardis", "Lydia and its coinage", "ลีเดียและการผลิตเหรียญ", ["lydia-coins", "lydia-media-eclipse", "croesus-bimetallic", "sardis-cyrus"]],
+  ["new-kingdom-egypt", "Egypt’s New Kingdom", "อียิปต์ยุคอาณาจักรใหม่", ["ahmose-avaris", "punt-voyage", "amarna-capital", "tutankhamun-burial", "egypt-hatti-treaty", "abu-simbel-temples"]],
+  ["nineveh-royal", "The Assyrian capital at Nineveh", "นีนะเวห์ เมืองหลวงอัสซีเรีย", ["nineveh-library", "nineveh-falls"]],
+  ["persian-wars", "Greco-Persian Wars", "สงครามกรีก–เปอร์เซีย", ["ionian-revolt-start", "miletus-falls", "battle-of-marathon", "laurion-fleet", "thermopylae-pass", "battle-of-salamis"]],
   ["modern-olympics", "Modern Olympic Games in Athens", "โอลิมปิกสมัยใหม่ที่เอเธนส์", ["first-modern-olympics", "athens-olympics-return"]],
   ["shang-zhou-qin", "From Shang and Zhou to Qin unification", "จากซางและโจวสู่การรวมจีนของฉิน", [
     "shang-dynasty-emerges", "shang-oracle-bones-anyang", "western-zhou-begins", "zhou-court-moves-luoyang",
@@ -53,7 +60,7 @@ const stories = [
   ["ptolemaic-egypt", "Mathematics and the royal court in Ptolemaic Egypt", "คณิตศาสตร์และราชสำนักอียิปต์สมัยทอเลมี", [
     "euclid-elements", "eratosthenes-earth-measurement", "rosetta-decree-issued",
   ]],
-  ["early-roman-republic", "Early Roman Republic", "สาธารณรัฐโรมันยุคต้น", ["founding-of-the-roman-republic", "capitoline-jupiter-dedication", "roman-twelve-tables"]],
+  ["early-roman-republic", "Early Roman Republic", "สาธารณรัฐโรมันยุคต้น", ["founding-of-the-roman-republic", "capitoline-jupiter-dedication", "plebs-secession", "roman-twelve-tables"]],
 ];
 
 const phases = {
@@ -72,7 +79,7 @@ const phases = {
     [1829, Infinity, "States, rights and modernization", "รัฐ สิทธิ และการเปลี่ยนสู่สมัยใหม่"],
   ],
   "north-american-history": [
-    [1, 1491, "Early North American societies", "สังคมอเมริกาเหนือยุคต้น"],
+    [-4000, 1491, "Early North American societies", "สังคมอเมริกาเหนือยุคต้น"],
     [1492, 1762, "Colonial North America", "อเมริกาเหนือยุคอาณานิคม"],
     [1763, 1791, "American Revolution and the republic", "การปฏิวัติอเมริกาและการตั้งสาธารณรัฐ"],
     [1792, 1860, "Expansion, independence and displacement", "การขยายดินแดน เอกราช และการบังคับย้ายถิ่น"],
