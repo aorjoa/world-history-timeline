@@ -82,7 +82,9 @@ for (const event of events) {
   assert.equal(new Set(group.members).size, group.members.length);
 }
 assert.equal(milestoneGroupById("three-kingdoms").members.length, 5);
-assert.equal(milestoneGroupById("buddha-lifetime").members.length, 23);
+const life = milestoneGroupById("buddha-lifetime").members;
+assert.equal(life.length, 30);
+for (const id of ["pukkusati-potter", "assalayana-yona", "anatha-first-meeting", "pasenadi-young", "licchavi-mango", "ambapali-grove", "pukkusa-cloth"]) assert(life.includes(id));
 const linear = createTimelineScale(limits);
 near(linear.toUnits(700) - linear.toUnits(600), 100);
 near(linear.toAxis(linear.toUnits(-527)), -527);

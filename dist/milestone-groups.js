@@ -20,6 +20,8 @@ const featuredGroups = [
       "buddhas-renunciation",
       "buddhas-enlightenment",
       "buddha-first-sermon",
+      "pukkusati-potter", "assalayana-yona", "anatha-first-meeting", "pasenadi-young",
+      "licchavi-mango", "ambapali-grove", "pukkusa-cloth",
       "buddhas-parinirvana",
       ...buddhaLifeEvents.filter(({ id }) => id !== "buddha-cremation").map(({ id }) => id),
     ],
@@ -40,6 +42,27 @@ const featuredGroups = [
 
 // Use across-category stories when the event IDs establish a direct connection.
 const stories = [
+  ["indus-persia", "The Indus and the Persian court", "ลุ่มสินธุกับราชสำนักเปอร์เซีย", [
+    "gandara-foundation", "scylax-indus", "hindush-darius", "indus-gold", "susa-ivory",
+    "susa-gandara-wood", "darius-throne-bearers", "apadana-gandara", "apadana-hindush",
+  ]],
+  ["court-physicians", "Physicians across kingdoms", "แพทย์ข้ามอาณาจักร", [
+    "jivaka-taxila", "sais-house-life", "democedes-darius", "democedes-italy",
+  ]],
+  ["cambyses-allies", "Cambyses and his allies", "แคมไบซีสกับพันธมิตร", [
+    "polycrates-ships", "phanes-cambyses", "sinai-water", "phoenician-refusal",
+  ]],
+  ["persia-thrace", "Persia reaches the northern Aegean", "เปอร์เซียขยายสู่อีเจียนเหนือ", [
+    "mandrocles-bosporus", "danube-ionians", "amyntas-envoys", "athos-storm",
+  ]],
+  ["ionian-crisis", "Ionia under Persian rule", "ไอโอเนียใต้อำนาจเปอร์เซีย", [
+    "histiaeus-susa", "hecataeus-india", "aristagoras-map", "athens-ionian-aid",
+    "sardis-fire", "cyprus-onesilus", "chios-recaptured", "artaphernes-survey",
+  ]],
+  ["india-to-greece", "From the Indus to Greece with Xerxes", "จากสินธุสู่กรีซในขบวนเซอร์ซีส", [
+    "xerxes-athos-canal", "eion-grain", "xerxes-indian-muster", "xerxes-hellespont",
+    "doriscus-review", "mardonius-indian-units",
+  ]],
   ["last-babylonian-king", "The reign of Nabonidus", "รัชกาลนาโบนิดัส", ["nabonidus-accession", "ennigaldi-ur", "nabonidus-tayma", "harran-ehulhul"]],
   ["wu-yue", "Wu and Yue", "รัฐอู๋และเยว่", ["wu-suzhou-capital", "wu-captures-ying", "goujian-kuaiji", "wu-han-canal", "yue-annexes-wu"]],
   ["confucius-life", "Life of Confucius", "ช่วงชีวิตขงจื๊อ", ["birth-of-confucius", "confucius-leaves-lu", "confucius-returns-lu", "confucius-burial"]],
@@ -47,7 +70,9 @@ const stories = [
   ["lydia-sardis", "Lydia and its coinage", "ลีเดียและการผลิตเหรียญ", ["lydia-coins", "lydia-media-eclipse", "croesus-bimetallic", "sardis-cyrus"]],
   ["new-kingdom-egypt", "Egypt’s New Kingdom", "อียิปต์ยุคอาณาจักรใหม่", ["ahmose-avaris", "punt-voyage", "amarna-capital", "tutankhamun-burial", "egypt-hatti-treaty", "abu-simbel-temples"]],
   ["nineveh-royal", "The Assyrian capital at Nineveh", "นีนะเวห์ เมืองหลวงอัสซีเรีย", ["nineveh-library", "nineveh-falls"]],
-  ["persian-wars", "Greco-Persian Wars", "สงครามกรีก–เปอร์เซีย", ["ionian-revolt-start", "miletus-falls", "battle-of-marathon", "laurion-fleet", "thermopylae-pass", "battle-of-salamis"]],
+  ["persian-wars", "Greco-Persian Wars", "สงครามกรีก–เปอร์เซีย", ["ionian-revolt-start", "miletus-falls",
+    "aegina-earth-water", "eretria-exiles", "battle-of-marathon", "laurion-fleet", "isthmus-council",
+    "thermopylae-pass", "artemisium-fleets", "athens-evacuation", "artemisia-phaleron", "battle-of-salamis", "delphi-serpent"]],
   ["modern-olympics", "Modern Olympic Games in Athens", "โอลิมปิกสมัยใหม่ที่เอเธนส์", ["first-modern-olympics", "athens-olympics-return"]],
   ["shang-zhou-qin", "From Shang and Zhou to Qin unification", "จากซางและโจวสู่การรวมจีนของฉิน", [
     "shang-dynasty-emerges", "shang-oracle-bones-anyang", "western-zhou-begins", "zhou-court-moves-luoyang",

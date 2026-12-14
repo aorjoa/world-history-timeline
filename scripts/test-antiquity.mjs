@@ -1,7 +1,8 @@
-// Verify the two antiquity expansions, including files fetched only on selection.
+// Verify the antiquity expansions, including files fetched only on selection.
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
+import { crossroadsEvents } from "../dist/history-crossroads.js";
 import { events } from "../dist/history.js";
 import { thaiEvents } from "../dist/events-th.js";
 import { antiquityEvents } from "../dist/history-antiquity.js";
@@ -41,7 +42,10 @@ assert.equal(antiquityEvents.length, 100);
 const contemporaries = antiquityEvents.filter(e => e.names.includes("โลกยุคพุทธกาล"));
 assert.equal(contemporaries.length, 50);
 assert.ok(contemporaries.every(e => e.year >= -600 && e.year <= -450));
-for (const event of antiquityEvents) {
+assert.equal(crossroadsEvents.length, 50);
+assert.ok(crossroadsEvents.every(e => e.year >= -563 && e.year <= -479));
+const illustrated = [...antiquityEvents, ...crossroadsEvents];
+for (const event of illustrated) {
   const { id, group, image } = event;
   assert.ok(events.some(e => e.id === id), id);
   const th = thaiEvents[id];
@@ -65,4 +69,4 @@ for (const event of antiquityEvents) {
     checkImage("assets/banners/optimized/" + id + ".webp", 640);
   }
 }
-console.log("Validated " + antiquityEvents.length + " milestones and " + seenImages.size + " responsive images and banners.");
+console.log("Validated " + illustrated.length + " milestones and " + seenImages.size + " responsive images and banners.");

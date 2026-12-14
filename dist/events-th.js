@@ -1,3 +1,4 @@
+import { crossroadsThaiEvents } from "./history-crossroads.js";
 import { antiquityThaiEvents } from "./history-antiquity.js";
 import { ancientWonderThaiEvents } from "./history-wonders-ancient.js";
 import { medievalWonderThaiEvents } from "./history-wonders-medieval.js";
@@ -54,7 +55,7 @@ export const thaiEvents = {
   ...mathematicsMastersThaiEvents,
   ...mathematicsScienceThaiEvents,
   ...scienceDiscoveryThaiEvents,
-  ...antiquityThaiEvents,
+  ...crossroadsThaiEvents, ...antiquityThaiEvents,
   ...ancientWonderThaiEvents,
   ...medievalWonderThaiEvents,
   ...modernWonderThaiEvents, ...newPhysicsThaiEvents, ...newLifeThaiEvents, ...newEarthThaiEvents,
