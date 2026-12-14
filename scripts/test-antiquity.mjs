@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
+import { seaEvents } from "../dist/history-sea.js";
 import { eastEvents } from "../dist/history-east.js";
 import { crossroadsEvents } from "../dist/history-crossroads.js";
 import { events } from "../dist/history.js";
@@ -48,7 +49,14 @@ assert.ok(crossroadsEvents.every(e => e.year >= -563 && e.year <= -479));
 assert.equal(eastEvents.length, 50);
 assert.equal(eastEvents.filter(e => e.region === "East Asia").length, 40);
 assert(eastEvents.every(e => e.year >= -564 && e.year <= -481));
-const illustrated = [...antiquityEvents, ...crossroadsEvents, ...eastEvents];
+assert.equal(seaEvents.length, 50);
+assert.equal(seaEvents.filter(e => e.region === "Southeast Asia").length, 45);
+assert.equal(seaEvents.filter(e => e.place.endsWith(", Thailand")).length, 32);
+for (const {year, date} of seaEvents.filter(e => e.region === "Southeast Asia")) {
+  const [start, end] = date.match(/\d+/g).map(Number);
+  assert(-start <= year && year <= (date.endsWith(" BCE") ? -end : end), date);
+}
+const illustrated = [...antiquityEvents, ...crossroadsEvents, ...eastEvents, ...seaEvents];
 for (const event of illustrated) {
   const { id, group, image } = event;
   assert.ok(events.some(e => e.id === id), id);

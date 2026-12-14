@@ -1,3 +1,4 @@
+import { seaEvents } from "./history-sea.js";
 import { eastEvents } from "./history-east.js";
 import { crossroadsEvents } from "./history-crossroads.js";
 import { antiquityEvents } from "./history-antiquity.js";
@@ -132,7 +133,7 @@ export const earliestYear = -4000;
 export const present = new Date().getFullYear();
 export const events = [
   ...africanEvents,
-  ...southAmericanEvents, ...northAmericanEvents, ...chineseDynastyEvents, ...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...eastEvents, ...crossroadsEvents, ...antiquityEvents,
+  ...southAmericanEvents, ...northAmericanEvents, ...chineseDynastyEvents, ...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...seaEvents, ...eastEvents, ...crossroadsEvents, ...antiquityEvents,
   ...ancientWonderEvents, ...medievalWonderEvents, ...modernWonderEvents, ...newPhysicsEvents, ...newLifeEvents, ...newEarthEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents, ...asianMathematicsEvents, ...lateEgyptEvents, ...earlyEgyptEvents, ...europeBuddhaEvents, ...thaiKingdomEvents, ...thaiKingdomDetailEvents, ...rattanakosinEvents, ...thonburiEvents, ...empireExpansionEvents, ...maritimeEmpireEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));
 
 export const groups = {

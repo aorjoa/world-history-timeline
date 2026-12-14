@@ -24,6 +24,7 @@ const featuredGroups = [
       "licchavi-mango", "ambapali-grove", "pukkusa-cloth",
       "sigala-directions", "upali-nalanda", "vasettha-birth", "rahula-mirror", "kasi-plough",
       "vassakara-vajji", "pataligama-crossing", "ananda-water", "malla-families", "subhadda-disciple",
+      "kevattas-bird", "raft-teaching", "anatha-debt", "shopkeeper-trust", "dighajanu-livelihood",
       "buddhas-parinirvana",
       ...buddhaLifeEvents.filter(({ id }) => id !== "buddha-cremation").map(({ id }) => id),
     ],
@@ -44,6 +45,17 @@ const featuredGroups = [
 
 // Use across-category stories when the event IDs establish a direct connection.
 const stories = [
+  ["upper-mun", "Village life at Ban Non Wat", "ชีวิตชุมชนบ้านโนนวัด", ["wat-ochre", "wat-cluster", "wat-iron", "wat-coffin", "wat-spinning", "wat-floors"]],
+  ["udon-prehistory", "Ban Chiang and Ban Na Di", "บ้านเชียงและบ้านนาดี", ["chiang-carinated", "chiang-sherds", "chiang-iron", "nadi-chaff", "nadi-wax"]],
+  ["tha-kae", "Ornament makers at Tha Kae", "ช่างเครื่องประดับท่าแค", ["thakae-shell", "thakae-jade"]],
+  ["lopburi-plain", "Copper and crops in Lopburi", "ทองแดงและพืชไร่ในลพบุรี", ["lopburi-ore", "nonpawai-slag", "nil-ingots", "lopburi-millet", "lopburi-rice"]],
+  ["don-ta-phet", "Exchange at Ban Don Ta Phet", "การแลกเปลี่ยนที่บ้านดอนตาเพชร", ["taphet-carnelian", "taphet-bronze", "taphet-glass", "taphet-tools"]],
+  ["kra-seas", "Two shores of the Thai peninsula", "สองฝั่งคาบสมุทรไทย", ["samkaeo-hills", "samkaeo-stone", "samkaeo-glass", "samkaeo-jade", "samkaeo-upland", "samkaeo-pulses", "phukhao-food", "phukhao-ceramics"]],
+  ["lao-jars", "The stone jars of Laos", "ไหหินในลาว", ["lao-jar-quarry", "lao-jar-fields"]],
+  ["cambodia-metals", "Iron Age Cambodia", "ยุคเหล็กในกัมพูชา", ["prohear-jars", "mekong-glass"]],
+  ["early-vietnam", "Northern Vietnam before the common era", "เวียดนามเหนือก่อนคริสต์ศักราช", ["redriver-harvest", "dongson-vessels"]],
+  ["sea-jade", "Sa Huynh and the island jade network", "ซาหวิ่ญกับเส้นทางหยกของหมู่เกาะ", ["sahuynh-sands", "sahuynh-jade", "anaro-jade"]],
+  ["bukit", "Workshops on the Sabah coast", "งานช่างบนชายฝั่งซาบาห์", ["sabah-pottery", "sabah-obsidian"]],
   ["east-music", "Music and diplomacy", "ดนตรีกับการทูตในยุคชุนชิว", ["jin-musical-gifts", "kuang-ruler", "jizha-music", "jizha-zichan", "zhou-wuyi"]],
   ["east-zheng", "Zichan and government in Zheng", "จื่อฉ่านกับการปกครองแคว้นเจิ้ง", ["zichan-tribute", "zichan-fields", "zichan-school", "zichan-lodging", "zichan-boyou", "zheng-fire"]],
   ["east-qi", "Advisers and scribes of Qi", "ที่ปรึกษาและอาลักษณ์แคว้นฉี", ["qi-scribes", "yan-grain", "yan-soup"]],
