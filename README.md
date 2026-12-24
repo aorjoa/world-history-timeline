@@ -6,6 +6,8 @@ An interactive bilingual (**Thai / English**) world history timeline for explori
 
 ![World History Timeline Preview](./docs/preview.png)
 
+On phones, the [timeline](./docs/mobile-timeline.png) opens as a single chronological list. Tap an entry to [read it full screen](./docs/mobile-article.png). Use [Filters](./docs/mobile-filters.png) to choose regions, topics, or a side-by-side comparison.
+
 ## Highlights
 
 - **906 illustrated milestones** spanning 4000 BCE to the present across 7 categories: Empires, Religions, Philosophy, Civilizations, Science, Technology, and Space Exploration.
@@ -26,7 +28,7 @@ Then open http://localhost:8000 in your browser.
 
 ## Building & Validation
 
-The production page loads bundled and minified assets (`dist/timeline.bundle.js` and `dist/timeline.min.css`). After editing `dist/timeline.js`, `dist/timeline.css`, or any data modules, rebuild and run the validation suite:
+The production page loads `dist/timeline.bundle.js` and `dist/timeline.min.css`. The build also generates `dist/content-details/*.json` for on-demand summaries and maps. Keep these files together when deploying. After editing `dist/timeline.js`, `dist/timeline.css`, or any data modules, rebuild and run the validation suite:
 
 ```bash
 # Rebuild minified JS bundle and CSS
@@ -35,9 +37,12 @@ bun scripts/build-assets.mjs
 # Run timeline scale, expanded reading, and bilingual content checks
 bun scripts/test-timeline-scale.mjs
 bun scripts/test-expanded-reading.mjs
+bun scripts/test-milestone-catalog.mjs
 bun scripts/test-antiquity.mjs
 bun scripts/validate-long-content.mjs
 ```
+
+See [the memory regression test](./scripts/README.md#browser-memory) for optional desktop and mobile checks in Chrome.
 
 ## Deployment
 

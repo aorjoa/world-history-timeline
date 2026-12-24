@@ -1,9 +1,14 @@
 import path from "node:path";
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { buildCatalog } from "./milestone-catalog.mjs";
 
-const stripQueryPlugin = {
-  name: "strip-query",
+const catalog = buildCatalog();
+const timelinePlugin = {
+  name: "timeline-catalog",
   setup(build) {
+    build.onLoad({ filter: /[/\\]milestone-index\.js$/ }, () => ({
+      contents: catalog.module, loader: "js",
+    }));
     build.onResolve({ filter: /\?v=/ }, (args) => {
       const clean = args.path.replace(/\?.*$/, "");
       return { path: path.resolve(path.dirname(args.importer), clean) };
@@ -18,13 +23,17 @@ const jsResult = await Bun.build({
   target: "browser",
   format: "esm",
   minify: true,
-  plugins: [stripQueryPlugin],
+  plugins: [timelinePlugin],
 });
 
 if (!jsResult.success) {
   console.error("JS bundle failed:", jsResult.logs);
   process.exit(1);
 }
+
+await mkdir("./dist/content-details", { recursive: true });
+await Promise.all(catalog.files.map(({ name, contents }) =>
+  writeFile("./dist/content-details/" + name, contents)));
 
 // Minify CSS using Bun's built-in CSS bundler/minifier (keeping asset URLs external)
 const cssResult = await Bun.build({

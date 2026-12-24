@@ -8,9 +8,9 @@
   <link rel="icon" href="data:,">
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="modulepreload" href="./timeline.bundle.js?v=sea-906">
-  <link rel="stylesheet" href="./timeline.min.css?v=mem-opt">
-  <script type="module" src="./timeline.bundle.js?v=sea-906"></script>
+  <link rel="modulepreload" href="./timeline.bundle.js?v=mobile-1">
+  <link rel="stylesheet" href="./timeline.min.css?v=mobile-1">
+  <script type="module" src="./timeline.bundle.js?v=mobile-1"></script>
 </head>
 <body>
   <a class="skip-link" href="#history" data-i18n="skip">ข้ามไปยังเส้นเวลา</a>
@@ -32,6 +32,8 @@
         </div>
         <button id="share" type="button" class="pill share"><span data-icon="share" aria-hidden="true"></span><span data-i18n="share">แชร์</span></button>
       </div>
+      <button type="button" class="mobile-only mobile-icon" id="mobile-search" aria-controls="event-search" aria-expanded="false" data-i18n-aria-label="search"><span data-icon="search"></span></button>
+      <button type="button" class="mobile-only mobile-icon" id="mobile-search-close" data-i18n-aria-label="closeSearch"><span data-icon="close"></span></button>
       <div id="language" class="language-switch">
         <button id="language-trigger" class="language-trigger" type="button" aria-label="ภาษา" data-i18n-aria-label="language" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu">
           <span class="language-current" data-current-language="th" aria-hidden="true"><svg class="flag-icon" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><path fill="#a51931" d="M0 0h30v20H0z"/><path fill="#f4f5f8" d="M0 3.333h30v13.334H0z"/><path fill="#2d2a4a" d="M0 6.667h30v6.666H0z"/></svg></span>
@@ -42,6 +44,12 @@
           <button class="language-option" type="button" role="menuitemradio" data-language="en" lang="en" aria-label="English" title="English" aria-checked="false" tabindex="-1"><svg class="flag-icon" viewBox="0 0 60 40" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40m0-40L0 40"/><path stroke="#c8102e" stroke-width="3" d="m0 0 60 40m0-40L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
         </div>
       </div>
+    </div>
+    <div class="mobile-only mobile-nav">
+      <div id="mobile-date"></div>
+      <button id="mobile-filters" type="button" aria-haspopup="dialog" aria-controls="mobile-controls">
+        <span data-icon="sliders"></span><span data-i18n="filters">ตัวกรอง</span><span id="filter-count" hidden></span>
+      </button>
     </div>
     <div class="filter-bar">
       <div class="groups" role="group" aria-labelledby="group-label">
@@ -74,7 +82,7 @@
         <div class="filter-field">
           <span class="filter-label" id="range-label" data-i18n="timeRange">ช่วงเวลา</span>
           <button class="pill range-pill" id="range" type="button" aria-labelledby="range-label range-value" aria-haspopup="dialog">
-            <span id="range-value">800 – 400 ปีก่อน ค.ศ.</span><span data-icon="chevron-down" aria-hidden="true"></span>
+            <span class="mobile-only" data-icon="calendar"></span><span id="range-value">800 – 400 ปีก่อน ค.ศ.</span><span data-icon="chevron-down" aria-hidden="true"></span>
           </button>
         </div>
       </div>
@@ -114,6 +122,25 @@
     <aside class="detail" id="detail" aria-label="Event details" data-i18n-aria-label="details"></aside>
   </main>
 
+  <dialog id="mobile-controls" aria-labelledby="filter-title">
+    <div class="dialog-header">
+      <h2 id="filter-title" data-i18n="filterTitle">ตัวกรองและการแสดงผล</h2>
+      <button type="button" class="mobile-icon" data-close-dialog data-i18n-aria-label="showTimeline"><span data-icon="close"></span></button>
+    </div>
+    <div class="mobile-settings">
+      <div id="mobile-options"></div>
+      <h3 data-i18n="display">การแสดงผล</h3>
+      <div id="mobile-spacing"></div>
+      <div class="mobile-tools" id="mobile-tools"></div>
+    </div>
+    <button class="show-timeline" type="button" data-close-dialog data-i18n="showTimeline">ดูเส้นเวลา</button>
+  </dialog>
+  <dialog id="mobile-reader" aria-label="รายละเอียดเหตุการณ์" data-i18n-aria-label="details">
+    <div class="reader-bar">
+      <button type="button" id="back-timeline" data-close-dialog><span data-icon="chevron-left"></span><span data-i18n="backTimeline">กลับ</span></button>
+      <div class="mobile-tools" id="reader-tools"></div>
+    </div>
+  </dialog>
   <dialog id="range-dialog" aria-labelledby="range-title">
     <form id="range-form">
       <div class="dialog-header"><h2 id="range-title" data-i18n="timeRange">ช่วงเวลา</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close time range" data-i18n-aria-label="closeRange"><span data-icon="close" aria-hidden="true"></span></button></div>

@@ -17,7 +17,12 @@ export function createRuler({ container, formatYear, limits }) {
       if (scale.landmarks.length) {
         // Label actual milestones and the years covered by an era. The spaces
         // between them are for the cards and do not represent elapsed time.
-        const dates = new Set(scale.landmarks.map(toYear));
+        const dates = [];
+        for (const axis of scale.landmarks) {
+          if (axis < range.start - 1e-7) continue;
+          if (axis > range.end + 1e-7) break;
+          dates.push(toYear(axis));
+        }
         const coveredYears = candidates.filter((year) => scale.yearIsCovered(toAxis(year)));
         coveredYears.sort((a, b) => tickPriority(a) - tickPriority(b));
         years = [...new Set([...dates, ...coveredYears])].filter((year) => {

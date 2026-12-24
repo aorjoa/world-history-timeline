@@ -1,16 +1,17 @@
+import { measureLanes, positionLane, renderWindow } from "./virtual-lanes.js";
 import { milestoneGroup, milestoneGroupById, milestoneGroupDates, milestoneGroupPanels } from "./milestone-groups.js?v=africa";
 import { createExpandedReading } from "./expanded-reading.js?v=long-content";
 import { migrateLegacySpaceView } from "./view-migrations.js?v=maritime-empires";
-import { events, groups, lanes, present, earliestYear } from "./history.js?v=africa";
+import { groups, lanes, present, earliestYear } from "./timeline-metadata.js";
 import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=africa";
 import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=maritime-empires";
-import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent } from "./i18n.js?v=long-content";
+import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent, eventHeadline } from "./i18n.js?v=long-content";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
 import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=expanded-groups";
-import { milestoneMap } from "./milestone-maps.js?v=africa";
+import { events, mapFor } from "./milestone-index.js";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
 import { validPerspective, columnMode, columnId, columnDefinitions } from "./timeline-columns.js?v=africa";
@@ -74,7 +75,7 @@ const regions = [...new Set([...byId.values()].map((entry) => entry.region))].so
 const openingRange = { start: toAxis(-800), end: toAxis(-400) };
 const limits = { start: toAxis(earliestYear), end: toAxis(present) };
 const openingEvent = "birth-of-confucius";
-const compactDetail = matchMedia("(max-width: 680px)");
+const compactDetail = matchMedia("(max-width: 680px), (max-width: 960px) and (pointer: coarse)");
 const compactToolbar = matchMedia("(max-width: 790px)");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const wheelZoomSensitivity = .0015;
@@ -108,6 +109,7 @@ function renderContentWidthToggle() {
   if (image) image.sizes = contentImageSizes();
 }
 function contentImageSizes() {
+  if (compactDetail.matches) return "100vw";
   return contentWide
     ? "(max-width: 680px) calc(100vw - 32px), 44vw"
     : "(max-width: 680px) calc(100vw - 32px), (max-width: 1080px) 278px, 356px";
@@ -132,6 +134,7 @@ $("#history").addEventListener("transitionend", (event) => {
 let frame = 0;
 let toastTimer = 0;
 let matches = [];
+let searchInputTimer = 0;
 let listedEvents = [];
 let activeMatch = -1;
 let drag = null;
@@ -145,7 +148,77 @@ const expandedReading = createExpandedReading({
   expanded: () => compactDetail.matches ? detailExpanded : contentWide,
   labels: () => ({ heading: t("expandedReading"), references: t("readingReferences"), loading: t("readingLoading"), unavailable: t("readingUnavailable"), retry: t("readingRetry") }),
 });
-compactDetail.addEventListener("change", () => expandedReading.update());
+// Reuse the desktop controls so filters, keyboard shortcuts and shared links
+// always read the same state, including across orientation changes.
+const mobileControls = $("#mobile-controls");
+const reader = $("#mobile-reader");
+const masthead = $(".masthead");
+const zoomControls = $(".zoom");
+const shareButton = $("#share");
+const mobileSlots = [
+  [$("#range").closest(".filter-field"), $("#mobile-date")],
+  [$(".filter-bar"), $("#mobile-options")],
+  [optimizeSpace, $("#mobile-spacing")],
+  [zoomControls, $("#mobile-tools")],
+  [shareButton, $("#mobile-tools")],
+].map(([element, destination]) => {
+  const marker = document.createComment("desktop control");
+  element.before(marker);
+  return { element, destination, marker };
+});
+
+function mobileSearch(open) {
+  masthead.classList.toggle("search-open", open);
+  $("#mobile-search").setAttribute("aria-expanded", String(open));
+  if (open) {
+    search.focus();
+    search.select();
+  }
+  else closeSearch();
+}
+
+function arrangeControls() {
+  const mobile = compactDetail.matches;
+  if (!mobile) {
+    mobileControls.close();
+    reader.close();
+    detailExpanded = false;
+    $("#history").append(detail);
+    mobileSearch(false);
+  }
+  for (const { element, destination, marker } of mobileSlots) {
+    if (mobile) destination.append(element);
+    else marker.after(element);
+  }
+}
+if (compactDetail.matches) arrangeControls();
+compactDetail.addEventListener("change", () => {
+  arrangeControls();
+  renderPerspectiveOptions();
+  renderDetail();
+  scheduleRender();
+});
+$("#mobile-filters").addEventListener("click", () => mobileControls.showModal());
+mobileControls.addEventListener("click", event => {
+  if (event.target === mobileControls && event.clientY < mobileControls.getBoundingClientRect().top) mobileControls.close();
+});
+$("#mobile-search").addEventListener("click", () => mobileSearch(true));
+$("#mobile-search-close").addEventListener("click", () => {
+  mobileSearch(false);
+  $("#mobile-search").focus();
+});
+reader.addEventListener("close", () => {
+  if (reader.open || !compactDetail.matches) return;
+  detailExpanded = false;
+  $("#history").append(detail);
+  $("#mobile-tools").append(zoomControls, shareButton);
+  renderDetail();
+});
+
+function readingMode() {
+  return compactDetail.matches && state.perspective === "auto" && state.optimizeSpace;
+}
+
 const rulerView = createRuler({ container: ruler, formatYear: yearLabel, limits });
 const rangeMotion = createRangeMotion({
   readRange: () => ({ start: axisScale.toUnits(state.range.start), end: axisScale.toUnits(state.range.end) }),
@@ -203,7 +276,9 @@ function applyLanguage() {
       '<div class="topic-menu" id="' + menuId + '" popover data-topic-group="' + key + '">' + shortcut + '<fieldset>' +
       '<legend class="sr-only">' + escape(t("topicFilter", { name })) + '</legend>' +
       '<label class="topic-option topic-all"><input type="checkbox" data-topic-all><span>' +
-      escape(t("allTopics", { name })) + '</span></label>' + options + '</fieldset></div></div>';
+      escape(t("allTopics", { name })) + '</span></label>' + options + '</fieldset>' +
+      '<button type="button" class="mobile-only topic-done" popovertarget="' + menuId + '" popovertargetaction="hide">' +
+      t("done") + '</button></div></div>';
   }).join("");
   updateGroupControls();
   updateSearchPlaceholder();
@@ -226,7 +301,12 @@ function renderPerspectiveOptions() {
       t(examples.length > 2 ? "perspectiveFocusMore" : "perspectiveFocusExamples", { first, second });
     return card(id, phrase(group.label, language), description, group.icon);
   });
-  perspectiveOptions.innerHTML = '<div class="perspective-auto">' + overview("auto", "Auto", "rosette") + '</div>' +
+  const mobile = compactDetail.matches;
+  $("#perspective-label").textContent = t(mobile ? "mobilePerspective" : "perspectiveLabel");
+  $("#perspective-title").textContent = t(mobile ? "mobilePerspective" : "perspectiveTitle");
+  $(".perspective-header p").textContent = t(mobile ? "mobilePerspectiveIntro" : "perspectiveIntro");
+  const automatic = mobile ? card("auto", t("chronological"), t("chronologicalDetail"), "calendar") : overview("auto", "Auto", "rosette");
+  perspectiveOptions.innerHTML = '<div class="perspective-auto">' + automatic + '</div>' +
     section("perspectiveGeography", [overview("continents", "Continents", "globe"), overview("regions", "Regions", "pin")]) +
     section("perspectiveComparison", [overview("categories", "Categories", "layers"), overview("topics", "Topics", "temple")]) +
     section("perspectiveFocus", focus, "perspectiveFocusDetail") +
@@ -240,7 +320,8 @@ function updatePerspectiveControl() {
     option.checked = option.value === state.perspective;
     if (option.checked) {
       const title = document.getElementById(option.getAttribute("aria-labelledby")).textContent;
-      if ($("#perspective-value").textContent !== title) $("#perspective-value").textContent = title;
+      const current = compactDetail.matches && option.value === "auto" && !state.optimizeSpace ? t("perspectiveAuto") : title;
+      if ($("#perspective-value").textContent !== current) $("#perspective-value").textContent = current;
       const symbol = perspective.querySelector(".perspective-trigger-icon");
       if (symbol.dataset.glyph !== option.dataset.glyph) {
         symbol.dataset.glyph = option.dataset.glyph;
@@ -288,7 +369,7 @@ function readView(params) {
     if (!savedTopics.has(group)) savedTopics.set(group, new Set());
     savedTopics.get(group).add(topic);
   }
-  const event = params.get("era") ?? (params.has("event") ? params.get("event") : openingEvent);
+  const event = params.get("era") ?? (params.has("event") ? params.get("event") : compactDetail.matches ? null : openingEvent);
   return {
     range: exactRange ? { ...savedRange } : validRange ? { start: toAxis(from), end: toAxis(to) } : { ...openingRange },
     region: regions.includes(savedRegion) ? savedRegion : "all",
@@ -321,7 +402,7 @@ function singleGroup() {
 }
 
 function columnFor(entry) {
-  return columnId(entry, columnMode(state.perspective, state.groups));
+  return readingMode() ? "reading" : columnId(entry, columnMode(state.perspective, state.groups));
 }
 
 function religionsToCompare() {
@@ -362,7 +443,8 @@ function fitReligionComparison() {
 function startAtFirstMilestone() {
   const first = events.find(matchesFilters);
   if (!first) return;
-  const start = Math.min(toAxis(first.year), limits.end - 1);
+  const firstYear = readingMode() ? Math.min(first.year, ...eras.filter(matchesFilters).map(era => era.from)) : first.year;
+  const start = Math.min(toAxis(firstYear), limits.end - 1);
   const comparisons = religionsToCompare().flatMap(({ milestones }) => milestones.slice(0, 1));
   const end = Math.max(start + Math.max(1, span()), ...comparisons.map(({ year }) => toAxis(year)));
   state.range = { start, end: Math.min(limits.end, end) };
@@ -389,6 +471,16 @@ function viewUnitLimits() {
 
 function visibleDateRange() {
   if (!axisScale.landmarks.length) return state.range;
+  if (readingMode() && layouts.length) {
+    // An entire screen can show one year. Use the visible rows instead of
+    // interpolating a fictitious date between consecutive year anchors.
+    const top = timelineScroll.scrollTop;
+    const bottom = top + timelineScroll.clientHeight;
+    const points = layouts[0].points;
+    const first = points.find(item => item.top + item.height > top + 8);
+    const last = points.findLast(item => item.top < bottom - 8);
+    if (first && last) return { start: first.axis, end: last.axis };
+  }
   const { start, end } = state.range;
   const first = axisScale.yearIsCovered(start) ? start : axisScale.landmarks.find(inView);
   const last = axisScale.yearIsCovered(end) ? end : axisScale.landmarks.findLast(inView);
@@ -439,15 +531,24 @@ function updateGroupControls() {
 }
 
 function updateToolbar() {
+  const count = defaultGroups.filter(group => !state.groups.has(group) || state.topics.has(group)).length +
+    Number(state.region !== "all") + Number(state.perspective !== "auto") + Number(!state.optimizeSpace);
+  $("#filter-count").hidden = !count;
+  $("#filter-count").textContent = count;
   updateRegionControl();
   updatePerspectiveControl();
   optimizeSpace.setAttribute("aria-checked", String(state.optimizeSpace));
-  $("#range-value").textContent = rangeLabel(chronology.hidden ? state.range : visibleDateRange());
   const fontLabel = fontSize + "%";
   $("#font-reset").textContent = fontLabel;
   $("#font-reset").setAttribute("aria-label", t("fontSize") + ": " + fontLabel + ", " + t("fontReset"));
   $("#font-larger").disabled = fontSize >= 200;
   $("#font-smaller").disabled = fontSize <= 80;
+  updateRangeControls();
+}
+
+function updateRangeControls() {
+  const label = rangeLabel(chronology.hidden ? state.range : visibleDateRange());
+  if ($("#range-value").textContent !== label) $("#range-value").textContent = label;
   $("#earlier").disabled = axisScale.toUnits(state.range.start) * pixelsPerUnit <= .5;
   $("#later").disabled = (axisScale.total - axisScale.toUnits(state.range.end)) * pixelsPerUnit <= .5;
 }
@@ -457,14 +558,19 @@ function headingAt(lane, year, locale = language) {
   return [from, phrase(title, locale), phrase(area, locale)];
 }
 
-function periodBand(era, level) {
+function periodBand({ era, level, top, bottom }) {
   const title = localizePeriod(era.name, language);
-  const top = axisY(Math.max(toAxis(era.from), limits.start));
-  const end = axisY(Math.min(toAxis(era.to), limits.end));
-  const style = "--period-y:" + top + "px;--period-length:" + (end - top) + "px;--level:" + level;
-  return '<button type="button" class="period-band" data-era="' + era.id +
-    '" style="' + style + '" title="' + escape(title) + '" aria-controls="detail" aria-pressed="false" aria-label="' +
-    escape(t("readEra", { title })) + '"><span aria-hidden="true">' + escape(title.split(" (")[0]) + "</span></button>";
+  const button = document.createElement("button");
+  button.className = "period-band";
+  button.type = "button";
+  button.dataset.era = era.id;
+  button.style.cssText = "--period-y:" + top + "px;--period-length:" + (bottom - top) + "px;--level:" + level;
+  button.title = title;
+  button.setAttribute("aria-controls", "detail");
+  button.setAttribute("aria-pressed", String(state.event === era.id));
+  button.setAttribute("aria-label", t("readEra", { title }));
+  button.innerHTML = '<span aria-hidden="true">' + escape(title.split(" (")[0]) + "</span>";
+  return button;
 }
 
 function markerGroups(list, clusterNearby) {
@@ -509,154 +615,161 @@ function commitColumnOrder(mode, orderedIds) {
   preserveColumnScrollLeft = false;
 }
 
-function makeLane({ id, theme, glyph, image }) {
+function makeLane({ id, theme, glyph }) {
   const lane = document.createElement("section");
   lane.dataset.lane = id;
   lane.className = "lane " + theme;
   lane.setAttribute("aria-labelledby", "heading-" + id);
-  lane.innerHTML = '<div class="lane-heading" draggable="true"><img class="lane-art" src="' + image +
-    '" alt="" width="640" height="427" loading="lazy" decoding="async" fetchpriority="low">' + icon(glyph) +
+  lane.innerHTML = '<div class="lane-heading" draggable="true"><img class="lane-art" alt="" width="640" height="427" loading="lazy" decoding="async" fetchpriority="low">' + icon(glyph) +
     '<div><h2 id="heading-' + id + '"></h2></div>' +
     '<div class="lane-order-controls" role="group">' +
     '<button type="button" class="lane-move-btn" data-move-column="-1">‹</button>' +
     '<button type="button" class="lane-move-btn" data-move-column="1">›</button>' +
     '</div></div>' +
     '<div class="lane-plot"><div class="lane-rail" aria-hidden="true"></div><div class="periods"></div><div class="milestone-groups"></div>' +
-    '<div class="selection-line" hidden></div><div class="milestones"></div></div>';
+    '<div class="selection-line" hidden></div><div class="date-anchors" aria-hidden="true"></div><div class="milestones"></div></div>';
   return lane;
 }
 
-function updateLane(lane, { title, image, list, bars }, clusterNearby) {
-  const id = lane.dataset.lane;
+let layouts = [];
+let fontRevision = 0;
 
+function prepareLane(lane, { id, title, image, list, bars }, clusterNearby) {
   const art = lane.querySelector(".lane-art");
-  if (art.getAttribute("src") !== image) art.src = image;
   const heading = lane.querySelector("h2");
   if (heading.textContent !== title) heading.textContent = title;
-
-  // A column can contain several overlapping eras.
   const trackEnds = [];
-  lane.querySelector(".periods").innerHTML = bars.map((era) => {
-    const openTrack = trackEnds.findIndex((end) => end <= era.from);
-    const track = openTrack < 0 ? trackEnds.length : openTrack;
-    trackEnds[track] = era.to;
-    return periodBand(era, track);
-  }).join("");
+  const bands = bars.map(era => {
+    const openTrack = trackEnds.findIndex(end => end <= era.from);
+    const level = openTrack < 0 ? trackEnds.length : openTrack;
+    trackEnds[level] = era.to;
+    return { era, level, start: Math.max(toAxis(era.from), limits.start), end: Math.min(toAxis(era.to), limits.end) };
+  });
   lane.style.setProperty("--period-tracks", trackEnds.length);
   const layer = lane.querySelector(".milestones");
-  const existing = new Map(Array.from(layer.children, (node) => [node.dataset.key, node]));
-  const points = [];
   const groupLayer = lane.querySelector(".milestone-groups");
+  const periodLayer = lane.querySelector(".periods");
+  layer.replaceChildren();
   groupLayer.replaceChildren();
+  periodLayer.replaceChildren();
   const markers = markerGroups(list, clusterNearby);
-  const panels = milestoneGroupPanels(markers);
-  for (const [index, marker] of markers.entries()) {
-    const event = marker.events[0];
-    const clustered = marker.events.length > 1;
+  const membership = id === "reading" ? new Map() : milestoneGroupPanels(markers);
+  const panels = [];
+  const points = markers.map(({ axis, events }, index) => {
+    const event = events[0];
+    const clustered = events.length > 1;
     const key = clustered ? id + "-group-" + event.id : event.id;
-    let point = existing.get(key);
-    if (!point) {
-      point = document.createElement("div");
-      point.className = "event-point";
-      point.dataset.key = key;
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = "event-button";
-      if (clustered) {
-        button.classList.add("cluster-button");
-        button.dataset.cluster = key;
-      } else {
-        button.dataset.event = event.id;
-        button.innerHTML = (event.noImage ? '' : '<span class="milestone-media"><img src="./assets/milestones/' + (event.image ?? event.id) +
-          '-thumb.webp" alt="" width="40" height="40" loading="lazy" decoding="async" fetchpriority="low"></span>') +
-          '<span class="milestone-copy"></span>';
-      }
-      point.appendChild(button);
-      const dateMark = document.createElement("span");
-      dateMark.className = "event-date-mark";
-      dateMark.setAttribute("aria-hidden", "true");
-      dateMark.hidden = true;
-      point.appendChild(dateMark);
+    if (clustered) clusterEvents.set(key, events);
+    const panel = membership.get(index);
+    const beforePanel = panel?.first === index;
+    if (beforePanel) {
+      panel.labelId = "milestone-group-" + id + "-" + panel.group.id + "-" + index;
+      panel.dates = milestoneGroupDates(panel.group, event.year, markers[panel.last].events.at(-1).year, language);
+      panels.push(panel);
     }
-    const button = point.firstElementChild;
-    const panel = panels.get(index);
-    if (panel) {
-      const { group, first, last } = panel;
-      if (index === first) {
-        const section = document.createElement("section");
-        section.className = "milestone-group";
-        section.dataset.group = group.id;
-        const labelId = "milestone-group-" + id + "-" + group.id + "-" + first;
-        section.setAttribute("aria-labelledby", labelId);
-        const hasMap = group.id === "three-kingdoms";
-        const action = hasMap ? t("openThreeKingdomsMap") : t("openMilestoneGroup", { title: group.title[language] });
-        const dates = milestoneGroupDates(group, event.year, markers[last].events.at(-1).year, language);
-        section.innerHTML = '<h3 id="' + labelId + '"><span class="milestone-group-name">' +
-          icon(hasMap ? "pin" : "layers") + escape(group.title[language]) +
-          '</span><small>' + escape(dates) + '</small><button class="milestone-group-trigger" type="button" ' +
-          (hasMap ? 'data-three-kingdoms-map aria-controls="three-kingdoms-map"' : 'data-milestone-group="' + group.id + '" aria-controls="event-dialog"') +
-          ' aria-haspopup="dialog" title="' + escape(action) + '" aria-label="' + escape(action) + '"></button></h3>';
-        groupLayer.append(section);
-        Object.assign(panel, { section, heading: section.firstElementChild, labelId, firstPoint: point });
-      }
-      button.setAttribute("aria-describedby", panel.labelId);
-    } else {
-      button.removeAttribute("aria-describedby");
-    }
-    const caption = clustered ? "+" + marker.events.length + ", " + t("nearbyEvents", { count: marker.events.length }) : (event.shortTitle ?? event.title) + ", " + eventDate(event) + (event.shortTitle && event.shortTitle !== event.title ? ", " + event.title : "");
-    if (button.title !== caption) {
-      button.title = caption;
-      button.setAttribute("aria-label", caption);
-    }
-    if (clustered) {
-      clusterEvents.set(key, marker.events);
-      const count = "+" + marker.events.length;
-      if (button.textContent !== count) button.textContent = count;
-    } else {
-      const headline = event.shortTitle ?? event.title;
-      const copy = button.querySelector(".milestone-copy");
-      if (copy.textContent !== headline) copy.textContent = headline;
-    }
-    if (layer.children[points.length] !== point) layer.insertBefore(point, layer.children[points.length] ?? null);
-    existing.delete(key);
-    points.push({ point, button, panel, axis: marker.axis, y: axisY(marker.axis) });
-  }
-  for (const point of existing.values()) point.remove();
-  return points;
+    const headline = clustered ? "+" + events.length : eventHeadline(event, language);
+    return { key, event, axis, clustered, headline, panel, beforePanel };
+  });
+  const anchors = lane.querySelector(".date-anchors");
+  anchors.replaceChildren();
+  return { lane, layer, groupLayer, periodLayer, anchors, points, panels, bands, art, image, tracks: trackEnds.length };
 }
 
-function positionMilestones(points) {
-  let bottom = 0;
-  let lastCenter = axisInset;
-  for (const { point, y, height, panel, before } of points) {
-    const headingRoom = before;
-    const top = Math.max(6, bottom + cardGap + headingRoom, y - height / 2);
-    if (headingRoom) {
-      panel.top = top - headingRoom;
-      panel.section.style.setProperty("--group-top", panel.top + "px");
-    }
-    if (panel) {
-      panel.section.style.setProperty("--group-height", top + height + cardGap - panel.top + "px");
-    }
-    const center = top + height / 2;
-    point.style.setProperty("--event-y", y + "px");
-    point.style.setProperty("--card-top", top + "px");
-    point.style.setProperty("--card-center", center + "px");
+function makePanel({ group, labelId, dates, top, bottom }) {
+  const section = document.createElement("section");
+  section.className = "milestone-group";
+  section.dataset.group = group.id;
+  section.setAttribute("aria-labelledby", labelId);
+  const hasMap = group.id === "three-kingdoms";
+  const action = hasMap ? t("openThreeKingdomsMap") : t("openMilestoneGroup", { title: group.title[language] });
+  section.innerHTML = '<h3 id="' + labelId + '"><span class="milestone-group-name">' +
+    icon(hasMap ? "pin" : "layers") + escape(group.title[language]) +
+    '</span><small>' + escape(dates) + '</small><button class="milestone-group-trigger" type="button" ' +
+    (hasMap ? 'data-three-kingdoms-map aria-controls="three-kingdoms-map"' : 'data-milestone-group="' + group.id + '" aria-controls="event-dialog"') +
+    ' aria-haspopup="dialog" title="' + escape(action) + '" aria-label="' + escape(action) + '"></button></h3>';
+  if (top !== undefined) {
+    section.style.setProperty("--group-top", top + "px");
+    section.style.setProperty("--group-height", bottom - top + "px");
+  }
+  return section;
+}
+
+// The measuring pass uses identical text and an empty thumbnail slot.
+function readingRow(button, event, measure = false) {
+  const era = event.kind === "era";
+  const entry = era ? event : localizeEvent(event, language);
+  const title = era ? phrase(entry.title, language) : entry.title;
+  const date = eventDate(entry);
+  const category = groups[entry.group];
+  const regionLabel = phrase(entry.region, language);
+  const thumb = measure || entry.noImage ? "" : '<img src="./assets/milestones/' +
+    (entry.image ?? entry.id) + '-thumb.webp" alt="" width="76" height="76" loading="lazy" decoding="async">';
+  button.innerHTML = '<span class="row-copy"><span class="row-date">' + escape(date) +
+    '</span><strong>' + escape(title) + '</strong><span class="row-meta">' +
+    (measure ? '<span class="icon"></span>' : icon(category.icon)) + escape(phrase(category.label, language)) +
+    ' · ' + escape(regionLabel) + '</span></span><span class="row-art">' + thumb + '</span>';
+  if (measure) return;
+  button.dataset[era ? "era" : "event"] = event.id;
+  button.setAttribute("aria-haspopup", "dialog");
+  button.title = [title, date, regionLabel].join(", ");
+}
+
+function makePoint({ key, event, clustered, headline, panel, top, height, y }) {
+  const point = document.createElement("div");
+  point.className = "event-point";
+  point.dataset.key = key;
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "event-button";
+  if (readingMode()) readingRow(button, event);
+  else if (clustered) {
+    button.classList.add("cluster-button");
+    button.dataset.cluster = key;
+    button.textContent = headline;
+    button.title = headline + ", " + t("nearbyEvents", { count: clusterEvents.get(key).length });
+  } else {
+    event = localizeEvent(event, language);
+    button.dataset.event = event.id;
+    button.innerHTML = (event.noImage ? '' : '<span class="milestone-media"><img src="./assets/milestones/' + (event.image ?? event.id) +
+      '-thumb.webp" alt="" width="40" height="40" loading="lazy" decoding="async" fetchpriority="low"></span>') +
+      '<span class="milestone-copy"></span>';
+    button.lastElementChild.textContent = headline;
+    button.title = headline + ", " + eventDate(event) + (headline !== event.title ? ", " + event.title : "");
+  }
+  if (panel) button.setAttribute("aria-describedby", panel.labelId);
+  button.setAttribute("aria-label", button.title);
+  point.append(button);
+  const center = top + height / 2;
+  point.style.setProperty("--event-y", y + "px");
+  point.style.setProperty("--card-top", top + "px");
+  point.style.setProperty("--card-center", center + "px");
+  if (!readingMode() && Math.abs(center - y) >= 7) {
+    const dateMark = document.createElement("span");
+    dateMark.className = "event-date-mark";
+    dateMark.setAttribute("aria-hidden", "true");
     point.style.setProperty("--date-connector-top", Math.min(y, center) + "px");
     point.style.setProperty("--date-connector-height", Math.abs(center - y) + "px");
-    // Keep the original date marked when a card moves to clear another card.
-    point.lastElementChild.hidden = Math.abs(center - y) < 7;
-    bottom = top + height;
-    lastCenter = center;
+    point.append(dateMark);
   }
-  if (points.length) {
-    points[0].point.closest(".lane").style.setProperty("--card-rail-depth", lastCenter - axisInset + "px");
-  }
-  return bottom;
+  return point;
+}
+
+let renderedScrollLeft;
+function mountViewport() {
+  renderedScrollLeft = timelineScroll.scrollLeft;
+  renderWindow(layouts, timelineScroll, state.event, makePoint, makePanel, periodBand);
 }
 
 function updateSelection() {
   const selected = currentSelection();
+  // Keep the selected button mounted for search, shared links and horizontal reveal.
+  for (const layout of layouts) {
+    layout.selected = selected && (readingMode() || selected.kind !== "era") && layout.lane.dataset.lane === columnFor(selected)
+      ? layout.points.find(item => item.event.id === selected.id ||
+          (item.clustered && clusterEvents.get(item.key).some(event => event.id === selected.id)))
+      : undefined;
+  }
+  mountViewport();
   for (const prevEra of laneContainer.querySelectorAll('[data-era][aria-pressed="true"]')) {
     if (selected?.id !== prevEra.dataset.era) prevEra.setAttribute("aria-pressed", "false");
   }
@@ -670,24 +783,13 @@ function updateSelection() {
     if (prevBtn.dataset.event) prevBtn.setAttribute("aria-pressed", "false");
     else prevBtn.removeAttribute("aria-description");
   }
-  let center;
-  if (selected && selected.kind !== "era") {
-    let targetButton = laneContainer.querySelector('.event-button[data-event="' + CSS.escape(selected.id) + '"]');
-    if (!targetButton && clusterEvents.size) {
-      for (const [clusterKey, members] of clusterEvents) {
-        if (members.some((event) => event.id === selected.id)) {
-          targetButton = laneContainer.querySelector('.event-button[data-cluster="' + CSS.escape(clusterKey) + '"]');
-          break;
-        }
-      }
-    }
-    if (targetButton) {
-      const point = targetButton.parentElement;
-      point.classList.add("has-selection");
-      center = point.style.getPropertyValue("--event-y");
-      if (targetButton.dataset.event) targetButton.setAttribute("aria-pressed", "true");
-      else targetButton.setAttribute("aria-description", t("selectedEvent", { title: selected.title }));
-    }
+  const point = layouts.find(layout => layout.selected)?.selected.node;
+  const center = point?.style.getPropertyValue("--event-y");
+  if (point) {
+    point.classList.add("has-selection");
+    const button = point.firstElementChild;
+    if (button.dataset.event || button.dataset.era) button.setAttribute("aria-pressed", "true");
+    else button.setAttribute("aria-description", t("selectedEvent", { title: selected.title }));
   }
 
   const date = ruler.querySelector(".ruler-selection");
@@ -702,13 +804,11 @@ function updateSelection() {
 
 function revealMilestone() {
   const selected = currentSelection();
-  if (!selected || !inView(toAxis(selected.year)) || chronology.hidden) return;
-  const lane = laneContainer.querySelector('[data-lane="' + columnFor(selected) + '"]');
-  if (!lane) return;
-  const target = Array.from(lane.querySelectorAll(".event-button")).find((button) =>
-    button.dataset.event === selected.id ||
-    clusterEvents.get(button.dataset.cluster)?.some((event) => event.id === selected.id));
-  if (!target) return;
+  if (!selected || chronology.hidden || (!readingMode() && !inView(toAxis(selected.year)))) return;
+  const layout = layouts.find(layout => layout.selected);
+  if (!layout) return;
+  const { lane, selected: item } = layout;
+  const target = item.node.firstElementChild;
   const frame = timelineScroll.getBoundingClientRect();
   const bounds = target.getBoundingClientRect();
   const availableLeft = frame.left + ruler.clientWidth + 4;
@@ -719,17 +819,22 @@ function revealMilestone() {
   const availableBottom = frame.top + timelineScroll.clientHeight - 8;
   const dx = bounds.left < availableLeft ? bounds.left - availableLeft : Math.max(0, bounds.right - availableRight);
   const dy = bounds.top < availableTop ? bounds.top - availableTop : Math.max(0, bounds.bottom - availableBottom);
-  if (dx || dy) timelineScroll.scrollTo({
-    left: timelineScroll.scrollLeft + dx,
-    top: timelineScroll.scrollTop + dy,
-    behavior: "instant",
-  });
+  if (dx || dy) {
+    timelineScroll.scrollTo({
+      left: timelineScroll.scrollLeft + dx,
+      top: timelineScroll.scrollTop + dy,
+      behavior: "instant",
+    });
+    syncViewportToScroll();
+  }
 }
 
 function renderViewport(units) {
   state.range = rangeFromUnits(units, viewUnits);
-  updateToolbar();
+  updateRangeControls();
   if (chronology.hidden) return;
+  mountViewport();
+  if (readingMode()) return;
   const range = { start: axisScale.toAxis(units), end: axisScale.toAxis(units + viewUnits) };
   rulerView.render(range, {
     depth: axisDepth,
@@ -751,7 +856,11 @@ function scrollToUnits(units) {
 
 function syncViewportToScroll() {
   const top = timelineScroll.scrollTop;
-  if (chronology.hidden || top === renderedScrollTop) return;
+  if (chronology.hidden) return;
+  if (top === renderedScrollTop) {
+    if (timelineScroll.scrollLeft !== renderedScrollLeft) mountViewport();
+    return;
+  }
   renderedScrollTop = top;
   renderViewport(top / pixelsPerUnit);
   clearTimeout(viewSaveTimer);
@@ -770,12 +879,20 @@ function renderTimeline(fittedRange = state.range) {
   if (frame) cancelAnimationFrame(frame);
   frame = 0;
   // Resolve rem-based heading height to pixels for the shared timeline axis.
-  headerHeight = parseFloat(getComputedStyle(document.documentElement).fontSize) * 3.75;
-  updateGroupControls();
   state.perspective = validPerspective(state.perspective, state.groups);
+  const reading = readingMode();
+  headerHeight = reading ? 0 : parseFloat(getComputedStyle(document.documentElement).fontSize) * 3.75;
+  updateGroupControls();
   const scrollLeft = timelineScroll.scrollLeft;
-  const matchingEvents = events.filter(matchesFilters).map((event) => localizeEvent(event, language));
+  const matchingEvents = events.filter(matchesFilters);
   const matchingEras = eras.filter(matchesFilters).sort((a, b) => a.from - b.from || b.to - a.to);
+  // On phones an era is a readable row at its starting year. Keep the full
+  // period band and shared cross-column ruler in explicit comparison views.
+  if (reading) {
+    for (const era of matchingEras) matchingEvents.push({ ...era, year: era.from });
+    matchingEvents.sort((a, b) => a.year - b.year);
+    matchingEras.length = 0;
+  }
   axisScale = state.optimizeSpace ? createTimelineScale(limits, matchingEvents, matchingEras) : createTimelineScale(limits);
   axisDepth = Math.max(1, timelineScroll.clientHeight - headerHeight - axisInset * 2);
   const fittedStart = axisScale.toUnits(clamp(fittedRange.start, axisScale.start, axisScale.end));
@@ -783,9 +900,12 @@ function renderTimeline(fittedRange = state.range) {
   const [minUnits, maxUnits] = viewUnitLimits();
   viewUnits = clamp(fittedEnd - fittedStart, minUnits, maxUnits);
   pixelsPerUnit = Math.min(axisDepth / viewUnits, axisScale.landmarks.length ? maxCompactPixelsPerUnit : Infinity);
-  const mode = columnMode(state.perspective, state.groups);
+  const mode = reading ? "reading" : columnMode(state.perspective, state.groups);
   const columns = [];
-  for (const definition of columnDefinitions(mode, regions)) {
+  if (reading && matchingEvents.length) {
+    columns.push({ id: mode, title: t("chronological"), glyph: "calendar", theme: "reading-lane", list: matchingEvents, bars: [] });
+  }
+  for (const definition of reading ? [] : columnDefinitions(mode, regions)) {
     const { id, name, labels, glyph, banner } = definition;
     const list = matchingEvents.filter((event) => columnId(event, mode) === id);
     const bars = matchingEras.filter((era) => columnId(era, mode) === id);
@@ -803,6 +923,8 @@ function renderTimeline(fittedRange = state.range) {
   chronology.hidden = !columns.length;
   emptyTimeline.hidden = Boolean(columns.length);
   if (!columns.length) {
+    layouts = [];
+    laneContainer.replaceChildren();
     emptyTimeline.innerHTML = '<h2>' + t("noEntries") + '</h2><p>' + t("widerRange") + '</p>' +
       '<button type="button" class="pill" data-show-all>' + t("showAll") + '</button>';
     updateToolbar();
@@ -818,7 +940,9 @@ function renderTimeline(fittedRange = state.range) {
   const existing = new Map(Array.from(laneContainer.children, (lane) => [lane.dataset.lane, lane]));
   const columnsChanged = !preserveColumnScrollLeft && (columns.length !== existing.size ||
     columns.some(({ id }, index) => laneContainer.children[index]?.dataset.lane !== id));
-  const layouts = columns.map((column, index) => {
+  const previous = new Map(layouts.map(layout => [layout.lane, layout]));
+  const focusedKey = document.activeElement?.closest(".event-point")?.dataset.key;
+  layouts = columns.map((column, index) => {
     const { id } = column;
     const lane = existing.get(id) ?? makeLane(column);
     lane.className = "lane " + column.theme;
@@ -840,47 +964,58 @@ function renderTimeline(fittedRange = state.range) {
     }
     if (laneContainer.children[index] !== lane) laneContainer.insertBefore(lane, laneContainer.children[index] ?? null);
     existing.delete(id);
-    return updateLane(lane, column, fittedRange.end - fittedRange.start > 600);
+    return prepareLane(lane, column, fittedRange.end - fittedRange.start > 600);
   });
   for (const lane of existing.values()) lane.remove();
 
-  // Read all card heights before positioning them to keep wrapped headlines clear.
-  for (const points of layouts) {
-    for (const item of points) {
-      item.height = item.button.offsetHeight;
-      item.before = item.panel?.firstPoint === item.point ? item.panel.heading.offsetHeight + cardGap * 2 : 0;
+  // Reuse measured heights on zoom and filter changes only if typography,
+  // column geometry, cluster count and any group heading still match.
+  const origin = chronology.getBoundingClientRect().left;
+  const narrow = matchMedia("(max-width: 480px)").matches && mode === "religions" && columns.length === 2;
+  for (const layout of layouts) {
+    const bounds = layout.lane.getBoundingClientRect();
+    layout.left = bounds.left - origin;
+    layout.right = bounds.right - origin;
+    layout.metrics = [bounds.width, layout.tracks, language, fontSize, fontRevision, narrow].join("/");
+    const old = previous.get(layout.lane);
+    if (old?.metrics !== layout.metrics) continue;
+    const sizes = new Map(old.points.map(item => [item.key, item]));
+    for (const item of layout.points) {
+      const cached = sizes.get(item.key);
+      if (cached && cached.headline === item.headline && cached.beforePanel === item.beforePanel &&
+          (!item.beforePanel || (cached.panel.group === item.panel.group && cached.panel.dates === item.panel.dates))) {
+        item.height = cached.height;
+        item.before = cached.before;
+      }
     }
   }
+  measureLanes(layouts, makePanel, cardGap, reading ? readingRow : null);
+  const columnsOfPoints = layouts.map(layout => layout.points);
   // Wrapped cards and multiple milestones in one year determine space on the
   // common ruler. Every column and era must use the resulting coordinates.
-  axisInset = Math.max(20, ...layouts.flatMap((points) => points.map(({ height, before, axis }) => height / 2 + 6 + (axis === axisScale.start ? before : 0))));
+  axisInset = reading ? columnsOfPoints[0][0].height / 2 + cardGap : Math.max(20, ...columnsOfPoints.flatMap((points) => points.map(({ height, before, axis }) => height / 2 + 6 + (axis === axisScale.start ? before : 0))));
   chronology.style.setProperty("--axis-inset", axisInset + "px");
   if (state.optimizeSpace) {
-    axisScale = createTimelineScale(limits, matchingEvents, matchingEras, layouts, cardGap);
+    axisScale = createTimelineScale(limits, matchingEvents, matchingEras, columnsOfPoints, cardGap);
   }
   axisDepth = Math.max(1, timelineScroll.clientHeight - headerHeight - axisInset * 2);
   const [minFittedUnits, maxFittedUnits] = viewUnitLimits();
   viewUnits = clamp(axisScale.toUnits(clamp(fittedRange.end, axisScale.start, axisScale.end)) -
     axisScale.toUnits(clamp(fittedRange.start, axisScale.start, axisScale.end)), minFittedUnits, maxFittedUnits);
   pixelsPerUnit = Math.min(axisDepth / viewUnits, axisScale.landmarks.length ? maxCompactPixelsPerUnit : Infinity);
-  chronology.style.setProperty("--axis-depth", axisScale.total * pixelsPerUnit + "px");
-  columns.forEach(({ bars }, index) => {
-    const bands = laneContainer.children[index].querySelectorAll(".period-band");
-    bars.forEach((era, barIndex) => {
-      const top = axisY(Math.max(toAxis(era.from), limits.start));
-      bands[barIndex].style.setProperty("--period-y", top + "px");
-      bands[barIndex].style.setProperty("--period-length", axisY(Math.min(toAxis(era.to), limits.end)) - top + "px");
-    });
-  });
-  for (const points of layouts) {
-    for (const item of points) item.y = axisY(item.axis);
+  if (reading) {
+    pixelsPerUnit = minCompactPixelsPerUnit;
+    viewUnits = Math.min(axisScale.total, axisDepth / pixelsPerUnit);
   }
-  const milestoneBottoms = layouts.map((points) => positionMilestones(points) + 12);
+  chronology.style.setProperty("--axis-depth", axisScale.total * pixelsPerUnit + "px");
+  const milestoneBottoms = layouts.map(layout => positionLane(layout, axisY, axisInset, cardGap) + 12);
   const contentHeight = Math.max(axisInset * 2 + axisScale.total * pixelsPerUnit, ...milestoneBottoms);
   chronology.style.setProperty("--lane-height", headerHeight + contentHeight + "px");
   timelineScroll.scrollLeft = columnsChanged ? 0 : scrollLeft;
+  updateToolbar();
   scrollToUnits(axisScale.toUnits(state.range.start));
   updateSelection();
+  if (focusedKey) laneContainer.querySelector('[data-key="' + CSS.escape(focusedKey) + '"] button')?.focus({ preventScroll: true });
 }
 
 let unmountMinimap;
@@ -943,7 +1078,7 @@ function renderJourneyMap(route) {
 function renderMilestoneMap(event) {
   const route = milestoneRoute(event.id, language);
   if (route) return renderJourneyMap(route);
-  const map = milestoneMap(event.id);
+  const map = mapFor(event);
   if (!map) return "";
   const continent = map.region === "antarctica" ? t("antarcticMapName") : phrase(map.name, language);
   const isLumbiniBirth = event.id === "birth-of-siddhartha-gautama";
@@ -956,7 +1091,7 @@ function renderMilestoneMap(event) {
     : '<span class="detail-map-pin" aria-hidden="true" style="left:' + map.x + '%;top:' + map.y + '%">' + icon("pin") + '</span>';
   const note = [map.representative ? t("representativeLocation", { place: map.pin ? place : (map.query ?? t("sampleCollectionSite")) }) : "",
     t(map.region === "moon" ? "lunarMapCredit" : map.region === "antarctica" ? "naturalEarthCredit" : "presentDayBorders")].filter(Boolean).join(" · ");
-  const link = ' href="' + escape(map.url.href) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
+  const link = ' href="' + escape(map.url.href ?? map.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
     escape(t("openPlaceInMaps", { place })) + '"';
   const graphic = '<a class="detail-map-surface-link" draggable="false"' + link +
     '><img src="' + image + '" width="720" height="' + map.height + '" loading="lazy" decoding="async" alt="' +
@@ -972,18 +1107,71 @@ function renderMilestoneMap(event) {
     '<a class="detail-map-action"' + link + '>' + t("openInMaps") + '</a>' + sourceLink + '</figcaption></figure>';
 }
 
-function renderDetail() {
+let detailRequest;
+let cachedDetail;
+
+async function renderDetail(focus = false) {
+  detailRequest?.abort();
+  detailRequest = undefined;
   expandedReading.cancel();
   unmountMinimap?.();
   unmountMinimap = undefined;
-  const chosen = currentSelection();
+  let chosen = currentSelection();
   detail.setAttribute("aria-label", t(chosen?.kind === "era" ? "eraDetails" : "details"));
+  if (compactDetail.matches && detailExpanded && chosen && !reader.open) {
+    $("#reader-tools").append(zoomControls, shareButton);
+    reader.append(detail);
+    reader.showModal();
+  }
   if (!chosen) {
+    if (reader.open) reader.close();
+    cachedDetail = undefined;
     detailExpanded = false;
-    detail.classList.remove("detail-expanded");
     detail.innerHTML = '<div class="detail-empty"><h2>' + t("details") + '</h2><p>' + t("selectEvent") + '</p></div>';
     return;
   }
+  if (compactDetail.matches && !detailExpanded) {
+    cachedDetail = undefined;
+    detail.replaceChildren();
+    return;
+  }
+  const body = document.createElement("div");
+  body.className = "detail-body";
+  body.id = "event-details-body";
+  detail.replaceChildren(body);
+  const previousFocus = document.activeElement;
+  if (chosen.detailFile) {
+    if (cachedDetail?.id !== chosen.id) {
+      cachedDetail = undefined;
+      body.innerHTML = '<p class="reading-status" role="status">' + escape(t("detailLoading")) + '</p>';
+      const request = new AbortController();
+      detailRequest = request;
+      try {
+        const url = new URL("./content-details/" + chosen.detailFile, import.meta.url);
+        const response = await fetch(url, { signal: request.signal });
+        if (!response.ok) throw new Error("Details unavailable");
+        const record = (await response.json())[chosen.id];
+        if (request.signal.aborted) return;
+        if (!record?.en?.source || !record.en.significance || !record.th) throw new Error("Invalid milestone");
+        cachedDetail = { id: chosen.id, ...record };
+      } catch {
+        if (request.signal.aborted) return;
+        body.innerHTML = '<p class="reading-status" role="status">' + escape(t("detailUnavailable")) +
+          '</p><button type="button" class="pill detail-retry">' + escape(t("readingRetry")) + '</button>';
+        return;
+      } finally {
+        if (detailRequest === request) detailRequest = undefined;
+      }
+    }
+    chosen = { ...chosen, ...cachedDetail.en, ...cachedDetail[language], map: cachedDetail.map };
+  } else {
+    cachedDetail = undefined;
+  }
+  renderDetailBody(chosen, body);
+  if (focus && document.activeElement === previousFocus) $("#event-title")?.focus({ preventScroll: true });
+}
+
+function renderDetailBody(chosen, body) {
   const category = groups[chosen.group];
   const illustrationLabel = chosen.imageCaption && !chosen.image?.endsWith("-scene")
     ? chosen.imageCaption
@@ -994,10 +1182,7 @@ function renderDetail() {
   googleSearch.searchParams.set("q", [chosen.title, eventDate(chosen), chosen.place].join(" "));
   googleSearch.searchParams.set("hl", language);
   const searchLabel = t("google", { title: chosen.title });
-  detail.innerHTML =
-    '<button class="detail-toggle" type="button" aria-controls="event-details-body" aria-expanded="' + detailExpanded + '">' +
-    '<span class="detail-toggle-title">' + escape(chosen.title) + '</span><span class="detail-toggle-date">' + escape(eventDate(chosen)) +
-    '</span>' + icon("chevron-down") + '</button><div class="detail-body" id="event-details-body">' +
+  body.innerHTML =
     '<div class="detail-hero ' + chosen.lane + '">' +
     (chosen.noImage ? '' : '<img class="milestone-image" src="./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp" srcset="./assets/milestones/' + (chosen.image ?? chosen.id) + '-480.webp 480w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '-768.webp 768w, ./assets/milestones/' + (chosen.image ?? chosen.id) + '.webp 1200w" sizes="' + contentImageSizes() + '" alt="' +
     escape(illustrationLabel) + '" width="1200" height="800" decoding="async" fetchpriority="high">') +
@@ -1021,14 +1206,15 @@ function renderDetail() {
     icon(chosen.group === "philosophies" ? "lotus" : category.icon) + "<span>" + escape(phrase(category.singular, language)) + "</span></span><span>" + icon("pin") +
     "<span>" + escape(chosen.place) + '</span></span></div><p class="detail-summary">' + escape(chosen.summary) + "</p>" +
     (chosen.note ? '<p class="detail-note">' + escape(chosen.note) + "</p>" : "") +
+    (readingMode() && milestonePanel?.id === "three-kingdoms" ? '<button type="button" class="pill" data-three-kingdoms-map>' +
+      icon("pin") + escape(t("openThreeKingdomsMap")) + '</button>' : "") +
     '<section class="significance" aria-label="' + t(chosen.kind === "era" ? "eraHighlights" : "significance") + '"><h3>' +
     t(chosen.kind === "era" ? "eraHighlights" : "significance") + '</h3><ul>' +
     chosen.significance.map((item) => "<li>" + escape(item) + "</li>").join("") +
     '</ul></section><a class="source-link" href="' + escape(chosen.source[1]) + '" target="_blank" rel="noopener noreferrer">' +
     t("source") + " · " + escape(chosen.source[0]) + '</a>' + renderMilestoneMap(chosen) +
     '<article class="expanded-reading" aria-label="' + t("expandedReading") + '" hidden></article>' +
-    '</div><div class="detail-landscape" aria-hidden="true"></div></div>';
-  detail.classList.toggle("detail-expanded", detailExpanded);
+    '</div><div class="detail-landscape" aria-hidden="true"></div>';
   unmountMinimap = mountMinimap(detail.querySelector(".detail-map-interactive"));
   expandedReading.update();
 }
@@ -1085,7 +1271,7 @@ function selectEvent(event, origin = "timeline", focus = false) {
   rangeMotion.cancel();
   cancelWheelGesture();
   const axis = toAxis(event.year);
-  const searchRange = origin === "search" && span() > 400 ? fitRange(axis - 200, axis + 200, limits) : null;
+  const searchRange = origin === "search" && !state.optimizeSpace && span() > 400 ? fitRange(axis - 200, axis + 200, limits) : null;
   const keepComparison = origin !== "search" && event.group === "religions" && religionsToCompare().length > 1 && inView(axis);
   const filtersChanged = !matchesFilters(event);
   if (origin === "search") {
@@ -1099,7 +1285,7 @@ function selectEvent(event, origin = "timeline", focus = false) {
   }
   state.event = event.id;
   detailExpanded = compactDetail.matches;
-  renderDetail();
+  renderDetail(focus);
   if (origin !== "timeline" && (searchRange || filtersChanged)) renderTimeline(searchRange ?? state.range);
   else updateSelection();
   if (origin !== "timeline" && !keepComparison) {
@@ -1109,7 +1295,6 @@ function selectEvent(event, origin = "timeline", focus = false) {
     revealMilestone();
   }
   rememberView();
-  if (focus) $("#event-title")?.focus({ preventScroll: true });
 }
 
 function selectEra(era, focus = false) {
@@ -1118,10 +1303,9 @@ function selectEra(era, focus = false) {
   cancelWheelGesture();
   state.event = era.id;
   detailExpanded = compactDetail.matches;
-  renderDetail();
+  renderDetail(focus);
   updateSelection();
   rememberView();
-  if (focus) $("#event-title")?.focus({ preventScroll: true });
 }
 
 let listedMilestoneGroup;
@@ -1139,17 +1323,19 @@ function normalize(text) {
   return text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().replace(/[’']/g, "");
 }
 
+// Each row contains its titles once, followed by the other searchable fields.
+// The line break preserves title priority without retaining a second title copy.
 let searchableCache;
 function getSearchable() {
-  if (!searchableCache) {
-    searchableCache = events.map((event) => {
-      const thai = localizeEvent(event, "th");
-      const group = milestoneGroup(event);
-      return { event, title: normalize(event.title + " " + thai.title),
-        keywords: normalize([event.title, thai.title, group?.title.en, group?.title.th, event.names, event.place, thai.place, event.region, phrase(event.region, "th"), englishEventDate(event), localizeDate(englishEventDate(event), "th"), headingAt(event.lane, event.year, "en")[1], headingAt(event.lane, event.year, "th")[1]].join(" ")) };
-    });
-  }
-  return searchableCache;
+  return searchableCache ??= events.map(event => {
+    const thai = localizeEvent(event, "th");
+    const group = milestoneGroup(event);
+    const date = englishEventDate(event);
+    const fields = [group?.title.en, group?.title.th, event.names, event.place, thai.place, event.region,
+      phrase(event.region, "th"), date, localizeDate(date, "th"), headingAt(event.lane, event.year, "en")[1],
+      headingAt(event.lane, event.year, "th")[1]];
+    return normalize(event.title + " " + thai.title + "\n" + fields.join(" "));
+  });
 }
 
 function renderMatches() {
@@ -1159,9 +1345,17 @@ function renderMatches() {
     return;
   }
   const tokens = query.split(/\s+/);
-  matches = getSearchable().filter((entry) => tokens.every((token) => entry.keywords.includes(token)))
-    .sort((a, b) => Number(b.title.includes(query)) - Number(a.title.includes(query)))
-    .slice(0, 12).map((entry) => localizeEvent(entry.event, language));
+  const index = getSearchable();
+  const titles = [];
+  const other = [];
+  for (let i = 0; i < index.length && titles.length < 12; i++) {
+    const row = index[i];
+    if (!tokens.every(token => row.includes(token))) continue;
+    const hit = row.indexOf(query);
+    if (hit >= 0 && hit < row.indexOf("\n")) titles.push(events[i]);
+    else if (other.length < 12) other.push(events[i]);
+  }
+  matches = titles.concat(other).slice(0, 12).map(event => localizeEvent(event, language));
   activeMatch = -1;
   search.removeAttribute("aria-activedescendant");
   searchResults.hidden = false;
@@ -1185,6 +1379,9 @@ function highlightResult(index) {
 }
 
 function closeSearch() {
+  clearTimeout(searchInputTimer);
+  searchableCache = undefined;
+  searchResults.replaceChildren();
   searchResults.hidden = true;
   search.setAttribute("aria-expanded", "false");
   search.removeAttribute("aria-activedescendant");
@@ -1196,7 +1393,8 @@ function chooseResult(index, focus = false) {
   const event = matches[index];
   if (!event) return;
   search.value = event.title;
-  closeSearch();
+  if (compactDetail.matches) mobileSearch(false);
+  else closeSearch();
   selectEvent(event, "search", focus);
 }
 
@@ -1246,6 +1444,10 @@ function positionTopicMenu() {
 }
 
 function positionFilterPopover(menu, trigger) {
+  if (compactDetail.matches) {
+    menu.removeAttribute("style");
+    return;
+  }
   const anchor = trigger.getBoundingClientRect();
   const margin = 8;
   const above = Math.max(0, anchor.top - margin * 2);
@@ -1288,6 +1490,7 @@ perspectiveOptions.addEventListener("change", (event) => {
   if (!option?.checked || option.disabled) return;
   syncViewportToScroll();
   state.perspective = validPerspective(option.value, state.groups);
+  if (compactDetail.matches && state.perspective === "auto") state.optimizeSpace = true;
   rangeMotion.cancel();
   cancelWheelGesture();
   renderTimeline();
@@ -1420,7 +1623,6 @@ regionOptions.addEventListener("keydown", (event) => {
   }
 });
 
-let searchInputTimer = 0;
 search.addEventListener("input", () => {
   clearTimeout(searchInputTimer);
   searchInputTimer = setTimeout(renderMatches, 60);
@@ -1428,7 +1630,8 @@ search.addEventListener("input", () => {
 search.addEventListener("focus", () => { if (search.value.trim()) renderMatches(); });
 search.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
-    closeSearch();
+    if (compactDetail.matches) $("#mobile-search-close").click();
+    else closeSearch();
     return;
   }
   if (event.key === "Tab") {
@@ -1513,14 +1716,14 @@ timeline.addEventListener("click", (event) => {
 
 detail.addEventListener("click", (event) => {
   if (openMilestoneGroupFrom(event.target)) return;
-  const toggle = event.target.closest(".detail-toggle");
-  if (toggle) {
-    detailExpanded = !detailExpanded;
-    detail.classList.toggle("detail-expanded", detailExpanded);
-    toggle.setAttribute("aria-expanded", String(detailExpanded));
-    expandedReading.update();
-    return;
-  }
+  if (event.target.closest("[data-three-kingdoms-map]")) threeKingdomsMapDialog.showModal();
+  if (event.target.closest(".detail-retry")) renderDetail(true);
+});
+
+eventDialog.addEventListener("close", () => {
+  listedEvents = [];
+  listedMilestoneGroup = undefined;
+  $("#event-list").replaceChildren();
 });
 
 eventDialog.addEventListener("click", (event) => {
@@ -1533,6 +1736,20 @@ eventDialog.addEventListener("click", (event) => {
 
 timeline.addEventListener("keydown", (event) => {
   if (event.ctrlKey || event.metaKey || event.altKey) return;
+  // Native Tab can skip unmounted milestones in a sparse column.
+  if (event.key === "Tab" && event.target.matches(".event-button")) {
+    const layout = layouts.find(layout => layout.layer.contains(event.target));
+    if (!layout) return;
+    const index = layout.points.findIndex(item => item.node === event.target.parentElement);
+    const next = layout.points[index + (event.shiftKey ? -1 : 1)];
+    if (next && !next.node) {
+      event.preventDefault();
+      timelineScroll.scrollTop = next.top - timelineScroll.clientHeight / 2;
+      syncViewportToScroll();
+      next.node?.firstElementChild.focus();
+    }
+    return;
+  }
   if (event.target !== timeline && event.target !== timelineScroll) return;
   const actions = {
     PageUp: () => move(-1),
@@ -1695,8 +1912,10 @@ timeline.addEventListener("wheel", (event) => {
 }, { passive: false });
 
 $("#range").addEventListener("click", () => {
-  $("#range-from").value = yearLabel(toYear(state.range.start));
-  $("#range-to").value = yearLabel(toYear(state.range.end));
+  const range = readingMode() && !chronology.hidden ? visibleDateRange() : state.range;
+  const { start, end } = range.start === range.end ? fitRange(range.start, range.end + 1, limits) : range;
+  $("#range-from").value = yearLabel(toYear(start));
+  $("#range-to").value = yearLabel(toYear(end));
   $("#range-error").hidden = true;
   rangeDialog.showModal();
 });
@@ -1715,7 +1934,7 @@ $("#range-form").addEventListener("submit", (event) => {
   setRange(toAxis(from), toAxis(to));
 });
 $("#range-reset").addEventListener("click", () => {
-  state = { range: { ...openingRange }, region: "all", groups: new Set(defaultGroups), perspective: "auto", topics: new Map(), event: openingEvent, optimizeSpace: true };
+  state = { range: { ...openingRange }, region: "all", groups: new Set(defaultGroups), perspective: "auto", topics: new Map(), event: compactDetail.matches ? null : openingEvent, optimizeSpace: true };
   startAtFirstMilestone();
   detailExpanded = false;
   rangeDialog.close();
@@ -1850,8 +2069,16 @@ if (!rememberedView && (!initialParams.has("from") || !initialParams.has("to")))
 }
 renderDetail();
 renderTimeline();
-if (!rememberedView && initialParams.has("event")) revealMilestone();
-if (document.fonts) document.fonts.ready.then(scheduleRender);
+if (!rememberedView && initialParams.has("event")) {
+  if (compactDetail.matches && currentSelection() && !initialParams.has("from")) {
+    selectEvent(currentSelection(), "list");
+  } else revealMilestone();
+}
+if (document.fonts) {
+  const remeasure = () => { fontRevision++; scheduleRender(); };
+  document.fonts.ready.then(remeasure);
+  document.fonts.addEventListener("loadingdone", remeasure);
+}
 
 document.addEventListener("visibilitychange", () => {
   if (!document.hidden || (!scrollFrame && !viewSaveTimer && !rangeMotion.isAnimating())) return;

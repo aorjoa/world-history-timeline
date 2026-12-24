@@ -40,6 +40,7 @@ assert(target.innerHTML.includes('Thai'));
 expanded = false;
 await reading.update();
 assert(target.hidden);
+assert.equal(target.innerHTML, "", "Collapse releases the rendered article");
 expanded = true;
 chosen = { id: 'missing' };
 const missing = reading.update();
@@ -47,4 +48,18 @@ requests[2].resolve({ ok: false });
 await missing;
 assert(target.innerHTML.includes('reading-retry'));
 assert(!attributes.has('aria-busy'));
-console.log('Expanded reading: validation, escaping, lazy loading, cancellation, language switch, collapse and retry passed.');
+async function load(id, cached = false) {
+  chosen = { id };
+  const before = requests.length;
+  const pending = reading.update();
+  assert.equal(requests.length, before + (cached ? 0 : 1), id);
+  if (!cached) requests.at(-1).resolve({ ok: true, json: async () => data });
+  await pending;
+}
+await load("first"); // The cancelled response must not have populated the cache.
+await load("third");
+await load("second", true);
+await load("fourth");
+await load("second", true);
+await load("first"); // Evicted as the least recently used of three articles.
+console.log("Expanded reading validation, rendering, cancellation, retry and three-entry cache passed.");

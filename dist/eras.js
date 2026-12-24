@@ -1,4 +1,4 @@
-import { periods, lanes, present } from "./history.js";
+import { periods, lanes, present } from "./timeline-metadata.js";
 import { toAxis, toYear, yearLabel } from "./dates.js?v=stable-grid";
 
 const met = (path) => ["The Metropolitan Museum of Art", "https://www.metmuseum.org/" + path];

@@ -1,4 +1,4 @@
-import { groups } from "./history.js?v=maritime-empires";
+import { groups } from "./timeline-metadata.js";
 import { continents, continentFor, topics, topicFor, topicBanners } from "./topics.js?v=africa";
 
 const overviewModes = ["auto", "continents", "regions", "categories", "topics"];

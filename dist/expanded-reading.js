@@ -2,7 +2,11 @@ const escape = (text) => String(text ?? "").replace(/[&<>"']/g, (c) => ({ "&": "
 
 export function articleWordCount(article, language) {
   const text = article.sections.flatMap((section) => section.paragraphs).join(" ");
-  return [...new Intl.Segmenter(language, { granularity: "word" }).segment(text)].filter((word) => word.isWordLike).length;
+  let count = 0;
+  for (const word of new Intl.Segmenter(language, { granularity: "word" }).segment(text)) {
+    if (word.isWordLike) count++;
+  }
+  return count;
 }
 
 export function validateArticle(article, language) {
@@ -30,7 +34,7 @@ export function renderArticle(article, labels) {
 
 // Only fetch the selected article when its panel is expanded; cancel stale selections.
 export function createExpandedReading({ container, selection, language, expanded, labels }) {
-  const MAX_CACHE = 24;
+  const MAX_CACHE = 3;
   const cache = new Map();
   let controller;
   let revision = 0;
@@ -53,7 +57,7 @@ export function createExpandedReading({ container, selection, language, expanded
     const chosen = selection();
     if (!target || !chosen || chosen.kind === "era") return;
     target.hidden = !expanded();
-    if (target.hidden) { target.removeAttribute("aria-busy"); return; }
+    if (target.hidden) { target.innerHTML = ""; target.removeAttribute("aria-busy"); return; }
     const currentRevision = revision;
     const lang = language();
     const text = labels();
@@ -72,10 +76,10 @@ export function createExpandedReading({ container, selection, language, expanded
       const response = await fetch(url, { signal: controller.signal });
       if (!response.ok) throw new Error("Article unavailable");
       const entry = await response.json();
+      if (currentRevision !== revision) return;
       validateArticle(entry.en, "en");
       validateArticle(entry.th, "th");
       cacheSet(chosen.id, entry);
-      if (currentRevision !== revision) return;
       target.innerHTML = renderArticle(entry[lang], text);
     } catch (error) {
       if (error.name === "AbortError" || currentRevision !== revision) return;

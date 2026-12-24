@@ -1,8 +1,8 @@
-import { events, periods } from "./history.js?v=africa";
+import { periods } from "./timeline-metadata.js";
 import { phrase } from "./i18n.js?v=africa";
 import { yearLabel } from "./dates.js?v=stable-grid";
 import { topics, topicFor } from "./topics.js?v=africa";
-import { buddhaLifeEvents } from "./history-buddha-life.js?v=early-egypt";
+import { events, buddhaLifeEvents } from "./milestone-index.js";
 
 const featuredGroups = [
   {

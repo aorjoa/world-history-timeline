@@ -1,7 +1,12 @@
-import { thaiEvents } from "./events-th.js?v=africa";
+import { thaiEvents } from "./milestone-index.js";
 
 const en = {
+  done: "Done", filters: "Filters", filterTitle: "Filters and display", showTimeline: "View timeline",
+  closeSearch: "Close search", backTimeline: "Back", display: "Display",
+  chronological: "By date", chronologicalDetail: "Read all regions together in date order with optimized spacing.",
+  mobilePerspective: "Timeline view", mobilePerspectiveIntro: "Read by date or compare columns side by side.",
   expandedReading: "The story in depth", readingReferences: "Sources and further reading",
+  detailLoading: "Loading milestone…", detailUnavailable: "This milestone could not be loaded.",
   readingLoading: "Loading the full story…", readingUnavailable: "The full story could not be loaded. Please try again.", readingRetry: "Try again",
   expandContentWidth: "Expand content panel", restoreContentWidth: "Restore content panel width",
   moveColumnLeft: "Move {title} column left", moveColumnRight: "Move {title} column right", dragColumn: "Drag to reorder column",
@@ -48,7 +53,12 @@ const en = {
   google: "Search Google for {title} (opens in a new tab)", noResults: "No events found. Try a name, place, or date.", rangeError: "Enter a start date before the end date, from 4000 BCE to {year} CE.", copied: "Link to this view copied", cultureExample: " (e.g., Cultures)", illustration: "Illustration of {title}",
 };
 const th = {
+  done: "เสร็จสิ้น", filters: "ตัวกรอง", filterTitle: "ตัวกรองและการแสดงผล", showTimeline: "ดูเส้นเวลา",
+  closeSearch: "ปิดการค้นหา", backTimeline: "กลับ", display: "การแสดงผล",
+  chronological: "เรียงตามปี", chronologicalDetail: "รวมทุกภูมิภาคไว้ในรายการเดียว เมื่อเปิดปรับระยะอัตโนมัติ",
+  mobilePerspective: "มุมมองเส้นเวลา", mobilePerspectiveIntro: "อ่านเรียงตามปี หรือเปรียบเทียบหลายคอลัมน์",
   expandedReading: "เรื่องราวฉบับละเอียด", readingReferences: "แหล่งข้อมูลและอ่านเพิ่มเติม",
+  detailLoading: "กำลังโหลดข้อมูล…", detailUnavailable: "โหลดข้อมูลเหตุการณ์ไม่สำเร็จ",
   readingLoading: "กำลังโหลดเรื่องราวฉบับละเอียด…", readingUnavailable: "โหลดเนื้อหาไม่สำเร็จ กรุณาลองอีกครั้ง", readingRetry: "ลองอีกครั้ง",
   openMilestoneGroup: "ดูเหตุการณ์ในกลุ่ม {title}",
   expandContentWidth: "ขยายพื้นที่เนื้อหา", restoreContentWidth: "คืนความกว้างพื้นที่เนื้อหา",
@@ -163,6 +173,10 @@ export function localizePeriod(text, language) {
   if (language !== "th") return text;
   const split = text.indexOf(" (");
   return split < 0 ? phrase(text, language) : phrase(text.slice(0, split), language) + localizeDate(text.slice(split), language);
+}
+export function eventHeadline(event, language) {
+  const translated = language === "th" ? thaiEvents[event.id] : undefined;
+  return translated ? translated.shortTitle ?? translated.title ?? event.title : event.shortTitle ?? event.title;
 }
 export function localizeEvent(event, language) {
   if (language !== "th") return event;

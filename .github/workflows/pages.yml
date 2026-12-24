@@ -26,6 +26,8 @@ jobs:
         run: node scripts/test-timeline-scale.mjs
       - name: Check expanded reading behavior
         run: node scripts/test-expanded-reading.mjs
+      - name: Check generated milestone details
+        run: node scripts/test-milestone-catalog.mjs
       - name: Require complete bilingual milestone articles
         run: node scripts/validate-long-content.mjs
       - uses: actions/configure-pages@v5
