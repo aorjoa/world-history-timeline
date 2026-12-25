@@ -11,7 +11,7 @@
         "heading": "History of clothing and textiles",
         "paragraphs": [
           "The study of the history of clothing and textiles traces the development, use, and availability of clothing and textiles over human history. Clothing and textiles reflect the materials and technologies available in different civilizations at different times. The variety and distribution of clothing and textiles within a society reveal social customs and culture.",
-          "The wearing of clothing is exclusively a human characteristic and is a feature of most human societies. Anthropologists believe that animal skins and vegetation were adapted into coverings as protection from cold, heat, and rain, especially as humans migrated to new climates. As early clothing was biodegradable, evidence of when humans started wearing clothes, and what these clothes were made of, has been difficult for scientists to determine. The earliest dates come from studies on the evolution of clothing lice, which suggest humans were wearing clothes sometime between 83,000 and 170,000 years ago. Evidence of silk weaving has been found in China dating to 8,500 years ago. The earliest evidence of cotton being used comes from cotton fibers which had mineralized inside copper beads found in the Indus Valley at the Neolithic site of Mehrgarh, dating to c. 6000 BC. Cotton spinning began in India c. 3000 BC.",
+          "The wearing of clothing is exclusively a human characteristic and is a feature of most human societies. Anthropologists believe that animal skins and vegetation were adapted into coverings as protection from cold, heat, and rain, especially as humans migrated to new climates. As early clothing was biodegradable, evidence of when humans started wearing clothes, and what these clothes were made of, has been difficult for scientists to determine. The earliest dates come from studies on the evolution of clothing lice, which suggest humans were wearing clothes sometime between 83,000 and 170,000 years ago. Evidence of silk weaving has been found in China dating to 8,500 years ago. At Mehrgarh in present-day Pakistan, mineral deposits preserved cotton threads inside a copper bead. The researchers who identified the fibres in 2002 assigned the burial to the sixth millennium BCE. A 2025 study of human tooth enamel proposed a shorter chronology for Mehrgarh Period I, about 5250–4650 BCE. These dates describe the archaeological phase. They do not directly date the cotton. Cotton spinning began in India c. 3000 BC.",
           "Textiles can be felt or spun fibers made into yarn and subsequently netted, looped, knit or woven to make fabrics which appeared in the Middle East during the late Stone Age. From ancient times to the present day, methods of textile production have continually evolved, and the choices of textiles available have influenced how people carry their possessions, clothed themselves, and decorated their surroundings.",
           "Sources available for the study of clothing and textiles include material remains discovered via archaeology; representation of textiles and their manufacture in art; and documents concerning the manufacture, acquisition, use, and trade of fabrics, tools, and finished garments. Scholarship of textile history, especially its earlier stages, is part of material culture studies."
         ]
@@ -30,6 +30,14 @@
       {
         "label": "Florida Museum · Dating the use of clothing",
         "url": "https://www.floridamuseum.ufl.edu/science/lice-study-dates-first-clothing-at-170000-years/"
+      },
+      {
+        "label": "Scientific Reports · New dates for Mehrgarh",
+        "url": "https://www.nature.com/articles/s41598-025-92621-5"
+      },
+      {
+        "label": "Moulherat et al. · Cotton fibres in a copper bead at Mehrgarh",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0305440301907794"
       },
       {
         "label": "Wikipedia · History of clothing and textiles",
@@ -53,7 +61,7 @@
         "heading": "ภูมิหลัง",
         "paragraphs": [
           "การศึกษาประวัติความเป็นมาของเสื้อผ้าและสิ่งทอติดตามการพัฒนา การใช้ และความพร้อมของเสื้อผ้าและสิ่งทอเหนือประวัติศาสตร์ของมนุษย์ เสื้อผ้าและสิ่งทอสะท้อนให้เห็นถึงวัสดุและเทคโนโลยีที่มีอยู่ในอารยธรรมที่แตกต่างกันในเวลาที่ต่างกัน ความหลากหลายและการจำหน่ายเสื้อผ้าและสิ่งทอภายในสังคมเผยให้เห็นขนบธรรมเนียมและวัฒนธรรมทางสังคม",
-          "การสวมเสื้อผ้าเป็นคุณลักษณะเฉพาะของมนุษย์และเป็นคุณลักษณะหนึ่งของสังคมมนุษย์ส่วนใหญ่ นักมานุษยวิทยาเชื่อว่าหนังสัตว์และพืชพรรณได้รับการดัดแปลงเป็นสิ่งปกคลุมเพื่อป้องกันความหนาวเย็น ความร้อน และฝน โดยเฉพาะอย่างยิ่งเมื่อมนุษย์อพยพไปยังสภาพอากาศใหม่ เนื่องจากเสื้อผ้าในยุคแรกๆ นั้นสามารถย่อยสลายทางชีวภาพได้ หลักฐานที่แสดงว่ามนุษย์เริ่มสวมเสื้อผ้าเมื่อใด และเสื้อผ้าเหล่านี้ทำมาจากอะไร จึงเป็นเรื่องยากสำหรับนักวิทยาศาสตร์ที่จะระบุได้ วันแรกสุดมาจากการศึกษาวิวัฒนาการของเหาเสื้อผ้า ซึ่งบ่งชี้ว่ามนุษย์สวมเสื้อผ้าเมื่อประมาณ 83,000 ถึง 170,000 ปีก่อน พบหลักฐานการทอผ้าไหมในประเทศจีนเมื่อ 8,500 ปีก่อน หลักฐานแรกสุดของการนำฝ้ายมาใช้นั้นมาจากเส้นใยฝ้ายซึ่งมีแร่ธาตุอยู่ภายในเม็ดทองแดงที่พบในหุบเขาสินธุในบริเวณยุคหินใหม่แห่งเมห์การห์ มีอายุประมาณ ค.ศ. 6,000 ปีก่อนคริสตกาล การปั่นฝ้ายเริ่มขึ้นในอินเดียประมาณค.ศ. 3,000 ปีก่อนคริสตกาล",
+          "การสวมเสื้อผ้าเป็นคุณลักษณะเฉพาะของมนุษย์และเป็นคุณลักษณะหนึ่งของสังคมมนุษย์ส่วนใหญ่ นักมานุษยวิทยาเชื่อว่าหนังสัตว์และพืชพรรณได้รับการดัดแปลงเป็นสิ่งปกคลุมเพื่อป้องกันความหนาวเย็น ความร้อน และฝน โดยเฉพาะอย่างยิ่งเมื่อมนุษย์อพยพไปยังสภาพอากาศใหม่ เนื่องจากเสื้อผ้าในยุคแรกๆ นั้นสามารถย่อยสลายทางชีวภาพได้ หลักฐานที่แสดงว่ามนุษย์เริ่มสวมเสื้อผ้าเมื่อใด และเสื้อผ้าเหล่านี้ทำมาจากอะไร จึงเป็นเรื่องยากสำหรับนักวิทยาศาสตร์ที่จะระบุได้ วันแรกสุดมาจากการศึกษาวิวัฒนาการของเหาเสื้อผ้า ซึ่งบ่งชี้ว่ามนุษย์สวมเสื้อผ้าเมื่อประมาณ 83,000 ถึง 170,000 ปีก่อน พบหลักฐานการทอผ้าไหมในประเทศจีนเมื่อ 8,500 ปีก่อน ที่เมห์รครห์ในปากีสถานปัจจุบัน แร่ที่ตกผลึกช่วยรักษาเส้นด้ายฝ้ายไว้ในรูของลูกปัดทองแดง งานวิจัยที่เผยแพร่ใน ค.ศ. 2002 จัดหลุมฝังศพที่พบลูกปัดไว้ในสหัสวรรษที่ 6 ก่อนคริสตกาล ต่อมาใน ค.ศ. 2025 นักวิจัยใช้เคลือบฟันมนุษย์ประเมินช่วงเวลาของเมห์รครห์ระยะที่ 1 ใหม่เป็นราว 5,250–4,650 ปีก่อนคริสตกาล ช่วงเวลานี้เป็นอายุของแหล่งโบราณคดีระยะดังกล่าว ส่วนเส้นด้ายฝ้ายยังไม่ได้รับการหาอายุโดยตรง มีหลักฐานการปั่นฝ้ายในอินเดียราว 3,000 ปีก่อนคริสตกาล",
           "สิ่งทอสามารถนำมาสักหลาดหรือปั่นเส้นใยที่ทำเป็นเส้นด้ายแล้วนำไปถักเป็นตาข่าย คล้อง ถักหรือทอเพื่อสร้างผ้าที่ปรากฏอยู่ในตะวันออกกลางในช่วงปลายยุคหิน ตั้งแต่สมัยโบราณจนถึงปัจจุบัน วิธีการผลิตสิ่งทอมีการพัฒนาอย่างต่อเนื่อง และการเลือกสิ่งทอที่มีอยู่มีอิทธิพลต่อวิธีที่ผู้คนพกพาทรัพย์สิน สวมเสื้อผ้า และตกแต่งสภาพแวดล้อม",
           "แหล่งที่มาสำหรับการศึกษาเสื้อผ้าและสิ่งทอ ได้แก่ วัสดุที่ค้นพบโดยทางโบราณคดี การเป็นตัวแทนของสิ่งทอและการผลิตในงานศิลปะ และเอกสารเกี่ยวกับการผลิต การได้มา การใช้ และการค้าผ้า เครื่องมือ และเครื่องแต่งกายสำเร็จรูป ทุนการศึกษาประวัติศาสตร์สิ่งทอ โดยเฉพาะอย่างยิ่งในช่วงแรกๆ เป็นส่วนหนึ่งของการศึกษาวัฒนธรรมทางวัตถุ"
         ]
@@ -72,6 +80,14 @@
       {
         "label": "Florida Museum · Dating the use of clothing",
         "url": "https://www.floridamuseum.ufl.edu/science/lice-study-dates-first-clothing-at-170000-years/"
+      },
+      {
+        "label": "Scientific Reports · New dates for Mehrgarh",
+        "url": "https://www.nature.com/articles/s41598-025-92621-5"
+      },
+      {
+        "label": "Moulherat et al. · Cotton fibres in a copper bead at Mehrgarh",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0305440301907794"
       },
       {
         "label": "Wikipedia · History of clothing and textiles",

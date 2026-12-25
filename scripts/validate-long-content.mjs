@@ -9,6 +9,8 @@ const files = (await readdir(directory)).filter(name => name.endsWith('.json'));
 const errors = [];
 const paragraphs = new Map();
 const totals = { en: 0, th: 0 };
+// A translated "c." (circa) can be mistaken for a calendar era before a BCE or BP date.
+const conflictingEra = /(?:ค\.ศ\.|พ\.ศ\.|คริสต[์]?ศักราช|พุทธศักราช)\s*[0-9๐-๙,]+(?:\s*[–-]\s*[0-9๐-๙,]+)?\s*(?:ปี)?(?:ก่อนคริสต(?:์)?(?:กาล|ศักราช)|BCE?\b|BP\b)/u;
 let complete = 0;
 for (const name of files) {
   const id = name.slice(0, -5);
@@ -20,6 +22,10 @@ for (const name of files) {
       totals[language] += articleWordCount(entry[language], language);
       for (const section of entry[language].sections) {
         for (const paragraph of section.paragraphs) {
+          if (language === 'th') {
+            const conflict = paragraph.match(conflictingEra);
+            if (conflict) errors.push(`${id}/th: conflicting date markers in "${conflict[0]}"`);
+          }
           const key = `${language}:${paragraph.trim().replace(/\s+/g, ' ')}`;
           if (paragraph.length < 180) continue;
           if (paragraphs.has(key)) errors.push(`${id}/${language}: repeated paragraph from ${paragraphs.get(key)}`);

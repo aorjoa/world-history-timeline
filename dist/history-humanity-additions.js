@@ -305,8 +305,8 @@ export const additionalHumanityEvents = [
     ],
     "imageCaption": "AI illustration · Tabon limestone caves in Palawan above tropical rainforest, ancient foragers with stone tools",
     "source": [
-      "Nature · Callao Cave",
-      "https://www.nature.com/articles/s41586-019-1067-9"
+      "Détroit et al. · U-series dating of Tabon Cave fossils",
+      "https://doi.org/10.1016/j.crpv.2004.06.004"
     ]
   },
   {
@@ -3649,8 +3649,8 @@ export const additionalHumanityEvents = [
     ],
     "imageCaption": "AI illustration · Faraday's 1821 electromagnetic rotation apparatus on a period laboratory bench, copper wire suspended over a mercury cup with magnet",
     "source": [
-      "Wikipedia · Electric motor",
-      "https://en.wikipedia.org/wiki/Electric_motor"
+      "Royal Institution · The birth of electric motion",
+      "https://www.rigb.org/explore-science/explore/blog/birth-electric-motion"
     ]
   },
   {
@@ -3671,8 +3671,8 @@ export const additionalHumanityEvents = [
     ],
     "imageCaption": "AI illustration · Queen Victoria aged eighteen at her first council in Kensington Palace with older ministers 1837",
     "source": [
-      "Wikipedia · Queen Victoria",
-      "https://en.wikipedia.org/wiki/Queen_Victoria"
+      "The Royal Family · Queen Victoria and Prince Albert",
+      "https://www.royal.uk/timeline-queen-victoria-and-prince-albert"
     ]
   },
   {
@@ -3862,15 +3862,15 @@ export const additionalHumanityEvents = [
     "names": "Amundsen's South Pole expedition อามุนด์เซนไปถึงขั้วโลกใต้",
     "image": "humanity-amundsen-south-pole",
     "title": "Amundsen reaches the South Pole",
-    "summary": "Roald Amundsen and four companions reached the pole on 14 December.",
+    "summary": "Roald Amundsen and four companions reached the pole on 14 December 1911.",
     "place": "South Pole",
     "significance": [
       "Dog teams, skis and carefully placed supplies supported the return journey."
     ],
     "imageCaption": "AI illustration · Roald Amundsen's fur clad polar team with a small tent and Norwegian flag on a flat white ice sheet at South Pole",
     "source": [
-      "Wikipedia · Amundsen's South Pole expedition",
-      "https://en.wikipedia.org/wiki/Amundsen's_South_Pole_expedition"
+      "Fram Museum · The Third Fram Expedition",
+      "https://frammuseum.no/en/polar-history/expeditions/the-third-fram-expedition-1910-1914/"
     ]
   },
   {
@@ -5849,7 +5849,7 @@ export const additionalHumanityThaiEvents = {
   },
   "humanity-amundsen-south-pole": {
     "title": "อามุนด์เซนไปถึงขั้วโลกใต้",
-    "summary": "โรอัลด์ อามุนด์เซนและเพื่อนร่วมทางอีกสี่คนถึงขั้วโลกใต้เมื่อวันที่ 14 ธันวาคม",
+    "summary": "โรอัลด์ อามุนด์เซนและเพื่อนร่วมทางอีกสี่คนถึงขั้วโลกใต้เมื่อวันที่ 14 ธันวาคม ค.ศ. 1911",
     "place": "ขั้วโลกใต้",
     "significance": [
       "ทีมสุนัขลากเลื่อน สกี และจุดเก็บเสบียงที่เตรียมไว้ช่วยให้เดินทางกลับได้"
