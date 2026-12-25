@@ -2,6 +2,10 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
+import { dinosaurEvents } from "../dist/history-dinosaurs.js";
+import { humanityEvents } from "../dist/history-humanity.js";
+import { milestoneGroup } from "../dist/milestone-groups.js";
+import { lifeEvents } from "../dist/history-lives.js";
 import { seaEvents } from "../dist/history-sea.js";
 import { eastEvents } from "../dist/history-east.js";
 import { crossroadsEvents } from "../dist/history-crossroads.js";
@@ -56,7 +60,25 @@ for (const {year, date} of seaEvents.filter(e => e.region === "Southeast Asia"))
   const [start, end] = date.match(/\d+/g).map(Number);
   assert(-start <= year && year <= (date.endsWith(" BCE") ? -end : end), date);
 }
-const illustrated = [...antiquityEvents, ...crossroadsEvents, ...eastEvents, ...seaEvents];
+assert.ok(lifeEvents.length >= 100);
+assert.ok(dinosaurEvents.length > 50);
+assert.equal(new Set(dinosaurEvents.map(e => e.image)).size, dinosaurEvents.length);
+assert.equal(new Set(dinosaurEvents.map(e => milestoneGroup(e)?.id)).size, 3);
+assert.ok(dinosaurEvents.every(e => humanityEvents.includes(e) && e.year < -66000000 && e.year >= -251900000));
+assert.ok(humanityEvents.length >= 175);
+assert.equal(new Set(humanityEvents.map(event => milestoneGroup(event)?.id)).size, 12);
+for (const event of humanityEvents) {
+  assert.equal(event.topic, "humanity");
+  assert.ok(milestoneGroup(event)?.members.includes(event.id));
+  const th = thaiEvents[event.id];
+  assert.ok(event.imageCaption && th.imageCaption && th.significance.length && event.significance.length);
+}
+const illustrationPrompts = {
+  ...JSON.parse(read("../docs/dinosaur-image-prompts.json")),
+  ...JSON.parse(read("../docs/timeline-image-prompts.json")),
+};
+assert.deepEqual(Object.keys(illustrationPrompts).sort(), [...humanityEvents, ...lifeEvents].map(e => e.id).sort());
+const illustrated = [...humanityEvents, ...lifeEvents, ...antiquityEvents, ...crossroadsEvents, ...eastEvents, ...seaEvents];
 for (const event of illustrated) {
   const { id, group, image } = event;
   assert.ok(events.some(e => e.id === id), id);
@@ -66,13 +88,25 @@ for (const event of illustrated) {
   assert.ok(topics[group][topicFor(event)], id);
   assert.ok(map.x > 0 && map.x < 100 && map.y > 0 && map.y < 100, id);
   assert.ok(map.url.searchParams.get("query"), id);
-  assert.ok(read("assets/maps/" + map.region + ".webp").length, id);
+  assert.ok(read("assets/maps/" + map.region + (map.region === "antarctica" ? ".svg" : ".webp")).length, id);
   const article = JSON.parse(read("content-long/" + id + ".json"));
   assert.ok(!/\p{Script=Thai}/u.test(JSON.stringify(article.en.sections)), id);
   assert.ok(article.th.sections.every(section =>
     [section.heading, ...section.paragraphs].every(text => /\p{Script=Thai}/u.test(text))), id);
   for (const lang of ["th", "en"]) {
     assert.equal(article[lang].sources[0].url, event.source[1], id);
+  }
+  if (event.topic === "historical-figures") {
+    assert.ok(th.imageCaption && event.imageCaption && th.significance.length && event.significance.length, id);
+    assert.equal(article.th.sources[1].url, th.source[1], id);
+  }
+  if (id in illustrationPrompts) {
+    assert.ok(illustrationPrompts[id].trim(), id);
+    assert.ok(event.imageCaption.startsWith("AI ") && th.imageCaption.includes("ด้วย AI"), id);
+    for (const { sources } of [article.th, article.en]) {
+      assert.ok(sources.some(({ url }) => url.startsWith("https://creativecommons.org/licenses/by-sa/4.0")), id);
+      assert.ok(!sources.some(({ url }) => url.startsWith("https://commons.wikimedia.org/wiki/File:")), id);
+    }
   }
   for (const [suffix, width] of variants) {
     checkImage("assets/milestones/" + image + suffix + ".webp", width);

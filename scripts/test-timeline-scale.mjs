@@ -1,12 +1,28 @@
 import assert from "node:assert/strict";
-import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "../dist/timeline-scale.js";
-import { events } from "../dist/history.js";
+import { createLinearScale, createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "../dist/timeline-scale.js";
+import { earliestYear, events } from "../dist/history.js";
 import { eras } from "../dist/eras.js";
 import { milestoneGroup, milestoneGroupById, milestoneGroupPanels } from "../dist/milestone-groups.js";
 import { topicFor } from "../dist/topics.js";
-import { toAxis } from "../dist/dates.js";
+import { ageLabel, ageRange, parseYear, yearLabel, timelineTicks, toAxis } from "../dist/dates.js";
 
-const limits = { start: toAxis(-4000), end: 2026 };
+const limits = { start: toAxis(earliestYear), end: 2026 };
+assert.ok(events.every(({year}) => year >= earliestYear));
+assert.equal(parseYear(yearLabel(earliestYear)), earliestYear);
+assert.equal(parseYear("๖,๕๐๐,๐๐๐ ปีก่อน ค.ศ."), -6500000);
+assert.ok(timelineTicks(limits, 880).length <= 12);
+assert.equal(parseYear("0 BCE"), null);
+assert.equal(parseYear("๓.๔๘ พันล้านปีก่อน"), -3480000000);
+assert.equal(parseYear("66 Ma"), -66000000);
+assert.equal(parseYear("5 หมื่นปีก่อน"), -48000);
+assert.equal(ageLabel(-48000, "th"), "5 หมื่นปีก่อน");
+assert.equal(ageRange(-3480000000, -3430000000, "th"), "3.48–3.43 พันล้านปีก่อน");
+const recent = createLinearScale(limits, {start: 1900, end: 2000});
+assert.equal(recent.toUnits(2000) - recent.toUnits(1900), 100);
+assert.ok(recent.total < 400000);
+for (const year of [limits.start, -3480000000, -66000000, 1900, 2000, limits.end]) {
+  assert.ok(Math.abs(recent.toAxis(recent.toUnits(year)) - year) < .001);
+}
 const gap = 6;
 const near = (a, b) => assert(Math.abs(a - b) < 1e-7, `${a} != ${b}`);
 

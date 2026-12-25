@@ -1,0 +1,105 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Personal computer",
+        "paragraphs": [
+          "A personal computer (PC) is a computer designed for personal use. It is typically used for tasks such as word processing, web browsing, email, file management, spreadsheets, gaming, and video calling. Unlike large, costly minicomputers and mainframes, time-sharing by many people at the same time is not used with personal computers. Personal computers are designed to be operated directly by an end user (or multiple end users), rather than by a computer expert, administrator, company or technician.",
+          "The term \"home computer\" was used in the late 1970s and 1980s for a class of microcomputers that were intended for the use of a single, non-technical user as opposed to the business, scientific, or engineering-oriented computers at the time. Examples include the Apple II, TRS-80, and Commodore 64. In 1981, the IBM Personal Computer was released, and IBM PC compatibles soon followed. The advent of personal computers and the concurrent Digital Revolution have significantly affected the lives of people.",
+          "Since the early 1990s, IBM PC compatibles running the \"Wintel\" software–hardware platform stack (a Microsoft operating system, initially MS-DOS and later Windows, on a CPU based on Intel's x86 architecture) came to dominate the personal computer market. Alternatives to Wintel occupy a minority share of the market; they are predominantly Unix-based or Unix-like operating systems, such as macOS on Apple's Mac platform, and Linux, including the Linux-derived ChromeOS and Googlebook OS, though most distributions are free and open-source. Other notable platforms until the 1990s were the Amiga, Atari ST, and the PC-98 line."
+        ]
+      },
+      {
+        "heading": "Terminology",
+        "paragraphs": [
+          "The term 'PC' is an initialism for 'personal computer'. While the IBM Personal Computer incorporated the designation into its model name, the term originally described personal computers of any brand. The term is often used specifically for computers running Windows in contrast to Apple's Mac computers or Chromebooks by media and industry.",
+          "In 1995, a CBS segment on the growing popularity of personal computing reported: \"For many newcomers PC stands for Pain and Confusion.\""
+        ]
+      },
+      {
+        "heading": "History",
+        "paragraphs": [
+          "The \"brain\" [computer] may one day come down to our level [of the common people] and help with our income-tax and book-keeping calculations. But this is speculation and there is no sign of it so far.",
+          "— British newspaper The Star in a June 1949 news article about the EDSAC computer, long before the era of the personal computers."
+        ]
+      },
+      {
+        "heading": "Origins",
+        "paragraphs": [
+          "In the history of computing, early experimental machines could be operated by a single attendant. For example, ENIAC which became operational in 1946 could be run by a single, albeit highly trained, person. This mode pre-dated the batch programming, or time-sharing modes with multiple users connected through terminals to mainframe computers. Computers intended for laboratory, instrumentation, or engineering purposes were built, and could be operated by one person in an interactive fashion. Examples include such systems as the Bendix G15 and LGP-30 of 1956, and the Soviet MIR series of computers developed from 1965 to 1969. By the early 1970s, people in academic or research institutions had the opportunity for single-person use of a computer system in interactive mode for extended durations, although these systems would still have been too expensive to be owned by a single person."
+        ]
+      },
+      {
+        "heading": "1960s",
+        "paragraphs": [
+          "The personal computer was made possible by major advances in semiconductor technology. In 1959, the silicon integrated circuit (IC) chip was developed by Robert Noyce at Fairchild Semiconductor, and the metal–oxide–semiconductor (MOS) transistor was developed by Mohamed Atalla and Dawon Kahng at Bell Labs. The MOS integrated circuit was commercialized by RCA in 1964, and then the silicon-gate MOS integrated circuit was developed by Federico Faggin at Fairchild in 1968. Faggin later used silicon-gate MOS technology to develop the first single-chip microprocessor, the Intel 4004, in 1971. The first microcomputers, based on microprocessors, were developed during the early 1970s. Widespread commercial availability of microprocessors, from the mid-1970s onwards, made computers cheap enough for small businesses and individuals to own.",
+          "In what was later to be called the Mother of All Demos, SRI researcher Douglas Engelbart in 1968 gave a preview of features that would later become staples of personal computers: e-mail, hypertext, word processing, video conferencing, and the mouse. The demonstration required technical support staff and a mainframe time-sharing computer that were far too costly for individual business use at the time."
+        ]
+      },
+      {
+        "heading": "1970s",
+        "paragraphs": [
+          "Early personal computers were very expensive. Many of these were built in TTL logic, so technically not microcomputers in many cases. However, by the mid-1970s, some microprocessor-based personal computers started to be sold in kit form, albeit in limited volumes, and of interest mostly to hobbyists and technicians. Programming could be done via toggle switches to enter instructions, and output was provided by front panel lamps. More practical use required adding a serial computer terminal or internal expansion cards for a keyboard and a computer display, as well as for peripherals such as disk drives and printers."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · Personal computer",
+        "url": "https://en.wikipedia.org/wiki/Personal_computer"
+      },
+      {
+        "label": "วิกิพีเดีย · คอมพิวเตอร์ส่วนบุคคล",
+        "url": "https://th.wikipedia.org/wiki/%E0%B8%84%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%B4%E0%B8%A7%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%84%E0%B8%84%E0%B8%A5"
+      },
+      {
+        "label": "Wikipedia contributors · Adapted excerpts · CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "คอมพิวเตอร์ส่วนบุคคล",
+        "paragraphs": [
+          "คอมพิวเตอร์ส่วนบุคคล (personal computer) คือ เครื่องคอมพิวเตอร์ใช้สำหรับส่วนบุคคลที่ใช้ส่วนตัว หรือในครอบครัว",
+          "เครื่องพีซีอาจเป็นเครื่องคอมพิวเตอร์ที่ใช้ประจำบ้าน (home computer) หรืออาจพบใช้ในงานสำนักงานที่มักจะเชื่อมต่อกันเป็นระบบเครือข่ายท้องถิ่น (local area network) ลักษณะเด่นจะเป็นเครื่องที่ถูกใช้งานโดยคนเพียงคนเดียว ซึ่งต่างจากระบบประมวลผลแบบ batch processing หรือ time-sharing ที่มีความซับซ้อน ราคาแพง มีการใช้งานจากคนหมู่มากพร้อม ๆ กัน หรือระบบประมวลผลข้อมูลขนาดใหญ่ที่ต้องการทีมทำงานเต็มเวลาคอยควบคุมการทำงาน",
+          "ผู้ใช้ \"PC\" ในยุคแรกต้องเขียนโปรแกรมขึ้นใช้งานเอง แต่มาในปัจจุบัน ผู้ใช้มีโปรแกรมให้เลือกใช้ที่หลากหลายทั้งแบบที่ซื้อขายเชิงพาณิชย์และไม่เชิงพาณิชย์ ซึ่งล้วนแล้วแต่ติดตั้งได้ง่าย"
+        ]
+      },
+      {
+        "heading": "ภูมิหลัง",
+        "paragraphs": [
+          "คำว่า \"คอมพิวเตอร์ส่วนบุคคล\" เริ่มมีใช้ตั้งแต่ พ.ศ. 2515 (ค.ศ. 1972) สำหรับกล่าวถึงเครื่อง Xerox PARC ของบริษัท Xerox Alto อย่างไรก็ตามจากความประสบความสำเร็จของไอบีเอ็มพีซี ทำให้การใช้คำว่า คอมพิวเตอร์ส่วนบุคคลหมายถึง เครื่องไอบีเอ็มพีซี",
+          "1.เดสก์ท๊อปคอมพิวเตอร์ (desktop computer) คือ คอมพิวเตอร์ตั้งโต๊ะ เป็นคอมพิวเตอร์ที่ออกแบบมาเพื่อใช้งานบนโต๊ะ ที่ใช้ตามบ้านหรือสำนักงานทั่วไป มีการแยกชิ้นส่วนประกอบเป็น ซีพียู จอภาพ และแป้นพิมพ์ เช่น คอมพิวเตอร์ส่วนบุคคล(PC Computer) เป็นต้น",
+          "2.แล็ปท๊อปคอมพิวเตอร์ (laptop computer) คือ เครื่องคอมพิวเตอร์ ที่ถูกออกแบบมาให้มีขนาดเล็ก สามารถขนย้ายหรือพกพาได้สะดวก โดยปกติจะมีน้ำหนักอยู่ที่ประมาณ 1-3 กก. การทำงานของแล็ปท็อปจะใช้พลังงานไฟฟ้าจากแบตเตอรี และในขณะเดียวกันก็ยังสามารถใช้พลังงานไฟฟ้าได้โดยตรงจากการเสียบปลั๊กไฟ ประสิทธิภาพของแล็ปท็อปโดยทั่วไปนั้นเทียบเท่ากับคอมพิวเตอร์ตั้งโต๊ะแบบปกติ ในขณะที่ราคาของแล็ปท็อปจะสูงกว่า"
+        ]
+      },
+      {
+        "heading": "บริบทเพิ่มเติม",
+        "paragraphs": [
+          "3.แท็บเล็ตคอมพิวเตอร์ (tablet computer) คือ เครื่องคอมพิวเตอร์ส่วนบุคคลที่สามารถพกพาได้และใช้หน้าจอสัมผัสในการทำงานเป็นอันดับแรก ออกแบบให้สามารถทำงานได้ด้วยตัวมันเอง แท็บเล็ตไม่เหมือนกับคอมตั้งโต๊ะ หรือแล็ปท๊อป ตรงที่อาจไม่มีแป้นพิมพ์ในการใช้งานแต่ใช้แป้นพิมพ์ที่ปรากฏบนหน้าจอแทนโดยใช้การสัมผัสในการพิมพ์แทน หรืออาจใช้ ปากกาสไตลัส ปากกาดิจิตอล เป็นอุปกรณ์อินพุตพื้นฐาน แทนการใช้คีย์บอร์ดและเมาส์",
+          "4.โมบายดีไวซ์ คือ อุปกรณ์อิเล็กทรอนิกส์ที่ควบรวมระหว่างคอมพิวเตอร์และสมาร์ตโฟนเข้าไว้ด้วยกัน โดยมีความสามารถในการติดต่อสื่อสารสองทาง ส่งข้อความ ปฏิทิน นาฬิกาปลุก ตารางนัดหมาย เกม การใช้งานอินเทอร์เน็ต กล้องถ่ายภาพ วิทยุ โทรทัศน์ เครื่องเล่นเพลง เครื่องเล่นภาพยนตร์ จีพีเอส คอมพิวเตอร์ บัตรเดบิต บัตรเครดิต บัตรประชาชน",
+          "เครื่องคอมพิวเตอร์รุ่นพีซี ของไอบีเอ็ม ซึ่งเป็นที่มาของคำดังกล่าว - ดู ไอบีเอ็มพีซี คำสามัญ สำหรับเรียกเครื่องไมโครคอมพิวเตอร์ ที่เข้ากันได้กับข้อกำหนดจำเพาะของไอบีเอ็ม (IBM compatible) คำสามัญ ที่บางครั้งใช้เรียกเครื่องไมโครคอมพิวเตอร์ทุกชนิด",
+          "เครื่องคอมพิวเตอร์จะแบ่งออกเป็น ส่วนของฮาร์ดแวร์ (Hardware) และ ซอฟต์แวร์ (Software) ซึ่ง ส่วนของ Hardware จะประกอบด้วย CPU หรือ หน่วยประมวลผลกลาง ซ็อกเก็ตซีพียู (CPU Socket) ชิปเซต (Chip Set) เมนบอร์ด (mainboard) หรือ มาเธอร์บอร์ด (motherboard) หน่วยความจำหลัก (Memory) แบ่งออกเป็น รอม (Read-Only Memory, ROM) และ แรม (Random-Access Memory, RAM) หน่วยความจำสำรอง (Harddisk) (Solid state drive) Compact Disc (CD) แผ่นซีดี (ซีดี) การ์ดแสดงผล (Display Card) การ์ดเสียง (Sound Card) จอภาพ (Monitor) เคส (Case) เมาส์ (Mouse) แป้นพิมพ์ (Keyboard)",
+          "คอมพิวเตอร์ตั้งโต๊ะ (Desktop computer) สมัยก่อนที่เครื่อง พีซี จะได้รับความนิยมอย่างแพร่หลาย หากมีเครื่องคอมพิวเตอร์ที่มีขนาดพอวางบนโต๊ะทำงานได้ก็ถือว่ามีขนาดเล็กแล้ว ปัจจุบัน \"คอมพิวเตอร์ตั้งโต๊ะ\" สื่อความไปในทางรูปทรงของตัวเครื่อง (computer case) ที่มีหลากหลายนับแต่รูปทรงตั้งสูงขนาดใหญ่แบบ หอคอย (tower case) หรือ ทรงเล็ก (small form factor) ที่วางแอบไว้หลังจอภาพ LCD ได้ คำว่า Desktop จึงหมายถึงรูปทรงของตัวเครื่องที่หลากหลาย ซึ่งปกติพยายามจะจัดวางโดยให้จอภาพวางอยู่บนตัวเครื่องเพื่อประหยัดพื้นที่วางบนโต๊ะทำงานนั่นเอง คอมพิวเตอร์ตั้งโต๊ะในปัจจุบันจะมีส่วนของจอภาพ และแป้นพิมพ์แยกจากกัน Nettop เป็นชนิดที่แตกแขนงมาจาก คอมพิวเตอร์ตั้งโต๊ะ ชื่อ Nettop ถูกเรียกขานโดยบริษัท อินเทล ในเดือนกุมภาพันธ์ ค.ศ. 2008 ซึ่งหมายถึงคอมพิวเตอร์ตั้งโต๊ะที่ปรับลดต้นทุนและความสามารถลงซึ่งก็คล้ายกับเครื่องแบบ Netbook คอมพิวเตอร์ขนาดวางตัก (Laptop) หรือเรียกว่า คอมพิวเตอร์ขนาดสมุดจดบันทึก (notebook) เป็นเครื่องพีซีที่มีขนาดเล็กลง นำหนักเบา เคลื่อนย้ายสะดวก ประหยัดพลังงาน มีแบตเตอรี่เป็นแหล่งพลังงานเสริมเพื่อสะดวกในการใช้งานในสถานที่ไม่สะดวกจะใช้ไฟบ้าน เน็ตบุ๊ก (Netbook) เป็นการปรับเครื่องแล็ปทอปให้มีขนาดเล็ก นำหนักเบาขึ้น ประหยัดพลังงาน พกพาสะดวก ทำให้สามารถใช้งานขณะเคลื่อนที่ได้ ต่างจาก Laptop ที่เคลื่อนย้ายสะดวก แต่ขณะใช้งานเครื่องจะวางอยู่กับที่ Netbook จึงมีขนาดเล็กกว่า Laptop ข้อเด่นของเครื่องแบบนี้คือการใช้งานอินเทอร์เน็ตไร้สาย เครื่องมีขนาดจอภาพระหว่าง 7\" ถึง 9\" ตั้งค่าความละเอียดในการแสดงภาพที่ค่า 800x600 และ 1024x768 หน่วยจัดเก็บข้อมูลสำรองขนาด 4 GB ถึง 16 GB ตัวอย่างได้แก่เครื่อง Eee PC คอมพิวเตอร์แบบรับข้อมูลด้วยการเขียนบนจอภาพ (Tablet PC) เพื่อให้เครื่องแล็ปทอปมีความคล่องตัวในการใช้งานได้ขณะที่ผู้ใช้ไม่ได้นั่งทำงานกับที่ จึงออกแบบให้สามารถหมุนจอภาพได้ 180 องศา และพับจอภาพลงปิดตัวเครื่องฯ และแป้นพิมพืโดยมีจอภาพหันออกทางด้านบนสภาพเหมือนตอนปิดฝาปิดเครื่อง จอภาพเป็นแบบสัมผัส (touch screen) ใช้รับคำสั่งจากผู้ใช้จากเขียนด้วยปากกา (stylus pen) หรือนิ้วสัมผัส แทนการใช้แป้นพิมพ์และเมาส์ เกิดความคล่องตัวขณะใช้งานที่อาจต้องเคลื่อนที่ตัวเครื่องตลอดเวลา ซึ่งไม่เหมาะกับการใช้ notebook คอมพิวเตอร์เคลื่อนที่ขนาดกะทัดรัด (Ultra-mobile PC : UMPC) เป็น tablet PC ขนาดเล็กเป็นการพัฒนาร่วมกันระหว่างบริษัทไมโครซอฟ์ท บริษัทอินเทล และบริษัทแซมซุง อาจใช้โปรแกรมระบบปฏิบัติการเป็น Windows XP tablet PC edition 2005, Windows Vista Home premium edition หรือ Linux ใช้ CPU ที่ใช้พลังงานน้อยของ Intel Pentium หรือ VIA C7-M ที่สัญญาณนาฬิกาประมาณ 1 GHz Home theater PC (HTPC) เป็นอุปกรณ์ที่รวมความสามารถของเครื่องพีซีและเครื่องเล่นวิดีโอแบบดิจิตอลเข้าไว้ในอุปกรณ์ที่มีรูปร่างเหมือนเครื่องเล่นวิดีโอทั่วไป และอาจมีแป้นพิมพ์ โดยเชื่อมต่อกับโทรทัศน์หรือจอภาพคอมพิวเตอร์ขนาดเท่าโทรทัศน์ ใช้ในกิจกรรมความบันเทิงภายในครอบครัว เช่น ชมภาพยนตร์ ภาพถ่าย ฟังเพลง วัตถุประสงค์หลักคือทำให้เราสามารถโปรแกรมการทำงานของโทรทัศน์แบบ home theater และเครื่องเล่นวิดีโอแบบดิจิตอลได้ด้วยโปรแกรมคอมพิวเตอร์เช่น Windows Media Center ตั้งโปรแกรมการรับชม หรือบันทึกรายการที่ต้องการได้"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · Personal computer",
+        "url": "https://en.wikipedia.org/wiki/Personal_computer"
+      },
+      {
+        "label": "วิกิพีเดีย · คอมพิวเตอร์ส่วนบุคคล",
+        "url": "https://th.wikipedia.org/wiki/%E0%B8%84%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%B4%E0%B8%A7%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%84%E0%B8%84%E0%B8%A5"
+      },
+      {
+        "label": "คัดและเรียบเรียงจากผู้เขียนวิกิพีเดีย · CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  }
+}

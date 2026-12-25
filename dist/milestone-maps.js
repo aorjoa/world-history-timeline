@@ -1,3 +1,5 @@
+import { humanityLocations } from "./history-humanity.js";
+import { lifeLocations } from "./history-lives.js";
 import { seaLocations } from "./history-sea.js";
 import { eastLocations } from "./history-east.js";
 import { crossroadsLocations } from "./history-crossroads.js";
@@ -13,6 +15,7 @@ import { scienceDiscoveryLocations } from "./science-discovery-locations.js";
 // Regional basemaps use Natural Earth 1:110m country boundaries.
 // The lunar map and landing coordinates come from NASA's CGI Moon Kit and NSSDCA.
 const frames = {
+  oceania: { name: "Oceania", bounds: [105, 205, -50, 9] },
   "north-america": { name: "North America", bounds: [-170, -45, 5, 84] },
   asia: { name: "Asia", bounds: [16, 197, -14, 82] },
   europe: { name: "Europe", bounds: [-18, 52, 31, 73] },
@@ -33,7 +36,7 @@ const lumbini = [27.469, 83.276, "asia", "Lumbini Sanskritik, Nepal"];
 // For regions and journeys, the search describes the representative site shown by the pin.
 const locations = {
   ...scienceDiscoveryLocations,
-  ...seaLocations, ...eastLocations, ...crossroadsLocations, ...antiquityLocations,
+  ...seaLocations, ...eastLocations, ...crossroadsLocations, ...antiquityLocations, ...lifeLocations, ...humanityLocations,
   ...ancientWonderLocations,
   ...medievalWonderLocations,
   ...modernWonderLocations,

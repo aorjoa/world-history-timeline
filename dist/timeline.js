@@ -5,12 +5,12 @@ import { migrateLegacySpaceView } from "./view-migrations.js?v=maritime-empires"
 import { groups, lanes, present, earliestYear } from "./timeline-metadata.js";
 import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=africa";
-import { toAxis, toYear, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
+import { toAxis, toYear, ageLabel, ageRange, yearNumber, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
 import { icon, mountIcons } from "./icons.js?v=maritime-empires";
 import { readLanguage, translate, phrase, localizeDate, localizePeriod, localizeEvent, eventHeadline } from "./i18n.js?v=long-content";
 import { createRangeMotion } from "./range-motion.js?v=vertical-atlas";
 import { createRuler } from "./ruler.js?v=compact-milestones";
-import { createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=expanded-groups";
+import { createLinearScale, createTimelineScale, minCompactPixelsPerUnit, maxCompactPixelsPerUnit } from "./timeline-scale.js?v=expanded-groups";
 import { events, mapFor } from "./milestone-index.js";
 import { milestoneRoute } from "./milestone-routes.js?v=voyage-routes";
 import { mountMinimap } from "./journey-map-controls.js?v=all-map-zoom";
@@ -31,12 +31,16 @@ const initialParams = rememberedView ? new URLSearchParams(rememberedView.query)
 let language = readLanguage(initialParams);
 const t = (key, values) => translate(key, language, values);
 const yearLabel = (year) => localizeDate(englishYearLabel(year), language);
-const eventDate = (event) => localizeDate(englishEventDate(event), language);
+const eventDate = (event) => language === "th" && event.year <= -13000 && event.year > -1000000
+  ? "ราว " + ageLabel(event.year, language)
+  : localizeDate(englishEventDate(event), language);
 const rangeLabel = (range) => {
   const from = toYear(range.start);
   const to = toYear(range.end);
+  if (to <= -13000) return ageRange(from, to, language);
+  if (from <= -13000) return ageLabel(from, language, true) + " – " + yearLabel(to);
   if (from === to) return yearLabel(from);
-  if (language === "th" && from < 0 && to < 0) return Math.abs(from) + " – " + Math.abs(to) + " ปีก่อน ค.ศ.";
+  if (language === "th" && from < 0 && to < 0) return yearNumber(from) + " – " + yearNumber(to) + " ปีก่อน ค.ศ.";
   if (language === "th" && from > 0 && to > 0) return "ค.ศ. " + from + " – " + to;
   return localizeDate(englishRangeLabel(range), language);
 };
@@ -219,7 +223,10 @@ function readingMode() {
   return compactDetail.matches && state.perspective === "auto" && state.optimizeSpace;
 }
 
-const rulerView = createRuler({ container: ruler, formatYear: yearLabel, limits });
+const rulerView = createRuler({ container: ruler, limits, formatYear(year) {
+  if (year <= -13000) return ageLabel(year, language, true);
+  return yearLabel(year);
+} });
 const rangeMotion = createRangeMotion({
   readRange: () => ({ start: axisScale.toUnits(state.range.start), end: axisScale.toUnits(state.range.end) }),
   reducedMotion: () => reducedMotion.matches,
@@ -464,7 +471,8 @@ function rangeFromUnits(start, size) {
 }
 
 function viewUnitLimits() {
-  if (!axisScale.landmarks.length) return [0, axisScale.total];
+  // Leave headroom below browser scroll-height limits on the seven-million-year linear axis.
+  if (!axisScale.landmarks.length) return [axisScale.total * Math.min(1, axisDepth / 15000000), axisScale.total];
   return [Math.min(axisScale.total, axisDepth / maxCompactPixelsPerUnit),
     Math.min(axisScale.total, axisDepth / minCompactPixelsPerUnit)];
 }
@@ -831,6 +839,13 @@ function revealMilestone() {
 
 function renderViewport(units) {
   state.range = rangeFromUnits(units, viewUnits);
+  if (!state.optimizeSpace && (state.range.start < axisScale.linearStart - .001 ||
+      state.range.end > axisScale.linearEnd + .001)) {
+    const center = axisScale.toAxis(clamp(units + viewUnits / 2, 0, axisScale.total));
+    state.range = fitRange(center - viewUnits / 2, center + viewUnits / 2, limits);
+    renderTimeline();
+    return;
+  }
   updateRangeControls();
   if (chronology.hidden) return;
   mountViewport();
@@ -893,7 +908,7 @@ function renderTimeline(fittedRange = state.range) {
     matchingEvents.sort((a, b) => a.year - b.year);
     matchingEras.length = 0;
   }
-  axisScale = state.optimizeSpace ? createTimelineScale(limits, matchingEvents, matchingEras) : createTimelineScale(limits);
+  axisScale = state.optimizeSpace ? createTimelineScale(limits, matchingEvents, matchingEras) : createLinearScale(limits, fittedRange);
   axisDepth = Math.max(1, timelineScroll.clientHeight - headerHeight - axisInset * 2);
   const fittedStart = axisScale.toUnits(clamp(fittedRange.start, axisScale.start, axisScale.end));
   const fittedEnd = axisScale.toUnits(clamp(fittedRange.end, axisScale.start, axisScale.end));
@@ -1013,7 +1028,7 @@ function renderTimeline(fittedRange = state.range) {
   chronology.style.setProperty("--lane-height", headerHeight + contentHeight + "px");
   timelineScroll.scrollLeft = columnsChanged ? 0 : scrollLeft;
   updateToolbar();
-  scrollToUnits(axisScale.toUnits(state.range.start));
+  scrollToUnits(axisScale.toUnits(fittedRange.start));
   updateSelection();
   if (focusedKey) laneContainer.querySelector('[data-key="' + CSS.escape(focusedKey) + '"] button')?.focus({ preventScroll: true });
 }
@@ -1090,7 +1105,7 @@ function renderMilestoneMap(event) {
       '</span><span class="detail-map-china" aria-hidden="true">' + phrase("China", language) + '</span>'
     : '<span class="detail-map-pin" aria-hidden="true" style="left:' + map.x + '%;top:' + map.y + '%">' + icon("pin") + '</span>';
   const note = [map.representative ? t("representativeLocation", { place: map.pin ? place : (map.query ?? t("sampleCollectionSite")) }) : "",
-    t(map.region === "moon" ? "lunarMapCredit" : map.region === "antarctica" ? "naturalEarthCredit" : "presentDayBorders")].filter(Boolean).join(" · ");
+    t(map.region === "moon" ? "lunarMapCredit" : ["antarctica", "oceania"].includes(map.region) ? "naturalEarthCredit" : "presentDayBorders")].filter(Boolean).join(" · ");
   const link = ' href="' + escape(map.url.href ?? map.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' +
     escape(t("openPlaceInMaps", { place })) + '"';
   const graphic = '<a class="detail-map-surface-link" draggable="false"' + link +
@@ -1271,7 +1286,7 @@ function selectEvent(event, origin = "timeline", focus = false) {
   rangeMotion.cancel();
   cancelWheelGesture();
   const axis = toAxis(event.year);
-  const searchRange = origin === "search" && !state.optimizeSpace && span() > 400 ? fitRange(axis - 200, axis + 200, limits) : null;
+  const searchRange = origin === "search" && !state.optimizeSpace && (span() > 400 || !inView(axis)) ? fitRange(axis - 200, axis + 200, limits) : null;
   const keepComparison = origin !== "search" && event.group === "religions" && religionsToCompare().length > 1 && inView(axis);
   const filtersChanged = !matchesFilters(event);
   if (origin === "search") {
@@ -1911,11 +1926,19 @@ timeline.addEventListener("wheel", (event) => {
   }
 }, { passive: false });
 
+function rangeInputLabel(year) {
+  if (year <= -13000) {
+    const label = ageLabel(year, language, true);
+    if (parseYear(label) === year) return label;
+  }
+  return yearLabel(year);
+}
+
 $("#range").addEventListener("click", () => {
   const range = readingMode() && !chronology.hidden ? visibleDateRange() : state.range;
   const { start, end } = range.start === range.end ? fitRange(range.start, range.end + 1, limits) : range;
-  $("#range-from").value = yearLabel(toYear(start));
-  $("#range-to").value = yearLabel(toYear(end));
+  $("#range-from").value = rangeInputLabel(toYear(start));
+  $("#range-to").value = rangeInputLabel(toYear(end));
   $("#range-error").hidden = true;
   rangeDialog.showModal();
 });
@@ -1998,8 +2021,8 @@ function setLanguage(nextLanguage) {
   if (!searchResults.hidden) renderMatches();
   if (eventDialog.open) showEventList(listedEvents, false, listedMilestoneGroup);
   if (rangeDialog.open) {
-    $("#range-from").value = yearLabel(toYear(state.range.start));
-    $("#range-to").value = yearLabel(toYear(state.range.end));
+    $("#range-from").value = rangeInputLabel(toYear(state.range.start));
+    $("#range-to").value = rangeInputLabel(toYear(state.range.end));
     $("#range-error").hidden = true;
   }
 }

@@ -1,0 +1,97 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Internet",
+        "paragraphs": [
+          "The internet (or Internet) is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies. The internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing."
+        ]
+      },
+      {
+        "heading": "1960s",
+        "paragraphs": [
+          "After the Symposium on Operating Systems Principles in 1967, packet switching from the proposed NPL network was incorporated into the design of the ARPANET, an experimental resource sharing network proposed by ARPA. ARPANET development began with two network nodes which were interconnected between the University of California, Los Angeles and the Stanford Research Institute on 29 October 1969. The third site on the ARPANET was the Culler-Fried Interactive Mathematics Center at the University of California, Santa Barbara followed by the fourth, the Graphics Department at the University of Utah."
+        ]
+      },
+      {
+        "heading": "1970s",
+        "paragraphs": [
+          "By the end of 1971, 15 sites were connected to the young ARPANET, mainly in metropolitan areas of Los Angeles, San Francisco, and Boston. Thereafter, the ARPANET gradually developed into a decentralized communications network, connecting remote centers and military bases in the United States. Other user networks and research networks, such as the Merit Network and CYCLADES, were developed in the late 1960s and early 1970s. Early international collaborations for the ARPANET were rare. Connections were made in 1973 to Norway (NORSAR and, later, NDRE) and to Peter Kirstein's research group at University College London, which provided a gateway to British academic networks, the first internetwork for resource sharing.",
+          "ARPA projects, the International Network Working Group and commercial initiatives led to the development of various protocols and standards by which multiple separate networks could become a single network, or a network of networks. In 1974, Vint Cerf at Stanford University and Bob Kahn at DARPA published a proposal for \"A Protocol for Packet Network Intercommunication\". Cerf and his graduate students used the term internet as a shorthand for internetwork in RFC 675. The Internet Experiment Notes and later RFCs repeated this use. The work of Louis Pouzin and Robert Metcalfe had important influences on the resulting TCP/IP design. National PTTs and commercial providers developed the X.25 standard and deployed it on public data networks."
+        ]
+      },
+      {
+        "heading": "1980s",
+        "paragraphs": [
+          "The ARPANET initially served as a backbone for the interconnection of regional academic and military networks in the United States to enable resource sharing. Access to the ARPANET was expanded in 1981 when the National Science Foundation (NSF) funded the Computer Science Network (CSNET).",
+          "In 1982, the internet protocol suite (TCP/IP) was standardized, which facilitated worldwide proliferation of interconnected networks. TCP/IP network access expanded again in 1986 when the National Science Foundation Network (NSFNet) provided access to supercomputer sites in the United States for researchers, first at speeds of 56 kbit/s and later at 1.5 Mbit/s and 45 Mbit/s.",
+          "The NSFNet expanded into academic and research organizations in Europe, Australia, New Zealand and Japan in 1988–89. Although other network protocols such as UUCP and PTT public data networks had global reach well before this time, this marked the beginning of the internet as an intercontinental network. Commercial internet service providers emerged in 1989 in the United States and Australia. The ARPANET was decommissioned in 1990."
+        ]
+      },
+      {
+        "heading": "1990s",
+        "paragraphs": [
+          "The linking of commercial networks and enterprises by the early 1990s, as well as the advent of the World Wide Web, marked the beginning of the transition to the modern internet. Steady advances in semiconductor technology and optical networking created new economic opportunities for commercial involvement in the expansion of the network in its core and for delivering services to the public. In mid-1989, MCI Mail and Compuserve established connections to the internet, delivering email and public access products to the half million users of the internet.",
+          "Just months later, on 1 January 1990, PSInet launched an alternate internet backbone for commercial use; one of the networks that added to the core of the commercial internet of later years. In March 1990, the first high-speed T1 (1.5 Mbit/s) link between the NSFNET and Europe was installed between Cornell University and CERN, allowing much more robust communications than were capable with satellites.",
+          "Later in 1990, Tim Berners-Lee began writing WorldWideWeb, the first web browser, after two years of lobbying CERN management. By Christmas 1990, Berners-Lee had built all the tools necessary for a working Web: the HyperText Transfer Protocol (HTTP) 0.9, the HyperText Markup Language (HTML), the first Web browser (which was also an HTML editor and could access Usenet newsgroups and FTP files), the first HTTP server software (later known as CERN httpd), the first web server, and the first Web pages that described the project itself."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · Internet",
+        "url": "https://en.wikipedia.org/wiki/Internet"
+      },
+      {
+        "label": "วิกิพีเดีย · อินเทอร์เน็ต",
+        "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95"
+      },
+      {
+        "label": "Wikipedia contributors · Adapted excerpts · CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "อินเทอร์เน็ต",
+        "paragraphs": [
+          "อินเทอร์เน็ต หมายถึง เครือข่ายคอมพิวเตอร์ที่มีขนาดใหญ่ มีการเชื่อมต่อระหว่างเครือข่ายหลาย ๆ เครือข่ายทั่วโลก โดยใช้ภาษาที่ใช้สื่อสารกันระหว่างคอมพิวเตอร์ที่เรียกว่า โพรโทคอล (protocol) ผู้ใช้เครือข่ายนี้สามารถสื่อสารถึงกันได้ในหลาย ๆ ทาง อาทิ อีเมล เว็บบอร์ด และสามารถสืบค้นข้อมูลและข่าวสารต่าง ๆ รวมทั้งคัดลอกแฟ้มข้อมูลและโปรแกรมมาใช้ได้",
+          "อินเทอร์เน็ตเกิดขึ้นในปี ค.ศ. 1969 (พ.ศ. 2512) จากการเกิดเครือข่าย ARPANET (Advanced Research Projects Agency NETwork) ซึ่งเป็นเครือข่ายสำนักงานโครงการวิจัยชั้นสูงของกระทรวงกลาโหม ประเทศสหรัฐอเมริกา โดยมีวัตถุประสงค์หลักของการสร้างเครือข่ายคือ เพื่อให้คอมพิวเตอร์สามารถเชื่อมต่อ และมีปฏิสัมพันธ์กันได้ เครือข่าย ARPANET ถือเป็นเครือข่ายเริ่มแรก ซึ่งต่อมาได้พัฒนาให้เป็นเครือข่าย อินเทอร์เน็ตในปัจจุบัน",
+          "การประยุกต์ใช้อินเทอร์เน็ตในปัจจุบันทำได้หลากหลาย อาทิ ไปรษณีย์อิเล็กทรอนิกส์ หรือ อีเมล (email), สนทนา (chat), อ่านหรือแสดงความคิดเห็นในเว็บบอร์ด, การติดตามข่าวสาร, การสืบค้นข้อมูล / การค้นหาข้อมูล, การชม หรือซื้อสินค้าออนไลน์, การดาวโหลด เกม เพลง ไฟล์ข้อมูล ฯลฯ, การติดตามข้อมูล ภาพยนตร์ รายการบันเทิงต่าง ๆ ออนไลน์, การเล่นเกมคอมพิวเตอร์ออนไลน์, การเรียนรู้ออนไลน์ (e-learning), การประชุมทางไกลผ่านอินเทอร์เน็ต (video conference), โทรศัพท์ผ่านอินเทอร์เน็ต (VoIP), การอับโหลดข้อมูล หรืออื่น ๆ"
+        ]
+      },
+      {
+        "heading": "ภูมิหลัง",
+        "paragraphs": [
+          "แนวโน้มล่าสุดของการใช้อินเทอร์เน็ตคือการใช้อินเทอร์เน็ตเป็นแหล่งพบปะสังสรรค์เพื่อสร้างเครือข่ายสังคม(Social Network) ซึ่งพบว่าปัจจุบันเว็บไซต์ที่เกี่ยวข้องกับกิจกรรมดังกล่าวกำลังได้รับความนิยมอย่างแพร่หลายเช่น เฟซบุ๊ก ไลน์ ทวิตเตอร์ ไฮไฟฟ์ และการใช้เริ่มมีการแพร่ขยายเข้าไปสู่การใช้อินเทอร์เน็ตผ่านโทรศัพท์มือถือ (Mobile Internet) มากขึ้น เนื่องจากเทคโนโลยีปัจจุบันสนับสนุนให้การเข้าถึงเครือข่ายผ่านโทรศัพท์มือถือทำได้ง่ายขึ้นมาก",
+          "ในปัจจุบันอินเทอร์เน็ตนั้นมีความสำคัญต่อชีวิตประจำวันของคนเราหลาย ๆ ด้าน ทั้งด้านการศึกษา ด้านธุรกิจและพาณิชย์ ด้านการบันเทิง"
+        ]
+      },
+      {
+        "heading": "บริบทเพิ่มเติม",
+        "paragraphs": [
+          "การใช้อินเทอร์เน็ตเพื่อการสนับสนุนการศึกษา เป็นการใช้อินเทอร์เน็ตในการติดต่อสื่อสารเพื่อการส่งการบ้าน นัดหมาย อธิบารายละเอียด รวมทั้งแลกเปลี่ยนความคิดเห็นของคณาจารย์กับนักเรียน และนักเรียนกับนักเรียนด้วยกัน นอกจากนี้ยังมีระบบการเรียนการสอนด้วยระบบออนไลน์ การเรียนออนไลน์ค่อนข้างเป็นที่นิยมมากในปัจจุบัน เพราะเป็นการเรียนที่สะดวกสามารถเรียนได้ในเวลาที่ต้องการ อีกทั้งสามารถลดค่าเล่าเรียนลงไปได้อย่างมาก และทั้งนี้อินเทอร์เน็ตนั้นยังสามารถใช้เป็นแหล่งค้นคว้าหาข้อมูลเสมือนเป็นห้องสมุดขนาดใหญ่พร้อมทั้งมีข้อมูลที่ครอบคลุมมีทั้งภาพ เสียง และภาพเคลื่อนไหว",
+          "การใช้อินเทอร์เน็ตกับงานธุรกิจณิชย์นั้นช่วยให้สามารถตัดสินใจซื้อขายสินค้าและบริการได้อย่างรวดเร็วและสะดวก นับว่าเป็นตลาดที่กว้างขวางและมีประสิทธิภาพในการติดต่อซื้อสินค้าและบริการ เพราะคนเราสมัยนี้นิยมความสะดวกสบายและรวดเร็วทันใจ ไม่ว่าจะอยู่ที่ใดบนโลกก็ตามก็สามารถเปิดเว็บไซต์เพื่อเลือกสินค้าหรือหาข้อมูลผลิตภัณฑ์ หรือแม้กระทั่งปรึกษาก็ได้ฉับไว",
+          "อินเทอร์เน็ตถือว่าเป็นแหล่งความบันเทิงในอีกรูปแบบหนึ่งเหมือนับการนั่งดูโทรทัศน์ ดูภาพยนตร์ อ่านหนังสือหรือบทความต่าง ๆ ซึ่งสามารถจะดูหรือใช้งานที่ไหนเมื่อไหร่ก็ได้ตามต้องการ อินเทอร์เน็ตต่อด้านบันเทิงนั้นถือว่าเป็นที่พักผ่อนหย่อนใจ สามารถค้นคว้าวารสารทั้งหนังสือพิมพ์ ข่าวสาร นิยาย วรรณกรรมและอื่น ๆผ่านระบบเครือข่ายอินเทอร์เน็ต อีกทั้งสามารถฟังวิทยุออนไลน์ ดูรายการโทรทัศน์รวมทั้งภาพยนตร์ทั้งเก่าและใหม่มาดูได้อีกด้วย",
+          "ความสำคัญของอินเทอร์เน็ตกับงานสื่อสารมวลชน ในปัจจุบันนี้อินเทอร์เน็ตมีอิทธิพลกับงานทุกสาขาอาชีพรวมทั้งงานสื่อสารมวลชนด้วย สำหรับงานสื่อสารมวลชนเป็นงานที่ต้องเน้นความรวดเร็วเป็นหลักให้ทันกับสถานการณ์บ้านเมืองในปัจจุบัน เพราะข่าวสารนั้นมีการอัปเดตอยู่ตลอดเวลา มิใช่มีประโยชน์เพียงแค่นี้ อีกทั้งยังยังสามารถใช้ในการติดต่อสื่อสาร การโฆษณาสินค้า การค้าขาย รวมทั้งการประชาสัมพันธ์"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · Internet",
+        "url": "https://en.wikipedia.org/wiki/Internet"
+      },
+      {
+        "label": "วิกิพีเดีย · อินเทอร์เน็ต",
+        "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95"
+      },
+      {
+        "label": "คัดและเรียบเรียงจากผู้เขียนวิกิพีเดีย · CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  }
+}

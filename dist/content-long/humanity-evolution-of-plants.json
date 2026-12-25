@@ -1,0 +1,97 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "How land plants reached marine rocks",
+        "paragraphs": [
+          "Water could carry spores from land into a basin where mud buried them. A spore in marine sediment can therefore record vegetation from a nearby shore."
+        ]
+      },
+      {
+        "heading": "Evolution of plants",
+        "paragraphs": [
+          "The evolution of plants has resulted in a wide range of complexity, from the earliest algal mats of unicellular archaeplastids evolved through endosymbiosis, through multicellular marine and freshwater green algae, to spore-bearing terrestrial bryophytes, lycopods and ferns, and eventually to the complex seed-bearing gymnosperms and angiosperms (flowering plants) of today. While many of the earliest groups continue to thrive, as exemplified by red and green algae in marine environments, more recently derived groups have displaced previously ecologically dominant ones; for example, the ascendance of flowering plants over gymnosperms in terrestrial environments.",
+          "There is evidence that cyanobacteria and multicellular thalloid eukaryotes lived in freshwater communities on land as early as 1 billion years ago, and that communities of complex, multicellular photosynthesizing organisms existed on land in the late Precambrian, around 850 million years ago.",
+          "Evidence of the emergence of embryophyte land plants first occurs in the middle Ordovician (~470 million years ago). By the middle of the Devonian (~390 million years ago), fossil evidence has shown that many of the features recognised in land plants today were present, including roots and leaves. More recently geochemical evidence suggests that around this time that the terrestrial realm had largely been colonized which altered the global terrestrial weathering environment. By the late Devonian (~370 million years ago) some free-sporing plants such as Archaeopteris had secondary vascular tissue that produced wood and had formed forests of tall trees. Also by the late Devonian, Elkinsia, an early seed fern, had evolved seeds. Evolutionary innovation continued throughout the rest of the Phanerozoic eon and still continues today. Most plant groups were relatively unscathed by the Permo-Triassic extinction event, although the structures of communities changed. This may have set the scene for the appearance of the flowering plants in the Triassic (~200 million years ago), and their later diversification in the Cretaceous and Paleogene. The latest major group of plants to evolve were the grasses, which became important in the mid-Paleogene, from around 40 million years ago. The grasses, as well as many other groups, evolved new mechanisms of metabolism to survive the low CO2 and warm, dry conditions of the tropics over the last 10 million years."
+        ]
+      },
+      {
+        "heading": "Origins",
+        "paragraphs": [
+          "The ancestors of plants emerged within the Diaphoretickes, a vast group of eukaryotes that includes also ciliates and forams, and originally developed a free-swimming predatory (eukaryovorous) lifestyle. While predation became more pronounced in some lineages of Diaphoretickes, the lineage Archaeplastida (which includes green algae, red algae and glaucophytes as well as land plants) switched instead to autotrophy, undergoing an endosymbiosis event with a cyanobacterium and becoming photosynthetic."
+        ]
+      },
+      {
+        "heading": "Plastids",
+        "paragraphs": [
+          "Before the endosymbiosis of the cyanobacterium, the earliest archaeplastids would have been at least partially heterotrophic in order to be able to engulf the bacterium. The cyanobacterium in question likely resided in freshwater and was closely related to Gloeomargarita. Its integration saw the massive reduction in its genome, going from several thousand genes to several dozen. Some functions of the cyanobacterium were integrated into the host, while others were completely lost, becoming an obligate symbiote unable to survive outside of it. The most significant consequence of this was the ability to photosynthesize, which culminated in the archaeplastids becoming fully autotrophic as it became advantageous over heterotrophy. With a biological source now unavailable, they now had to self-produce all essential amino acids. Other chemical pathways were also affected; the cells now relied on the cyanobacterium-turned-plastids for heme production, using a glutamyl-tRNA based synthesis rather than a succinyl-CoA and glycine based synthesis.",
+          "Other than the possible exception of Paulinella, this was the only time plastids were directly integrated into a eukaryote (\"primary endosymbiosis\"). Subsequent endosymbiosis events (\"secondary endosymbiosis\"), in which a eukaryote integrates an entire archaeplastid cell into itself, have occurred several time in the history of life, but the plastids themselves all originate from the original primary endosymbiotic event. Tertiary, and potentially quaternary endosymbiosis events have also been documented. Regardless, the innovations of the early photosynthetic archaeplastids allowed them to rapidly diversify in the Paleoproterozoic and compete with the formerly ecologically dominant cyanobacteria."
+        ]
+      },
+      {
+        "heading": "Divergence",
+        "paragraphs": [
+          "Land plants evolved from a group of freshwater green algae, perhaps as early as 850 mya. The closest living relatives of land plants are the charophytes, specifically Charales; if modern Charales are similar to the distant ancestors they share with land plants, this means that the land plants evolved from a branched, filamentous alga dwelling in shallow fresh water, perhaps at the edge of seasonally desiccating pools. However, some recent evidence suggests that land plants might have originated from unicellular terrestrial charophytes similar to extant Klebsormidiophyceae. The alga would have had a haplontic life cycle. It would only very briefly have had paired chromosomes (the diploid condition) when the egg and sperm first fused to form a zygote that would have immediately divided by meiosis to produce cells with half the number of unpaired chromosomes (the haploid condition). Co-operative interactions with fungi may have helped early plants adapt to the stresses of the terrestrial realm."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · Evolution of plants",
+        "url": "https://en.wikipedia.org/wiki/Evolution_of_plants"
+      },
+      {
+        "label": "วิกิพีเดีย · ซากดึกดำบรรพ์ละอองเรณู",
+        "url": "https://th.wikipedia.org/wiki/%E0%B8%8B%E0%B8%B2%E0%B8%81%E0%B8%94%E0%B8%B6%E0%B8%81%E0%B8%94%E0%B8%B3%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%9E%E0%B9%8C%E0%B8%A5%E0%B8%B0%E0%B8%AD%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%93%E0%B8%B9"
+      },
+      {
+        "label": "Wikipedia contributors · Adapted excerpts · CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "เหตุใดจึงพบพืชบกในตะกอนทะเล",
+        "paragraphs": [
+          "น้ำอาจพาสปอร์จากแผ่นดินลงสู่แอ่งที่มีโคลนทับถม สปอร์ในตะกอนทะเลจึงอาจเป็นหลักฐานของพืชที่เคยเติบโตบนฝั่งใกล้เคียง"
+        ]
+      },
+      {
+        "heading": "ซากดึกดำบรรพ์ละอองเรณู",
+        "paragraphs": [
+          "ซากดึกดำบรรพ์ของละอองเรณูและสปอร์ เป็นซากดึกดำบรรพ์ที่มีความสำคัญและมีประโยชน์ในการศึกษาเกี่ยวกับประวัติวิวัฒนาการของพืช และรวมถึงประโยชน์ทางธรณีวิทยาเป็นอย่างมาก เมื่อดอกไม้ร่วงหล่นลงสู่โคนต้นและอยู่ในสภาพแวดล้อมที่เหมาะสม ละอองเรณูจะถูกเก็บรักษาไว้ในชั้นตะกอน และในเวลาต่อมาทางธรณีวิทยาชั้นตะกอนได้เปลี่ยนเป็นชั้นหิน จึงทำให้พบซากดึกดำบรรพ์ละอองเรณูของพืชดังกล่าวอยู่ในชั้นหินนั้น โดยทั่วไปเรณูสัณฐาน (pollen morphology) ดังกล่าวจะยังคงรักษาลักษณะหลายประการจึงสามารถตรวจพิสูจน์ได้ว่าเรณูสัณฐานนั้นเป็นของพืชชนิดใด อย่างไรก็ตามเรณูสัณฐานในชั้นหินหนึ่งๆมักจะแบนราบขนานไปกับแนวการวางตัวของชั้นหิน",
+          "เรณูสัณฐานของซากดึกดำบรรพ์ละอองเรณูที่นำมายกเป็นตัวอย่างชื่อ ไอเล็กพอลเลนนิทีส ไอลิเอคัส(Ilexpollenites iliacus) จากเหมืองลิกไนต์บ้านป่าคา อำเภอลี้ จังหวัดลำพูน มีลักษณะคล้ายลูกรักบี้ มีร่องเปิดรูปรี (colpi) จำนวน 3 ร่อง ตรงกลางร่องเปิดมีรูเปิด (pore) เรียกช่องเปิดนี้แบบผสม(3-colporoidate) บนพื้นผิวของเรณูสัณฐานเรียงรายไปด้วยเม็ดตุ่มฐานเล็กส่วนปลายพองบวมออก (clavate) ลักษณะของเรณูสัณฐานนี้เปรียบเทียบได้ดีกับละอองเรณูของพืชปัจจุบันสกุลไอเล็ก (Ilex spp.) ซึ่งเป็นพันธุ์ไม้ที่เจริญเติบโตได้ดีในที่ที่มีความชุ่มชื้นสูง การปรากฏของ ไอเล็กพอลเลนนิทีส ไอลิเอคัส อยู่ในชั้นหินนี้ พบปรากฏร่วมกับเรณูสัณฐานอื่นๆอีกมาก ทั้งของพวกสน ไม้ดอก เฟิน และสาหร่าย โดยรวมถึงเรณูสัณฐานของพืชน้ำอย่างเช่น กระจับ (สปอโรทราปอดิทีส) ทำให้ทราบได้ว่าเหมืองบ้านป่าคาเมื่อหลายล้านปีก่อนมีสภาพเป็นหนองน้ำและมีป่าไม้อยู่โดยรอบ และภูมิอากาศเป็นแบบเขตอบอุ่น",
+          "สำหรับซากดึกดำบรรพ์สปอร์ เป็นเซลล์สืบพันธุ์ของพืชที่ไม่มีดอก ได้แก่ เฟิน(fern) และพืชชั้นต่ำ(Bryophyta)โดยทั่วไป เป็นต้น ในที่นี้ขอยกตัวอย่างจำพวกเฟิน กลุ่มของสปอร์จะอยู่ในอับสปอร์ใต้ใบเฟิน เมื่อสปอร์แก่เต็มที่อับสปอร์จะแตกออกและสปอร์จะร่วงหล่นลงไปโดยเฉพาะบริเวณที่มีความชุ่มชื้นสูง สปอร์จะพัฒนาเป็นแผ่นโปรทัลลัส และแผ่นโปรทัลลัสนี้จะสร้างสเปิร์มและไข่ขึ้นมา เมื่อสเปิร์มปฏิสนธิกับไข่แล้วก็จะพัฒนาเป็นไรโซมและต้นเฟินอ่อน เมื่อแก่หรือมีอายุโตเต็มที่พร้อมสืบพันธุ์ใต้ใบเฟินบางใบจะมีสปอร์เกิดขึ้นเป็นวัฏจักรหมุนเวียนต่อเนื่องกันไป",
+          "สำหรับตัวอย่างสปอร์สัณฐาน ชื่อ แครสโซเรติไทรลิทีส แวนแรดชูเวนิไอ (Crassoretitriletes vanraadshoovenii) จากเหมืองลิกไนต์เชียงม่วน จังหวัดพะเยา มีลักษณะเกือบทรงกลม ที่ด้านหนึ่งของลูกสปอร์มีร่องสามแฉก(trilete) พื้นผิวสปอร์เป็นลายตาข่ายแบบร่างแห ลายเส้นตาข่ายหนาขนาดประมาณเท่ากับขนาดรูเปิดตาข่าย ลักษณะของสปอร์สัณฐานนี้เปรียบเทียบได้ดีกับสปอร์ของเฟินปัจจุบันชื่อ กระฉอด (Lygodium microphyllum) เป็นเฟินที่พบทั่วไปในป่าเขตร้อนถึงกึ่งร้อนที่เป็นพื้นที่ชื้น สปอร์สัณฐานนี้พบในชั้นหินอายุหลายล้านปีร่วมกับเรณูสัณฐานของพืชเขตร้อนอีกหลายชนิด ทำให้ทราบได้ว่าพื้นที่เชียงม่วนก่อนนั้นมีภูมิอากาศแบบเขตร้อน อุดมสมบูรณ์ไปด้วยป่าดิบ"
+        ]
+      },
+      {
+        "heading": "ซากดึกดำบรรพ์สาหร่าย",
+        "paragraphs": [
+          "ซากดึกดำบรรพ์สาหร่ายในทางเรณูวิทยาแล้วจะหมายถึงสาหร่ายเซลล์เดียวซึ่งมักจะเป็นสาหร่ายเซลล์เดียวที่รวมกลุ่มกันเป็นโคโลนี โดยการอยู่รวมกันจะมีความจำเพาะด้านจำนวนเซลล์ รูปร่างเซลล์ และรูปแบบโครงสร้างการจัดเรียงเซลล์ต่างๆ รูปแบบโครงสร้างการจัดเรียงเฉพาะนี้นักบรรพชีวินวิทยาจะพิจารณาความเหมือนและความต่างในทางอนุกรมวิธาน คือใช้เป็นเกณฑ์ในการตรวจพิสูจน์สกุลและชนิดของซากดึกดำบรรพ์สาหร่ายต่างๆ โดยในที่นี้ได้รวบรวมเท่าที่ค้นพบในประเทศไทย ดังนี้",
+          "ซากดึกดำบรรพ์สาหร่ายสกุล พีดิแอสตรัม ปัจจุบันพบเป็นสาหร่ายสีเขียวมีคลอโรฟิล จัดอยู่ในวงศ์ไฮโดรดิกไทยาซีอี (Hydrodictyaceae) พบเก่าแก่ที่สุดจากหินยุคครีเทเชียสและยังคงรักษารูปลักษณ์สัณฐานโดยทั่วไปคงที่ตราบจนถึงปัจจุบัน สาหร่ายสกุลนี้เป็นสาหร่ายน้ำจืด มีหลายชนิด เช่น พีดิแอสตรัม ซิมเพล็กซ์ (Pediastrum simplex) พีดิแอสตรัม บอริยันนัม (Pediastrum boryanum) และพีดิแอสตรัม ดูเพล็กซ์ (Pediastrum duplex) ในประเทศไทยมีรายงานการศึกษาจากหินสมัยโอลิโกซีนถึงสมัยไมโอซีนจากเหมืองถ่านหินหลายแห่งซึ่งเป็นหลักฐานบ่งชี้ว่า แอ่งสะสมตะกอนมหายุคซีโนโซอิกของประเทศไทยตั้งแต่ภาคเหนือลงไปถึงภาคใต้และรวมถึงใต้ทะเลอ่าวไทย"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · Evolution of plants",
+        "url": "https://en.wikipedia.org/wiki/Evolution_of_plants"
+      },
+      {
+        "label": "วิกิพีเดีย · ซากดึกดำบรรพ์ละอองเรณู",
+        "url": "https://th.wikipedia.org/wiki/%E0%B8%8B%E0%B8%B2%E0%B8%81%E0%B8%94%E0%B8%B6%E0%B8%81%E0%B8%94%E0%B8%B3%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%9E%E0%B9%8C%E0%B8%A5%E0%B8%B0%E0%B8%AD%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%93%E0%B8%B9"
+      },
+      {
+        "label": "วิกิพีเดีย · ซากดึกดำบรรพ์สาหร่าย",
+        "url": "https://th.wikipedia.org/wiki/%E0%B8%8B%E0%B8%B2%E0%B8%81%E0%B8%94%E0%B8%B6%E0%B8%81%E0%B8%94%E0%B8%B3%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%9E%E0%B9%8C%E0%B8%AA%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%A2"
+      },
+      {
+        "label": "คัดและเรียบเรียงจากผู้เขียนวิกิพีเดีย · CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  }
+}

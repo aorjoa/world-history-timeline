@@ -1,0 +1,89 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "World Wide Web",
+        "paragraphs": [
+          "The World Wide Web (also known as WWW, W3, or simply the Web) is a global interconnected information system that enables content sharing over the Internet. It facilitates access to documents and other web resources according to specific rules of the Hypertext Transfer Protocol (HTTP).",
+          "The Web was invented by English computer scientist Tim Berners-Lee while at CERN in 1989 and opened to the public in 1993. It was conceived as a \"universal linked information system\". Documents and other media content are made available to the network through web servers and can be accessed by programs such as web browsers. Servers and resources on the World Wide Web are identified and located through a character string called a uniform resource locator (URL)."
+        ]
+      },
+      {
+        "heading": "Historical background",
+        "paragraphs": [
+          "The original and still very common document type is a web page formatted in Hypertext Markup Language (HTML). This markup language supports plain text, images, embedded video and audio contents, and scripts (short programs) that implement complex user interaction. The HTML language also supports hyperlinks (embedded URLs), which provide immediate access to other web resources. Web navigation, or web surfing, is the common practice of following such hyperlinks across multiple websites. Web applications are web pages that function as application software. The information on the Web is transferred across the Internet using HTTP. Multiple web resources with a common theme and usually a common domain name make up a website. A single web server may provide multiple websites, while some websites, especially the most popular ones, may be provided by multiple servers. Website content is provided by a myriad of companies, organisations, government agencies, and individual users; and comprises an enormous amount of educational, entertainment, commercial, and government information.",
+          "The World Wide Web has become the world's dominant information systems platform. It is the primary tool that billions of people worldwide use to interact with the Internet."
+        ]
+      },
+      {
+        "heading": "History",
+        "paragraphs": [
+          "The Web was invented by English computer scientist Tim Berners-Lee while working at CERN. He was motivated by the problem of storing, updating, and finding documents and data files in that large and constantly changing organisation, as well as distributing them to collaborators outside CERN. In his design, Berners-Lee dismissed the common tree structure approach, used for instance in the existing CERNDOC documentation system and in the Unix filesystem, as well as approaches that relied on tagging files with keywords, as in the VAX/NOTES system. Instead, he adopted concepts he had put into practice with his private ENQUIRE system (1980), which was built at CERN. When he became aware of Ted Nelson's hypertext model (1965), in which documents can be linked in unconstrained ways through hyperlinks associated with \"hot spots\" embedded in the text, it helped to confirm the validity of his concept.",
+          "The model was later popularised by Apple's HyperCard system. Unlike Hypercard, Berners-Lee's new system from the outset was meant to support links between multiple databases on independent computers, and to allow simultaneous access by many users from any computer on the Internet. He also specified that the system should eventually handle other media besides text, such as graphics, speech, and video. Links could refer to mutable data files, or even fire up programs on their server computer. He also conceived \"gateways\" that would allow access through the new system to documents organised in other ways (such as traditional computer file systems or the Usenet). Moreover, he insisted that the system should be decentralised, without any central control or coordination over the creation of links.",
+          "Berners-Lee submitted a proposal to CERN in March 1989, without giving the system a name. He got a working system implemented by the end of 1990, including a browser called WorldWideWeb (which became the name of the project and of the network) and an HTTP server running at CERN. As part of that development, he defined the first version of the HTTP protocol, the basic URL syntax, and implicitly made HTML the primary document format. The technology was released outside CERN to other research institutions starting in January 1991, and then to the whole Internet on 23 August 1991. The Web was a success at CERN and began to spread to other scientific and academic institutions. Within the next two years, there were 50 websites created.",
+          "CERN made the Web protocol and code available royalty-free on 30 April 1993, enabling its widespread use. After the NCSA released the Mosaic web browser later that year, the Web's popularity grew rapidly as thousands of websites sprang up in less than a year. Mosaic was a graphical browser that could display inline images and submit forms that were processed by the HTTPd server. Marc Andreessen and Jim Clark founded Netscape the following year and released the Navigator browser, which introduced Java and JavaScript to the Web. It quickly became the dominant browser. Netscape became a public company in 1995, which triggered a frenzy for the Web and started the dot-com bubble. Microsoft responded by developing its own browser, Internet Explorer, starting the browser wars. By bundling it with Windows, it became the dominant browser for 14 years."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · World Wide Web",
+        "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+      },
+      {
+        "label": "วิกิพีเดีย · เวิลด์ไวด์เว็บ",
+        "url": "https://th.wikipedia.org/wiki/%E0%B9%80%E0%B8%A7%E0%B8%B4%E0%B8%A5%E0%B8%94%E0%B9%8C%E0%B9%84%E0%B8%A7%E0%B8%94%E0%B9%8C%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A"
+      },
+      {
+        "label": "Wikipedia contributors · Adapted excerpts · CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "เวิลด์ไวด์เว็บ",
+        "paragraphs": [
+          "เวิลด์ไวด์เว็บ (อังกฤษ: World Wide Web, WWW, W3; หรือที่เรียกกันสั้น ๆ ว่า เว็บ) คือพื้นที่ที่เก็บข้อมูลข่าวสารที่เชื่อมต่อกันทางอินเทอร์เน็ต โดยการกำหนดยูอาร์แอล คำว่าเวิลด์ไวด์เว็บมักจะใช้สับสนกับคำว่า อินเทอร์เน็ต จริง ๆ แล้วเวิลด์ไวด์เว็บเป็นเพียงแค่บริการหนึ่งบนอินเทอร์เน็ต",
+          "ไฮเปอร์เท็กซ์ (Hypertext) หรือข้อมูลที่มีการจัดรูปแบบบนเว็บ สามารถเรียกดูด้วยโปรแกรมที่เรียกว่า เว็บเบราว์เซอร์ ซึ่งอ่านข้อมูลที่เรียกว่าเว็บเพจมาจากเว็บเซิร์ฟเวอร์ ข้อมูลที่เรียกอ่านจะมาแสดงผลบนจอคอมพิวเตอร์ เพื่อให้ผู้ใช้สามารถอ่านและดูเว็บได้ เมื่อผู้ใช้ต้องการดูหน้าอื่น สามารถเลือกไฮเปอร์ลิงก์เพื่อเชื่อมโยงไปยังเว็บหน้าอื่น ๆ หรือทั้งยังส่งข้อมูลกลับไปที่เว็บเซิร์ฟเวอร์เพื่อประมวลผล เว็บเพจหลาย ๆ หน้าที่จัดการเก็บข้อมูลที่ใกล้เคียงกันเรียกว่าเว็บไซต์ การอ่านเว็บจากหน้าหนึ่งไปยังอีกหน้าหนึ่ง นิยมเรียกกันว่า \"เซิร์ฟฟิงเว็บ\" หรือ \"บราว์ซิงเว็บ\""
+        ]
+      },
+      {
+        "heading": "ภูมิหลัง",
+        "paragraphs": [
+          "องค์กรเวิลด์ไวด์เว็บคอนซอร์เทียมเป็นผู้พัฒนาและดูแลระบบมาตรฐานหลักและมาตรฐานอื่น ๆ ที่ใช้กันในเวิลด์ไวด์เว็บ"
+        ]
+      },
+      {
+        "heading": "ทิม เบอร์เนิร์ส-ลี",
+        "paragraphs": [
+          "เซอร์ทิโมที จอห์น เบอร์เนิร์ส-ลี (Sir Timothy John Berners-Lee, OM, KBE, FRS, FREng, FRSA) (8 มิถุนายน พ.ศ. 2498) ผู้คิดค้นและประดิษฐ์ เวิลด์ไวด์เว็บ ผู้อำนวยการWorld Wide Web Consortium (ทำหน้าที่ดูแลการพัฒนาต่อเนื่องใหม่ ๆ เกี่ยวกับเว็บ) นักวิจัยอาวุโสและผู้นั่งในตำแหน่ง ทรีคอมฟาวน์เดอร์สแชร์ (3Com Founders Chair) ที่หอทดลองวิทยาศาสตร์คอมพิวเตอร์และปัญญาประดิษฐ์แห่งเอ็มไอที (CSAIL)",
+          "เซอร์ทิม เบอร์เนิร์ส-ลีเกิดในกรุงลอนดอน ประเทศอังกฤษ เป็นบุตรนายคอนเวย์ เบอร์เนิร์ส-ลี และนางแมรี ลี วูดส์ ทั้งบิดาและมารดาเป็นนักคณิตศาสตร์ที่ทำงานอยู่ในทีมสร้างคอมพิวเตอร์ยุคแรก คือ \"แมนเชสเตอร์ มาร์ก 1\" ด้วยกัน ทั้งสองได้สอนให้เบอร์เนิร์ส-ลีใช้คณิตศาสตร์ในชีวิตประจำวันไปทุกเรื่อง แม้แต่บนโต๊ะอาหาร เบอร์เนิร์ส-ลีเข้าโรงเรียนชั้นประถมที่โรงเรียน \"ชีนเมาท์\" (ซึ่งต่อมาได้อุทิศห้องโถงใหม่ห้องหนึ่งเป็นเกียรติแก่เขา) ก่อนที่จะย้ายไปเรียนต่อระดับโอ. และระดับเอ. ที่โรงเรียนเอ็มมานูเอล ที่วานสเวิร์ท",
+          "เบอร์เนิร์ส-ลีเป็นศิษย์เก่าของควีนส์คอลเลจ มหาวิทยาลัยออกซฟอร์ดซึ่งเบอร์เนิร์ส-ลีเป็นตัวแทนแข่งขันเกมส์ \"ทิดดลีวิงค์\" ประเพณี (เกมแข่งช้อนดีดอีแปะลงถ้วย) กับคู่ปรับเก่าแก่คือมหาวิทยาลัยเคมบริดจ์ด้วย ขณะที่เรียนที่ควีนส์คอลเลจ เบอร์เนิร์ส-ลีได้สร้างคอมพิวเตอร์ด้วยหัวแร้งไฟฟ้า ประกอบทีทีแอล (ทรานซิสเตอร์ชนิดหนึ่ง) ลอจิกเกท และหน่วยประมวลผล เอ็ม 6800 กับโทรทัศน์เก่าเครื่องหนึ่ง และช่วงหนึ่งในระหว่างการศึกษา เบอร์เนิร์ส-ลีถูกจับได้ร่วมกับเพื่อนฐานทำการ \"แฮ็ก\" คอมพิวเตอร์และถูกห้ามมิให้ใช้คอมพิวเตอร์ของมหาวิทยาลัย เบอร์เนิร์ส-ลีจบการศึกษาปริญญาตรีสาขาฟิสิกส์เมื่อ พ.ศ. 2518",
+          "เว็บไซต์แรกสุดสร้างขึ้นที่เซิร์น นำขึ้นออนไลน์เมื่อวันที่ 6 สิงหาคม พ.ศ. 2534 ให้คำอธิบายว่าเวิลด์ไวด์เว็บคืออะไร การที่จะเป็นเจ้าของเบราว์เซอร์ทำได้อย่างไรและจะติดตั้งเว็บเซิร์ฟเวอร์ได้อย่างไร นอกจากนี้ยังนับเป็นเว็บไดเร็กทอรีอันแรกของโลกด้วยเนื่องจากเบอร์เนิร์ส-ลีดูแลรายชื่อของเว็บไซต์อื่น ๆ ทั้งหมด นอกจากของตนเองด้วย",
+          "ในปี พ.ศ. 2537 เบอร์เนิร์ส-ลีได้ก่อตั้งกลุ่มบริษัทเวิลด์ไวด์เว็บ (W3C) ขึ้นที่สถาบันเทคโนโลยีแมสซาชูเซตส์ หรือเอ็มไอที ประกอบด้วยบริษัทหลายบริษัทที่ยินยอมพร้อมใจมาร่วมสร้างมาตรฐานและข้อเสนอแนะสำหรับใช้เป็นหลักในการปรับปรุงคุณภาพของเว็บ ในเดือน ธันวาคม พ.ศ. 2547 เบอร์เนิร์ส-ลียอมรับตำแหน่งประธานสาขาวิทยาศาสตร์คอมพิวเตอร์ที่คณะอีเล็กทรอนิกส์และวิยาศาสตร์คอมพิวเตอร์ของมหาวิทยาลัยเซาท์แธมตัน สหราชอาณาจักรเพื่อดำเนินโครงการใหม่ นั่นคือ \"ซีแมนติกเว็บ\" (Semantic Web)",
+          "เบอร์เนิร์ส-ลีเปิดเผยให้ความคิดแก่ทุกคนและทุกองค์กรโดยไม่คิดมูลค่า เขาไม่เคยจดทะเบียนลิขสิทธิ์การค้นคิดของเขาเลย รวมทั้งไม่เรียกค่าตอบแทนหรือรางวัลอื่นใดจากใคร นอกจากเงินเดือนปกติ ดังนั้น กลุ่มบริษัทเวิลด์ไวด์เว็บจึงตัดสินใจไม่คิดมูลค่าใด ๆ จากการนำมาตรฐานของกลุ่มบริษัทไปใช้ ทั้งนี้เพื่อให้ผู้ประกอบการทุกรายยอมรับมาตรฐานเดียวกันได้บนพื้นฐานทางเทคโนโลยี ไม่ใช่พื้นฐานค่าสิขสิทธิ์ถูกหรือแพง"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · World Wide Web",
+        "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+      },
+      {
+        "label": "วิกิพีเดีย · เวิลด์ไวด์เว็บ",
+        "url": "https://th.wikipedia.org/wiki/%E0%B9%80%E0%B8%A7%E0%B8%B4%E0%B8%A5%E0%B8%94%E0%B9%8C%E0%B9%84%E0%B8%A7%E0%B8%94%E0%B9%8C%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A"
+      },
+      {
+        "label": "วิกิพีเดีย · ทิม เบอร์เนิร์ส-ลี",
+        "url": "https://th.wikipedia.org/wiki/%E0%B8%97%E0%B8%B4%E0%B8%A1_%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B8%A5%E0%B8%B5"
+      },
+      {
+        "label": "คัดและเรียบเรียงจากผู้เขียนวิกิพีเดีย · CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 import { periods } from "./timeline-metadata.js";
 import { phrase } from "./i18n.js?v=africa";
-import { yearLabel } from "./dates.js?v=stable-grid";
+import { ageRange, yearLabel, yearNumber } from "./dates.js?v=stable-grid";
 import { topics, topicFor } from "./topics.js?v=africa";
 import { events, buddhaLifeEvents } from "./milestone-index.js";
 
@@ -109,6 +109,20 @@ const stories = [
 ];
 
 const phases = {
+  humanity: [
+    [-3500000000, -541000001, "Early life and complex cells", "ชีวิตแรกเริ่มและเซลล์ซับซ้อน"],
+    [-541000000, -251900001, "Animal and plant evolution", "วิวัฒนาการของสัตว์และพืช"],
+    [-251900000, -201400001, "Triassic dinosaurs", "ไดโนเสาร์ยุคไทรแอสซิก"],
+    [-201400000, -145000001, "Jurassic dinosaurs", "ไดโนเสาร์ยุคจูแรสซิก"],
+    [-145000000, -66000001, "Cretaceous dinosaurs", "ไดโนเสาร์ยุคครีเทเชียส"],
+    [-66000000, -7000001, "Mammals and early apes", "สัตว์เลี้ยงลูกด้วยนมและเอปยุคแรก"],
+    [-7000000, -10001, "Human evolution and prehistory", "วิวัฒนาการมนุษย์และยุคก่อนประวัติศาสตร์"],
+    [-10000, -1201, "Farming and early cities", "เกษตรกรรมและเมืองยุคแรก"],
+    [-1200, 499, "The classical world", "โลกยุคคลาสสิก"],
+    [500, 1491, "Medieval societies", "สังคมยุคกลาง"],
+    [1492, 1799, "The early modern world", "โลกสมัยใหม่ตอนต้น"],
+    [1800, Infinity, "Modern global society", "สังคมโลกสมัยใหม่"],
+  ],
   "african-history": [
     [-4000, 669, "Early African states and cities", "รัฐและเมืองแอฟริกายุคต้น"],
     [670, 1450, "Trade networks and medieval kingdoms", "เครือข่ายการค้าและอาณาจักรยุคกลาง"],
@@ -237,16 +251,17 @@ export function milestoneGroupById(id) {
 
 export function milestoneGroupDates(group, first, last, language) {
   if (group.dates) return group.dates[language];
+  if (last <= -13000) return ageRange(first, last, language);
   if (first === last) return language === "th"
-    ? (first < 0 ? Math.abs(first) + " ปีก่อน ค.ศ." : "ค.ศ. " + first)
+    ? (first < 0 ? yearNumber(first) + " ปีก่อน ค.ศ." : "ค.ศ. " + first)
     : yearLabel(first);
   if (first < 0 && last < 0) {
-    return Math.abs(first) + "–" + Math.abs(last) + (language === "th" ? " ปีก่อน ค.ศ." : " BCE");
+    return yearNumber(first) + "–" + yearNumber(last) + (language === "th" ? " ปีก่อน ค.ศ." : " BCE");
   }
   if (first > 0 && last > 0) {
     return language === "th" ? "ค.ศ. " + first + "–" + last : first + "–" + last + " CE";
   }
-  return language === "th" ? Math.abs(first) + " ปีก่อน ค.ศ. – ค.ศ. " + last : yearLabel(first) + " – " + yearLabel(last);
+  return language === "th" ? yearNumber(first) + " ปีก่อน ค.ศ. – ค.ศ. " + last : yearLabel(first) + " – " + yearLabel(last);
 }
 
 // Preserve the shared year order. Short interruptions can sit inside a panel;

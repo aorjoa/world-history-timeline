@@ -1,3 +1,5 @@
+import { humanityThaiEvents } from "./history-humanity.js";
+import { lifeThaiEvents } from "./history-lives.js";
 import { seaThaiEvents } from "./history-sea.js";
 import { eastThaiEvents } from "./history-east.js";
 import { crossroadsThaiEvents } from "./history-crossroads.js";
@@ -57,7 +59,7 @@ export const thaiEvents = {
   ...mathematicsMastersThaiEvents,
   ...mathematicsScienceThaiEvents,
   ...scienceDiscoveryThaiEvents,
-  ...seaThaiEvents, ...eastThaiEvents, ...crossroadsThaiEvents, ...antiquityThaiEvents,
+  ...seaThaiEvents, ...eastThaiEvents, ...crossroadsThaiEvents, ...antiquityThaiEvents, ...lifeThaiEvents, ...humanityThaiEvents,
   ...ancientWonderThaiEvents,
   ...medievalWonderThaiEvents,
   ...modernWonderThaiEvents, ...newPhysicsThaiEvents, ...newLifeThaiEvents, ...newEarthThaiEvents,

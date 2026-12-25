@@ -72,3 +72,28 @@ export function createTimelineScale({ start, end }, events = [], eras = [], colu
     },
   };
 }
+
+// A full linear timeline at century zoom would exceed browser scroll limits.
+// Keep the viewport and its neighbours linear, reserving a smaller, reversible
+// scroll track for distant years. Rebuild around the new date on a long jump.
+export function createLinearScale({ start, end }, range) {
+  const padding = Math.max(1, range.end - range.start) * 800;
+  const linearStart = Math.max(start, range.start - padding);
+  const linearEnd = Math.min(end, range.end + padding);
+  const left = Math.min(padding, linearStart - start);
+  const right = left + (linearEnd - linearStart);
+  const total = right + Math.min(padding, end - linearEnd);
+  return {
+    start, end, total, linearStart, linearEnd, landmarks: [],
+    toUnits(axis) {
+      if (axis < linearStart && left) return left * (axis - start) / (linearStart - start);
+      if (axis > linearEnd && total > right) return right + (total - right) * (axis - linearEnd) / (end - linearEnd);
+      return left + (axis - linearStart);
+    },
+    toAxis(units) {
+      if (units < left && left) return start + (linearStart - start) * units / left;
+      if (units > right && total > right) return linearEnd + (end - linearEnd) * (units - right) / (total - right);
+      return linearStart + (units - left);
+    },
+  };
+}

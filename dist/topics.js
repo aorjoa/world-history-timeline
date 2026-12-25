@@ -29,6 +29,8 @@ export const topics = {
     stoicism: ["Stoicism", "ปรัชญาสโตอิก"],
   },
   civilizations: {
+    humanity: ["Humanity Timeline", "เส้นเวลามนุษยชาติ"],
+    "historical-figures": ["People who shaped history", "บุคคลสำคัญในประวัติศาสตร์"],
     "ancient-levant": ["Anatolia and the Levant", "อานาโตเลียและเลแวนต์"],
     "ancient-southeast": ["Early Southeast Asia", "เอเชียตะวันออกเฉียงใต้ยุคต้น"],
     "ancient-northeast": ["Early Korea and Japan", "เกาหลีและญี่ปุ่นยุคต้น"],

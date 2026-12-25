@@ -1,4 +1,4 @@
-export const earliestYear = -4000;
+export const earliestYear = -3500000000;
 export const present = new Date().getFullYear();
 
 export const groups = {
