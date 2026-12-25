@@ -1,0 +1,107 @@
+{
+  "en": {
+    "sections": [
+      {
+        "heading": "Morse telegraphs Baltimore · Washington, DC",
+        "paragraphs": [
+          "Samuel Morse sent a coded message from the US Capitol to Alfred Vail in Baltimore. The demonstration helped attract investment in long-distance telegraph lines."
+        ]
+      },
+      {
+        "heading": "Baltimore–Washington telegraph line",
+        "paragraphs": [
+          "The Baltimore–Washington telegraph line was the first long-distance electric telegraph system set up to run overland in the United States."
+        ]
+      },
+      {
+        "heading": "Building of line",
+        "paragraphs": [
+          "In March 1843, the US Congress appropriated US$30,000 (equivalent to $1,036,607 in 2025) to Samuel Morse to lay a telegraph line between Washington, D.C., and Baltimore, Maryland, along the right-of-way of the Baltimore and Ohio Railroad.",
+          "Morse originally decided to lay the wire underground, asking Ezra Cornell to lay the line using a special cable-laying plow that Cornell had developed. Wire began to be laid in Baltimore on October 21, 1843. Cornell's plow was pulled by eight mules, and cut a ditch two inches (five centimeters) wide and 20 inches (50 centimeters) deep, laid a pipe with the wires, and reburied the pipe, in an integrated operation. However, the project was stopped after about 9+1⁄2 miles (15 kilometres) of wire was laid because the line was failing.",
+          "Morse learned that Cooke and Wheatstone were using poles for their lines in England and decided to follow their lead. Installation of the lines and poles from Washington to Baltimore began on April 1, 1844, using chestnut poles 23 feet (7 m) high spaced 300 feet (90 m) apart, for a total of about 700 poles. Two 16-gauge copper wires were installed; they were insulated with cotton thread, shellac, and a mixture of \"beeswax, resin, linseed oil, and asphalt.\" A test of the still incomplete line occurred on May 1, 1844, when news of the Whig Party's nomination of Henry Clay for U.S. President was sent from the party's convention in Baltimore to the Capitol Building in Washington."
+        ]
+      },
+      {
+        "heading": "Operations",
+        "paragraphs": [
+          "Morse's line was demonstrated on May 24, 1844, from the Old Supreme Court Chamber in the United States Capitol in Washington to the Mount Clare station of the railroad in Baltimore, and commenced with the transmission of Morse's first message (from Washington) to Alfred Vail (in Baltimore), \"What hath God wrought\", a phrase from the Bible's Book of Numbers. The phrase was suggested by Annie Ellsworth, whose husband was a supporter of Morse's, and knew Morse was religious.",
+          "As U.S. Postmaster General, Cave Johnson was in charge of the line. Morse was made superintendent of the line, and Alfred Vail and Henry Rogers the operators.",
+          "The next year, Johnson reported that \"the importance of to the public does not consist of any probable income that can ever be derived from it,\" which led to the invention being returned for private development."
+        ]
+      },
+      {
+        "heading": "Electrical telegraph",
+        "paragraphs": [
+          "Electrical telegraphy is point-to-point distance communicating via sending electric signals over wire, a system primarily used from the 1840s until the late 20th century. It was the first electrical telecommunications system and the most widely used of a number of early messaging systems called telegraphs, that were devised to send text messages more quickly than physically carrying them. Electrical telegraphy can be considered the first example of electrical engineering.",
+          "Electrical telegraphy consisted of two or more geographically separated stations, called telegraph offices. The offices were connected by wires, usually supported overhead on utility poles. Many electrical telegraph systems were invented that operated in different ways, but the ones that became widespread fit into two broad categories. First are the needle telegraphs, in which electric current sent down the telegraph line produces an electromagnetic force that moves a needle-shaped pointer into position over a printed list, in order to point to a specific item in that list (such as a letter of the alphabet). Early needle telegraph models used multiple needles, thus requiring multiple wires to be installed between stations. The first commercial needle telegraph system and the most widely used of its type was the Cooke and Wheatstone telegraph, invented in 1837. The second category are armature systems, in which the current activates a telegraph sounder that makes a click; communication on this type of system relies on sending clicks in coded rhythmic patterns. The archetype of this category was the Morse system and the code associated with it, both invented by American inventor and painter Samuel Morse in 1838. In 1865, the Morse system became the standard for international communication, using a modified form of Morse's code that had been developed for German railways.",
+          "Electrical telegraphs were used by the emerging railway companies to provide signals for train control systems, minimizing the chances of trains colliding with each other. This was built around the signalling block system in which signal boxes along the line communicate with neighbouring boxes by telegraphic sounding of single-stroke bells and three-position needle telegraph instruments."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · Baltimore–Washington telegraph line",
+        "url": "https://en.wikipedia.org/wiki/Baltimore%E2%80%93Washington_telegraph_line"
+      },
+      {
+        "label": "Wikipedia · Electrical telegraph",
+        "url": "https://en.wikipedia.org/wiki/Electrical_telegraph"
+      },
+      {
+        "label": "Adapted excerpts from Wikipedia · CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "th": {
+    "sections": [
+      {
+        "heading": "มอร์สส่งโทรเลขถึงบัลติมอร์ · วอชิงตัน ดีซี",
+        "paragraphs": [
+          "แซมวล มอร์สส่งข้อความเข้ารหัสจากรัฐสภาสหรัฐฯ ไปยังอัลเฟรด เวลในบัลติมอร์ การสาธิตช่วยดึงดูดเงินลงทุนในการวางสายโทรเลขทางไกล"
+        ]
+      },
+      {
+        "heading": "โทรเลข",
+        "paragraphs": [
+          "โทรเลข อดีตเรียก ตะแล็ปแก็ป คือระบบโทรคมนาคมซึ่งใช้อุปกรณ์ทางไฟฟ้าส่งข้อความจากที่หนึ่งไปยังอีกที่หนึ่ง เดิมส่งโดยอาศัยสายตัวนำที่โยงติดต่อถึงกันและอาศัยอำนาจแม่เหล็กไฟฟ้าเป็นหลักสำคัญ แต่ระยะหลังมีการใช้วิธีการส่งไร้สาย ที่เรียกว่า วิทยุโทรเลข (radio telegraph, wireless telegraph หรือ continuous wave ย่อว่า CW)",
+          "ระบบโทรเลขตามสายระบบแรกที่เปิดให้บริการทางการค้าสร้างโดย เซอร์ ชาลส์ วีตสโตน (Sir Charles Wheatstone) และ เซอร์ วิลเลียม ฟอเทอร์กิลล์ คุก (Sir William Fothergill Cooke) และวางสายตามรางรถไฟของบริษัท Great Western Railway เป็นระยะทาง 13 ไมล์ จากสถานีแพดดิงตัน (Paddington) ถึง เวสต์เดรย์ตัน (West Drayton) ในอังกฤษ เริ่มดำเนินงานเมื่อวันที่ 9 เมษายน พ.ศ. 2382 และจดสิทธิบัตรพร้อม ๆ กันในสหรัฐในปี พ.ศ. 2380 โดยซามูเอล มอร์ส (Samuel Morse) นอกจากนี้ เขาและผู้ช่วยคือ อัลเฟรด เวล (Alfred Vail) ยังประดิษฐ์รหัสมอร์ส",
+          "สายโทรเลขข้ามมหาสมุทรแอตแลนติกสร้างเสร็จสมบูรณ์เมื่อ พ.ศ. 2409 ทำให้สามารถส่งโทรเลขข้ามมหาสมุทรระหว่างยุโรปและสหรัฐเป็นครั้งแรก ก่อนหน้านั้นมีความพยายามสร้างในปี พ.ศ. 2400 และ 2401 แต่ก็ทำงานได้ไม่กี่วันหรือไม่กี่สัปดาห์ก่อนที่จะเสีย การศึกษาสายโทรเลขใต้น้ำทำให้เกิดความสนใจการวิเคราะห์เรื่อง transmission line ทางคณิตศาสตร์",
+          "ในปี พ.ศ. 2410 เดวิด บรูกส์ (David Brooks) ระหว่างที่ทำงานให้กับบริษัทรถไฟ Central Pacific Railroad ได้รับสิทธิบัตรสหรัฐหลายฉบับเกี่ยวกับการปรับปรุงฉนวนสำหรับสายโทรเลข สิทธิบัตรของบรูคส์มีส่วนสำคัญในงานสร้างทางรถไฟข้ามทวีปสายแรกของสหรัฐ",
+          "ความก้าวหน้าที่สำคัญอีกด้านของเทคโนโลยีโทรเลขเกิดขึ้นเมื่อวันที่ 9 สิงหาคม พ.ศ. 2435 เมื่อ โทมัส เอดิสัน (Thomas Edison) ได้รับสิทธิบัตรสำหรับโทรเลขสองทาง (two-way telegraph)",
+          "นิโคลา เทสลา (Nikola Tesla) และนักวิทยาศาสตร์และนักประดิษฐ์อื่น ๆ แสดงประโยชน์ของเทคโนโลยีไร้สาย วิทยุ และวิทยุโทรเลข ตั้งแต่ช่วงคริสต์ทศวรรษ 1890 เป็นต้นมา กูลเยลโม มาร์โกนี (Guglielmo Marconi) ส่งและรับสัญญาณวิทยุสัญญานแรกในประเทศอิตาลีในปี พ.ศ. 2438 เขาส่งวิทยุข้ามช่องแคบอังกฤษในปี พ.ศ. 2442 และข้ามมหาสมุทรแอตแลนติกในปี พ.ศ. 2445 จากอังกฤษถึงเมืองนิวฟันด์แลนด์"
+        ]
+      },
+      {
+        "heading": "รายละเอียดเพิ่มเติม",
+        "paragraphs": [
+          "วิทยุโทรเลขพิสูจน์ให้เห็นว่าเป็นการสื่อสารที่มีประสิทธิภาพในการกู้ภัยทางทะเล โดยสามารถติดต่อระหว่างเรือ และจากเรือถึงฝั่ง",
+          "หลักการทำงานของเครื่องส่งและเครื่องรับโทรเลข คือ เมื่อกดคันเคาะของเครื่องส่งให้วงจรไฟฟ้าปิด กระแสไฟฟ้าจะไหลเข้าไปในขดลวดของเครื่องรับ ทำให้ขดลวดของเครื่องรับเกิดสนามแม่เหล็ก จึงดูดแผ่นเหล็กมากระทบแกนเหล็ก ทำให้เกิดเสียงที่มีจังหวะเดียวกับคันเคาะ การปิดเปิดวงจรทำให้เกิดเสียงเป็นสัญญาณโทรเลข แล้วจึงแปลงสัญญาณโทรเลขให้เป็นข้อความ โดยกำหนดรหัสในโทรเลขไว้ 2 ลักษณะ คือ เคาะแล้วกดไว้ (กดยาว) และ เคาะแล้วปล่อย (กดสั้น)",
+          "เนื่องจากโทรเลขประสบปัญหาความไม่สะดวกในการที่ต้องเสียเวลาแปลรหัส จึงทำให้มีการประดิษฐ์โทรพิมพ์ขึ้นมาใช้แทนโทรเลข",
+          "เริ่มแรกในสมัยรัชกาลที่ 5 เมื่อวันที่ 5 พฤษภาคม พ.ศ. 2412 ทรงอนุมัติให้ชาวอังกฤษจัดตั้งบริษัทก่อสร้างและบำรุงรักษาทางโทรเลขตามคำเสนอขอ แต่การดำเนินงานกลับล้มเหลว",
+          "เมื่อ พ.ศ. 2418 สมัยรัชกาลที่ 5 กรมกลาโหมดำเนินการสร้างทางสายโทรเลขสายแรกจากกรุงเทพมหานครไปปากน้ำ (หรือจังหวัดสมุทรปราการในปัจจุบัน) โดยวางสายเคเบิลโทรเลขใต้น้ำต่อออกไป ถึงกระโจมไฟนอกสันดอนปากแม่น้ำเจ้าพระยารวมระยะทาง 45 กิโลเมตร เพื่อใช้ในการส่งข่าวสารทางราชการเป็นหลัก",
+          "ในปี พ.ศ. 2421 กรมกลาโหมได้สร้างทางโทรเลขสายที่ 2 จากกรุงเทพฯ ถึงพระราชวังบางปะอิน และได้ขยายสายออกไปถึงกรุงเก่า (จังหวัดพระนครศรีอยุธยา)",
+          "ต่อมาในปี พ.ศ. 2426 ได้เริ่มสร้างทางใช้ลวดเหล็กอาบสังกะสีเป็นสายแรกของกรุงเทพฯ ผ่านปราจีนบุรี กบินทร์บุรี อรัญประเทศ ศรีโสภณ และคลองกำปงปลัก ในจังหวัดพระตะบอง (สมัยนั้นยังเป็นของสยาม) ได้เชื่อมต่อกับสายโทรเลขอินโดจีน ไซง่อนซึ่งเป็นสายแรกที่ติดต่อกับต่างประเทศ และในวันที่ 26 กรกฎาคม ได้เปิดโอกาสให้ประชาชนได้ใช้บริการโทรเลข ก่อนจะจัดตั้งกรมโทรเลขขึ้นเพื่อให้บริการนี้เมื่อวันที่ 4 สิงหาคม พร้อมกับกรมไปรษณีย์"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia · Baltimore–Washington telegraph line",
+        "url": "https://en.wikipedia.org/wiki/Baltimore%E2%80%93Washington_telegraph_line"
+      },
+      {
+        "label": "Wikipedia · Electrical telegraph",
+        "url": "https://en.wikipedia.org/wiki/Electrical_telegraph"
+      },
+      {
+        "label": "วิกิพีเดีย · โทรเลข",
+        "url": "https://th.wikipedia.org/wiki/%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B9%80%E0%B8%A5%E0%B8%82"
+      },
+      {
+        "label": "คัดและเรียบเรียงจากวิกิพีเดียภาษาไทย · CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  }
+}

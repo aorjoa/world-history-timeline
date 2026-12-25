@@ -76,6 +76,7 @@ for (const event of humanityEvents) {
 const illustrationPrompts = {
   ...JSON.parse(read("../docs/dinosaur-image-prompts.json")),
   ...JSON.parse(read("../docs/timeline-image-prompts.json")),
+  ...JSON.parse(read("../docs/humanity-image-prompts.json")),
 };
 assert.deepEqual(Object.keys(illustrationPrompts).sort(), [...humanityEvents, ...lifeEvents].map(e => e.id).sort());
 const illustrated = [...humanityEvents, ...lifeEvents, ...antiquityEvents, ...crossroadsEvents, ...eastEvents, ...seaEvents];

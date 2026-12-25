@@ -29,3 +29,14 @@ node scripts/test-browser-memory.cjs http://127.0.0.1:8000/
 ```
 
 The check uses fresh desktop and mobile-sized pages, scrolls in both directions, checks wrapped card heights and group labels, and searches for a distant milestone. On phones it also checks reading width, filter access, article loading and return to the previous scroll position. It reports node counts, JavaScript heap use and Chrome's embedder heap use after garbage collection. These measurements exclude other browser memory such as GPU resources. Compare runs using the same browser version and viewport.
+
+### Article and sharing checks
+
+Build and [serve the complete site](../README.md#preview-the-complete-site). With the same Chrome setup, run the following checks.
+
+```sh
+node scripts/test-browser-site.cjs http://127.0.0.1:8000/world-history-timeline/
+node scripts/test-browser-memory.cjs http://127.0.0.1:8000/world-history-timeline/
+```
+
+The sharing test checks readable articles without JavaScript, language links, milestone selection, legacy query links, and sharing from the desktop timeline and Thai mobile reader.

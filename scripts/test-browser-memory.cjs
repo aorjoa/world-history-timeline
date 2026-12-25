@@ -13,7 +13,8 @@ async function testViewport(browser, width, height, mobile) {
     if (/content-(details|long)\//.test(request.url())) requests.push(request.url());
   });
   await page.setViewport({ width, height, isMobile: mobile, hasTouch: mobile, deviceScaleFactor: mobile ? 3 : 1 });
-  await page.goto(url + "?lang=en", { waitUntil: "networkidle0" });
+  await page.goto(url, { waitUntil: "networkidle0" });
+  assert.equal(await page.evaluate(() => document.documentElement.lang), "en");
   await page.evaluate(() => document.fonts.ready);
   await page.evaluate(frame);
   const session = await page.createCDPSession();

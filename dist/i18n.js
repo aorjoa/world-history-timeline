@@ -22,7 +22,8 @@ const en = {
   threeKingdomsHistory: "Historical reference · Rafe de Crespigny",
   caoWeiCapital: "Wei · Luoyang", shuHanCapital: "Shu Han · Chengdu", easternWuCapital: "Wu · Jianye",
   appTitle: "World History Timeline", tagline: "Compare civilizations, empires, and ideas across time and regions",
-  description: "Compare civilizations, empires, and ideas across time and regions with an illustrated, interactive world history timeline.",
+  pageTitle: "World History Timeline | Explore Civilizations and Historical Events", directory: "Browse articles",
+  description: "Explore an interactive world history timeline from the earliest life to today. Compare civilizations, empires, discoveries and historical events in English and Thai.",
   skip: "Skip to timeline", language: "Language", search: "Search events, people, or places", searchPlaceholder: "Search events, people, or places…", searchCompact: "Search timeline…", searchResults: "Search results",
   fontSize: "Font size", fontSmaller: "Decrease font size", fontLarger: "Increase font size", fontReset: "Reset font size to 100 percent",
   zoom: "Timeline zoom", zoomOut: "Zoom out", zoomIn: "Zoom in", zoomReset: "Reset to 100 percent zoom", resetZoom: "Reset zoom", share: "Share",
@@ -74,7 +75,8 @@ const th = {
   threeKingdomsHistory: "อ้างอิงประวัติศาสตร์ · Rafe de Crespigny",
   caoWeiCapital: "วุยก๊ก · ลั่วหยาง", shuHanCapital: "จ๊กก๊ก · เฉิงตู", easternWuCapital: "ง่อก๊ก · เจี้ยนเย่",
   appTitle: "เส้นเวลาประวัติศาสตร์โลก", tagline: "เปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดข้ามยุคสมัยและภูมิภาค",
-  description: "สำรวจและเปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดจากโลกโบราณถึงปัจจุบัน ผ่านเส้นเวลาประวัติศาสตร์โลกพร้อมภาพประกอบ",
+  pageTitle: "เส้นเวลาประวัติศาสตร์โลก | สำรวจอารยธรรมและเหตุการณ์สำคัญ", directory: "อ่านบทความ",
+  description: "สำรวจเส้นเวลาประวัติศาสตร์โลกตั้งแต่สิ่งมีชีวิตยุคแรกจนถึงปัจจุบัน เปรียบเทียบอารยธรรม จักรวรรดิ และเหตุการณ์สำคัญ พร้อมภาพและบทความภาษาไทยและอังกฤษ",
   skip: "ข้ามไปยังเส้นเวลา", language: "ภาษา", search: "ค้นหาเหตุการณ์ บุคคล หรือสถานที่", searchPlaceholder: "ค้นหาเหตุการณ์ บุคคล หรือสถานที่…", searchCompact: "ค้นหาในเส้นเวลา…", searchResults: "ผลการค้นหา",
   fontSize: "ขนาดตัวอักษร", fontSmaller: "ลดขนาดตัวอักษร", fontLarger: "เพิ่มขนาดตัวอักษร", fontReset: "คืนขนาดตัวอักษรเป็น 100 เปอร์เซ็นต์",
   zoom: "การซูมเส้นเวลา", zoomOut: "ซูมออก", zoomIn: "ซูมเข้า", zoomReset: "กลับสู่การซูม 100 เปอร์เซ็นต์", resetZoom: "รีเซ็ตการซูม", share: "แชร์",
@@ -154,7 +156,7 @@ export const phrases = {
 export function readLanguage(search = globalThis.location?.search ?? "") {
   const requested = new URLSearchParams(search).get("lang");
   if (["th", "en"].includes(requested)) return requested;
-  try { return localStorage.getItem("history-language") === "en" ? "en" : "th"; } catch { return "th"; }
+  try { return localStorage.getItem("history-language") === "th" ? "th" : "en"; } catch { return "en"; }
 }
 export function translate(key, language, values = {}) {
   return (language === "th" ? th[key] : en[key])?.replace(/\{(\w+)\}/g, (_, name) => values[name] ?? "") ?? key;

@@ -1179,3 +1179,14 @@ dialog p { line-height: 1.4; margin: 0 0 12px; }
   #mobile-date .range-pill, #mobile-filters { gap: 5px; font-size: 13px; }
   #mobile-date [data-icon="calendar"] { display: none; }
 }
+
+.directory-link {
+  display: inline-flex; flex: none; align-items: center; gap: 6px; justify-content: center;
+  min-height: 44px; min-width: 44px; color: var(--blue); font-weight: 600; text-decoration: none;
+}
+.directory-link:hover { text-decoration: underline; }
+.directory-link .icon { width: 21px; height: 21px; }
+.masthead.search-open .directory-link { display: none; }
+@media (max-width: 1050px) {
+  .directory-link [data-i18n] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}

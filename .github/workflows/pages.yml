@@ -22,6 +22,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
       - name: Check timeline alignment
         run: node scripts/test-timeline-scale.mjs
       - name: Check expanded reading behavior
@@ -30,10 +33,14 @@ jobs:
         run: node scripts/test-milestone-catalog.mjs
       - name: Require complete bilingual milestone articles
         run: node scripts/validate-long-content.mjs
+      - name: Generate bilingual pages and sitemap
+        run: node scripts/build-site.mjs
+      - name: Validate published HTML, links, metadata and size
+        run: python3 scripts/test-site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: _site/world-history-timeline
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4

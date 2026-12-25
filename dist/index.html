@@ -1,28 +1,28 @@
 <!doctype html>
-<html lang="th">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="สำรวจและเปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดจากโลกโบราณถึงปัจจุบัน ผ่านเส้นเวลาประวัติศาสตร์โลกพร้อมภาพประกอบ">
-  <title>เส้นเวลาประวัติศาสตร์โลก</title>
-  <link rel="icon" href="data:,">
+  <meta name="description" content="Explore an interactive world history timeline from the earliest life to today. Compare civilizations, empires, discoveries and historical events in English and Thai.">
+  <title>World History Timeline | Explore Civilizations and Historical Events</title>
+  <link rel="icon" href="./assets/temple.svg" type="image/svg+xml">
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/bai-jamjuree/BaiJamjuree-Bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="modulepreload" href="./timeline.bundle.js?v=mobile-1">
-  <link rel="stylesheet" href="./timeline.min.css?v=mobile-1">
-  <script type="module" src="./timeline.bundle.js?v=mobile-1"></script>
+  <link rel="modulepreload" href="./timeline.bundle.js?v=articles-1">
+  <link rel="stylesheet" href="./timeline.min.css?v=articles-1">
+  <script type="module" src="./timeline.bundle.js?v=articles-1"></script>
 </head>
 <body>
-  <a class="skip-link" href="#history" data-i18n="skip">ข้ามไปยังเส้นเวลา</a>
+  <a class="skip-link" href="#history" data-i18n="skip">Skip to timeline</a>
   <header class="app-header">
     <div class="masthead">
-      <div class="wordmark"><span data-icon="temple" aria-hidden="true"></span><h1 data-i18n="appTitle">เส้นเวลาประวัติศาสตร์โลก</h1></div>
-      <p class="tagline" data-i18n="tagline">เปรียบเทียบอารยธรรม จักรวรรดิ และแนวคิดข้ามยุคสมัยและภูมิภาค</p>
+      <div class="wordmark"><span data-icon="temple" aria-hidden="true"></span><h1 data-i18n="appTitle">World History Timeline</h1></div>
+      <p class="tagline" data-i18n="tagline">Compare civilizations, empires, and ideas across time and regions</p>
       <div class="top-actions">
         <div class="search" role="search">
-          <label for="event-search" class="sr-only" data-i18n="search">ค้นหาเหตุการณ์ บุคคล หรือสถานที่</label>
+          <label for="event-search" class="sr-only" data-i18n="search">Search events, people, or places</label>
           <span data-icon="search" aria-hidden="true"></span>
-          <input id="event-search" type="search" placeholder="ค้นหาเหตุการณ์ บุคคล หรือสถานที่…" data-i18n-placeholder="searchPlaceholder" spellcheck="false" autocomplete="off" aria-controls="search-results" aria-expanded="false" role="combobox" aria-autocomplete="list">
+          <input id="event-search" type="search" placeholder="Search events, people, or places…" data-i18n-placeholder="searchPlaceholder" spellcheck="false" autocomplete="off" aria-controls="search-results" aria-expanded="false" role="combobox" aria-autocomplete="list">
           <div class="search-results" id="search-results" role="listbox" aria-label="Search results" data-i18n-aria-label="searchResults" hidden></div>
         </div>
         <div class="zoom" role="group" aria-label="Font size" data-i18n-aria-label="fontSize" title="Font size" data-i18n-title="fontSize">
@@ -30,59 +30,59 @@
           <button id="font-reset" type="button" aria-live="polite" aria-atomic="true" aria-label="Reset font size to 100 percent" data-i18n-aria-label="fontReset" title="Reset font size to 100 percent" data-i18n-title="fontReset">100%</button>
           <button id="font-larger" type="button" aria-label="Increase font size" data-i18n-aria-label="fontLarger" title="Increase font size" data-i18n-title="fontLarger"><span data-icon="plus" aria-hidden="true"></span></button>
         </div>
-        <button id="share" type="button" class="pill share"><span data-icon="share" aria-hidden="true"></span><span data-i18n="share">แชร์</span></button>
+        <button id="share" type="button" class="pill share"><span data-icon="share" aria-hidden="true"></span><span data-i18n="share">Share</span></button>
       </div>
       <button type="button" class="mobile-only mobile-icon" id="mobile-search" aria-controls="event-search" aria-expanded="false" data-i18n-aria-label="search"><span data-icon="search"></span></button>
       <button type="button" class="mobile-only mobile-icon" id="mobile-search-close" data-i18n-aria-label="closeSearch"><span data-icon="close"></span></button>
       <div id="language" class="language-switch">
-        <button id="language-trigger" class="language-trigger" type="button" aria-label="ภาษา" data-i18n-aria-label="language" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu">
-          <span class="language-current" data-current-language="th" aria-hidden="true"><svg class="flag-icon" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><path fill="#a51931" d="M0 0h30v20H0z"/><path fill="#f4f5f8" d="M0 3.333h30v13.334H0z"/><path fill="#2d2a4a" d="M0 6.667h30v6.666H0z"/></svg></span>
-          <span class="language-current" data-current-language="en" aria-hidden="true" hidden><svg class="flag-icon" viewBox="0 0 60 40" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40m0-40L0 40"/><path stroke="#c8102e" stroke-width="3" d="m0 0 60 40m0-40L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></span>
+        <button id="language-trigger" class="language-trigger" type="button" aria-label="Language" data-i18n-aria-label="language" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu">
+          <span class="language-current" data-current-language="th" aria-hidden="true" hidden><svg class="flag-icon" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><path fill="#a51931" d="M0 0h30v20H0z"/><path fill="#f4f5f8" d="M0 3.333h30v13.334H0z"/><path fill="#2d2a4a" d="M0 6.667h30v6.666H0z"/></svg></span>
+          <span class="language-current" data-current-language="en" aria-hidden="true"><svg class="flag-icon" viewBox="0 0 60 40" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40m0-40L0 40"/><path stroke="#c8102e" stroke-width="3" d="m0 0 60 40m0-40L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></span>
         </button>
-        <div id="language-menu" class="language-menu" role="menu" aria-label="ภาษา" data-i18n-aria-label="language" hidden>
-          <button class="language-option" type="button" role="menuitemradio" data-language="th" lang="th" aria-label="ไทย" title="ไทย" aria-checked="true" tabindex="-1"><svg class="flag-icon" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><path fill="#a51931" d="M0 0h30v20H0z"/><path fill="#f4f5f8" d="M0 3.333h30v13.334H0z"/><path fill="#2d2a4a" d="M0 6.667h30v6.666H0z"/></svg></button>
-          <button class="language-option" type="button" role="menuitemradio" data-language="en" lang="en" aria-label="English" title="English" aria-checked="false" tabindex="-1"><svg class="flag-icon" viewBox="0 0 60 40" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40m0-40L0 40"/><path stroke="#c8102e" stroke-width="3" d="m0 0 60 40m0-40L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
+        <div id="language-menu" class="language-menu" role="menu" aria-label="Language" data-i18n-aria-label="language" hidden>
+          <button class="language-option" type="button" role="menuitemradio" data-language="th" lang="th" aria-label="ไทย" title="ไทย" aria-checked="false" tabindex="-1"><svg class="flag-icon" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><path fill="#a51931" d="M0 0h30v20H0z"/><path fill="#f4f5f8" d="M0 3.333h30v13.334H0z"/><path fill="#2d2a4a" d="M0 6.667h30v6.666H0z"/></svg></button>
+          <button class="language-option" type="button" role="menuitemradio" data-language="en" lang="en" aria-label="English" title="English" aria-checked="true" tabindex="-1"><svg class="flag-icon" viewBox="0 0 60 40" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40m0-40L0 40"/><path stroke="#c8102e" stroke-width="3" d="m0 0 60 40m0-40L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button>
         </div>
       </div>
     </div>
     <div class="mobile-only mobile-nav">
       <div id="mobile-date"></div>
       <button id="mobile-filters" type="button" aria-haspopup="dialog" aria-controls="mobile-controls">
-        <span data-icon="sliders"></span><span data-i18n="filters">ตัวกรอง</span><span id="filter-count" hidden></span>
+        <span data-icon="sliders"></span><span data-i18n="filters">Filters</span><span id="filter-count" hidden></span>
       </button>
     </div>
     <div class="filter-bar">
       <div class="groups" role="group" aria-labelledby="group-label">
-        <span class="sr-only" id="group-label" data-i18n="group">หมวด</span>
-        <div id="groups" class="group-options"><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke-width="1.2" d="m2.4 7.6 5 3 4.6-6 4.6 6 5-3-2.3 10.2H4.7z"/><path d="M5 21h14"/><circle cx="2.5" cy="5.6" r="1" fill="currentColor"/><circle cx="12" cy="2.5" r="1" fill="currentColor"/><circle cx="21.5" cy="5.6" r="1" fill="currentColor"/></svg><span class="group-caption-text">จักรวรรดิ</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke-width=".5" d="M12 2c3.8 4.4 4.3 8.6 0 13-4.3-4.4-3.8-8.6 0-13ZM3 7c4.2.2 6.4 2.7 7.3 8.2C5.7 14.8 2.6 11.3 3 7Zm18 0c.4 4.3-2.7 7.8-7.3 8.2C14.6 9.7 16.8 7.2 21 7ZM.8 13c3 0 5 2.6 10 4.4-2.7 4.8-8.3 1.5-10-4.4Zm22.4 0c-1.7 5.9-7.3 9.2-10 4.4 5-1.8 7-4.4 10-4.4Z"/></svg><span class="group-caption-text">ศาสนา</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 7.5 12 2l10 5.5M3 9h18M4 20h16M2 22h20M6 10v9m4-9v9m4-9v9m4-9v9"/></svg><span class="group-caption-text">ปรัชญา</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="m12 1 11.5 5.5L12 12 0.5 6.5zm9.9 8.2 1.6 1.2L12 16 0.5 10.4l1.6-1.2L12 14zm0 4.2 1.6 1.2L12 20.5.5 14.6l1.6-1.2L12 18z"/></svg><span class="group-caption-text">อารยธรรม</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg><span class="group-caption-text">วิทยาศาสตร์</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg><span class="group-caption-text">เทคโนโลยี</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 15 6 12C9 5 14 2 21 3c1 7-2 12-9 15l-3-3ZM6 12l-4 1 4-7 6-1M12 18l-1 4 7-4 1-6M7 17l-4 4m1-5-2 2m6 2-2 2"/><circle cx="15.5" cy="8.5" r="2"/></svg><span class="group-caption-text">การสำรวจอวกาศ</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div></div>
+        <span class="sr-only" id="group-label" data-i18n="group">Group</span>
+        <div id="groups" class="group-options"><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke-width="1.2" d="m2.4 7.6 5 3 4.6-6 4.6 6 5-3-2.3 10.2H4.7z"/><path d="M5 21h14"/><circle cx="2.5" cy="5.6" r="1" fill="currentColor"/><circle cx="12" cy="2.5" r="1" fill="currentColor"/><circle cx="21.5" cy="5.6" r="1" fill="currentColor"/></svg><span class="group-caption-text">Empires</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke-width=".5" d="M12 2c3.8 4.4 4.3 8.6 0 13-4.3-4.4-3.8-8.6 0-13ZM3 7c4.2.2 6.4 2.7 7.3 8.2C5.7 14.8 2.6 11.3 3 7Zm18 0c.4 4.3-2.7 7.8-7.3 8.2C14.6 9.7 16.8 7.2 21 7ZM.8 13c3 0 5 2.6 10 4.4-2.7 4.8-8.3 1.5-10-4.4Zm22.4 0c-1.7 5.9-7.3 9.2-10 4.4 5-1.8 7-4.4 10-4.4Z"/></svg><span class="group-caption-text">Religions</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 7.5 12 2l10 5.5M3 9h18M4 20h16M2 22h20M6 10v9m4-9v9m4-9v9m4-9v9"/></svg><span class="group-caption-text">Philosophies</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="m12 1 11.5 5.5L12 12 0.5 6.5zm9.9 8.2 1.6 1.2L12 16 0.5 10.4l1.6-1.2L12 14zm0 4.2 1.6 1.2L12 20.5.5 14.6l1.6-1.2L12 18z"/></svg><span class="group-caption-text">Civilizations</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg><span class="group-caption-text">Science</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg><span class="group-caption-text">Technology</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div><div class="group-button" aria-hidden="true"><span class="group-caption"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 15 6 12C9 5 14 2 21 3c1 7-2 12-9 15l-3-3ZM6 12l-4 1 4-7 6-1M12 18l-1 4 7-4 1-6M7 17l-4 4m1-5-2 2m6 2-2 2"/><circle cx="15.5" cy="8.5" r="2"/></svg><span class="group-caption-text">Space Exploration</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></span><span class="group-toggle"><span class="group-check"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg></span></span></div></div>
       </div>
       <div class="range-filters">
         <div class="perspective-field">
           <button type="button" class="pill perspective-trigger" id="column-perspective" popovertarget="perspective-chooser" aria-controls="perspective-chooser" aria-expanded="false" aria-labelledby="perspective-label perspective-value">
-            <span class="perspective-trigger-icon" aria-hidden="true"></span><span class="perspective-trigger-copy"><span id="perspective-label" data-i18n="perspectiveLabel">จัดคอลัมน์ตาม</span><strong id="perspective-value">อัตโนมัติ</strong></span><span data-icon="chevron-down" aria-hidden="true"></span>
+            <span class="perspective-trigger-icon" aria-hidden="true"></span><span class="perspective-trigger-copy"><span id="perspective-label" data-i18n="perspectiveLabel">View by</span><strong id="perspective-value">Automatic</strong></span><span data-icon="chevron-down" aria-hidden="true"></span>
           </button>
           <div class="perspective-chooser" id="perspective-chooser" popover role="group" aria-labelledby="perspective-title">
             <div class="perspective-header">
-              <div><h2 id="perspective-title" data-i18n="perspectiveTitle">จัดคอลัมน์เส้นเวลา</h2><p data-i18n="perspectiveIntro">เลือกว่าจะแสดงอะไรในแต่ละคอลัมน์ ตัวกรองที่เลือกไว้ยังมีผล</p></div>
-              <button type="button" class="perspective-close" popovertarget="perspective-chooser" popovertargetaction="hide" aria-label="Close" data-i18n-aria-label="perspectiveClose"><span data-icon="close" aria-hidden="true"></span></button>
+              <div><h2 id="perspective-title" data-i18n="perspectiveTitle">Arrange timeline columns</h2><p data-i18n="perspectiveIntro">Choose what each column represents. Your filters stay in place.</p></div>
+              <button type="button" class="perspective-close" popovertarget="perspective-chooser" popovertargetaction="hide" aria-label="Close column chooser" data-i18n-aria-label="perspectiveClose"><span data-icon="close" aria-hidden="true"></span></button>
             </div>
             <fieldset class="perspective-options" id="perspective-options" aria-labelledby="perspective-title"></fieldset>
           </div>
         </div>
         <div class="filter-field region-field">
           <button type="button" class="pill region-trigger" id="region" popovertarget="region-chooser" aria-controls="region-chooser" aria-expanded="false" aria-labelledby="region-label region-value">
-            <span class="region-trigger-icon" data-icon="globe" aria-hidden="true"></span><span class="region-trigger-copy"><span id="region-label" data-i18n="region">ภูมิภาค</span><strong id="region-value">ทุกภูมิภาค</strong></span><span data-icon="chevron-down" aria-hidden="true"></span>
+            <span class="region-trigger-icon" data-icon="globe" aria-hidden="true"></span><span class="region-trigger-copy"><span id="region-label" data-i18n="region">Region</span><strong id="region-value">All Regions</strong></span><span data-icon="chevron-down" aria-hidden="true"></span>
           </button>
           <div class="region-chooser perspective-chooser" id="region-chooser" popover role="group" aria-labelledby="region-title">
-            <div class="perspective-header"><div><h2 id="region-title" data-i18n="regionTitle">เลือกพื้นที่บนเส้นเวลา</h2><p data-i18n="regionIntro">ดูทั่วโลก หรือเจาะจงภูมิภาคที่สนใจ</p></div><button type="button" class="perspective-close" popovertarget="region-chooser" popovertargetaction="hide" aria-label="ปิดตัวเลือกภูมิภาค" data-i18n-aria-label="regionClose"><span data-icon="close" aria-hidden="true"></span></button></div>
+            <div class="perspective-header"><div><h2 id="region-title" data-i18n="regionTitle">Choose a timeline region</h2><p data-i18n="regionIntro">Explore the world or focus on one region.</p></div><button type="button" class="perspective-close" popovertarget="region-chooser" popovertargetaction="hide" aria-label="Close region chooser" data-i18n-aria-label="regionClose"><span data-icon="close" aria-hidden="true"></span></button></div>
             <fieldset class="region-options" id="region-options" aria-labelledby="region-title" aria-describedby="region-count-help"></fieldset>
-            <p class="region-count-help" id="region-count-help" data-i18n="regionCountHelp">จำนวนรายการตามหมวดที่เลือก ไม่จำกัดช่วงเวลา</p>
+            <p class="region-count-help" id="region-count-help" data-i18n="regionCountHelp">Counts follow your selected categories, across all dates.</p>
           </div>
         </div>
         <div class="filter-field">
-          <span class="filter-label" id="range-label" data-i18n="timeRange">ช่วงเวลา</span>
+          <span class="filter-label" id="range-label" data-i18n="timeRange">Time Range</span>
           <button class="pill range-pill" id="range" type="button" aria-labelledby="range-label range-value" aria-haspopup="dialog">
-            <span class="mobile-only" data-icon="calendar"></span><span id="range-value">800 – 400 ปีก่อน ค.ศ.</span><span data-icon="chevron-down" aria-hidden="true"></span>
+            <span class="mobile-only" data-icon="calendar"></span><span id="range-value">800 BCE – 400 BCE</span><span data-icon="chevron-down" aria-hidden="true"></span>
           </button>
         </div>
       </div>
@@ -94,12 +94,12 @@
       <div class="ruler">
         <div class="ruler-art" aria-hidden="true"></div>
         <div class="timeline-guide">
-          <p id="timeline-instructions"><span data-icon="hand" aria-hidden="true"></span><span><span class="guide-selection" data-i18n="selectGuide">เลือกเหตุการณ์หรือยุคเพื่ออ่านรายละเอียด </span><span data-i18n="dragGuide">เลื่อนขึ้นเพื่อดูช่วงเวลาก่อนหน้า หรือลงเพื่อดูช่วงเวลาถัดไป</span></span></p>
+          <p id="timeline-instructions"><span data-icon="hand" aria-hidden="true"></span><span><span class="guide-selection" data-i18n="selectGuide">Select an event or era for details. </span><span data-i18n="dragGuide">Scroll up for earlier dates or down for later dates.</span></span></p>
           <div class="timeline-controls">
             <button id="optimize-space" class="optimize-space" type="button" role="switch" aria-checked="true" aria-controls="timeline-scroll" aria-describedby="optimize-space-help" data-i18n-title="optimizeSpaceHelp">
-              <span class="optimize-indicator" aria-hidden="true"></span><span data-i18n="optimizeSpace">ปรับระยะอัตโนมัติ</span>
+              <span class="optimize-indicator" aria-hidden="true"></span><span data-i18n="optimizeSpace">Optimize space</span>
             </button>
-            <span id="optimize-space-help" class="sr-only" data-i18n="optimizeSpaceHelp">ข้ามช่วงที่ไม่มีข้อมูลและแสดงแต่ละเหตุการณ์แยกกัน</span>
+            <span id="optimize-space-help" class="sr-only" data-i18n="optimizeSpaceHelp">Skip empty periods and show each event separately.</span>
             <div class="pan-controls" role="group" aria-label="Move through time" data-i18n-aria-label="pan">
               <button id="earlier" type="button" aria-label="Earlier dates" data-i18n-aria-label="earlier" title="Earlier dates" data-i18n-title="earlier"><span data-icon="chevron-down" aria-hidden="true"></span></button>
               <button id="later" type="button" aria-label="Later dates" data-i18n-aria-label="later" title="Later dates" data-i18n-title="later"><span data-icon="chevron-down" aria-hidden="true"></span></button>
@@ -110,7 +110,7 @@
       <div id="timeline-scroll" class="timeline-scroll" tabindex="0" role="region" aria-label="Scroll timeline" data-i18n-aria-label="timelineScroll">
         <div id="chronology" class="chronology">
           <div class="ruler-column">
-            <div class="date-heading"><span data-i18n="dateHeading">ปี</span><span data-icon="chevron-down" aria-hidden="true"></span></div>
+            <div class="date-heading"><span data-i18n="dateHeading">Year</span><span data-icon="chevron-down" aria-hidden="true"></span></div>
             <div class="ruler-plot" id="ruler" aria-hidden="true"></div>
           </div>
           <div class="lanes" id="lanes"></div>
@@ -124,84 +124,84 @@
 
   <dialog id="mobile-controls" aria-labelledby="filter-title">
     <div class="dialog-header">
-      <h2 id="filter-title" data-i18n="filterTitle">ตัวกรองและการแสดงผล</h2>
+      <h2 id="filter-title" data-i18n="filterTitle">Filters and display</h2>
       <button type="button" class="mobile-icon" data-close-dialog data-i18n-aria-label="showTimeline"><span data-icon="close"></span></button>
     </div>
     <div class="mobile-settings">
       <div id="mobile-options"></div>
-      <h3 data-i18n="display">การแสดงผล</h3>
+      <h3 data-i18n="display">Display</h3>
       <div id="mobile-spacing"></div>
       <div class="mobile-tools" id="mobile-tools"></div>
     </div>
-    <button class="show-timeline" type="button" data-close-dialog data-i18n="showTimeline">ดูเส้นเวลา</button>
+    <button class="show-timeline" type="button" data-close-dialog data-i18n="showTimeline">View timeline</button>
   </dialog>
-  <dialog id="mobile-reader" aria-label="รายละเอียดเหตุการณ์" data-i18n-aria-label="details">
+  <dialog id="mobile-reader" aria-label="Event details" data-i18n-aria-label="details">
     <div class="reader-bar">
-      <button type="button" id="back-timeline" data-close-dialog><span data-icon="chevron-left"></span><span data-i18n="backTimeline">กลับ</span></button>
+      <button type="button" id="back-timeline" data-close-dialog><span data-icon="chevron-left"></span><span data-i18n="backTimeline">Back</span></button>
       <div class="mobile-tools" id="reader-tools"></div>
     </div>
   </dialog>
   <dialog id="range-dialog" aria-labelledby="range-title">
     <form id="range-form">
-      <div class="dialog-header"><h2 id="range-title" data-i18n="timeRange">ช่วงเวลา</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close time range" data-i18n-aria-label="closeRange"><span data-icon="close" aria-hidden="true"></span></button></div>
-      <p data-i18n="rangeHelp">เลือกได้ตั้งแต่ 3.5 พันล้านปีก่อนถึงปัจจุบัน เช่น 3.48 พันล้านปีก่อน หรือ 5 หมื่นปีก่อน</p>
+      <div class="dialog-header"><h2 id="range-title" data-i18n="timeRange">Time Range</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close time range" data-i18n-aria-label="closeRange"><span data-icon="close" aria-hidden="true"></span></button></div>
+      <p data-i18n="rangeHelp">Choose dates from 3.5 billion years ago to today. Try 3.48 Ga, 66 Ma or 50 ka.</p>
       <div class="range-inputs">
-        <label><span data-i18n="from">ตั้งแต่</span><input id="range-from" name="from" type="text" required placeholder="800 ปีก่อน ค.ศ." data-i18n-placeholder="fromPlaceholder" autocomplete="off"></label>
-        <label><span data-i18n="to">ถึง</span><input id="range-to" name="to" type="text" required placeholder="400 ปีก่อน ค.ศ." data-i18n-placeholder="toPlaceholder" autocomplete="off"></label>
+        <label><span data-i18n="from">From</span><input id="range-from" name="from" type="text" required placeholder="800 BCE" data-i18n-placeholder="fromPlaceholder" autocomplete="off"></label>
+        <label><span data-i18n="to">To</span><input id="range-to" name="to" type="text" required placeholder="400 BCE" data-i18n-placeholder="toPlaceholder" autocomplete="off"></label>
       </div>
       <p id="range-error" class="form-error" role="alert" hidden></p>
-      <div class="dialog-actions"><button type="button" class="pill" id="range-reset" data-i18n="opening">กลับสู่มุมมองเริ่มต้น</button><button type="submit" class="primary" data-i18n="applyRange">ใช้ช่วงเวลานี้</button></div>
+      <div class="dialog-actions"><button type="button" class="pill" id="range-reset" data-i18n="opening">Opening view</button><button type="submit" class="primary" data-i18n="applyRange">Apply range</button></div>
     </form>
   </dialog>
 
   <dialog id="event-dialog" aria-labelledby="event-list-title">
-    <div class="dialog-header"><h2 id="event-list-title" data-i18n="eventsInView">เหตุการณ์ในมุมมองนี้</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close event list" data-i18n-aria-label="closeEventList"><span data-icon="close" aria-hidden="true"></span></button></div>
+    <div class="dialog-header"><h2 id="event-list-title" data-i18n="eventsInView">Events in this view</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close event list" data-i18n-aria-label="closeEventList"><span data-icon="close" aria-hidden="true"></span></button></div>
     <div class="event-list" id="event-list"></div>
   </dialog>
 
   <dialog id="three-kingdoms-map" aria-labelledby="three-kingdoms-map-title">
     <div class="dialog-header">
-      <h2 id="three-kingdoms-map-title" data-i18n="threeKingdomsMapTitle">แผนที่ยุคสามก๊ก</h2>
-      <button type="button" class="icon-button" data-close-dialog autofocus aria-label="ปิดแผนที่" data-i18n-aria-label="closeThreeKingdomsMap"><span data-icon="close" aria-hidden="true"></span></button>
+      <h2 id="three-kingdoms-map-title" data-i18n="threeKingdomsMapTitle">Three Kingdoms Map</h2>
+      <button type="button" class="icon-button" data-close-dialog autofocus aria-label="Close the map" data-i18n-aria-label="closeThreeKingdomsMap"><span data-icon="close" aria-hidden="true"></span></button>
     </div>
     <div class="kingdom-map-toolbar">
       <ul class="kingdom-map-legend">
-        <li class="kingdom-wei"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="caoWeiCapital">วุยก๊ก · ลั่วหยาง</span></li>
-        <li class="kingdom-shu"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="shuHanCapital">จ๊กก๊ก · เฉิงตู</span></li>
-        <li class="kingdom-wu"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="easternWuCapital">ง่อก๊ก · เจี้ยนเย่</span></li>
+        <li class="kingdom-wei"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="caoWeiCapital">Wei · Luoyang</span></li>
+        <li class="kingdom-shu"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="shuHanCapital">Shu Han · Chengdu</span></li>
+        <li class="kingdom-wu"><span data-icon="pin" aria-hidden="true"></span><span data-i18n="easternWuCapital">Wu · Jianye</span></li>
       </ul>
       <label class="kingdom-map-switch">
         <input type="checkbox" id="kingdom-reference-view">
-        <span data-i18n="threeKingdomsReferenceView">แสดงแผนที่อ้างอิง ค.ศ. 262</span>
+        <span data-i18n="threeKingdomsReferenceView">Show 262 CE reference map</span>
       </label>
     </div>
     <figure class="kingdom-map-figure">
       <div class="kingdom-map-image kingdom-map-illustrated">
-        <img src="./assets/maps/three-kingdoms-period.webp" width="1448" height="1086" loading="lazy" alt="ภาพแผนที่ยุคสามก๊ก ราว ค.ศ. 220–280" data-i18n-alt="threeKingdomsIllustratedAlt">
+        <img src="./assets/maps/three-kingdoms-period.webp" width="1448" height="1086" loading="lazy" alt="Illustrated map of the Three Kingdoms period, c. 220–280 CE, with cities, rivers, and color-coded kingdoms." data-i18n-alt="threeKingdomsIllustratedAlt">
       </div>
       <div class="kingdom-map-image kingdom-map-reference">
-        <img src="./assets/maps/three-kingdoms-262.webp" width="1288" height="912" loading="lazy" alt="แผนที่อาณาเขตสามก๊ก" data-i18n-alt="threeKingdomsMapAlt">
+        <img src="./assets/maps/three-kingdoms-262.webp" width="1288" height="912" loading="lazy" alt="Historical map showing Wei in the north, Shu Han in the southwest, and Eastern Wu in the southeast." data-i18n-alt="threeKingdomsMapAlt">
         <img class="kingdom-map-overlay" src="./assets/maps/three-kingdoms-262-overlay.webp" width="1288" height="912" loading="lazy" alt="">
         <span class="kingdom-capital kingdom-wei" style="--capital-x:55.14%;--capital-y:35.86%" aria-hidden="true"><span data-icon="pin"></span></span>
         <span class="kingdom-capital kingdom-shu" style="--capital-x:38.35%;--capital-y:55.37%" aria-hidden="true"><span data-icon="pin"></span></span>
         <span class="kingdom-capital kingdom-wu" style="--capital-x:70.57%;--capital-y:40.90%" aria-hidden="true"><span data-icon="pin"></span></span>
       </div>
       <figcaption>
-        <span class="kingdom-reference-note" data-i18n="threeKingdomsMapNote">แผนที่แสดงอาณาเขตโดยประมาณใน ค.ศ. 262 หนึ่งปีก่อนวุยก๊กพิชิตจ๊กก๊ก หมุดระบุเมืองหลวงในปีนั้น</span>
-        <span class="kingdom-illustration-note" data-i18n="threeKingdomsIllustratedNote">ภาพประกอบยุคสามก๊ก ราว ค.ศ. 220–280 ดูแนวเขตและตำแหน่งเมือง ณ ค.ศ. 262 จากแผนที่อ้างอิง</span>
+        <span class="kingdom-reference-note" data-i18n="threeKingdomsMapNote">The map shows approximate territories in 262 CE, one year before Wei conquered Shu Han. Pins mark the capitals at that date.</span>
+        <span class="kingdom-illustration-note" data-i18n="threeKingdomsIllustratedNote">Illustrated overview of the Three Kingdoms period, c. 220–280 CE. Use the reference map for boundaries and locations in 262 CE.</span>
       </figcaption>
     </figure>
     <footer class="kingdom-map-credits">
-      <a href="https://commons.wikimedia.org/wiki/File:Three_Kingdoms.png" target="_blank" rel="noopener noreferrer" data-i18n="threeKingdomsMapCredit">แผนที่อ้างอิง ค.ศ. 262 โดย SY (Wikimedia Commons) เพิ่มสีอาณาเขตและหมุดเมืองหลวง</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Three_Kingdoms.png" target="_blank" rel="noopener noreferrer" data-i18n="threeKingdomsMapCredit">262 CE reference map by SY (Wikimedia Commons). Territory colors and capital pins added.</a>
       <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
-      <a href="https://www.eastasianhistory.org/sites/default/files/article-content/01/EAH01_01.pdf" target="_blank" rel="noopener noreferrer" data-i18n="threeKingdomsHistory">อ้างอิงประวัติศาสตร์ · Rafe de Crespigny</a>
+      <a href="https://www.eastasianhistory.org/sites/default/files/article-content/01/EAH01_01.pdf" target="_blank" rel="noopener noreferrer" data-i18n="threeKingdomsHistory">Historical reference · Rafe de Crespigny</a>
     </footer>
   </dialog>
 
   <dialog id="share-dialog" aria-labelledby="share-title">
-    <div class="dialog-header"><h2 id="share-title" data-i18n="shareView">แชร์มุมมองนี้</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close share dialog" data-i18n-aria-label="closeShare"><span data-icon="close" aria-hidden="true"></span></button></div>
-    <p data-i18n="shareHelp">คัดลอกลิงก์เพื่อเปิดช่วงเวลา ตัวกรอง เหตุการณ์ และภาษาเดียวกันอีกครั้ง</p>
-    <label class="sr-only" for="share-link" data-i18n="shareLink">ลิงก์ของมุมมองนี้</label><input id="share-link" type="url" readonly>
+    <div class="dialog-header"><h2 id="share-title" data-i18n="shareView">Share this view</h2><button type="button" class="icon-button" data-close-dialog aria-label="Close share dialog" data-i18n-aria-label="closeShare"><span data-icon="close" aria-hidden="true"></span></button></div>
+    <p data-i18n="shareHelp">Copy this link to reopen the same dates, filters, column view, language, and selected event or era.</p>
+    <label class="sr-only" for="share-link" data-i18n="shareLink">Link to this view</label><input id="share-link" type="url" readonly>
   </dialog>
   <div id="status" class="status" role="status" aria-live="polite"></div>
 </body>

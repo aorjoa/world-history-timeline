@@ -3,6 +3,7 @@ import { milestoneGroup, milestoneGroupById, milestoneGroupDates, milestoneGroup
 import { createExpandedReading } from "./expanded-reading.js?v=long-content";
 import { migrateLegacySpaceView } from "./view-migrations.js?v=maritime-empires";
 import { groups, lanes, present, earliestYear } from "./timeline-metadata.js";
+import { article, directory, homepage } from "./site-paths.js";
 import { eras } from "./eras.js?v=era-details";
 import { topics, topicFor } from "./topics.js?v=africa";
 import { toAxis, toYear, ageLabel, ageRange, yearNumber, yearLabel as englishYearLabel, eventDate as englishEventDate, rangeLabel as englishRangeLabel, parseYear, fitRange } from "./dates.js?v=stable-grid";
@@ -25,10 +26,13 @@ try {
 document.documentElement.style.fontSize = fontSize + "%";
 
 const viewStorageKey = "world-history-timeline-view";
+const directoryLink = document.querySelector(".directory-link");
 const linkParams = new URLSearchParams(location.search);
+if (!linkParams.has("lang") && document.documentElement.lang === "th") linkParams.set("lang", "th");
 const rememberedView = readRememberedView();
 const initialParams = rememberedView ? new URLSearchParams(rememberedView.query) : linkParams;
-let language = readLanguage(initialParams);
+// Automatically saved views include the old default even when no language was chosen.
+let language = readLanguage(linkParams);
 const t = (key, values) => translate(key, language, values);
 const yearLabel = (year) => localizeDate(englishYearLabel(year), language);
 const eventDate = (event) => language === "th" && event.year <= -13000 && event.year > -1000000
@@ -249,7 +253,8 @@ function updateSearchPlaceholder() {
 function applyLanguage() {
   renderContentWidthToggle();
   document.documentElement.lang = language;
-  document.title = t("appTitle");
+  document.title = t("pageTitle");
+  if (directoryLink) directoryLink.href = new URL(directory(language), document.baseURI);
   document.querySelector('meta[name="description"]').content = t("description");
   for (const node of document.querySelectorAll("[data-i18n]")) node.textContent = t(node.dataset.i18n);
   for (const attribute of ["aria-label", "title", "placeholder", "alt"]) {
@@ -2002,7 +2007,13 @@ function viewParams() {
 }
 
 function viewUrl() {
-  const url = new URL(location.href);
+  const selected = currentSelection();
+  if (directoryLink && selected && selected.kind !== "era") {
+    const url = new URL(article(language, selected.id), document.baseURI);
+    url.hash = "timeline?" + viewParams().toString();
+    return url;
+  }
+  const url = directoryLink ? new URL("./" + homepage(language), document.baseURI) : new URL(location.href);
   url.search = viewParams().toString();
   url.hash = "";
   return url;
@@ -2014,6 +2025,11 @@ function setLanguage(nextLanguage) {
   const oldSelection = currentSelection();
   const searchWasSelection = search.value === oldSelection?.title;
   language = nextLanguage;
+  if (linkParams.has("lang")) {
+    const url = new URL(location.href);
+    url.searchParams.set("lang", language);
+    history.replaceState(history.state, "", url);
+  }
   try { localStorage.setItem("history-language", language); } catch { /* The view also stores the selected language. */ }
   applyLanguage();
   updateAll();
@@ -2090,12 +2106,16 @@ if (!rememberedView && (!initialParams.has("from") || !initialParams.has("to")))
   if (state.optimizeSpace) startAtFirstMilestone();
   else fitReligionComparison();
 }
-renderDetail();
-renderTimeline();
-if (!rememberedView && initialParams.has("event")) {
-  if (compactDetail.matches && currentSelection() && !initialParams.has("from")) {
-    selectEvent(currentSelection(), "list");
-  } else revealMilestone();
+const linkedEvent = !rememberedView && initialParams.get("event") && currentSelection();
+if (linkedEvent && !initialParams.has("from")) {
+  // An article link has no saved viewport. Locate it like a search result.
+  renderTimeline();
+  selectEvent(linkedEvent, "search");
+} else {
+  if (linkedEvent && compactDetail.matches) detailExpanded = true;
+  renderDetail();
+  renderTimeline();
+  if (linkedEvent) revealMilestone();
 }
 if (document.fonts) {
   const remeasure = () => { fontRevision++; scheduleRender(); };

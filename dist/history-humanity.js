@@ -1,7 +1,9 @@
 import { dinosaurEvents, dinosaurThaiEvents, dinosaurLocations } from "./history-dinosaurs.js";
 import { ancientLifeEvents, ancientLifeThaiEvents, ancientLifeLocations } from "./history-ancient-life.js";
+import { additionalHumanityEvents, additionalHumanityThaiEvents, additionalHumanityLocations } from "./history-humanity-additions.js";
 
 export const humanityEvents = [
+  ...additionalHumanityEvents,
   ...ancientLifeEvents,
   ...dinosaurEvents,
   {
@@ -2365,6 +2367,7 @@ export const humanityEvents = [
 ];
 
 export const humanityThaiEvents = {
+  ...additionalHumanityThaiEvents,
   ...ancientLifeThaiEvents,
   ...dinosaurThaiEvents,
   "humanity-sahelanthropus": {
@@ -3765,6 +3768,7 @@ export const humanityThaiEvents = {
 };
 
 export const humanityLocations = {
+  ...additionalHumanityLocations,
   ...ancientLifeLocations,
   ...dinosaurLocations,
   "humanity-sahelanthropus": [
