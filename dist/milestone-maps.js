@@ -1,4 +1,5 @@
 import { humanityLocations } from "./history-humanity.js";
+import { independenceLocations } from "./history-independence.js";
 import { lifeLocations } from "./history-lives.js";
 import { seaLocations } from "./history-sea.js";
 import { eastLocations } from "./history-east.js";
@@ -41,6 +42,7 @@ const locations = {
   ...medievalWonderLocations,
   ...modernWonderLocations,
   ...africanLocations,
+  ...independenceLocations,
   ...southAmericanLocations,
   ...northAmericanLocations,
   ...chineseDynastyLocations,
@@ -527,6 +529,8 @@ export function milestoneMap(id) {
     url.searchParams.set("api", "1");
     url.searchParams.set("query", pin ? lat + "," + lon : query);
   }
+  // The Pacific frame crosses the date line. Keep signed longitudes in map links.
+  const mapLon = east > 180 && lon < west ? lon + 360 : lon;
   return { region, name, query, representative, height, url, pin,
-    x: (lon - west) / (east - west) * 100, y: (north - lat) / (north - south) * 100 };
+    x: (mapLon - west) / (east - west) * 100, y: (north - lat) / (north - south) * 100 };
 }

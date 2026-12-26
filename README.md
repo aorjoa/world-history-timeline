@@ -12,11 +12,15 @@ On phones, the [timeline](./docs/mobile-timeline.png) opens as a single chronolo
 
 ## Highlights
 
-- **1,387 illustrated milestones** spanning approximately 3.48 billion years, from early microbial traces to the present across 7 categories: Empires, Religions, Philosophy, Civilizations, Science, Technology, and Space Exploration.
+- **1,441 illustrated milestones** spanning approximately 3.48 billion years, from early microbial traces to the present across 7 categories: Empires, Religions, Philosophy, Civilizations, Science, Technology, and Space Exploration.
 - **Complete bilingual deep-dive reading**: Every milestone includes an expanded article in both English and Thai (500+ words per language) with curated HTTPS references.
 - **Multi-column comparative layout**: Group columns automatically or switch perspectives by region, category, or topic, with synchronized chronological scaling and optional space optimization.
 - **Search, filtering & sharing**: Instant bilingual search across titles, people, places, and dates; regional/time-range filters; adjustable font sizing; and shareable view links.
 - **Interactive maps & routes**: Built-in historical journey maps and zoomable regional views for key milestones.
+
+## Paths to independence
+
+Select **Civilizations → Paths to independence** (อารยธรรม → เส้นทางสู่เอกราช) to explore [54 transitions across five continents](docs/independence.md) from 1945 to 2011. The articles distinguish declarations, transfers of sovereignty and United Nations admission. Each reading links to three cases for comparison. The locator maps use present-day [Natural Earth boundaries](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/). English historical passages include edited Wikipedia excerpts under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) with article-specific attribution.
 
 ## Humanity Timeline
 

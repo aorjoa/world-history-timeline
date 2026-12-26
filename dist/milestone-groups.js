@@ -123,6 +123,13 @@ const phases = {
     [1492, 1799, "The early modern world", "โลกสมัยใหม่ตอนต้น"],
     [1800, Infinity, "Modern global society", "สังคมโลกสมัยใหม่"],
   ],
+  independence: [
+    [1945, 1959, "Independence after World War II", "เอกราชหลังสงครามโลกครั้งที่สอง"],
+    [1960, 1964, "The Year of Africa and its aftermath", "ปีแห่งแอฟริกาและการเปลี่ยนแปลงต่อมา"],
+    [1965, 1974, "New republics and kingdoms", "สาธารณรัฐและราชอาณาจักรเอกราช"],
+    [1975, 1984, "Island states and the end of colonial rule", "รัฐหมู่เกาะและการสิ้นสุดการปกครองอาณานิคม"],
+    [1985, Infinity, "Referendums and new states", "ประชามติและการเกิดรัฐใหม่"],
+  ],
   "african-history": [
     [-4000, 669, "Early African states and cities", "รัฐและเมืองแอฟริกายุคต้น"],
     [670, 1450, "Trade networks and medieval kingdoms", "เครือข่ายการค้าและอาณาจักรยุคกลาง"],

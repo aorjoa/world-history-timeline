@@ -30,6 +30,7 @@ export const topics = {
   },
   civilizations: {
     humanity: ["Humanity Timeline", "เส้นเวลามนุษยชาติ"],
+    independence: ["Paths to independence", "เส้นทางสู่เอกราช"],
     "historical-figures": ["People who shaped history", "บุคคลสำคัญในประวัติศาสตร์"],
     "ancient-levant": ["Anatolia and the Levant", "อานาโตเลียและเลแวนต์"],
     "ancient-southeast": ["Early Southeast Asia", "เอเชียตะวันออกเฉียงใต้ยุคต้น"],

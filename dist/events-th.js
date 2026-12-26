@@ -1,4 +1,5 @@
 import { humanityThaiEvents } from "./history-humanity.js";
+import { independenceThaiEvents } from "./history-independence.js";
 import { lifeThaiEvents } from "./history-lives.js";
 import { seaThaiEvents } from "./history-sea.js";
 import { eastThaiEvents } from "./history-east.js";
@@ -41,6 +42,7 @@ const buddhaChronology = "วันที่โดยประมาณเหล
 
 export const thaiEvents = {
   ...africanThaiEvents,
+  ...independenceThaiEvents,
   ...southAmericanThaiEvents,
   ...northAmericanThaiEvents,
   ...chineseDynastyThaiEvents,

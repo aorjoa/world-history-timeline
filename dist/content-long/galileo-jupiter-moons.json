@@ -4,7 +4,7 @@
       {
         "heading": "Small lights beside a planet",
         "paragraphs": [
-          "On 7 January 1610 Galileo Galilei observed Jupiter through an improved telescope and noticed three small points of light close to the planet. At first he interpreted them as stars. Repeated observations over the following nights changed that interpretation: their arrangement shifted while they remained associated with Jupiter. By the middle of January he understood that four bodies were involved.",
+          "On 7 January 1610 Galileo Galilei observed Jupiter through an improved telescope and noticed three small points of light close to the planet. At first he interpreted them as stars. Repeated observations over the following nights changed that interpretation: their arrangement shifted while they remained associated with Jupiter. By 15 January he had concluded that four moons orbited Jupiter.",
           "The discovery was consequently a process, not a single glance that instantly supplied the correct explanation. A telescope revealed unfamiliar appearances, but comparison over time made those appearances meaningful. Galileo’s drawings and descriptions preserved the changing positions, allowing a pattern of motion to emerge from observations that might otherwise have seemed ambiguous."
         ]
       },
@@ -32,7 +32,7 @@
       {
         "heading": "A discovery with a wider history",
         "paragraphs": [
-          "Simon Marius also observed Jupiter’s satellites around the same period, and questions of priority became contentious. Galileo’s early publication established his central place in the discovery’s public history. Recognizing another observer’s work helps reveal the wider community made possible by the spread of telescopes.",
+          "Who recorded the moons first? In Mundus Iovialis, published in 1614, Simon Marius said he had begun keeping a record on 29 December 1609. His dates followed the Julian calendar. That day was 8 January 1610 in the Gregorian calendar Galileo used, one day after Galileo’s first recorded sighting. Marius also described earlier observations. The date he claimed for his first look and the date he gave for the start of his written record answer different questions.",
           "The milestone’s lasting importance is methodological as well as astronomical. Repeated observation turned points of light into an orbiting system, and publication turned a private view into a claim others could test. The Galilean satellites remain a clear example of how instruments, records, interpretation, and communication work together to expand the known universe."
         ]
       }
@@ -61,6 +61,18 @@
       {
         "label": "NASA: Jupiter moons",
         "url": "https://science.nasa.gov/jupiter/jupiter-moons/all-jupiter-moons/"
+      },
+      {
+        "label": "Rice University · Simon Marius and the calendars",
+        "url": "https://galileo.library.rice.edu/sci/marius.html"
+      },
+      {
+        "label": "Caltech Archives · Sidereus Nuncius, Venice (1610)",
+        "url": "https://resolver.caltech.edu/ark%3A77914/jnznqf"
+      },
+      {
+        "label": "Rice University · Observing Jupiter through early telescopes",
+        "url": "https://galileo.library.rice.edu/lib/student_work/astronomy95/jupiter.html"
       }
     ]
   },
@@ -69,7 +81,7 @@
       {
         "heading": "จุดสว่างเล็กที่เปลี่ยนความหมาย",
         "paragraphs": [
-          "วันที่ 7 มกราคม ค.ศ. 1610 กาลิเลโอ กาลิเลอีมองดาวพฤหัสบดีผ่านกล้องโทรทรรศน์ที่ปรับปรุงแล้ว และเห็นจุดสว่างเล็กสามจุดใกล้ดาวเคราะห์ ตอนแรกเขาคิดว่าเป็นดาวฤกษ์ การสังเกตซ้ำในคืนต่อมาเปลี่ยนความเข้าใจ เพราะตำแหน่งของจุดเหล่านั้นเปลี่ยนแต่ยังอยู่ใกล้ดาวพฤหัสบดี กลางเดือนมกราคมเขาจึงเข้าใจว่ามีวัตถุสี่ดวงเกี่ยวข้อง",
+          "วันที่ 7 มกราคม ค.ศ. 1610 กาลิเลโอ กาลิเลอีมองดาวพฤหัสบดีผ่านกล้องโทรทรรศน์ที่ปรับปรุงแล้ว และเห็นจุดสว่างเล็กสามจุดใกล้ดาวเคราะห์ ตอนแรกเขาคิดว่าเป็นดาวฤกษ์ การสังเกตซ้ำในคืนต่อมาเปลี่ยนความเข้าใจ เพราะตำแหน่งของจุดเหล่านั้นเปลี่ยนแต่ยังอยู่ใกล้ดาวพฤหัสบดี เมื่อถึงวันที่ 15 มกราคม เขาสรุปได้ว่าดวงจันทร์สี่ดวงกำลังโคจรรอบดาวพฤหัสบดี",
           "การค้นพบจึงเป็นกระบวนการ ไม่ใช่การมองเพียงครั้งเดียวแล้วได้คำอธิบายครบถ้วน กล้องเปิดภาพที่ไม่คุ้นเคย แต่การเปรียบเทียบข้ามเวลาทำให้ภาพมีความหมาย ภาพวาดและคำบรรยายเก็บตำแหน่งที่เปลี่ยนไปไว้ จนมองเห็นแบบแผนการเคลื่อนที่จากสิ่งที่หากดูแยกกันอาจยังตีความได้หลายอย่าง"
         ]
       },
@@ -97,7 +109,7 @@
       {
         "heading": "ชุมชนผู้สังเกตและมรดกของวิธีทำงาน",
         "paragraphs": [
-          "ไซมอน มาริอุสสังเกตดาวบริวารของดาวพฤหัสบดีในช่วงใกล้เคียงกัน และเกิดข้อขัดแย้งเรื่องลำดับความสำคัญ การตีพิมพ์อย่างรวดเร็วทำให้กาลิเลโอมีบทบาทหลักในประวัติการค้นพบที่สาธารณะรับรู้ การกล่าวถึงผู้สังเกตคนอื่นช่วยให้เห็นชุมชนที่กว้างขึ้นเมื่อกล้องโทรทรรศน์แพร่หลาย",
+          "ใครจดบันทึกดวงจันทร์เหล่านี้ก่อนกัน ในหนังสือ Mundus Iovialis ที่พิมพ์ใน ค.ศ. 1614 ไซมอน มาริอุสระบุว่าเขาเริ่มจดบันทึกเมื่อวันที่ 29 ธันวาคม ค.ศ. 1609 ตามปฏิทินจูเลียน วันนั้นตรงกับวันที่ 8 มกราคม ค.ศ. 1610 ตามปฏิทินเกรกอเรียนที่กาลิเลโอใช้ จึงช้ากว่าบันทึกครั้งแรกของกาลิเลโอหนึ่งวัน มาริอุสยังเล่าว่าเขาเคยสังเกตเห็นวัตถุเหล่านี้ก่อนเริ่มจดบันทึก การพิจารณาว่าใครเห็นก่อนจึงต้องแยกจากคำถามว่าใครบันทึกไว้ก่อน",
           "ความสำคัญของหมุดหมายจึงอยู่ทั้งในดาราศาสตร์และวิธีสร้างความรู้ การสังเกตซ้ำเปลี่ยนจุดแสงเป็นระบบการโคจร และการสื่อสารเปลี่ยนภาพส่วนตัวให้เป็นข้อเสนอที่ผู้อื่นทดสอบได้ ดวงจันทร์กาลิเลียนแสดงการทำงานร่วมกันของเครื่องมือ บันทึก การตีความ และการเผยแพร่ การเข้าใจองค์ประกอบเหล่านี้พร้อมกันทำให้เห็นการขยายขอบเขตจักรวาลที่มนุษย์รู้จักอย่างเป็นขั้นตอน"
         ]
       }
@@ -126,6 +138,18 @@
       {
         "label": "NASA: Jupiter moons",
         "url": "https://science.nasa.gov/jupiter/jupiter-moons/all-jupiter-moons/"
+      },
+      {
+        "label": "Rice University · Simon Marius and the calendars",
+        "url": "https://galileo.library.rice.edu/sci/marius.html"
+      },
+      {
+        "label": "Caltech Archives · Sidereus Nuncius, Venice (1610)",
+        "url": "https://resolver.caltech.edu/ark%3A77914/jnznqf"
+      },
+      {
+        "label": "Rice University · Observing Jupiter through early telescopes",
+        "url": "https://galileo.library.rice.edu/lib/student_work/astronomy95/jupiter.html"
       }
     ]
   }

@@ -11,7 +11,7 @@
       {
         "heading": "The 1929 Paper and Mount Wilson Data",
         "paragraphs": [
-          "On March 15, 1929, Edwin Hubble published \"A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae\" in the Proceedings of the National Academy of Sciences, after communicating the manuscript in January. Working from Mount Wilson Observatory under the Carnegie Institution of Washington, Hubble noted that radial velocities were available for forty-six galaxies, yet reliable individual distance estimates existed for only twenty-four systems extending out to roughly two megaparsecs, or about six and a half million light-years.",
+          "On 15 March 1929 the Proceedings of the National Academy of Sciences published Edwin Hubble’s paper “A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae”. Hubble reported that radial velocities were available for 46 objects. Only 24 had individual distance estimates, and even these differed in quality. He singled out the first seven distances in his table as the most reliable. He analysed the 24 objects both individually and in nine groups, comparing how the fitted relation changed when nearby objects were considered together.",
           "To assemble his landmark dataset, Hubble combined his own Cepheid and brightest-star distance calibrations with radial velocities largely measured by Slipher, alongside crucial new Mount Wilson spectrograms obtained by master observer Milton Humason. After correcting for the Sun's motion, Hubble plotted velocity against distance and uncovered a roughly linear correlation: farther galaxies receded proportionally faster, yielding an initial expansion slope near 500 kilometers per second per megaparsec."
         ]
       },
@@ -33,7 +33,7 @@
         "heading": "Foundations of Modern Quantitative Cosmology",
         "paragraphs": [
           "Hubble's 1929 publication fundamentally reshaped humanity's place in the cosmos, converting cosmology from philosophical speculation into a quantitative observational science. By demonstrating that galactic redshifts scaled systematically with distance, it provided essential empirical footing for Lemaître's primeval-atom hypothesis and the modern Big Bang model, which achieved broad scientific consensus after the 1965 discovery of the cosmic microwave background radiation.",
-          "Nearly a century later, the milestone's legacy remains at the forefront of astrophysics. In 2018, the International Astronomical Union recommended renaming the relationship the Hubble-Lemaître law to honor both theoretical prediction and observational confirmation. Today, precise measurements of the expansion rate continue to drive discovery—from revealing dark energy's accelerating expansion in 1998 to investigating the modern \"Hubble tension\" between local and early-universe observations."
+          "In 1998 two teams studying distant Type Ia supernovae reported evidence that the expansion of the universe was accelerating. Dark energy is a proposed explanation for that acceleration. The supernova measurements did not directly identify its physical cause. In 2018 the International Astronomical Union recommended the name Hubble–Lemaître law to recognise both scientists’ contributions. A separate question concerns the present expansion rate. Measurements using nearby distance indicators and estimates inferred from the early universe under the standard cosmological model disagree. Astronomers call this discrepancy the Hubble tension."
         ]
       }
     ],
@@ -53,6 +53,22 @@
       {
         "label": "Encyclopaedia Britannica · Hubble's law",
         "url": "https://www.britannica.com/science/Hubbles-law"
+      },
+      {
+        "label": "Hubble · Original paper (1929), tables 1 and 2",
+        "url": "https://science.nasa.gov/apod/a-relation-between-distance-and-radial-velocity-among-extra-galactic-nebulae/"
+      },
+      {
+        "label": "IAU · Hubble–Lemaître law (2018)",
+        "url": "https://www.iau.org/IAU/News/PR2018/hubble-lemaitre-law-renamed.aspx"
+      },
+      {
+        "label": "Nobel Committee · The accelerating universe (2011)",
+        "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2011.pdf"
+      },
+      {
+        "label": "NASA · Hubble constant and tension",
+        "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/"
       }
     ]
   },
@@ -68,7 +84,7 @@
       {
         "heading": "บทความปี 1929 และข้อมูลจากหอดูดาวเมาต์วิลสัน",
         "paragraphs": [
-          "วันที่ 15 มีนาคม 1929 เอ็ดวิน ฮับเบิล ตีพิมพ์บทความความสัมพันธ์ระหว่างระยะทางและความเร็วในแนวเล็งของเนบิวลานอกกาแล็กซีในวารสารสมาคมวิทยาศาสตร์แห่งชาติสหรัฐฯ หลังส่งต้นฉบับในเดือนมกราคม ภายใต้สถาบันคาร์เนกีแห่งวอชิงตัน ณ หอดูดาวเมาต์วิลสัน เขาระบุว่ามีข้อมูลความเร็วของกาแล็กซี 46 แห่ง แต่ประเมินระยะทางเฉพาะตัวได้เพียง 24 แห่ง ครอบคลุมระยะราว 2 เมกะพาร์เซก",
+          "เมื่อวันที่ 15 มีนาคม ค.ศ. 1929 วารสาร Proceedings of the National Academy of Sciences ตีพิมพ์บทความของเอ็ดวิน ฮับเบิล เรื่องความสัมพันธ์ระหว่างระยะทางกับความเร็วตามแนวเล็งของเนบิวลานอกกาแล็กซี ฮับเบิลระบุว่ามีค่าความเร็วตามแนวเล็งของวัตถุ 46 แห่ง แต่มีเพียง 24 แห่งที่ประเมินระยะทางได้เป็นรายแห่ง ความน่าเชื่อถือของตัวเลขเหล่านี้ต่างกัน เขาให้ความเชื่อมั่นกับระยะทางเจ็ดรายการแรกในตารางมากที่สุด และวิเคราะห์ทั้งแบบแยกวัตถุทั้ง 24 แห่งกับแบบรวมเป็นเก้ากลุ่มเพื่อเปรียบเทียบผล",
           "ฮับเบิลจับคู่ระยะทางจากดาวเซเฟอิดและดาวสว่างที่สุดเข้ากับความเร็วถอยห่าง ซึ่งส่วนใหญ่เป็นผลงานของสไลเฟอร์ เสริมด้วยสเปกตรัมใหม่จากกล้อง 100 นิ้วโดยมิลตัน ฮิวเมสัน หลังหักผลจากการเคลื่อนที่ของดวงอาทิตย์ เขานำระยะทางมาพล็อตเทียบกับความเร็วและพบแนวโน้มเชิงเส้น โดยกาแล็กซีที่ไกลกว่าจะถอยห่างเร็วกว่าในอัตราประมาณ 500 กิโลเมตรต่อวินาทีต่อเมกะพาร์เซก"
         ]
       },
@@ -90,7 +106,7 @@
         "heading": "รากฐานของจักรวาลวิทยาเชิงปริมาณสมัยใหม่",
         "paragraphs": [
           "บทความปี 1929 ของฮับเบิลเปลี่ยนจักรวาลวิทยาจากข้อสันนิษฐานเชิงปรัชญาให้เป็นวิทยาศาสตร์เชิงสังเกตที่วัดผลเป็นตัวเลขได้ การแสดงให้เห็นว่าการเลื่อนทางแดงแปรผันตรงกับระยะทางได้วางรากฐานเชิงประจักษ์แก่แนวคิดอะตอมยุคแรกเริ่มของเลอแมตร์และทฤษฎีบิกแบง ซึ่งได้รับการยอมรับอย่างมั่นคงหลังการค้นพบรังสีไมโครเวฟพื้นหลังของเอกภพในปี 1965",
-          "เกือบหนึ่งศตวรรษต่อมา มรดกจากหลักหมุดนี้ยังคงเป็นหัวใจของฟิสิกส์ดาราศาสตร์สมัยใหม่ ปี 2018 สหพันธ์ดาราศาสตร์สากลแนะนำให้เรียกชื่อกฎนี้ว่า \"กฎฮับเบิล–เลอแมตร์\" เพื่อยกย่องทั้งการสังเกตและการทำนายเชิงทฤษฎี ปัจจุบันการวัดอัตราการขยายตัวยังคงนำไปสู่การค้นพบใหม่ ตั้งแต่การพบพลังงานมืดในปี 1998 จนถึงการไขปริศนา \"ความตึงเครียดฮับเบิล\" ในวันนี้"
+          "ใน ค.ศ. 1998 นักวิจัยสองทีมที่ศึกษาซูเปอร์โนวาชนิดไอเอในกาแล็กซีห่างไกลรายงานหลักฐานว่าเอกภพกำลังขยายตัวด้วยความเร่ง พลังงานมืดเป็นคำอธิบายที่เสนอขึ้นสำหรับความเร่งนี้ การสังเกตซูเปอร์โนวาเพียงอย่างเดียวยังระบุสาเหตุทางกายภาพไม่ได้ ใน ค.ศ. 2018 สหพันธ์ดาราศาสตร์สากลแนะนำชื่อกฎฮับเบิล–เลอแมตร์เพื่อให้เกียรติผลงานของทั้งสองคน อีกคำถามหนึ่งคือเอกภพขยายตัวเร็วเท่าใดในปัจจุบัน ค่าที่วัดจากตัวบ่งชี้ระยะทางในเอกภพใกล้เรายังต่างจากค่าที่อนุมานจากเอกภพยุคแรกโดยใช้แบบจำลองจักรวาลวิทยามาตรฐาน นักดาราศาสตร์เรียกความต่างนี้ว่า Hubble tension"
         ]
       }
     ],
@@ -110,6 +126,22 @@
       {
         "label": "Encyclopaedia Britannica · กฎของฮับเบิล (Hubble's law)",
         "url": "https://www.britannica.com/science/Hubbles-law"
+      },
+      {
+        "label": "Hubble · Original paper (1929), tables 1 and 2",
+        "url": "https://science.nasa.gov/apod/a-relation-between-distance-and-radial-velocity-among-extra-galactic-nebulae/"
+      },
+      {
+        "label": "IAU · Hubble–Lemaître law (2018)",
+        "url": "https://www.iau.org/IAU/News/PR2018/hubble-lemaitre-law-renamed.aspx"
+      },
+      {
+        "label": "Nobel Committee · The accelerating universe (2011)",
+        "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2011.pdf"
+      },
+      {
+        "label": "NASA · Hubble constant and tension",
+        "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/"
       }
     ]
   }

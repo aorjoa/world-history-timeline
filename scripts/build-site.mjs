@@ -188,12 +188,16 @@ function buildArticle(lang, event, reading, peers, repeated) {
   const illustration = root + imagePath(event);
   const timeline = root + homepage(lang) + "?lang=" + lang + "&amp;event=" + event.id;
   const topic = topicFor(event);
-  const related = peers.filter(other => other.id !== event.id)
-    .sort((a, b) => Number(topicFor(b) === topic) - Number(topicFor(a) === topic) ||
-      Math.abs(a.year - event.year) - Math.abs(b.year - event.year)).slice(0, 3).sort((a, b) => a.year - b.year);
+  const comparisons = articles.get(event.id).related;
+  const related = comparisons
+    ? peers.filter(other => comparisons.includes(other.id))
+    : peers.filter(other => other.id !== event.id)
+      .sort((a, b) => Number(topicFor(b) === topic) - Number(topicFor(a) === topic) ||
+        Math.abs(a.year - event.year) - Math.abs(b.year - event.year)).slice(0, 3).sort((a, b) => a.year - b.year);
+  if (comparisons && related.length !== comparisons.length) throw new Error("Invalid related milestone for " + event.id);
   const sources = new Map([[event.source[1], event.source[0]]]);
   for (const source of reading.sources) sources.set(source.url, source.label);
-  const attributed = /^(humanity|life)-/.test(event.id);
+  const attributed = /^(humanity|life)-/.test(event.id) || (topic === "independence" && lang === "en");
   const title = event.title + (repeated ? " · " + name : "");
   const crumbs = [[s.browse, directory(lang)], [name, category(lang, event.group)], [event.title, route(lang)]];
   page(lang, route, title, event.summary, crumbs, `<article>

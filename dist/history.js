@@ -1,4 +1,5 @@
 import { humanityEvents } from "./history-humanity.js";
+import { independenceEvents } from "./history-independence.js";
 import { lifeEvents } from "./history-lives.js";
 import { seaEvents } from "./history-sea.js";
 import { eastEvents } from "./history-east.js";
@@ -134,5 +135,6 @@ const referenceEvents = [
 export { earliestYear, present, groups, lanes, periods } from "./timeline-metadata.js";
 export const events = [
   ...africanEvents,
+  ...independenceEvents,
   ...southAmericanEvents, ...northAmericanEvents, ...chineseDynastyEvents, ...ancientEvents, ...referenceEvents, ...laterEvents, ...buddhistEvents, ...otherReligionEvents, ...additionalFaithEvents, ...societiesIdeasEvents, ...scienceTechnologySpaceEvents, ...expandedScienceEvents, ...digitalEvents, ...scienceDiscoveryEvents, ...seaEvents, ...eastEvents, ...crossroadsEvents, ...antiquityEvents, ...lifeEvents, ...humanityEvents,
   ...ancientWonderEvents, ...medievalWonderEvents, ...modernWonderEvents, ...newPhysicsEvents, ...newLifeEvents, ...newEarthEvents, ...mathematicsScienceEvents, ...mathematicsMastersEvents, ...modernMathematicsEvents, ...buddhaEraMathematicsEvents, ...asianMathematicsEvents, ...lateEgyptEvents, ...earlyEgyptEvents, ...europeBuddhaEvents, ...thaiKingdomEvents, ...thaiKingdomDetailEvents, ...rattanakosinEvents, ...thonburiEvents, ...empireExpansionEvents, ...maritimeEmpireEvents].sort((a, b) => a.year - b.year || (a.sequence ?? 0) - (b.sequence ?? 0));

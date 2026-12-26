@@ -162,9 +162,16 @@ export function translate(key, language, values = {}) {
   return (language === "th" ? th[key] : en[key])?.replace(/\{(\w+)\}/g, (_, name) => values[name] ?? "") ?? key;
 }
 export function phrase(text, language) { return language === "th" ? phrases[text] ?? text : text; }
+const thaiMonths = {
+  January: "มกราคม", February: "กุมภาพันธ์", March: "มีนาคม", April: "เมษายน",
+  May: "พฤษภาคม", June: "มิถุนายน", July: "กรกฎาคม", August: "สิงหาคม",
+  September: "กันยายน", October: "ตุลาคม", November: "พฤศจิกายน", December: "ธันวาคม",
+};
 export function localizeDate(text, language) {
   if (language !== "th") return text;
-  return text.replace(/([\d,.]+) billion years ago/g, "$1 พันล้านปีก่อน")
+  return text.replace(/^(\d{1,2}) ([A-Z][a-z]+) (\d{4})$/, (full, day, month, year) =>
+    thaiMonths[month] ? day + " " + thaiMonths[month] + " ค.ศ. " + year : full)
+    .replace(/([\d,.]+) billion years ago/g, "$1 พันล้านปีก่อน")
     .replace(/([\d,.]+) thousand years ago/g, "$1 พันปีก่อน")
     .replace(/([\d,.]+) million years ago/g, "$1 ล้านปีก่อน")
     .replace(/([\d,]+) years ago/g, "$1 ปีก่อน")

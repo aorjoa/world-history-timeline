@@ -11,7 +11,7 @@
       {
         "heading": "From suspected comet to planet",
         "paragraphs": [
-          "Herschel initially described the newcomer as a comet. That was a reasonable provisional name for a moving object whose path was unknown. A comet and a planet can both move against the background of stars. A distant comet may also be faint, so the absence of a striking tail provides limited information by itself. Other astronomers measured the body and investigated possible orbits. The nearly circular orbit beyond Saturn fit the accumulating positions and made a planetary interpretation much more convincing.",
+          "In his observing notes Herschel considered two possibilities, a hazy star or a comet. The paper he sent to the Royal Society was titled Account of a Comet. It included observations from March and April 1781. That was a reasonable provisional name for a moving object whose path was unknown. A comet and a planet can both move against the background of stars. A distant comet may also be faint, so the absence of a striking tail provides limited information by itself. Other astronomers measured the body and investigated possible orbits. The nearly circular orbit beyond Saturn fit the accumulating positions and made a planetary interpretation much more convincing.",
           "The date in the timeline marks Herschel’s recognition of the unusual object. The search for an orbit and the decision to classify the body took longer. Looking back through older observing records also yielded previous sightings. Earlier observers had registered the same point without identifying it as a planet. The distinction helps explain the credit given to Herschel. His observations and follow-up brought an object that had looked like an ordinary star into the collective work of planetary astronomy."
         ]
       },
@@ -41,6 +41,22 @@
       {
         "label": "NASA Science · Uranus Facts",
         "url": "https://science.nasa.gov/uranus/facts/"
+      },
+      {
+        "label": "Royal Society · Herschel, Account of a Comet (1781)",
+        "url": "https://makingscience.royalsociety.org/items/ap_2_12/paper-account-of-a-comet-by-wm-william-herschel"
+      },
+      {
+        "label": "Royal Astronomical Society · Manuscript from the night of discovery",
+        "url": "https://www.women.ras.ac.uk/media/1067"
+      },
+      {
+        "label": "NASA · Neptune and the prediction from Uranus’s orbit",
+        "url": "https://science.nasa.gov/neptune/neptune-facts/"
+      },
+      {
+        "label": "Uranus · Discovery and earlier sightings",
+        "url": "https://en.wikipedia.org/wiki/Uranus"
       }
     ]
   },
@@ -50,13 +66,13 @@
         "heading": "การสำรวจท้องฟ้าที่เมืองบาธ",
         "paragraphs": [
           "คืนวันที่ 13 มีนาคม ค.ศ. 1781 วิลเลียม เฮอร์เชลใช้กล้องโทรทรรศน์สำรวจบริเวณหนึ่งของท้องฟ้าจากเมืองบาธในอังกฤษ เขากำลังสำรวจตำแหน่งดาวตามแผนงานของตน ระหว่างนั้นวัตถุจุดหนึ่งดูมีขนาดปรากฏใหญ่กว่าดาวที่อยู่ใกล้กัน ความแตกต่างเล็กน้อยนี้ทำให้เขาจดตำแหน่งและกลับไปตรวจท้องฟ้าบริเวณเดิมในคืนถัดมา สิ่งที่เริ่มต้นจากรูปลักษณ์ผิดสังเกตจึงกลายเป็นคำถามว่าวัตถุเคลื่อนผ่านฉากหลังอย่างไร และอยู่ห่างจากโลกเพียงใด",
-          "กล้องโทรทรรศน์มีความสำคัญต่อคำถามนี้ เพราะดาวฤกษ์ที่อยู่ไกลมากมักปรากฏเป็นจุดเล็ก ขนาดของจุดขึ้นกับระบบเลนส์และสภาพอากาศด้วย ส่วนดาวเคราะห์อาจเห็นเป็นแผ่นกลมที่วัดขนาดปรากฏได้ การเปรียบเทียบวัตถุในสภาพใกล้เคียงกันและการเปลี่ยนกำลังขยายช่วยให้เฮอร์เชลเห็นว่าควรติดตามวัตถุนี้ต่อ การเห็นแผ่นกลมให้ข้อมูลเพียงส่วนหนึ่ง ส่วนการหาวงโคจรต้องอาศัยการจดตำแหน่งต่อเนื่องหลายคืน"
+          "กล้องโทรทรรศน์มีความสำคัญต่อคำถามนี้ เพราะดาวฤกษ์ที่อยู่ไกลมากมักปรากฏเป็นจุดเล็ก ขนาดของจุดขึ้นกับระบบแสงของกล้องและสภาพบรรยากาศด้วย ส่วนดาวเคราะห์อาจเห็นเป็นแผ่นกลมที่วัดขนาดปรากฏได้ การเปรียบเทียบวัตถุในสภาพใกล้เคียงกันและการเปลี่ยนกำลังขยายช่วยให้เฮอร์เชลเห็นว่าควรติดตามวัตถุนี้ต่อ การเห็นแผ่นกลมให้ข้อมูลเพียงส่วนหนึ่ง ส่วนการหาวงโคจรต้องอาศัยการจดตำแหน่งต่อเนื่องหลายคืน"
         ]
       },
       {
         "heading": "จากรายงานดาวหางสู่การยืนยันว่าเป็นดาวเคราะห์",
         "paragraphs": [
-          "ทีแรกเฮอร์เชลรายงานว่าวัตถุใหม่อาจเป็นดาวหาง นั่นเป็นข้อสันนิษฐานสมเหตุสมผลสำหรับวัตถุที่เลื่อนเทียบกับดาวฤกษ์แต่ยังไม่ทราบเส้นทาง ดาวหางและดาวเคราะห์ต่างเปลี่ยนตำแหน่งปรากฏได้ หากดาวหางอยู่ไกลหรือสว่างน้อย การมองไม่เห็นหางเด่นชัดก็ให้ข้อมูลจำกัด นักดาราศาสตร์คนอื่นวัดตำแหน่งเพิ่มเติมและทดลองคำนวณเส้นทางหลายรูปแบบ เมื่อมีข้อมูลเพิ่มขึ้น วงโคจรเกือบกลมนอกวงโคจรของดาวเสาร์อธิบายตำแหน่งได้ดีและทำให้ข้อเสนอว่าเป็นดาวเคราะห์มีน้ำหนัก",
+          "ในบันทึกคืนแรก เฮอร์เชลยังลังเลว่าวัตถุที่เห็นเป็นดาวฤกษ์ที่ดูพร่ามัวหรือดาวหาง ต่อมาเขาใช้ชื่อ Account of a Comet ในรายงานที่ส่งให้ราชสมาคมแห่งลอนดอน โดยรวบรวมผลการสังเกตในเดือนมีนาคมและเมษายน ค.ศ. 1781 ทั้งดาวหางและดาวเคราะห์ต่างเคลื่อนที่เมื่อเทียบกับดาวฤกษ์ฉากหลัง ดาวหางที่อยู่ไกลอาจจางจนมองไม่เห็นหางชัดเจน นักดาราศาสตร์จึงต้องติดตามตำแหน่งและคำนวณว่าวงโคจรแบบใดอธิบายข้อมูลได้ดีที่สุด ผลที่ได้ชี้ไปยังวงโคจรเกือบกลมที่อยู่ไกลกว่าดาวเสาร์ ทำให้คำอธิบายว่าวัตถุดวงนี้เป็นดาวเคราะห์มีน้ำหนักมากขึ้น",
           "ปีบนไทม์ไลน์จึงบอกช่วงที่เฮอร์เชลสังเกตความผิดปกติ ส่วนการคำนวณและการจัดประเภทใช้เวลานานกว่าการพบครั้งแรก เมื่อย้อนดูบันทึกเก่า นักดาราศาสตร์ยังพบว่าผู้สังเกตในอดีตเคยลงตำแหน่งวัตถุดวงเดียวกันไว้แล้ว โดยจัดรวมกับดาวฤกษ์บนแผนที่ การได้รับเครดิตของเฮอร์เชลจึงเกี่ยวกับการติดตามหลักฐานและชวนผู้อื่นตรวจต่อ จนวัตถุที่เคยถูกบันทึกเป็นเพียงจุดแสงกลายเป็นดาวเคราะห์ที่ระบุตัวได้"
         ]
       },
@@ -86,6 +102,22 @@
       {
         "label": "NASA Science · Uranus Facts",
         "url": "https://science.nasa.gov/uranus/facts/"
+      },
+      {
+        "label": "Royal Society · Herschel, Account of a Comet (1781)",
+        "url": "https://makingscience.royalsociety.org/items/ap_2_12/paper-account-of-a-comet-by-wm-william-herschel"
+      },
+      {
+        "label": "Royal Astronomical Society · Manuscript from the night of discovery",
+        "url": "https://www.women.ras.ac.uk/media/1067"
+      },
+      {
+        "label": "NASA · Neptune and the prediction from Uranus’s orbit",
+        "url": "https://science.nasa.gov/neptune/neptune-facts/"
+      },
+      {
+        "label": "Uranus · Discovery and earlier sightings",
+        "url": "https://en.wikipedia.org/wiki/Uranus"
       }
     ]
   }

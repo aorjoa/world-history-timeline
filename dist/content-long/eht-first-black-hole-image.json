@@ -5,35 +5,35 @@
         "heading": "Theoretical Foundations and Early Observational Quests",
         "paragraphs": [
           "After Albert Einstein formulated general relativity in 1915 and Karl Schwarzschild derived its spherical spacetime solution in 1916, black holes remained mathematically compelling yet visually elusive. While astronomers later gathered strong indirect evidence from X-ray binaries, stellar orbits near the Milky Way's core, and gravitational waves detected in 2015, no telescope could resolve the tiny angular scale of an event horizon.",
-          "One prime target was Messier 87 (M87), a giant elliptical galaxy about 55 million light-years away in Virgo whose relativistic jet had puzzled observers since 1918. Building on work by James Bardeen and Jean-Pierre Luminet, astrophysicists Heino Falcke, Fulvio Melia, and Eric Agol predicted in 2000 that submillimeter radio observations could reveal a black hole's dark shadow framed by glowing, gravitationally lensed plasma."
+          "Messier 87 is a giant elliptical galaxy in Virgo, about 55 million light-years away. Astronomers first reported its jet in 1918. A different target inspired an important prediction. In 2000 Heino Falcke, Fulvio Melia and Eric Agol investigated whether radio telescopes could resolve the shadow of Sagittarius A* at the centre of our own galaxy. They showed how gravity bends the paths of light from surrounding gas, leaving a dark region against the bright emission."
         ]
       },
       {
         "heading": "Building an Earth-Sized Virtual Telescope",
         "paragraphs": [
-          "To achieve the roughly 20-microarcsecond resolution needed to see M87's core—equivalent to spotting an orange on the Moon—researchers formed the Event Horizon Telescope (EHT) collaboration, led by founding director Sheperd Doeleman and headquartered in Cambridge, Massachusetts. Using Very Long Baseline Interferometry (VLBI) at a 1.3-millimeter wavelength, the EHT synchronized widely separated radio dishes with atomic hydrogen maser clocks to function as a single virtual Earth-sized aperture.",
-          "During a crucial observing window in April 2017, clear weather aligned across eight radio observatories at six high-altitude or arid sites: ALMA and APEX in Chile, the IRAM 30-meter telescope in Spain, the James Clerk Maxwell Telescope and Submillimeter Array in Hawaii, the Large Millimeter Telescope in Mexico, Arizona's Submillimeter Telescope, and Antarctica's South Pole Telescope, gathering petabytes of raw interferometric signals."
+          "The Event Horizon Telescope (EHT) combined radio signals recorded at a wavelength of 1.3 millimetres. The technique, called very long baseline interferometry, uses the separation between observatories to resolve fine detail. With stations spread across the Earth, the array could distinguish angles of about 20 microarcseconds. One microarcsecond is a millionth of an arcsecond, and there are 3,600 arcseconds in a degree.",
+          "Eight stations participated in the April 2017 campaign, but only seven could see M87. ALMA and APEX in Chile, the IRAM 30-meter telescope in Spain, the James Clerk Maxwell Telescope and Submillimeter Array in Hawaii, the Large Millimeter Telescope in Mexico and the Submillimeter Telescope in Arizona observed the galaxy. The team collected data on M87 on April 5, 6, 10 and 11. At the South Pole, M87 never rises above the horizon, so the eighth station observed other targets, including the quasar 3C 279."
         ]
       },
       {
         "heading": "Data Correlation, Calibration, and Image Reconstruction",
         "paragraphs": [
-          "Because the immense volume of recorded signals exceeded internet transfer capacity, roughly five petabytes of hard drives were physically shipped to supercomputing correlators at the MIT Haystack Observatory in Massachusetts and the Max Planck Institute for Radio Astronomy in Bonn, Germany, with South Pole drives arriving months later after the Antarctic winter. Engineers then spent over a year calibrating atmospheric distortion and synchronizing atomic timestamps across continents.",
-          "To guard against confirmation bias, the collaboration divided imaging specialists into four independent teams that analyzed the calibrated visibilities separately before comparing results. Researchers applied both classical CLEAN deconvolution and newer regularized maximum likelihood algorithms, including frameworks developed with contributions from Andrew Chael and Katie Bouman. Remarkably, every independent reconstruction converged on the same asymmetric bright ring surrounding a dark central shadow."
+          "The stations recorded petabytes of data. Specialised computers at MIT Haystack Observatory in Massachusetts and the Max Planck Institute for Radio Astronomy in Bonn, Germany, compared the signals recorded by pairs of telescopes. These measurements sampled only part of the information needed for an image. The team therefore had to test which features persisted when researchers changed their reconstruction methods.",
+          "Four teams worked without seeing one another’s images. They used methods including CLEAN and regularized maximum likelihood. The collaboration also tested its software with simulated observations of known images. This allowed researchers to compare each reconstruction with the original. The ring and the darker centre survived changes in method, while the fine details of the brightness distribution were less certain."
         ]
       },
       {
         "heading": "The Global Announcement of April 2019",
         "paragraphs": [
-          "On 10 April 2019, the EHT collaboration unveiled the landmark image during six simultaneous press conferences in Washington, D.C., Brussels, Santiago, Shanghai, Taipei, and Tokyo, accompanied by six open-access papers in The Astrophysical Journal Letters. Rendered in glowing orange tones, the image of M87* revealed a ring about 42 microarcseconds across, noticeably brighter along its southern arc due to relativistic Doppler beaming from plasma swirling near light speed.",
-          "Comparing the observed shadow against thousands of general-relativistic magnetohydrodynamic simulations allowed scientists to measure the black hole's mass at roughly 6.5 billion times that of the Sun. Its circular shadow geometry aligned closely with Kerr black hole predictions from Einstein's general relativity, capturing global public imagination and earning the 347-member EHT collaboration the 2020 Breakthrough Prize in Fundamental Physics."
+          "On 10 April 2019 the EHT collaboration released the image alongside six papers in The Astrophysical Journal Letters. The ring measured 42 ± 3 microarcseconds in diameter. Its southern side appeared brighter. One explanation is that radiation from fast-moving gas appears brighter where the gas moves towards the observer. The diameter describes the bright ring around the shadow, not the physical diameter of the event horizon.",
+          "The researchers compared the measured ring with simulations of hot, magnetised gas around a black hole. Combining the angular scale with the distance to M87, they estimated a mass of about 6.5 billion times that of the Sun. The ring was consistent with predictions for a Kerr black hole. The 347 co-authors of the April papers shared the 2020 Breakthrough Prize in Fundamental Physics."
         ]
       },
       {
         "heading": "Horizon-Scale Astrophysics and Long-Term Legacy",
         "paragraphs": [
-          "The M87* image inaugurated horizon-scale observational astrophysics, transforming black holes from theoretical endpoints and unresolved radio points into spatially mapped laboratories for strong-field gravity. By viewing plasma and light at the edge of the event horizon, astrophysicists gained direct insight into how supermassive black holes accrete magnetized matter and launch colossal relativistic jets across thousands of light-years.",
-          "In subsequent years, the collaboration built on this breakthrough by mapping polarized magnetic fields around M87* in 2021 and unveiling the first image of Sagittarius A*, the Milky Way's central black hole, in May 2022. Equally enduring is the milestone's organizational legacy: demonstrating that coordinated global infrastructure, open scientific standards, and multi-wavelength space partnerships can render the universe's darkest boundaries visible."
+          "The first image showed how bright the radio emission was at different positions around the shadow. To investigate the magnetic field, astronomers measured another property of the radiation, its polarisation. The orientation of the electric field in the incoming waves carries information about magnetic fields in the emitting gas. This gave researchers a way to test models of how matter falls towards the black hole and how a jet can emerge from its surroundings.",
+          "In 2021 the EHT team published a view of M87* in polarised light. On 12 May 2022 it unveiled the first image of Sagittarius A*. The two images finally allowed astronomers to compare the rings around the central black holes of M87 and the Milky Way."
         ]
       }
     ],
@@ -41,6 +41,10 @@
       {
         "label": "Event Horizon Telescope · First black-hole image, 2019",
         "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+      },
+      {
+        "label": "EHT Collaboration (2019) · First M87 Results IV, §2 and note 105",
+        "url": "https://galison.scholars.harvard.edu/sites/g/files/omnuum9431/files/andrewhsmith/files/the_event_horizon_telescope_collaboration_2019_apjl_875_l4.pdf#page=2"
       },
       {
         "label": "European Southern Observatory (ESO) · Astronomers Capture First Image of a Black Hole (eso1907)",
@@ -53,6 +57,38 @@
       {
         "label": "Encyclopædia Britannica · Black hole",
         "url": "https://www.britannica.com/science/black-hole"
+      },
+      {
+        "label": "Falcke, Melia & Agol (2000) · Sagittarius A*",
+        "url": "https://arxiv.org/abs/astro-ph/9912263"
+      },
+      {
+        "label": "EHT · First M87 Results I",
+        "url": "https://arxiv.org/abs/1906.11238"
+      },
+      {
+        "label": "EHT · First M87 Results VI",
+        "url": "https://arxiv.org/abs/1906.11243"
+      },
+      {
+        "label": "Breakthrough Prize · 2020 Fundamental Physics",
+        "url": "https://breakthroughprize.org/Laureates/1/L3870"
+      },
+      {
+        "label": "ESO · M87 in polarised light (2021)",
+        "url": "https://www.hq.eso.org/public/news/eso2105/"
+      },
+      {
+        "label": "ESO · Sagittarius A* (2022)",
+        "url": "https://www.hq.eso.org/public/news/eso2208-eht-mw/"
+      },
+      {
+        "label": "ESO · Observations of the M87 jet",
+        "url": "https://www.eso.org/sci/libraries/historicaldocuments/ESO_Conferences_Workshops/Optical_Jets_in_Galaxies_A1b.pdf#page=130"
+      },
+      {
+        "label": "LIGO · GW150914",
+        "url": "https://ligo.org/wp-content/uploads/2024/06/LIGO-magazine-issue-8-extended.pdf#page=8"
       }
     ]
   },
@@ -62,35 +98,35 @@
         "heading": "รากฐานทางทฤษฎีและการแสวงหาหลักฐานทางดาราศาสตร์",
         "paragraphs": [
           "นับตั้งแต่อัลเบิร์ต ไอน์สไตน์ เสนอทฤษฎีสัมพัทธภาพทั่วไปในปี 1915 และคาร์ล ชวาร์ซชิลด์ พบคำตอบกาลอวกาศทรงกลมในปี 1916 หลุมดำยังคงเป็นแนวคิดทางคณิตศาสตร์ที่ไม่อาจบันทึกภาพโดยตรง ต่อมานักดาราศาสตร์พบหลักฐานทางอ้อมจากแหล่งรังสีเอกซ์ การโคจรของดาวใจกลางกาแล็กซี และคลื่นความโน้มถ่วงในปี 2015 ทว่าขอบฟ้าเหตุการณ์มีขนาดเชิงมุมเล็กเกินกว่ากล้องโทรทรรศน์เดี่ยวใดบนโลกจะแยกภาพได้",
-          "เป้าหมายสำคัญของการวิจัยคือใจกลางกาแล็กซีทรงรีขนาดยักษ์ M87 ซึ่งอยู่ห่างราว 55 ล้านปีแสงในกลุ่มดาวหญิงสาว และมีลำพลาสมาความเร็วสูงที่สังเกตพบตั้งแต่ปี 1918 นักฟิสิกส์ดาราศาสตร์ตั้งแต่เจมส์ บาร์ดีน ฌอง-ปิแอร์ ลูมิเนต์ จนถึงไฮโน ฟัลเคอ ฟุลวิโอ เมเลีย และเอริก อากอล ในปี 2000 ทำนายว่าคลื่นวิทยุความยาวระดับมิลลิเมตรจะเผยเงามืดของหลุมดำล้อมรอบด้วยวงแสงแก๊สร้อนที่ถูกความโน้มถ่วงเบี่ยงเบน"
+          "กาแล็กซีทรงรีขนาดใหญ่ M87 อยู่ห่างจากโลกราว 55 ล้านปีแสงในกลุ่มดาวหญิงสาว นักดาราศาสตร์รายงานการพบลำพลาสมาของกาแล็กซีนี้เมื่อ ค.ศ. 1918 ส่วนงานวิจัยสำคัญใน ค.ศ. 2000 ศึกษาหลุมดำอีกแห่งหนึ่ง ไฮโน ฟัลเคอ ฟุลวิโอ เมเลีย และเอริก อากอล ประเมินว่ากล้องโทรทรรศน์วิทยุจะมองเห็นเงาของ Sagittarius A* ที่ใจกลางทางช้างเผือกได้หรือไม่ พวกเขาแสดงให้เห็นว่าแรงโน้มถ่วงทำให้เส้นทางแสงจากแก๊สรอบหลุมดำโค้งงอจนเห็นบริเวณมืดตัดกับแสงสว่างรอบข้างได้อย่างไร"
         ]
       },
       {
         "heading": "การสร้างกล้องโทรทรรศน์เสมือนขนาดเท่าโลก",
         "paragraphs": [
-          "เพื่อให้ได้ความละเอียดเชิงมุมราว 20 ไมโครพิลิปดา หรือเทียบเท่าการมองเห็นผลส้มบนดวงจันทร์ นักวิทยาศาสตร์จึงตั้งเครือข่ายกล้องโทรทรรศน์ขอบฟ้าเหตุการณ์ หรืออีเอชที นำโดยเชพเพิร์ด โดลแมน โดยมีศูนย์ประสานงานที่เมืองเคมบริดจ์ รัฐแมสซาชูเซตส์ โครงการนี้ใช้การแทรกสอดระยะฐานยาวมากที่ความยาวคลื่น 1.3 มิลลิเมตร เชื่อมจานรับสัญญาณวิทยุทั่วโลกด้วยนาฬิกาอะตอมให้ทำงานเสมือนกล้องขนาดเท่าโลก",
-          "ในเดือนเมษายน 2017 สภาพอากาศท้องฟ้าแจ่มใสพร้อมกันเหนือหอดูดาววิทยุแปดแห่งในหกพื้นที่สูงและแห้งแล้ง ได้แก่ เครือข่ายอัลมาและเอเพกซ์ในชิลี กล้องไอแรมขนาด 30 เมตรในสเปน กล้องเจซีเอ็มทีและอาร์เรย์เอสเอ็มเอในฮาวาย กล้องแอลเอ็มทีในเม็กซิโก กล้องเอสเอ็มทีในแอริโซนา และกล้องขั้วโลกใต้ในแอนตาร์กติกา ทั้งแปดแห่งร่วมบันทึกข้อมูลสัญญาณแทรกสอดดิบปริมาณมหาศาลระดับเพตะไบต์"
+          "เครือข่ายกล้องโทรทรรศน์ขอบฟ้าเหตุการณ์หรืออีเอชทีนำสัญญาณวิทยุที่ความยาวคลื่น 1.3 มิลลิเมตรจากหลายสถานีมารวมกัน เทคนิคนี้เรียกว่าอินเตอร์เฟอโรเมทรีฐานยาวมาก ระยะห่างระหว่างสถานีที่กระจายอยู่ทั่วโลกช่วยให้เครือข่ายแยกรายละเอียดได้ถึงประมาณ 20 ไมโครพิลิปดา หนึ่งไมโครพิลิปดาเท่ากับหนึ่งในล้านของหนึ่งพิลิปดา และหนึ่งองศามี 3,600 พิลิปดา",
+          "การสังเกตการณ์เดือนเมษายน ค.ศ. 2017 มีสถานีเข้าร่วมแปดแห่ง แต่มีเพียงเจ็ดแห่งที่มองเห็น M87 ได้แก่ อัลมาและเอเพกซ์ในชิลี กล้องไอแรมขนาด 30 เมตรในสเปน กล้องเจซีเอ็มทีและอาร์เรย์เอสเอ็มเอในฮาวาย กล้องแอลเอ็มทีในเม็กซิโก และกล้องเอสเอ็มทีในแอริโซนา ทีมงานเก็บข้อมูลของ M87 ในวันที่ 5, 6, 10 และ 11 เมษายน ส่วนที่ขั้วโลกใต้ กาแล็กซีนี้อยู่ใต้ขอบฟ้าตลอดเวลา สถานีแห่งที่แปดจึงสังเกตเป้าหมายอื่น เช่น เควซาร์ 3C 279"
         ]
       },
       {
         "heading": "การประมวลผลข้อมูลและการสร้างภาพเงาหลุมดำ",
         "paragraphs": [
-          "เนื่องจากข้อมูลดิบขนาดราวห้าเพตะไบต์เกินขีดจำกัดการส่งผ่านอินเทอร์เน็ต คณะทำงานจึงขนส่งฮาร์ดดิสก์ไปยังซูเปอร์คอมพิวเตอร์ประสานสัญญาณที่หอดูดาวเฮย์สแตกของเอ็มไอทีในแมสซาชูเซตส์ และสถาบันมักซ์พลังค์เพื่อดาราศาสตร์วิทยุในเมืองบอนน์ ประเทศเยอรมนี โดยข้อมูลจากขั้วโลกใต้ต้องรอจนพ้นฤดูหนาวแอนตาร์กติก ก่อนวิศวกรจะใช้เวลากว่าหนึ่งปีปรับเทียบความคลาดเคลื่อนจากชั้นบรรยากาศ",
-          "เพื่อป้องกันอคติในการตีความ อีเอชทีได้แบ่งนักวิจัยด้านการสร้างภาพออกเป็นสี่ทีมอิสระให้วิเคราะห์ข้อมูลแยกกันโดยไม่เทียบผลล่วงหน้า แต่ละทีมใช้อัลกอริทึมต่างชนิดกัน ทั้งวิธีดั้งเดิมอย่างคลีนและกรอบคำนวณเชิงความน่าจะเป็นสูงสุดแบบมีตัวปรับเรียบ ซึ่งมีนักวิจัยหลักอย่างแอนดรูว์ เชล และเคที บาวแมน ร่วมพัฒนา ผลปรากฏว่าทุกทีมต่างได้ภาพวงสว่างไม่สมมาตรล้อมเงากลางเหมือนกัน"
+          "สถานีต่าง ๆ บันทึกข้อมูลระดับเพตะไบต์ คอมพิวเตอร์เฉพาะทางที่หอดูดาวเฮย์สแตกของเอ็มไอทีในแมสซาชูเซตส์และสถาบันมักซ์พลังค์เพื่อดาราศาสตร์วิทยุในเมืองบอนน์ ประเทศเยอรมนี เปรียบเทียบสัญญาณจากกล้องแต่ละคู่ ข้อมูลเหล่านี้ยังไม่ครบทุกส่วนที่จำเป็นต่อการสร้างภาพ นักวิจัยจึงต้องทดสอบว่ารายละเอียดใดยังคงปรากฏให้เห็นเมื่อเปลี่ยนวิธีคำนวณ",
+          "นักวิจัยแบ่งเป็นสี่ทีม แต่ละทีมสร้างภาพโดยไม่เห็นผลงานของทีมอื่น วิธีคำนวณที่ใช้มีทั้ง CLEAN และวิธีประมาณค่าความควรจะเป็นสูงสุดแบบมีเงื่อนไขกำกับ ทีมงานยังจำลองข้อมูลจากภาพที่ทราบลักษณะอยู่แล้ว เพื่อนำภาพที่คำนวณได้กลับมาเปรียบเทียบกับต้นฉบับ เมื่อเปลี่ยนวิธีสร้างภาพยังคงเห็นวงสว่างและส่วนกลางที่มืดกว่า ส่วนรายละเอียดเล็ก ๆ ของการกระจายความสว่างมีความแน่นอนน้อยกว่า"
         ]
       },
       {
         "heading": "การประกาศผลครั้งประวัติศาสตร์ในเดือนเมษายน 2019",
         "paragraphs": [
-          "วันที่ 10 เมษายน 2019 เครือข่ายอีเอชทีเผยแพร่ภาพนี้พร้อมกันในงานแถลงข่าวหกเมืองใหญ่ ได้แก่ วอชิงตัน ดี.ซี. บรัสเซลส์ ซันติอาโก เซี่ยงไฮ้ ไทเป และโตเกียว พร้อมตีพิมพ์บทความวิจัยหกฉบับในวารสาร The Astrophysical Journal Letters ภาพโทนสีส้มของหลุมดำ M87* แสดงวงสว่างขนาดราว 42 ไมโครพิลิปดา โดยขอบด้านใต้สว่างกว่าด้านเหนือจากผลต่างดอปเพลอร์เชิงสัมพัทธภาพของพลาสมาที่หมุนวนใกล้ความเร็วแสง",
-          "เมื่อเทียบภาพเงากับแบบจำลองพลศาสตร์แม่เหล็กไฟฟ้าเชิงสัมพัทธภาพหลายพันชุด นักดาราศาสตร์วัดมวลของหลุมดำ M87* ได้ราว 6.5 พันล้านเท่าของมวลดวงอาทิตย์ รูปร่างเงาทรงกลมยังสอดคล้องกับคำทำนายหลุมดำแบบเคอร์ตามทฤษฎีสัมพัทธภาพทั่วไปของไอน์สไตน์ ความสำเร็จนี้จุดกระแสความสนใจทางดาราศาสตร์ทั่วโลก และทำให้นักวิจัยทั้ง 347 คนในความร่วมมืออีเอชทีได้รับรางวัล Breakthrough Prize สาขาฟิสิกส์พื้นฐานปี 2020"
+          "เมื่อวันที่ 10 เมษายน ค.ศ. 2019 ทีมอีเอชทีเผยภาพพร้อมบทความวิจัยหกฉบับในวารสาร The Astrophysical Journal Letters วงสว่างมีเส้นผ่านศูนย์กลางเชิงมุม 42 ± 3 ไมโครพิลิปดา ด้านใต้ดูสว่างกว่า คำอธิบายหนึ่งคือแสงจากแก๊สที่เคลื่อนที่เร็วเข้าหาผู้สังเกตจะดูสว่างขึ้น ตัวเลขข้างต้นวัดขนาดวงสว่างที่ล้อมเงาอยู่ ส่วนขอบฟ้าเหตุการณ์เป็นขอบเขตทางกายภาพอีกส่วนหนึ่ง",
+          "นักวิจัยเปรียบเทียบวงสว่างกับแบบจำลองแก๊สร้อนที่มีสนามแม่เหล็กรอบหลุมดำ แล้วใช้ขนาดเชิงมุมร่วมกับระยะทางถึง M87 เพื่อประมาณมวลของหลุมดำ ได้ค่าราว 6.5 พันล้านเท่าของมวลดวงอาทิตย์ ลักษณะของวงสว่างสอดคล้องกับคำทำนายสำหรับหลุมดำแบบเคอร์ ผู้ร่วมเขียนบทความที่ตีพิมพ์ในเดือนเมษายนทั้ง 347 คนได้รับรางวัล Breakthrough Prize สาขาฟิสิกส์พื้นฐานประจำปี 2020 ร่วมกัน"
         ]
       },
       {
         "heading": "ฟิสิกส์ดาราศาสตร์ระดับขอบฟ้าเหตุการณ์และมรดกระยะยาว",
         "paragraphs": [
-          "ภาพแรกของ M87* เปิดศักราชใหม่ให้ฟิสิกส์ดาราศาสตร์ระดับขอบฟ้าเหตุการณ์ โดยเปลี่ยนหลุมดำจากสมการนามธรรมและจุดแสงไร้รายละเอียดให้เป็นห้องปฏิบัติการสังเกตการณ์แรงโน้มถ่วงสนามเข้ม การเฝ้ามองพลาสมาและเส้นทางแสงใกล้ขอบเขตที่ไม่มีสิ่งใดหลุดรอดได้ ช่วยให้นักวิทยาศาสตร์เข้าใจกลไกการพอกพูนมวลและกระบวนการยิงลำพลาสมาพลังงานสูงที่พุ่งไกลนับพันปีแสงได้อย่างเป็นรูปธรรม",
-          "ต่อมาอีเอชทีต่อยอดความสำเร็จด้วยการทำแผนที่สนามแม่เหล็กโพลาไรซ์รอบ M87* ในปี 2021 และเผยแพร่ภาพแรกของ Sagittarius A* หลุมดำใจกลางทางช้างเผือกในเดือนพฤษภาคม 2022 มรดกสำคัญอีกประการคือต้นแบบความร่วมมือทางวิทยาศาสตร์ระดับโลก ที่แสดงให้เห็นว่าเครือข่ายหอดูดาวหลายทวีป การสังเกตการณ์ร่วมกับกล้องอวกาศ และมาตรฐานข้อมูลเปิดสามารถเผยโฉมขอบเขตที่มืดมิดที่สุดของเอกภพได้"
+          "ภาพแรกแสดงความสว่างของคลื่นวิทยุที่ตำแหน่งต่าง ๆ รอบเงาหลุมดำ เมื่อต้องการศึกษาสนามแม่เหล็ก นักดาราศาสตร์จึงวัดสมบัติอีกอย่างของคลื่นที่เรียกว่าโพลาไรเซชัน แนวการสั่นของสนามไฟฟ้าในคลื่นที่มาถึงโลกให้ข้อมูลเกี่ยวกับสนามแม่เหล็กในแก๊สที่ปล่อยคลื่นออกมา นักวิจัยใช้ข้อมูลนี้ทดสอบแบบจำลองการไหลของสสารเข้าหาหลุมดำและการเกิดลำพลาสมาที่พุ่งออกจากบริเวณรอบหลุมดำ",
+          "ใน ค.ศ. 2021 ทีมอีเอชทีเผยภาพ M87* ในแสงโพลาไรซ์ ต่อมาเมื่อวันที่ 12 พฤษภาคม ค.ศ. 2022 ทีมงานเผยภาพแรกของ Sagittarius A* ทำให้นักดาราศาสตร์เปรียบเทียบวงสว่างรอบหลุมดำใจกลางกาแล็กซี M87 กับวงสว่างรอบหลุมดำใจกลางทางช้างเผือกได้"
         ]
       }
     ],
@@ -98,6 +134,10 @@
       {
         "label": "Event Horizon Telescope · ภาพหลุมดำภาพแรก ค.ศ. 2019",
         "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole"
+      },
+      {
+        "label": "EHT Collaboration (2019) · First M87 Results IV, §2 and note 105",
+        "url": "https://galison.scholars.harvard.edu/sites/g/files/omnuum9431/files/andrewhsmith/files/the_event_horizon_telescope_collaboration_2019_apjl_875_l4.pdf#page=2"
       },
       {
         "label": "หอดูดาวซีกโลกใต้แห่งยุโรป (ESO) · ข่าวประชาสัมพันธ์ภาพแรกของหลุมดำ (eso1907)",
@@ -110,6 +150,38 @@
       {
         "label": "Encyclopædia Britannica · Black hole",
         "url": "https://www.britannica.com/science/black-hole"
+      },
+      {
+        "label": "Falcke, Melia & Agol (2000) · Sagittarius A*",
+        "url": "https://arxiv.org/abs/astro-ph/9912263"
+      },
+      {
+        "label": "EHT · First M87 Results I",
+        "url": "https://arxiv.org/abs/1906.11238"
+      },
+      {
+        "label": "EHT · First M87 Results VI",
+        "url": "https://arxiv.org/abs/1906.11243"
+      },
+      {
+        "label": "Breakthrough Prize · 2020 Fundamental Physics",
+        "url": "https://breakthroughprize.org/Laureates/1/L3870"
+      },
+      {
+        "label": "ESO · M87 in polarised light (2021)",
+        "url": "https://www.hq.eso.org/public/news/eso2105/"
+      },
+      {
+        "label": "ESO · Sagittarius A* (2022)",
+        "url": "https://www.hq.eso.org/public/news/eso2208-eht-mw/"
+      },
+      {
+        "label": "ESO · Observations of the M87 jet",
+        "url": "https://www.eso.org/sci/libraries/historicaldocuments/ESO_Conferences_Workshops/Optical_Jets_in_Galaxies_A1b.pdf#page=130"
+      },
+      {
+        "label": "LIGO · GW150914",
+        "url": "https://ligo.org/wp-content/uploads/2024/06/LIGO-magazine-issue-8-extended.pdf#page=8"
       }
     ]
   }

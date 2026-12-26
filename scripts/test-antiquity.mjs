@@ -4,6 +4,8 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { dinosaurEvents } from "../dist/history-dinosaurs.js";
 import { humanityEvents } from "../dist/history-humanity.js";
+import { independenceEvents } from "../dist/history-independence.js";
+import { localizeDate } from "../dist/i18n.js";
 import { milestoneGroup } from "../dist/milestone-groups.js";
 import { lifeEvents } from "../dist/history-lives.js";
 import { seaEvents } from "../dist/history-sea.js";
@@ -79,7 +81,22 @@ const illustrationPrompts = {
   ...JSON.parse(read("../docs/humanity-image-prompts.json")),
 };
 assert.deepEqual(Object.keys(illustrationPrompts).sort(), [...humanityEvents, ...lifeEvents].map(e => e.id).sort());
-const illustrated = [...humanityEvents, ...lifeEvents, ...antiquityEvents, ...crossroadsEvents, ...eastEvents, ...seaEvents];
+const independenceIds = new Set(independenceEvents.map(e => e.id));
+assert.equal(independenceIds.size, 54);
+for (const event of independenceEvents) {
+  const { id, date, year } = event;
+  const parsed = new Date(date + " UTC");
+  assert.equal(parsed.getUTCFullYear(), year, id);
+  assert.equal(parsed.getUTCMonth() * 100 + 100 + parsed.getUTCDate(), event.sequence, id);
+  assert.equal(event.topic, "independence");
+  assert.ok(milestoneGroup(event)?.members.includes(id), id);
+  const reading = JSON.parse(read("content-long/" + id + ".json"));
+  assert.ok(reading.en.sections[0].heading.startsWith(date + " · "), id);
+  assert.ok(reading.th.sections[0].heading.startsWith(localizeDate(date, "th") + " · "), id);
+  assert.equal(new Set(reading.related).size, 3, id);
+  assert.ok(reading.related.every(peer => peer !== id && independenceIds.has(peer)), id);
+}
+const illustrated = [...independenceEvents, ...humanityEvents, ...lifeEvents, ...antiquityEvents, ...crossroadsEvents, ...eastEvents, ...seaEvents];
 for (const event of illustrated) {
   const { id, group, image } = event;
   assert.ok(events.some(e => e.id === id), id);

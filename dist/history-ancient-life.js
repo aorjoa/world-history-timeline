@@ -215,8 +215,8 @@ export const ancientLifeEvents = [
     ],
     "imageCaption": "AI illustration · Tiktaalik at the edge of shallow water",
     "source": [
-      "Wikipedia · Tiktaalik",
-      "https://en.wikipedia.org/wiki/Tiktaalik"
+      "Nature · A Devonian tetrapod-like fish",
+      "https://www.nature.com/articles/nature04639"
     ]
   },
   {

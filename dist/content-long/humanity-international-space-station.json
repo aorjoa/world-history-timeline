@@ -34,7 +34,7 @@
         "heading": "Assembly",
         "paragraphs": [
           "The assembly of the International Space Station, a major endeavor in space architecture, began in November 1998.",
-          "Except Rassvet, all modules in the Russian Orbital Segment (ROS) were launched and installed autonomously. Whereas the ones in the US Orbital Segment (USOS) were launched by the Space Shuttle or SpaceX Dragon, which then had to be installed by astronauts either remotely using robotic arms or during extravehicular activities (EVAs). By 5 November 2026 astronauts had made over 286 EVAs to devoted to assembly and maintenance of the station, totaling more than 1500 hours in space.",
+          "Except Rassvet, all modules in the Russian Orbital Segment (ROS) were launched and installed autonomously. Whereas the ones in the US Orbital Segment (USOS) were launched by the Space Shuttle or SpaceX Dragon, which then had to be installed by astronauts either remotely using robotic arms or during extravehicular activities (EVAs). Spacewalks allowed crew members to connect cables, install equipment and maintain components on the outside of the station.",
           "The beginning of the core of the ISS's tenure in orbit was the launch of the Russian-built Zarya module atop a Proton rocket on 20 November 1998. Zarya provided propulsion, attitude control, communications, and electrical power. Two weeks later on 4 December 1998, the American-made Unity was ferried aboard Space Shuttle Endeavour on STS-88 and joined with Zarya. Unity provided the connection between the Russian and US segments of the station and would provide ports to connect future modules and visiting spacecraft."
         ]
       }
@@ -43,6 +43,10 @@
       {
         "label": "Wikipedia · International Space Station",
         "url": "https://en.wikipedia.org/wiki/International_Space_Station"
+      },
+      {
+        "label": "NASA · Zarya Module",
+        "url": "https://www.nasa.gov/international-space-station/zarya-module/"
       },
       {
         "label": "วิกิพีเดีย · สถานีอวกาศนานาชาติ",
@@ -59,7 +63,7 @@
       {
         "heading": "สถานีอวกาศนานาชาติ",
         "paragraphs": [
-          "สถานีอวกาศนานาชาติ (ISS) เป็นห้องทดลองและสถานอำนวยความสะดวกสำหรับงานค้นคว้าวิจัยในระดับนานาชาติซึ่งถูกประกอบขึ้นในวงโคจรต่ำของโลก การก่อสร้างเริ่มต้นขึ้นตั้งแต่ปี ค.ศ. 1998 และมีแผนดำเนินการเสร็จสิ้นในปี ค.ศ. 2012 ขณะที่การปฏิบัติการจะดำเนินต่อไปอย่างน้อยจนถึงปี ค.ศ. 2020 หรืออาจเป็นไปได้ถึงปี ค.ศ. 2028 เราสามารถมองเห็นสถานีอวกาศนานาชาติได้ด้วยตาเปล่าจากพื้นโลก เนื่องจากสถานีอวกาศแห่งนี้เป็นสิ่งก่อสร้างที่ใหญ่ที่สุดที่อยู่ในระดับวงโคจรของโลก โดยมีมวลมากกว่าสถานีอวกาศใดๆที่มนุษย์เคยสร้างมาก่อนหน้านี้ทั้งหมด สถานีอวกาศนานาชาติทำหน้าที่เป็นห้องทดลองวิจัยอย่างถาวรในอวกาศ ทำการทดลองด้านต่าง ๆ ได้แก่ ชีววิทยา ชีววิทยามนุษย์ ฟิสิกส์ ดาราศาสตร์ และ อุตุนิยมวิทยา ซึ่งต้องอาศัยการทดลองในสภาวะที่มีแรงโน้มถ่วงน้อยมากๆ สถานีอวกาศแห่งนี้ยังทำหน้าที่เป็นสถานที่ทดสอบสำหรับระบบกระสวยอวกาศที่มีประสิทธิภาพและเชื่อถือได้ ซึ่งจำเป็นต้องใช้สำหรับปฏิบัติการระยะยาวเพื่อการไปสู่ดวงจันทร์และดาวอังคาร การทดลองและการบริหารสถานีอวกาศนานาชาติดำเนินการโดยคณะนักบินอวกาศซึ่งอยู่ปฏิบัติหน้าที่ในระยะยาว สถานีเริ่มปฏิบัติการนับแต่ลูกเรือถาวรคณะแรก คือ เอ็กซ์เพดิชั่น 1 ที่ไปถึงสถานีอวกาศตั้งแต่ 2 พฤศจิกายน ค.ศ. 2000 จนถึงเดือนมิถุนายน ค.ศ. 2011 คณะลูกเรือชุด เอ็กซ์เพดิชั่น 28 อยู่ในระหว่างปฏิบัติหน้าที่ นับรวมแล้วปฏิบัติการนี้ได้ดำเนินการมาเป็นเวลากว่า 10 ปี และถือเป็นสถิติการอยู่อาศัยของมนุษย์ในอวกาศโดยไม่ขาดความต่อเนื่องที่ยาวนานที่สุดอีกด้วย"
+          "สถานีอวกาศนานาชาติ (ISS) เป็นห้องทดลองและสถานอำนวยความสะดวกสำหรับงานค้นคว้าวิจัยในระดับนานาชาติซึ่งถูกประกอบขึ้นในวงโคจรต่ำของโลก เมื่อวันที่ 20 พฤศจิกายน ค.ศ. 1998 จรวดโปรตอนส่งซาร์ยา โมดูลแรกของสถานีขึ้นสู่วงโคจร โมดูลนี้ผลิตในรัสเซียด้วยเงินทุนจากสหรัฐอเมริกา ทำหน้าที่จ่ายไฟฟ้าและช่วยควบคุมทิศทางในระยะแรก เดือนธันวาคมปีเดียวกันลูกเรือกระสวยอวกาศเอนเดฟเวอร์นำโมดูลยูนิตีขึ้นไปเชื่อมกับซาร์ยา เราสามารถมองเห็นสถานีอวกาศนานาชาติได้ด้วยตาเปล่าจากพื้นโลก เนื่องจากสถานีอวกาศแห่งนี้เป็นสิ่งก่อสร้างที่ใหญ่ที่สุดที่อยู่ในระดับวงโคจรของโลก โดยมีมวลมากกว่าสถานีอวกาศใดๆที่มนุษย์เคยสร้างมาก่อนหน้านี้ทั้งหมด สถานีอวกาศนานาชาติทำหน้าที่เป็นห้องทดลองวิจัยอย่างถาวรในอวกาศ ทำการทดลองด้านต่าง ๆ ได้แก่ ชีววิทยา ชีววิทยามนุษย์ ฟิสิกส์ ดาราศาสตร์ และ อุตุนิยมวิทยา ซึ่งต้องอาศัยการทดลองในสภาวะที่มีแรงโน้มถ่วงน้อยมากๆ สถานีอวกาศแห่งนี้ยังทำหน้าที่เป็นสถานที่ทดสอบสำหรับระบบกระสวยอวกาศที่มีประสิทธิภาพและเชื่อถือได้ ซึ่งจำเป็นต้องใช้สำหรับปฏิบัติการระยะยาวเพื่อการไปสู่ดวงจันทร์และดาวอังคาร การทดลองและการบริหารสถานีอวกาศนานาชาติดำเนินการโดยคณะนักบินอวกาศซึ่งอยู่ปฏิบัติหน้าที่ในระยะยาว สถานีเริ่มปฏิบัติการนับแต่ลูกเรือถาวรคณะแรก คือ เอ็กซ์เพดิชั่น 1 ที่ไปถึงสถานีอวกาศตั้งแต่ 2 พฤศจิกายน ค.ศ. 2000 นับจากนั้นลูกเรือผลัดต่าง ๆ ทำงานต่อเนื่องกัน โดยลูกเรือที่เดินทางมารับช่วงต้องเรียนรู้สภาพของระบบยังชีพ อุปกรณ์วิจัย และงานซ่อมบำรุงที่ยังดำเนินอยู่ การเริ่มประกอบสถานีในวงโคจรกับการเริ่มมีมนุษย์ประจำการอย่างต่อเนื่องจึงเป็นเหตุการณ์ที่ห่างกันเกือบสองปี"
         ]
       },
       {
@@ -80,6 +84,10 @@
       {
         "label": "Wikipedia · International Space Station",
         "url": "https://en.wikipedia.org/wiki/International_Space_Station"
+      },
+      {
+        "label": "NASA · Zarya Module",
+        "url": "https://www.nasa.gov/international-space-station/zarya-module/"
       },
       {
         "label": "วิกิพีเดีย · สถานีอวกาศนานาชาติ",
